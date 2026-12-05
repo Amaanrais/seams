@@ -62,7 +62,8 @@ Relationships:
 - `(Reference)-[:EVIDENCED_BY]->(Evidence)`
 - `(Hazard)-[:ON_FIELD]->(Field)`, `(Hazard)-[:ON_REFERENCE]->(Reference)`
 - `(Collection)-[:JOINS {ref_id, field, confidence, class}]->(Collection)`: a
-  denormalised copy of each non-weak Reference, used only for path finding.
+  denormalised copy of every Reference (weak ones too, filtered by `class` at query
+  time), used only for path finding.
   Direction: source collection -> target collection.
 
 ## Inference rules (summary; the PRD has full detail)

@@ -2,27 +2,318 @@
 
 from __future__ import annotations
 
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
+from typing import Any
 
-from seams.models import Hazard, JoinPath, ScanResult
+import relate
+
+from seams.models import Hazard, JoinPath, PathStep, ScanResult
+
+Row = dict[str, Any]
+
+
+@contextmanager
+def _connect(store_path: Path, read_only: bool) -> Iterator[Any]:
+    """Open the store and always close it, committing on a clean write."""
+    path = Path(store_path)
+    if read_only and not path.exists():
+        raise FileNotFoundError(f"No Seams store at {path}. Run `seams scan` first.")
+    con = relate.connect(str(path), read_only=read_only)
+    try:
+        yield con
+        if not read_only and not con.autocommit:
+            con.commit()
+    finally:
+        con.close()
+
+
+def _rows(con: Any, query: str, params: dict[str, Any] | None = None) -> list[Row]:
+    cur = con.execute(query, params or {})
+    return cur.fetchall() if cur.description else []
 
 
 def write_scan(store_path: Path, scan: ScanResult) -> None:
     """Replace the store's contents with this scan (nodes and relationships per CLAUDE.md)."""
-    raise NotImplementedError
+    path = Path(store_path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    collections = [
+        {"name": c.name, "doc_count": c.doc_count, "sampled": c.sampled}
+        for c in scan.collections
+    ]
+    fields = []
+    for c in scan.collections:
+        for f in c.fields:
+            names = sorted(f.types)
+            fields.append({
+                "key": f.key,
+                "collection": f.collection,
+                "path": f.path,
+                "type_names": names,
+                "type_counts": [f.types[n] for n in names],
+                "presence": f.presence,
+                "is_array": f.is_array,
+            })
+    refs = [
+        {
+            "id": r.id,
+            "source_collection": r.source_collection,
+            "source_path": r.source_path,
+            "source_key": f"{r.source_collection}.{r.source_path}",
+            "target_collection": r.target_collection,
+            "target_key": r.target_key,
+            "confidence": r.confidence,
+            "overlap": r.overlap,
+            "name_match": r.name_match,
+            "type_match": r.type_match,
+            "cardinality": r.cardinality,
+            "cls": r.cls,
+        }
+        for r in scan.references
+    ]
+    evidence = [
+        {
+            "ref_id": r.id, "id": e.id, "kind": e.kind, "file": e.file,
+            "line": e.line, "snippet": e.snippet, "hit_ratio": e.hit_ratio,
+        }
+        for r in scan.references for e in r.evidence
+    ]
+    hazards = [
+        {
+            "id": h.id,
+            "type": h.type,
+            "severity": h.severity,
+            "collection": h.collection,
+            "path": h.path,
+            "field_key": f"{h.collection}.{h.path}" if h.path else None,
+            "reference_id": h.reference_id,
+            "count": h.count,
+            "ratio": h.ratio,
+            "guidance": h.guidance,
+            "aliases": list(h.aliases),
+        }
+        for h in scan.hazards
+    ]
+
+    with _connect(path, read_only=False) as con:
+        _rows(con, "MATCH (n) DETACH DELETE n")
+        for label, key in [("Scan", "scanned_at"), ("Collection", "name"), ("Field", "key"),
+                           ("Reference", "id"), ("Hazard", "id"), ("Evidence", "id")]:
+            _rows(con, f"CREATE INDEX {label.lower()}_{key} IF NOT EXISTS "
+                       f"FOR (n:{label}) ON (n.{key})")
+
+        _rows(con, """
+            MERGE (s:Scan {scanned_at: $scanned_at})
+            SET s.source = $source, s.sample_size = $sample_size,
+                s.collections = $names, s.duration_ms = $duration_ms
+            """, {
+            "scanned_at": scan.scanned_at, "source": scan.source,
+            "sample_size": scan.sample_size, "duration_ms": scan.duration_ms,
+            "names": [c.name for c in scan.collections],
+        })
+        _rows(con, """
+            UNWIND $rows AS row
+            MERGE (c:Collection {name: row.name})
+            SET c.doc_count = row.doc_count, c.sampled = row.sampled
+            WITH c
+            MATCH (s:Scan)
+            MERGE (s)-[:PRODUCED]->(c)
+            """, {"rows": collections})
+        _rows(con, """
+            UNWIND $rows AS row
+            MERGE (f:Field {key: row.key})
+            SET f.collection = row.collection, f.path = row.path,
+                f.type_names = row.type_names, f.type_counts = row.type_counts,
+                f.presence = row.presence, f.is_array = row.is_array
+            WITH f, row
+            MATCH (c:Collection {name: row.collection})
+            MERGE (c)-[:HAS_FIELD]->(f)
+            """, {"rows": fields})
+        _rows(con, """
+            UNWIND $rows AS row
+            MERGE (r:Reference {id: row.id})
+            SET r.source_collection = row.source_collection,
+                r.source_path = row.source_path,
+                r.target_collection = row.target_collection,
+                r.target_key = row.target_key,
+                r.confidence = row.confidence, r.overlap = row.overlap,
+                r.name_match = row.name_match, r.type_match = row.type_match,
+                r.cardinality = row.cardinality, r.class = row.cls
+            """, {"rows": refs})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (r:Reference {id: row.id}), (f:Field {key: row.source_key})
+            MERGE (r)-[:FROM]->(f)
+            """, {"rows": refs})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (r:Reference {id: row.id}), (c:Collection {name: row.target_collection})
+            MERGE (r)-[:TO]->(c)
+            """, {"rows": refs})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (a:Collection {name: row.source_collection}),
+                  (b:Collection {name: row.target_collection})
+            MERGE (a)-[j:JOINS {ref_id: row.id}]->(b)
+            SET j.field = row.source_path, j.confidence = row.confidence, j.class = row.cls
+            """, {"rows": refs})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (r:Reference {id: row.ref_id})
+            MERGE (e:Evidence {id: row.id})
+            SET e.kind = row.kind, e.file = row.file, e.line = row.line,
+                e.snippet = row.snippet, e.hit_ratio = row.hit_ratio
+            MERGE (r)-[:EVIDENCED_BY]->(e)
+            """, {"rows": evidence})
+        _rows(con, """
+            UNWIND $rows AS row
+            MERGE (h:Hazard {id: row.id})
+            SET h.type = row.type, h.severity = row.severity, h.count = row.count,
+                h.ratio = row.ratio, h.guidance = row.guidance,
+                h.collection = row.collection, h.path = row.path,
+                h.reference_id = row.reference_id, h.aliases = row.aliases
+            """, {"rows": hazards})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (h:Hazard {id: row.id}), (f:Field {key: row.field_key})
+            MERGE (h)-[:ON_FIELD]->(f)
+            """, {"rows": hazards})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (h:Hazard {id: row.id}), (r:Reference {id: row.reference_id})
+            MERGE (h)-[:ON_REFERENCE]->(r)
+            """, {"rows": hazards})
 
 
 def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = False,
                    max_hops: int = 5) -> JoinPath | None:
     """Lowest-cost path (sum of 1 - confidence) over JOINS edges, computed in Cypher."""
-    raise NotImplementedError
+    max_hops = max(1, int(max_hops))
+    with _connect(store_path, read_only=True) as con:
+        exists = _rows(con, "MATCH (c:Collection) WHERE c.name IN [$a, $b] RETURN c.name AS name",
+                       {"a": start, "b": end})
+        if {r["name"] for r in exists} != {start, end}:
+            return None
+        if start == end:
+            return JoinPath(start=start, end=end, steps=[], cost=0.0)
+
+        # Hop bound cannot be a parameter in a pattern, so it is inlined as a checked int.
+        got = _rows(con, f"""
+            MATCH p = (a:Collection {{name: $a}})-[:JOINS*1..{max_hops}]-(b:Collection {{name: $b}})
+            WHERE $include_weak OR all(r IN relationships(p) WHERE r.class <> 'weak')
+            RETURN [n IN nodes(p) | n.name] AS hops,
+                   [r IN relationships(p) | [startNode(r).name, r.ref_id, r.field, r.confidence]] AS steps,
+                   reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence) AS cost
+            ORDER BY cost, size(hops)
+            LIMIT 1
+            """, {"a": start, "b": end, "include_weak": include_weak})
+        if not got:
+            return None
+        best = got[0]
+
+        ref_ids = [s[1] for s in best["steps"]]
+        details = {
+            r["id"]: r for r in _rows(con, """
+                MATCH (r:Reference) WHERE r.id IN $ids
+                OPTIONAL MATCH (h:Hazard)-[:ON_REFERENCE]->(r)
+                OPTIONAL MATCH (h2:Hazard)-[:ON_FIELD]->(:Field)<-[:FROM]-(r)
+                RETURN r.id AS id, r.target_key AS target_key,
+                       collect(DISTINCT h.type) AS ref_hazards,
+                       collect(DISTINCT h2.type) AS field_hazards
+                """, {"ids": ref_ids})
+        }
+
+    steps: list[PathStep] = []
+    for i, (src, ref_id, field_name, confidence) in enumerate(best["steps"]):
+        here, there = best["hops"][i], best["hops"][i + 1]
+        d = details.get(ref_id, {})
+        target_key = d.get("target_key") or "_id"
+        # JOINS runs source -> target. Walking against it swaps local and foreign.
+        forward = src == here
+        steps.append(PathStep(
+            from_collection=here,
+            to_collection=there,
+            local_field=field_name if forward else target_key,
+            foreign_field=target_key if forward else field_name,
+            reference_id=ref_id,
+            confidence=confidence,
+            hazards=sorted(set(d.get("ref_hazards", [])) | set(d.get("field_hazards", []))),
+        ))
+    return JoinPath(start=start, end=end, steps=steps, cost=best["cost"])
+
+
+def _hazard_from_row(r: Row) -> Hazard:
+    return Hazard(
+        id=r["id"], type=r["type"], severity=r["severity"], collection=r["collection"],
+        path=r["path"], reference_id=r["reference_id"], count=r["count"] or 0,
+        ratio=r["ratio"] or 0.0, guidance=r["guidance"] or "", aliases=list(r["aliases"] or []),
+    )
+
+
+_HAZARD_COLUMNS = """h.id AS id, h.type AS type, h.severity AS severity,
+    h.collection AS collection, h.path AS path, h.reference_id AS reference_id,
+    h.count AS count, h.ratio AS ratio, h.guidance AS guidance, h.aliases AS aliases"""
+_SEVERITY_ORDER = """CASE h.severity WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END"""
 
 
 def list_hazards(store_path: Path, hazard_type: str | None = None) -> list[Hazard]:
     """All hazards, high severity first."""
-    raise NotImplementedError
+    with _connect(store_path, read_only=True) as con:
+        got = _rows(con, f"""
+            MATCH (h:Hazard)
+            WHERE $type IS NULL OR h.type = $type
+            RETURN {_HAZARD_COLUMNS}
+            ORDER BY {_SEVERITY_ORDER}, h.id
+            """, {"type": hazard_type})
+    return [_hazard_from_row(r) for r in got]
 
 
 def explain_collection(store_path: Path, name: str) -> dict:
-    """Fields, inbound and outbound references, and hazards for one collection."""
-    raise NotImplementedError
+    """Fields, inbound and outbound references, and hazards for one collection.
+
+    Raises KeyError if the collection is not in the store.
+    """
+    with _connect(store_path, read_only=True) as con:
+        coll = _rows(con, "MATCH (c:Collection {name: $n}) "
+                          "RETURN c.doc_count AS doc_count, c.sampled AS sampled", {"n": name})
+        if not coll:
+            raise KeyError(f"Unknown collection: {name}")
+        fields = _rows(con, """
+            MATCH (:Collection {name: $n})-[:HAS_FIELD]->(f:Field)
+            RETURN f.path AS path, f.type_names AS type_names, f.type_counts AS type_counts,
+                   f.presence AS presence, f.is_array AS is_array
+            ORDER BY f.path
+            """, {"n": name})
+        ref_columns = """r.id AS id, r.source_collection AS source_collection,
+            r.source_path AS source_path, r.target_collection AS target_collection,
+            r.target_key AS target_key, r.confidence AS confidence, r.overlap AS overlap,
+            r.cardinality AS cardinality, r.class AS class"""
+        outbound = _rows(con, f"MATCH (r:Reference {{source_collection: $n}}) "
+                              f"RETURN {ref_columns} ORDER BY r.confidence DESC, r.id", {"n": name})
+        inbound = _rows(con, f"MATCH (r:Reference {{target_collection: $n}}) "
+                             f"RETURN {ref_columns} ORDER BY r.confidence DESC, r.id", {"n": name})
+        hazards = _rows(con, f"""
+            MATCH (h:Hazard {{collection: $n}})
+            RETURN {_HAZARD_COLUMNS}
+            ORDER BY {_SEVERITY_ORDER}, h.id
+            """, {"n": name})
+
+    return {
+        "name": name,
+        "doc_count": coll[0]["doc_count"],
+        "sampled": coll[0]["sampled"],
+        "fields": [
+            {
+                "path": f["path"],
+                "types": dict(zip(f["type_names"], f["type_counts"])),
+                "presence": f["presence"],
+                "is_array": f["is_array"],
+            }
+            for f in fields
+        ],
+        "outbound": outbound,
+        "inbound": inbound,
+        "hazards": [_hazard_from_row(h).__dict__ for h in hazards],
+    }
