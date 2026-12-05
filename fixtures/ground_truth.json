@@ -1,0 +1,380 @@
+{
+  "references": [
+    {
+      "id": "users.client_id->clients",
+      "source_collection": "users",
+      "source_path": "client_id",
+      "target_collection": "clients",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:users.client_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "projects.client_id->clients",
+      "source_collection": "projects",
+      "source_path": "client_id",
+      "target_collection": "clients",
+      "target_key": "_id",
+      "confidence": 0.9879,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:projects.client_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "projects.user_id->users",
+      "source_collection": "projects",
+      "source_path": "user_id",
+      "target_collection": "users",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:projects.user_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "batch_jobs.project_id->projects",
+      "source_collection": "batch_jobs",
+      "source_path": "project_id",
+      "target_collection": "projects",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:batch_jobs.project_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "batch_jobs.client_id->clients",
+      "source_collection": "batch_jobs",
+      "source_path": "client_id",
+      "target_collection": "clients",
+      "target_key": "_id",
+      "confidence": 0.928,
+      "overlap": 0.88,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:batch_jobs.client_id",
+          "kind": "data",
+          "hit_ratio": 0.88,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "workflow_runs.project_id->projects",
+      "source_collection": "workflow_runs",
+      "source_path": "project_id",
+      "target_collection": "projects",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:workflow_runs.project_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "workflow_runs.user_id->users",
+      "source_collection": "workflow_runs",
+      "source_path": "user_id",
+      "target_collection": "users",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:workflow_runs.user_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "batch_assets.batch_id->batch_jobs",
+      "source_collection": "batch_assets",
+      "source_path": "batch_id",
+      "target_collection": "batch_jobs",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:batch_assets.batch_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "batch_assets.run_ids->workflow_runs",
+      "source_collection": "batch_assets",
+      "source_path": "run_ids",
+      "target_collection": "workflow_runs",
+      "target_key": "_id",
+      "confidence": 0.982,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "many-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:batch_assets.run_ids",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "workflow_run_nodes.run_id->workflow_runs",
+      "source_collection": "workflow_run_nodes",
+      "source_path": "run_id",
+      "target_collection": "workflow_runs",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:workflow_run_nodes.run_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "workflow_qc_results.node_id->workflow_run_nodes",
+      "source_collection": "workflow_qc_results",
+      "source_path": "node_id",
+      "target_collection": "workflow_run_nodes",
+      "target_key": "_id",
+      "confidence": 0.982,
+      "overlap": 0.97,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:workflow_qc_results.node_id",
+          "kind": "data",
+          "hit_ratio": 0.97,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "storyboards.project_id->projects",
+      "source_collection": "storyboards",
+      "source_path": "project_id",
+      "target_collection": "projects",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:storyboards.project_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "storyboards.client->clients",
+      "source_collection": "storyboards",
+      "source_path": "client",
+      "target_collection": "clients",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:storyboards.client",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ]
+    }
+  ],
+  "hazards": [
+    {
+      "id": "MIXED_TYPE:projects.client_id",
+      "type": "MIXED_TYPE",
+      "severity": "medium",
+      "collection": "projects",
+      "path": "client_id",
+      "reference_id": "projects.client_id->clients",
+      "count": 21,
+      "ratio": 0.0808,
+      "guidance": "Mixed ObjectId and string values: $toObjectId the string rows before $lookup.",
+      "aliases": []
+    },
+    {
+      "id": "ORPHAN:batch_jobs.client_id",
+      "type": "ORPHAN",
+      "severity": "high",
+      "collection": "batch_jobs",
+      "path": "client_id",
+      "reference_id": "batch_jobs.client_id->clients",
+      "count": 36,
+      "ratio": 0.12,
+      "guidance": "Rows point at clients that do not exist: use $lookup then filter, expect empty joins.",
+      "aliases": []
+    },
+    {
+      "id": "MIXED_TYPE:batch_assets.run_ids",
+      "type": "MIXED_TYPE",
+      "severity": "high",
+      "collection": "batch_assets",
+      "path": "run_ids",
+      "reference_id": "batch_assets.run_ids->workflow_runs",
+      "count": 145,
+      "ratio": 0.1202,
+      "guidance": "About 12% of run_ids elements are hex strings, not ObjectIds: convert before $lookup.",
+      "aliases": []
+    },
+    {
+      "id": "ORPHAN:workflow_qc_results.node_id",
+      "type": "ORPHAN",
+      "severity": "medium",
+      "collection": "workflow_qc_results",
+      "path": "node_id",
+      "reference_id": "workflow_qc_results.node_id->workflow_run_nodes",
+      "count": 15,
+      "ratio": 0.03,
+      "guidance": "About 3% of QC rows reference deleted nodes: inner joins silently drop them.",
+      "aliases": []
+    },
+    {
+      "id": "NAMING_DRIFT:clients",
+      "type": "NAMING_DRIFT",
+      "severity": "medium",
+      "collection": "clients",
+      "path": null,
+      "reference_id": null,
+      "count": 2,
+      "ratio": 0.0,
+      "guidance": "clients is referenced as client_id and as client: query both names.",
+      "aliases": [
+        "client",
+        "client_id"
+      ]
+    },
+    {
+      "id": "ARRAY_INDEX:storyboards.shot_index",
+      "type": "ARRAY_INDEX",
+      "severity": "low",
+      "collection": "storyboards",
+      "path": "shot_index",
+      "reference_id": null,
+      "count": 220,
+      "ratio": 1.0,
+      "guidance": "shot_index is a position in shots[], not a document reference.",
+      "aliases": []
+    }
+  ]
+}
