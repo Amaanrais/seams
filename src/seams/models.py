@@ -106,6 +106,7 @@ class PathStep:
     reference_id: str
     confidence: float
     hazards: list[str] = field(default_factory=list)   # hazard types on this hop
+    is_array: bool = False                      # local_field holds an array of ids
 
 
 @dataclass

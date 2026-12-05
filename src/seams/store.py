@@ -9,7 +9,9 @@ from typing import Any
 
 import relate
 
-from seams.models import Hazard, JoinPath, PathStep, Reference, ScanResult
+from seams.models import (
+    CollectionProfile, Hazard, JoinPath, PathStep, Reference, ScanResult,
+)
 
 Row = dict[str, Any]
 
@@ -224,6 +226,15 @@ def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = 
                        collect(DISTINCT h2.type) AS field_hazards
                 """, {"ids": ref_ids})
         }
+        local_keys = [
+            f"{best['hops'][i]}.{s[2]}" for i, s in enumerate(best["steps"])
+            if s[0] == best["hops"][i]
+        ]
+        array_keys = {
+            r["key"] for r in _rows(
+                con, "MATCH (f:Field) WHERE f.key IN $keys AND f.is_array = true "
+                     "RETURN f.key AS key", {"keys": local_keys})
+        }
 
     steps: list[PathStep] = []
     for i, (src, ref_id, field_name, confidence) in enumerate(best["steps"]):
@@ -240,6 +251,7 @@ def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = 
             reference_id=ref_id,
             confidence=confidence,
             hazards=sorted(set(d.get("ref_hazards", [])) | set(d.get("field_hazards", []))),
+            is_array=forward and f"{here}.{field_name}" in array_keys,
         ))
     return JoinPath(start=start, end=end, steps=steps, cost=best["cost"])
 
@@ -344,3 +356,31 @@ def list_references(store_path: Path, include_weak: bool = True) -> list[Referen
         )
         for r in got
     ]
+
+
+def read_scan_header(store_path: Path) -> ScanResult:
+    """Scan metadata plus collection sizes. Fields, references and hazards are left empty."""
+    with _connect(store_path, read_only=True) as con:
+        scan = _rows(con, """
+            MATCH (s:Scan)
+            RETURN s.scanned_at AS scanned_at, s.source AS source,
+                   s.sample_size AS sample_size, s.duration_ms AS duration_ms
+            LIMIT 1
+            """)
+        colls = _rows(con, """
+            MATCH (c:Collection)
+            RETURN c.name AS name, c.doc_count AS doc_count, c.sampled AS sampled
+            ORDER BY c.name
+            """)
+    if not scan:
+        raise KeyError("Store has no Scan node")
+    s = scan[0]
+    return ScanResult(
+        source=s["source"] or "", scanned_at=s["scanned_at"] or "",
+        sample_size=s["sample_size"] or 0, duration_ms=s["duration_ms"] or 0,
+        collections=[
+            CollectionProfile(name=c["name"], doc_count=c["doc_count"] or 0,
+                              sampled=c["sampled"] or 0)
+            for c in colls
+        ],
+    )

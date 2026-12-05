@@ -8,14 +8,6 @@ from seams.models import Hazard, JoinPath, PathStep
 
 Stage = dict[str, Any]
 
-_ARRAY_SUFFIXES = ("_ids", "Ids", "_refs", "Refs")
-
-
-def _looks_like_array(field_name: str) -> bool:
-    """JoinPath does not record whether a field is an array, so go by the naming convention."""
-    leaf = field_name.rsplit(".", 1)[-1]
-    return leaf.endswith(_ARRAY_SUFFIXES) or leaf == "ids"
-
 
 def _has_hazard(step: PathStep, hazards: list[Hazard], kind: str) -> bool:
     """True if `kind` applies to this hop, from the step itself or the hazard list."""
@@ -34,10 +26,10 @@ def _has_hazard(step: PathStep, hazards: list[Hazard], kind: str) -> bool:
     return False
 
 
-def _coercion_stage(local_field: str) -> Stage:
+def _coercion_stage(local_field: str, is_array: bool) -> Stage:
     """Cast a mixed ObjectId/string field to ObjectId in place."""
     ref = f"${local_field}"
-    if _looks_like_array(local_field):
+    if is_array:
         value: Any = {"$map": {
             "input": ref, "as": "v",
             "in": {"$convert": {"input": "$$v", "to": "objectId", "onError": None}},
@@ -52,7 +44,7 @@ def render_pipeline(path: JoinPath, hazards: list[Hazard]) -> list[dict]:
 
     Each hop joins into a field named after the target collection, so later hops reach
     through it with dotted paths (e.g. "workflow_runs.batch_id"). Array-ness of a
-    local field is inferred from its name (`*_ids`, `*Ids`).
+    local field comes from `PathStep.is_array`.
     """
     stages: list[Stage] = []
     used: set[str] = set()
@@ -66,7 +58,7 @@ def render_pipeline(path: JoinPath, hazards: list[Hazard]) -> list[dict]:
 
         local = f"{prefix}{step.local_field}"
         if _has_hazard(step, hazards, "MIXED_TYPE"):
-            stages.append(_coercion_stage(local))
+            stages.append(_coercion_stage(local, step.is_array))
         stages.append({"$lookup": {
             "from": step.to_collection,
             "localField": local,

@@ -64,10 +64,18 @@ def test_mixed_type_scalar_gets_to_object_id() -> None:
 
 
 def test_mixed_type_array_gets_map_convert_on_error_null() -> None:
-    path = JoinPath(start="a", end="r", steps=[_step("a", "r", "run_ids", hazards=["MIXED_TYPE"])])
+    step = _step("a", "r", "run_ids", hazards=["MIXED_TYPE"])
+    step.is_array = True
+    path = JoinPath(start="a", end="r", steps=[step])
     coerce = render_pipeline(path, [])[0]["$addFields"]["run_ids"]["$map"]
     assert coerce["input"] == "$run_ids"
     assert coerce["in"]["$convert"] == {"input": "$$v", "to": "objectId", "onError": None}
+
+
+def test_array_name_without_flag_is_still_scalar() -> None:
+    step = _step("a", "r", "run_ids", hazards=["MIXED_TYPE"])
+    stage = render_pipeline(JoinPath(start="a", end="r", steps=[step]), [])[0]
+    assert stage == {"$addFields": {"run_ids": {"$toObjectId": "$run_ids"}}}
 
 
 def test_mixed_type_found_via_hazard_list_and_dotted_on_later_hop() -> None:
