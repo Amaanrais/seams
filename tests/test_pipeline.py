@@ -1,0 +1,98 @@
+"""render_pipeline tests with hand-built JoinPath and Hazard objects."""
+
+from __future__ import annotations
+
+from seams.models import Hazard, JoinPath, PathStep
+from seams.pipeline import render_pipeline
+
+
+def _step(frm: str, to: str, local: str, foreign: str = "_id", hazards: list[str] | None = None,
+          ref_id: str = "r") -> PathStep:
+    return PathStep(from_collection=frm, to_collection=to, local_field=local,
+                    foreign_field=foreign, reference_id=ref_id, confidence=0.9,
+                    hazards=hazards or [])
+
+
+def test_empty_path_gives_empty_pipeline() -> None:
+    assert render_pipeline(JoinPath(start="a", end="a"), []) == []
+
+
+def test_single_hop_lookup_then_unwind() -> None:
+    path = JoinPath(start="assets", end="jobs", steps=[_step("assets", "jobs", "job_id")])
+    assert render_pipeline(path, []) == [
+        {"$lookup": {"from": "jobs", "localField": "job_id", "foreignField": "_id", "as": "jobs"}},
+        {"$unwind": {"path": "$jobs", "preserveNullAndEmptyArrays": False}},
+    ]
+
+
+def test_second_hop_uses_dotted_field_from_previous_alias() -> None:
+    path = JoinPath(start="a", end="c", steps=[
+        _step("a", "b", "b_id", ref_id="r1"),
+        _step("b", "c", "c_id", ref_id="r2"),
+    ])
+    stages = render_pipeline(path, [])
+    assert [list(s)[0] for s in stages] == ["$lookup", "$unwind", "$lookup", "$unwind"]
+    assert stages[2]["$lookup"]["localField"] == "b.c_id"
+    assert stages[2]["$lookup"]["as"] == "c"
+
+
+def test_orphan_preserves_unmatched_rows() -> None:
+    path = JoinPath(start="a", end="b", steps=[_step("a", "b", "b_id", ref_id="r1")])
+    orphan = Hazard(id="ORPHAN:a.b_id", type="ORPHAN", severity="high", collection="a",
+                    path="b_id", reference_id="r1")
+    stages = render_pipeline(path, [orphan])
+    assert stages[1]["$unwind"]["preserveNullAndEmptyArrays"] is True
+
+
+def test_orphan_on_other_hop_does_not_leak() -> None:
+    path = JoinPath(start="a", end="c", steps=[
+        _step("a", "b", "b_id", ref_id="r1"),
+        _step("b", "c", "c_id", ref_id="r2"),
+    ])
+    orphan = Hazard(id="ORPHAN:b.c_id", type="ORPHAN", severity="high", collection="b",
+                    path="c_id", reference_id="r2")
+    stages = render_pipeline(path, [orphan])
+    assert stages[1]["$unwind"]["preserveNullAndEmptyArrays"] is False
+    assert stages[3]["$unwind"]["preserveNullAndEmptyArrays"] is True
+
+
+def test_mixed_type_scalar_gets_to_object_id() -> None:
+    path = JoinPath(start="a", end="b", steps=[_step("a", "b", "b_id", hazards=["MIXED_TYPE"])])
+    stages = render_pipeline(path, [])
+    assert stages[0] == {"$addFields": {"b_id": {"$toObjectId": "$b_id"}}}
+    assert "$lookup" in stages[1]
+
+
+def test_mixed_type_array_gets_map_convert_on_error_null() -> None:
+    step = _step("a", "r", "run_ids", hazards=["MIXED_TYPE"])
+    step.is_array = True
+    path = JoinPath(start="a", end="r", steps=[step])
+    coerce = render_pipeline(path, [])[0]["$addFields"]["run_ids"]["$map"]
+    assert coerce["input"] == "$run_ids"
+    assert coerce["in"]["$convert"] == {"input": "$$v", "to": "objectId", "onError": None}
+
+
+def test_array_name_without_flag_is_still_scalar() -> None:
+    step = _step("a", "r", "run_ids", hazards=["MIXED_TYPE"])
+    stage = render_pipeline(JoinPath(start="a", end="r", steps=[step]), [])[0]
+    assert stage == {"$addFields": {"run_ids": {"$toObjectId": "$run_ids"}}}
+
+
+def test_mixed_type_found_via_hazard_list_and_dotted_on_later_hop() -> None:
+    path = JoinPath(start="a", end="c", steps=[
+        _step("a", "b", "b_id", ref_id="r1"),
+        _step("b", "c", "c_id", ref_id="r2"),
+    ])
+    mixed = Hazard(id="MIXED_TYPE:b.c_id", type="MIXED_TYPE", severity="medium",
+                   collection="b", path="c_id")
+    stages = render_pipeline(path, [mixed])
+    assert stages[2] == {"$addFields": {"b.c_id": {"$toObjectId": "$b.c_id"}}}
+
+
+def test_repeated_collection_gets_unique_alias() -> None:
+    path = JoinPath(start="a", end="a", steps=[
+        _step("a", "b", "b_id", ref_id="r1"),
+        _step("b", "a", "a_id", ref_id="r2"),
+    ])
+    stages = render_pipeline(path, [])
+    assert stages[2]["$lookup"]["as"] == "a_2"

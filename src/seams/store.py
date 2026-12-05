@@ -9,7 +9,9 @@ from typing import Any
 
 import relate
 
-from seams.models import Hazard, JoinPath, PathStep, ScanResult
+from seams.models import (
+    CollectionProfile, Hazard, JoinPath, PathStep, Reference, ScanResult,
+)
 
 Row = dict[str, Any]
 
@@ -224,6 +226,15 @@ def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = 
                        collect(DISTINCT h2.type) AS field_hazards
                 """, {"ids": ref_ids})
         }
+        local_keys = [
+            f"{best['hops'][i]}.{s[2]}" for i, s in enumerate(best["steps"])
+            if s[0] == best["hops"][i]
+        ]
+        array_keys = {
+            r["key"] for r in _rows(
+                con, "MATCH (f:Field) WHERE f.key IN $keys AND f.is_array = true "
+                     "RETURN f.key AS key", {"keys": local_keys})
+        }
 
     steps: list[PathStep] = []
     for i, (src, ref_id, field_name, confidence) in enumerate(best["steps"]):
@@ -240,6 +251,7 @@ def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = 
             reference_id=ref_id,
             confidence=confidence,
             hazards=sorted(set(d.get("ref_hazards", [])) | set(d.get("field_hazards", []))),
+            is_array=forward and f"{here}.{field_name}" in array_keys,
         ))
     return JoinPath(start=start, end=end, steps=steps, cost=best["cost"])
 
@@ -317,3 +329,58 @@ def explain_collection(store_path: Path, name: str) -> dict:
         "inbound": inbound,
         "hazards": [_hazard_from_row(h).__dict__ for h in hazards],
     }
+
+
+def list_references(store_path: Path, include_weak: bool = True) -> list[Reference]:
+    """Every reference, highest confidence first (evidence is not loaded)."""
+    with _connect(store_path, read_only=True) as con:
+        got = _rows(con, """
+            MATCH (r:Reference)
+            WHERE $include_weak OR r.class <> 'weak'
+            RETURN r.id AS id, r.source_collection AS source_collection,
+                   r.source_path AS source_path, r.target_collection AS target_collection,
+                   r.target_key AS target_key, r.confidence AS confidence,
+                   r.overlap AS overlap, r.name_match AS name_match,
+                   r.type_match AS type_match, r.cardinality AS cardinality,
+                   r.class AS cls
+            ORDER BY r.confidence DESC, r.id
+            """, {"include_weak": include_weak})
+    return [
+        Reference(
+            id=r["id"], source_collection=r["source_collection"],
+            source_path=r["source_path"], target_collection=r["target_collection"],
+            target_key=r["target_key"] or "_id", confidence=r["confidence"] or 0.0,
+            overlap=r["overlap"] or 0.0, name_match=bool(r["name_match"]),
+            type_match=bool(r["type_match"]), cardinality=r["cardinality"] or "unknown",
+            cls=r["cls"] or "weak",
+        )
+        for r in got
+    ]
+
+
+def read_scan_header(store_path: Path) -> ScanResult:
+    """Scan metadata plus collection sizes. Fields, references and hazards are left empty."""
+    with _connect(store_path, read_only=True) as con:
+        scan = _rows(con, """
+            MATCH (s:Scan)
+            RETURN s.scanned_at AS scanned_at, s.source AS source,
+                   s.sample_size AS sample_size, s.duration_ms AS duration_ms
+            LIMIT 1
+            """)
+        colls = _rows(con, """
+            MATCH (c:Collection)
+            RETURN c.name AS name, c.doc_count AS doc_count, c.sampled AS sampled
+            ORDER BY c.name
+            """)
+    if not scan:
+        raise KeyError("Store has no Scan node")
+    s = scan[0]
+    return ScanResult(
+        source=s["source"] or "", scanned_at=s["scanned_at"] or "",
+        sample_size=s["sample_size"] or 0, duration_ms=s["duration_ms"] or 0,
+        collections=[
+            CollectionProfile(name=c["name"], doc_count=c["doc_count"] or 0,
+                              sampled=c["sampled"] or 0)
+            for c in colls
+        ],
+    )
