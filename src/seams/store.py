@@ -9,7 +9,7 @@ from typing import Any
 
 import relate
 
-from seams.models import Hazard, JoinPath, PathStep, ScanResult
+from seams.models import Hazard, JoinPath, PathStep, Reference, ScanResult
 
 Row = dict[str, Any]
 
@@ -317,3 +317,30 @@ def explain_collection(store_path: Path, name: str) -> dict:
         "inbound": inbound,
         "hazards": [_hazard_from_row(h).__dict__ for h in hazards],
     }
+
+
+def list_references(store_path: Path, include_weak: bool = True) -> list[Reference]:
+    """Every reference, highest confidence first (evidence is not loaded)."""
+    with _connect(store_path, read_only=True) as con:
+        got = _rows(con, """
+            MATCH (r:Reference)
+            WHERE $include_weak OR r.class <> 'weak'
+            RETURN r.id AS id, r.source_collection AS source_collection,
+                   r.source_path AS source_path, r.target_collection AS target_collection,
+                   r.target_key AS target_key, r.confidence AS confidence,
+                   r.overlap AS overlap, r.name_match AS name_match,
+                   r.type_match AS type_match, r.cardinality AS cardinality,
+                   r.class AS cls
+            ORDER BY r.confidence DESC, r.id
+            """, {"include_weak": include_weak})
+    return [
+        Reference(
+            id=r["id"], source_collection=r["source_collection"],
+            source_path=r["source_path"], target_collection=r["target_collection"],
+            target_key=r["target_key"] or "_id", confidence=r["confidence"] or 0.0,
+            overlap=r["overlap"] or 0.0, name_match=bool(r["name_match"]),
+            type_match=bool(r["type_match"]), cardinality=r["cardinality"] or "unknown",
+            cls=r["cls"] or "weak",
+        )
+        for r in got
+    ]
