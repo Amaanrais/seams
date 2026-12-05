@@ -23,6 +23,7 @@ from bson import ObjectId, json_util
 from seams.models import Evidence, GroundTruth, Hazard, Reference
 
 GROUND_TRUTH_FILE = "ground_truth.json"
+COLLECTIONS_DIR = "collections"
 
 # Documents per collection (all within 200-500).
 SIZES: dict[str, int] = {
@@ -368,16 +369,17 @@ def _dump(obj: Any) -> str:
 
 
 def generate(out_dir: Path, seed: int = 42) -> GroundTruth:
-    """Write 10 collections and ground_truth.json to out_dir; return the ground truth.
+    """Write 10 collections to out_dir/collections/ and ground_truth.json to out_dir; return the ground truth.
 
     Plants 13 confirmed references and exactly these 6 hazards:
     2 MIXED_TYPE, 2 ORPHAN, 1 NAMING_DRIFT, 1 ARRAY_INDEX. Same seed -> identical files.
     """
     out_dir = Path(out_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
+    coll_dir = out_dir / COLLECTIONS_DIR
+    coll_dir.mkdir(parents=True, exist_ok=True)
     cols, truth = _build_collections(_Gen(seed))
     for name, docs in cols.items():
-        (out_dir / f"{name}.json").write_bytes(_dump(docs).encode("utf-8"))
+        (coll_dir / f"{name}.json").write_bytes(_dump(docs).encode("utf-8"))
     payload = json.dumps(asdict(truth), indent=2) + "\n"
     (out_dir / GROUND_TRUTH_FILE).write_bytes(payload.encode("utf-8"))
     return truth

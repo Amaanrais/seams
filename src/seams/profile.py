@@ -20,7 +20,7 @@ from pymongo import MongoClient
 
 from seams.models import CollectionProfile, FieldProfile
 
-MAX_VALUES = 200
+MAX_VALUES = 1000
 BATCH_SIZE = 500
 
 _HEX24 = re.compile(r"^[0-9a-fA-F]{24}$")
@@ -89,8 +89,8 @@ class _PathStats:
         self.element_types: dict[str, int] = {}
         # Insertion-ordered distinct values: (value, type) pairs. ObjectId/hex values
         # are kept separately so they are never crowded out by other values.
-        self.preferred: dict[tuple[Any, str], None] = {}
-        self.other: dict[tuple[Any, str], None] = {}
+        self.preferred: dict[tuple[Any, str], int] = {}
+        self.other: dict[tuple[Any, str], int] = {}
 
     def add_value(self, value: Any, type_name: str) -> None:
         stored = _storable(value, type_name)
@@ -98,11 +98,11 @@ class _PathStats:
             return
         # Key includes the type so True/1 and "1"/1 stay distinct.
         key = (stored, type_name)
-        if _is_hexish(value, type_name):
-            if len(self.preferred) < MAX_VALUES:
-                self.preferred.setdefault(key)
-        elif len(self.other) < MAX_VALUES:
-            self.other.setdefault(key)
+        bucket = self.preferred if _is_hexish(value, type_name) else self.other
+        if key in bucket:
+            bucket[key] += 1
+        elif len(bucket) < MAX_VALUES:
+            bucket[key] = 1
 
 
 class _Accumulator:
@@ -167,8 +167,8 @@ class _Accumulator:
         denom = self.sampled or 1
         for path in sorted(self.paths):
             stats = self.paths[path]
-            pairs = list(stats.preferred)
-            pairs += list(stats.other)[: MAX_VALUES - len(pairs)]
+            pairs = list(stats.preferred.items())
+            pairs += list(stats.other.items())[: MAX_VALUES - len(pairs)]
             fields.append(
                 FieldProfile(
                     collection=self.name,
@@ -177,8 +177,9 @@ class _Accumulator:
                     presence=stats.docs / denom,
                     is_array=stats.is_array,
                     element_types=dict(stats.element_types),
-                    values=[v for v, _ in pairs],
-                    value_types=[t for _, t in pairs],
+                    values=[k[0] for k, _ in pairs],
+                    value_types=[k[1] for k, _ in pairs],
+                    value_counts=[n for _, n in pairs],
                 )
             )
         return CollectionProfile(

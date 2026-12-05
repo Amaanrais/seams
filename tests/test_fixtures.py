@@ -17,15 +17,15 @@ def fx(tmp_path_factory: pytest.TempPathFactory) -> tuple[Path, Any]:
 
 
 def _load(d: Path, name: str) -> list[dict[str, Any]]:
-    return json_util.loads((d / f"{name}.json").read_text())
+    return json_util.loads((d / "collections" / f"{name}.json").read_text())
 
 
 def test_same_seed_is_byte_identical(tmp_path: Path) -> None:
     a, b = tmp_path / "a", tmp_path / "b"
     generate(a, seed=7)
     generate(b, seed=7)
-    names = sorted(p.name for p in a.iterdir())
-    assert names == sorted(p.name for p in b.iterdir())
+    names = sorted(str(p.relative_to(a)) for p in a.rglob("*.json"))
+    assert names == sorted(str(p.relative_to(b)) for p in b.rglob("*.json"))
     for n in names:
         assert (a / n).read_bytes() == (b / n).read_bytes(), n
 
@@ -33,7 +33,7 @@ def test_same_seed_is_byte_identical(tmp_path: Path) -> None:
 def test_different_seed_differs(tmp_path: Path) -> None:
     generate(tmp_path / "a", seed=1)
     generate(tmp_path / "b", seed=2)
-    assert (tmp_path / "a/users.json").read_bytes() != (tmp_path / "b/users.json").read_bytes()
+    assert (tmp_path / "a/collections/users.json").read_bytes() != (tmp_path / "b/collections/users.json").read_bytes()
 
 
 def test_collections_and_sizes(fx: tuple[Path, Any]) -> None:
@@ -123,5 +123,8 @@ def test_audit_logs_unreferenced(fx: tuple[Path, Any]) -> None:
 def test_committed_fixtures_match_generator(tmp_path: Path) -> None:
     committed = Path(__file__).parent.parent / "fixtures"
     generate(tmp_path)
-    for p in tmp_path.iterdir():
-        assert (committed / p.name).read_bytes() == p.read_bytes(), p.name
+    files = sorted(tmp_path.rglob("*.json"))
+    assert len(files) == 11
+    for p in files:
+        rel = p.relative_to(tmp_path)
+        assert (committed / rel).read_bytes() == p.read_bytes(), str(rel)

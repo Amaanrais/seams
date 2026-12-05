@@ -70,12 +70,12 @@ def test_values_and_id_values(tmp_path: Path) -> None:
 
 
 def test_values_capped_and_prefer_hex(tmp_path: Path) -> None:
-    docs = [{"_id": i, "ref": f"name{i}"} for i in range(300)]
+    docs = [{"_id": i, "ref": f"name{i}"} for i in range(1100)]
     docs += [{"_id": 1000 + i, "ref": f"{i:024x}"} for i in range(5)]
     _write(tmp_path, "c", docs)
-    (cp,) = profile_json_dir(tmp_path, sample=1000)
+    (cp,) = profile_json_dir(tmp_path, sample=2000)
     ref = _field(cp, "ref")
-    assert len(ref.values) == len(ref.value_types) == 200
+    assert len(ref.values) == len(ref.value_types) == len(ref.value_counts) == 1000
     assert sum(1 for v in ref.values if len(v) == 24) == 5  # hex strings never crowded out
 
 

@@ -37,6 +37,8 @@ class FieldProfile:
     # 24-char hex string with type recorded in `value_types` at the same index.
     values: list[Any] = field(default_factory=list)
     value_types: list[str] = field(default_factory=list)
+    # Occurrences of each kept value in the sample (parallel to `values`).
+    value_counts: list[int] = field(default_factory=list)
 
     @property
     def key(self) -> str:

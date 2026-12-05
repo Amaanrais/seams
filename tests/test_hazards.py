@@ -96,6 +96,15 @@ def test_orphan_truncated_values_extrapolate(monkeypatch: pytest.MonkeyPatch) ->
     assert h[0].ratio == 0.1 and h[0].count == 10
 
 
+def test_orphan_uses_occurrence_counts() -> None:
+    # 3 dangling distinct values occurring 10x each among 100 rows: count is 30, not 3.
+    vals = [_hex(i) for i in range(7)] + [_hex(1000 + i) for i in range(3)]
+    src = _coll("a", [_ref_field("a", "b_id", oid=100, values=vals)])
+    src.fields[0].value_counts = [10] * 10
+    h = _by_type(detect_hazards([src, _coll("b", [], ids=7)], [_ref("a", "b_id", "b")]), "ORPHAN")
+    assert [(x.count, x.ratio) for x in h] == [(30, 0.3)]
+
+
 def test_weak_references_are_skipped_for_value_hazards() -> None:
     src = _coll("a", [_ref_field("a", "b_id", oid=80, string=20)])
     found = detect_hazards([src, _coll("b", [], ids=5)], [_ref("a", "b_id", "b", "weak", 0.3)])
@@ -166,15 +175,8 @@ def test_output_is_deterministic_and_sorted() -> None:
 @pytest.fixture(scope="module")
 def fixture_hazards():
     truth = load_ground_truth(FIXTURES / "ground_truth.json")
-    # The profiler's default 200-value cap is below the ~316 distinct node ids in
-    # workflow_qc_results, which would truncate the orphan estimate; lift it for this test.
-    original = profile.MAX_VALUES
-    profile.MAX_VALUES = 1000
-    try:
-        profiles = [p for p in profile_json_dir(FIXTURES) if p.name != "ground_truth"]
-        return truth, detect_hazards(profiles, truth.references)
-    finally:
-        profile.MAX_VALUES = original
+    profiles = profile_json_dir(FIXTURES / "collections")
+    return truth, detect_hazards(profiles, truth.references)
 
 
 def test_fixtures_find_all_planted_hazards(fixture_hazards) -> None:

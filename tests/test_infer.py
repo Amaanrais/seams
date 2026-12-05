@@ -186,8 +186,8 @@ def test_mongo_resolver_batches_and_coerces() -> None:
 
 def test_fixtures_ground_truth_recovered() -> None:
     truth = load_ground_truth(FIXTURES / "ground_truth.json")
-    profiles = profile_json_dir(FIXTURES)
-    refs = _by_id(infer_references(profiles, JsonIdResolver(FIXTURES)))
+    profiles = profile_json_dir(FIXTURES / "collections")
+    refs = _by_id(infer_references(profiles, JsonIdResolver(FIXTURES / "collections")))
     for t in truth.references:
         assert t.id in refs, f"missed {t.id}"
         assert refs[t.id].cls in ("confirmed", "probable"), (t.id, refs[t.id])

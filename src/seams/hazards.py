@@ -6,9 +6,11 @@
 Notes on the rules:
 - MIXED_TYPE and ORPHAN look only at fields that are the source of a non-weak reference.
 - Counts are scaled from the sample to the collection (``doc_count / sampled``).
-- ORPHAN is estimated from the profiler's distinct values (it keeps no frequencies). When
-  the value list is complete, count = dangling distinct values (exact if each occurs once);
-  when it hit ``profile.MAX_VALUES`` the share of dangling distinct values is extrapolated.
+- ORPHAN is computed from per-value occurrences (``FieldProfile.value_counts``): ratio =
+  occurrences of dangling values / occurrences of all kept values, which is how the fixtures'
+  ground truth defines count. Only if a field has more than ``profile.MAX_VALUES`` distinct
+  values is this a sample-based estimate. Profiles without ``value_counts`` fall back to
+  treating every distinct value as occurring once.
 - NAMING_DRIFT folds plural id suffixes into singular ones (``x_ids`` == ``x_id``).
 - UNREFERENCED means a collection with no reference in or out.
 """
@@ -112,16 +114,26 @@ def _orphan(
     if target is None or ref.target_key != "_id" or not target.id_values:
         return []
     known = {v.lower() for v in target.id_values}
-    seen = [
-        str(v).lower()
-        for v, t in zip(fp.values, fp.value_types)
-        if t in _ID_TYPES
-    ]
+    weights = fp.value_counts if len(fp.value_counts) == len(fp.values) else None
+    seen: list[str] = []
+    occurrences: list[int] = []
+    for i, (v, t) in enumerate(zip(fp.values, fp.value_types)):
+        if t in _ID_TYPES:
+            seen.append(str(v).lower())
+            occurrences.append(weights[i] if weights else 1)
     if not seen:
         return []
-    missing = sum(1 for v in seen if v not in known)
     counts = _type_counts(fp)
     base = sum(counts.get(t, 0) for t in _ID_TYPES)
+    if weights:
+        # Occurrence-based: share of kept occurrences that dangle (exact unless truncated).
+        total = sum(occurrences)
+        ratio = sum(n for v, n in zip(seen, occurrences) if v not in known) / total
+        if ratio <= ORPHAN_MIN_RATIO:
+            return []
+        base = base if len(seen) < profile.MAX_VALUES and base else total
+        return [_orphan_hazard(cp, fp, ref, ratio, base)]
+    missing = sum(1 for v in seen if v not in known)
     if len(seen) < profile.MAX_VALUES and base:
         # Every distinct value was kept: each dangling value occurs at least once, and
         # dangling ids are almost always unique, so this is a tight lower bound.
@@ -131,21 +143,25 @@ def _orphan(
         ratio = missing / len(seen)
     if ratio <= ORPHAN_MIN_RATIO:
         return []
-    return [
-        Hazard(
-            id=f"ORPHAN:{fp.key}",
-            type="ORPHAN",
-            severity="high" if ratio > ORPHAN_HIGH_RATIO else "medium",
-            collection=cp.name,
-            path=fp.path,
-            reference_id=ref.id,
-            count=round(ratio * base * _scale(cp)),
-            ratio=round(ratio, 4),
-            guidance=GUIDANCE["ORPHAN"].format(
-                path=fp.path, pct=round(ratio * 100), target=ref.target_collection
-            ),
-        )
-    ]
+    return [_orphan_hazard(cp, fp, ref, ratio, base)]
+
+
+def _orphan_hazard(
+    cp: CollectionProfile, fp: FieldProfile, ref: Reference, ratio: float, base: int
+) -> Hazard:
+    return Hazard(
+        id=f"ORPHAN:{fp.key}",
+        type="ORPHAN",
+        severity="high" if ratio > ORPHAN_HIGH_RATIO else "medium",
+        collection=cp.name,
+        path=fp.path,
+        reference_id=ref.id,
+        count=round(ratio * base * _scale(cp)),
+        ratio=round(ratio, 4),
+        guidance=GUIDANCE["ORPHAN"].format(
+            path=fp.path, pct=round(ratio * 100), target=ref.target_collection
+        ),
+    )
 
 
 def _fold_name(path: str) -> str:
