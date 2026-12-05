@@ -32,7 +32,8 @@ def _ref(src: str, path: str, tgt: str, conf: float) -> Reference:
     return r
 
 
-def make_scan() -> ScanResult:
+def make_scan(route_confidence: float | None = None) -> ScanResult:
+    """route_confidence, if given, overrides every non-weak edge's confidence."""
     colls = []
     for n in NAMES:
         fields = [FieldProfile(collection=n, path="_id", types={"objectId": 100}, presence=1.0)]
@@ -44,7 +45,10 @@ def make_scan() -> ScanResult:
             for s, p, _, _ in EDGES if s == n
         ]
         colls.append(CollectionProfile(name=n, doc_count=1000, sampled=100, fields=fields))
-    refs = [_ref(*e) for e in EDGES]
+    refs = [
+        _ref(s, p, t, c if route_confidence is None or c < 0.5 else route_confidence)
+        for s, p, t, c in EDGES
+    ]
     refs[0].evidence.append(Evidence(id="ev1", kind="code", file="app.py", line=7, snippet="x"))
     refs[1].evidence.append(Evidence(id="ev2", kind="data", hit_ratio=0.95))
     hazards = [
@@ -84,8 +88,9 @@ def test_write_scan_graph_shape(store):
     assert q(store, "MATCH (:Reference)-[:EVIDENCED_BY]->(e) RETURN count(e) AS n")[0]["n"] == 2
     assert q(store, "MATCH (:Hazard)-[:ON_FIELD]->(:Field) RETURN count(*) AS n")[0]["n"] == 2
     assert q(store, "MATCH (:Hazard)-[:ON_REFERENCE]->(:Reference) RETURN count(*) AS n")[0]["n"] == 1
-    # weak reference is stored but never denormalised into JOINS
-    assert q(store, "MATCH ()-[j:JOINS]->() RETURN count(j) AS n")[0]["n"] == 4
+    # every reference, weak included, is denormalised into JOINS with its class
+    assert q(store, "MATCH ()-[j:JOINS]->() RETURN count(j) AS n")[0]["n"] == 5
+    assert q(store, "MATCH ()-[j:JOINS {class: 'weak'}]->() RETURN count(j) AS n")[0]["n"] == 1
     assert q(store, "MATCH (r:Reference) WHERE r.class = 'weak' RETURN count(r) AS n")[0]["n"] == 1
 
 
@@ -144,10 +149,28 @@ def test_find_join_path_attaches_hazards_to_steps(store):
     assert p.steps[1].hazards == ["MIXED_TYPE"]
 
 
-def test_find_join_path_include_weak_takes_shortcut(store):
-    p = find_join_path(store, "batch_jobs", "workflow_qc_results", include_weak=True)
-    # Weak edge is not in JOINS, so the shortcut is still unavailable: same route.
+def test_find_join_path_include_weak_takes_shortcut(tmp_path):
+    # Four probable hops (0.55 each) cost 1.80; the weak shortcut (0.30) costs 0.70.
+    path = tmp_path / "mediocre.rl"
+    write_scan(path, make_scan(route_confidence=0.55))
+    by_default = find_join_path(path, "batch_jobs", "workflow_qc_results")
+    assert len(by_default.steps) == 4
+    assert by_default.cost == pytest.approx(1.80)
+
+    p = find_join_path(path, "batch_jobs", "workflow_qc_results", include_weak=True)
+    assert len(p.steps) == 1
+    step = p.steps[0]
+    assert (step.from_collection, step.to_collection) == ("batch_jobs", "workflow_qc_results")
+    assert (step.local_field, step.foreign_field) == ("shortcut_id", "_id")
+    assert p.cost == pytest.approx(0.70)
+
+
+def test_find_join_path_weak_loses_by_default(store):
+    p = find_join_path(store, "batch_jobs", "workflow_qc_results")
     assert len(p.steps) == 4
+    assert all(s.confidence >= 0.5 for s in p.steps)
+    # the weak edge is the only 1-hop route, so it is unreachable by default
+    assert find_join_path(store, "batch_jobs", "workflow_qc_results", max_hops=1) is None
 
 
 def test_find_join_path_respects_max_hops_and_unknowns(store):

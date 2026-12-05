@@ -156,7 +156,6 @@ def write_scan(store_path: Path, scan: ScanResult) -> None:
             UNWIND $rows AS row
             MATCH (a:Collection {name: row.source_collection}),
                   (b:Collection {name: row.target_collection})
-            WHERE row.cls <> 'weak'
             MERGE (a)-[j:JOINS {ref_id: row.id}]->(b)
             SET j.field = row.source_path, j.confidence = row.confidence, j.class = row.cls
             """, {"rows": refs})
