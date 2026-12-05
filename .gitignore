@@ -17,3 +17,6 @@ wheels/
 # Scratch Relate stores. The real one, data/seams.rl, MUST be committed.
 *.rl
 !data/seams.rl
+
+# Claude Code agent worktrees
+.claude/worktrees/
