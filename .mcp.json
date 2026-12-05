@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seams": {
+      "command": "relate",
+      "args": ["serve", "--mcp", "stdio", "--database", "data/seams.rl", "--read-only"]
+    }
+  }
+}

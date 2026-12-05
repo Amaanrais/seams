@@ -1,0 +1,171 @@
+"""CLI behaviour: output shape, --json, and error messages that say what to do next."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+import relate
+from typer.testing import CliRunner
+
+import seams
+from seams import app
+
+runner = CliRunner()
+FIXTURES = Path(seams.__file__).resolve().parents[2] / "fixtures" / "collections"
+
+
+@pytest.fixture(scope="module")
+def store(tmp_path_factory) -> Path:
+    path = tmp_path_factory.mktemp("cli") / "s.rl"
+    result = runner.invoke(app, ["scan", "--from-json", str(FIXTURES), "--store", str(path)])
+    assert result.exit_code == 0, result.output
+    return path
+
+
+def invoke(*args: str):
+    return runner.invoke(app, list(args))
+
+
+def test_scan_json_summary(tmp_path: Path) -> None:
+    r = invoke("scan", "--from-json", str(FIXTURES), "--store", str(tmp_path / "s.rl"), "--json")
+    assert r.exit_code == 0
+    data = json.loads(r.output)
+    assert len(data["collections"]) == 10
+    assert data["references"]["confirmed"] >= 12
+    assert data["scanned_at"] == "2026-12-05T00:00:00Z"
+
+
+def test_scan_text_summary(store: Path) -> None:
+    r = invoke("scan", "--from-json", str(FIXTURES), "--store", str(store))
+    assert "collections: 10" in r.output and "references:" in r.output and "store:" in r.output
+
+
+def test_scan_requires_one_source() -> None:
+    r = invoke("scan")
+    assert r.exit_code == 1
+    assert "next:" in r.output
+
+
+def test_scan_uri_requires_db() -> None:
+    r = invoke("scan", "--uri", "mongodb://localhost")
+    assert r.exit_code == 1 and "--db" in r.output
+
+
+def test_scan_empty_folder(tmp_path: Path) -> None:
+    r = invoke("scan", "--from-json", str(tmp_path))
+    assert r.exit_code == 1 and "next:" in r.output
+
+
+def test_scan_reports_locked_store(tmp_path: Path) -> None:
+    path = tmp_path / "s.rl"
+    assert invoke("scan", "--from-json", str(FIXTURES), "--store", str(path)).exit_code == 0
+    holder = relate.connect(str(path), read_only=True)
+    try:
+        r = invoke("scan", "--from-json", str(FIXTURES), "--store", str(path))
+    finally:
+        holder.close()
+    assert r.exit_code == 1
+    assert "stop `seams serve` or the MCP server, then retry" in r.output
+
+
+def test_missing_store_says_to_scan(tmp_path: Path) -> None:
+    r = invoke("hazards", "--store", str(tmp_path / "none.rl"))
+    assert r.exit_code == 1 and "seams scan" in r.output
+
+
+def test_strip_credentials() -> None:
+    assert seams._strip_credentials("mongodb://u:p@host:27017") == "mongodb://host:27017"
+    assert seams._strip_credentials("mongodb://host") == "mongodb://host"
+
+
+def test_path_text_and_pipeline(store: Path) -> None:
+    r = invoke("path", "batch_jobs", "workflow_qc_results", "--pipeline", "--store", str(store))
+    assert r.exit_code == 0
+    assert "4 hops" in r.output and "$lookup" in r.output
+
+
+def test_path_json(store: Path) -> None:
+    r = invoke("path", "batch_jobs", "projects", "--json", "--store", str(store))
+    data = json.loads(r.output)
+    assert data["steps"][0]["local_field"] == "project_id" and "pipeline" not in data
+
+
+def test_path_unknown_collection_lists_names(store: Path) -> None:
+    r = invoke("path", "batch_jobs", "nope", "--store", str(store))
+    assert r.exit_code == 1 and "clients" in r.output
+
+
+def test_hazards_filter_and_json(store: Path) -> None:
+    r = invoke("hazards", "--type", "orphan", "--json", "--store", str(store))
+    data = json.loads(r.output)
+    assert len(data) == 2 and {h["type"] for h in data} == {"ORPHAN"}
+
+
+def test_hazards_rejects_unknown_type(store: Path) -> None:
+    r = invoke("hazards", "--type", "bogus", "--store", str(store))
+    assert r.exit_code == 1 and "MIXED_TYPE" in r.output
+
+
+def test_explain(store: Path) -> None:
+    r = invoke("explain", "clients", "--store", str(store))
+    assert r.exit_code == 0 and "References in:" in r.output
+    assert json.loads(invoke("explain", "clients", "--json", "--store", str(store)).output)["name"] == "clients"
+    assert invoke("explain", "zzz", "--store", str(store)).exit_code == 1
+
+
+def test_context_writes_file(store: Path, tmp_path: Path) -> None:
+    out = tmp_path / "D.md"
+    r = invoke("context", "--out", str(out), "--recipes", "2", "--store", str(store))
+    assert r.exit_code == 0 and out.read_text().startswith("# DATABASE.md")
+
+
+def test_graph_mermaid_json_and_bad_format(store: Path, tmp_path: Path) -> None:
+    m = invoke("graph", "--store", str(store)).output
+    assert m.startswith("flowchart LR") and "batch_jobs -->" in m
+    data = json.loads(invoke("graph", "--format", "json", "--store", str(store)).output)
+    assert len(data["collections"]) == 10 and data["references"][0]["class"]
+    assert invoke("graph", "--format", "svg", "--store", str(store)).exit_code == 1
+
+
+def test_graph_html_without_neo4j_viz_prints_hint(store: Path, monkeypatch, tmp_path: Path) -> None:
+    import seams.store as st
+
+    def boom(_: Path):
+        raise ImportError("no neo4j_viz")
+
+    monkeypatch.setattr(st, "visualization_graph", boom)
+    r = invoke("graph", "--format", "html", "--out", str(tmp_path / "g.html"), "--store", str(store))
+    assert r.exit_code == 1 and "uv sync --extra viz" in r.output
+
+
+def test_graph_html_renders(store: Path, tmp_path: Path) -> None:
+    pytest.importorskip("neo4j_viz")
+    out = tmp_path / "g.html"
+    r = invoke("graph", "--format", "html", "--out", str(out), "--store", str(store))
+    assert r.exit_code == 0 and "batch_jobs" in out.read_text()
+
+
+def test_serve_without_relate_cli(store: Path, monkeypatch) -> None:
+    monkeypatch.setattr(seams.shutil, "which", lambda _: None)
+    r = invoke("serve", "--store", str(store))
+    assert r.exit_code == 1
+    assert "curl -sSfL https://relatedb.ai/install.sh | bash" in r.output
+
+
+def test_serve_runs_relate_read_only(store: Path, monkeypatch) -> None:
+    calls: list[list[str]] = []
+
+    class Done:
+        returncode = 0
+
+    monkeypatch.setattr(seams.shutil, "which", lambda _: "/bin/relate")
+    monkeypatch.setattr(seams.subprocess, "run", lambda cmd: calls.append(cmd) or Done())
+    assert invoke("serve", "--store", str(store)).exit_code == 0
+    assert calls == [["/bin/relate", "serve", "--mcp", "stdio", "--database", str(store),
+                      "--read-only"]]
+
+
+def test_version_json() -> None:
+    assert json.loads(invoke("version", "--json").output)["seams"] == seams.__version__

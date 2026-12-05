@@ -384,3 +384,16 @@ def read_scan_header(store_path: Path) -> ScanResult:
             for c in colls
         ],
     )
+
+
+def visualization_graph(store_path: Path) -> Any:
+    """A neo4j-viz graph of the store, minus the denormalised JOINS copies.
+
+    Raises ImportError (with install hints from relate) if neo4j-viz is missing.
+    """
+    from relate.viz import to_visualization_graph
+
+    with _connect(store_path, read_only=True) as con:
+        cur = con.execute(
+            "MATCH (a)-[r]->(b) WHERE type(r) <> 'JOINS' RETURN a, r, b", {})
+        return to_visualization_graph(cur)

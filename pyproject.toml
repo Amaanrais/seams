@@ -16,6 +16,9 @@ dependencies = [
     "typer>=0.29.3",
 ]
 
+[project.optional-dependencies]
+viz = ["neo4j-viz>=1.14"]
+
 [project.scripts]
 seams = "seams:main"
 

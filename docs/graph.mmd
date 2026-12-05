@@ -1,0 +1,24 @@
+flowchart LR
+    audit_logs
+    batch_assets
+    batch_jobs
+    clients
+    projects
+    storyboards
+    users
+    workflow_qc_results
+    workflow_run_nodes
+    workflow_runs
+    batch_assets -->|"batch_id 1.00"| batch_jobs
+    batch_assets -->|"run_ids 0.98"| workflow_runs
+    batch_jobs -->|"client_id 0.88"| clients
+    batch_jobs -->|"project_id 1.00"| projects
+    projects -->|"client_id 0.99"| clients
+    projects -->|"user_id 1.00"| users
+    storyboards -->|"client 1.00"| clients
+    storyboards -->|"project_id 1.00"| projects
+    users -->|"client_id 1.00"| clients
+    workflow_qc_results -->|"node_id 0.97"| workflow_run_nodes
+    workflow_run_nodes -->|"run_id 1.00"| workflow_runs
+    workflow_runs -->|"project_id 1.00"| projects
+    workflow_runs -->|"user_id 1.00"| users

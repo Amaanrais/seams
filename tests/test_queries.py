@@ -1,0 +1,57 @@
+"""Every Cypher query in docs/queries.md runs against a fixture-built store and returns rows."""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+import pytest
+import relate
+
+from seams.hazards import detect_hazards
+from seams.infer import JsonIdResolver, infer_references
+from seams.models import ScanResult
+from seams.profile import profile_json_dir
+from seams.store import write_scan
+
+ROOT = Path(__file__).resolve().parents[1]
+FIXTURES = ROOT / "fixtures" / "collections"
+DOC = ROOT / "docs" / "queries.md"
+BLOCK = re.compile(r"<!-- params: (?P<params>\{.*?\}) -->\s*```cypher\n(?P<query>.*?)```", re.S)
+QUERIES = [(json.loads(m["params"]), m["query"]) for m in BLOCK.finditer(DOC.read_text())]
+
+
+@pytest.fixture(scope="module")
+def store(tmp_path_factory) -> Path:
+    path = tmp_path_factory.mktemp("queries") / "s.rl"
+    profiles = profile_json_dir(FIXTURES)
+    refs = infer_references(profiles, JsonIdResolver(FIXTURES))
+    write_scan(path, ScanResult(
+        source="fixtures", scanned_at="2026-12-05T00:00:00Z", sample_size=500,
+        collections=profiles, references=refs, hazards=detect_hazards(profiles, refs)))
+    return path
+
+
+def _run(store: Path, query: str, params: dict) -> list[dict]:
+    con = relate.connect(str(store), read_only=True)
+    try:
+        return con.execute(query, params).fetchall()
+    finally:
+        con.close()
+
+
+def test_doc_has_five_queries() -> None:
+    assert len(QUERIES) == 5
+
+
+@pytest.mark.parametrize("params,query", QUERIES, ids=[f"q{i}" for i in range(1, 6)])
+def test_query_returns_rows(store: Path, params: dict, query: str) -> None:
+    assert _run(store, query, params)
+
+
+def test_join_path_query_finds_four_hops(store: Path) -> None:
+    params, query = QUERIES[0]
+    row = _run(store, query, params)[0]
+    assert row["hops"][0] == "batch_jobs" and row["hops"][-1] == "workflow_qc_results"
+    assert len(row["fields"]) == 4

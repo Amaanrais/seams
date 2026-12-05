@@ -1,6 +1,20 @@
 """Seams: a MongoDB join map for AI agents, stored in Relate."""
 
+import functools
+import json
+import shutil
+import subprocess
+import time
+from collections import Counter
+from dataclasses import asdict
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Annotated, Any, Callable, get_args
+from urllib.parse import urlsplit, urlunsplit
+
 import typer
+
+from seams.models import Hazard, HazardType, JoinPath, Reference, ScanResult
 
 __version__ = "0.1.0"
 
@@ -9,20 +23,464 @@ app = typer.Typer(
     no_args_is_help=True,
 )
 
+DEFAULT_STORE = Path("data/seams.rl")
+FIXTURES_DIR = Path(__file__).resolve().parents[2] / "fixtures" / "collections"
+FIXTURES_LABEL = "fixtures/collections"
+FIXTURE_SCANNED_AT = "2026-12-05T00:00:00Z"
+RELATE_INSTALL = "curl -sSfL https://relatedb.ai/install.sh | bash"
+LOCKED_HINT = "stop `seams serve` or the MCP server, then retry"
+
+StoreOpt = Annotated[Path, typer.Option("--store", help="Relate store file.")]
+JsonOpt = Annotated[bool, typer.Option("--json", help="Print machine-readable JSON.")]
+
+
+class CliError(Exception):
+    """A user-facing failure: what went wrong, and what to do next."""
+
+    def __init__(self, message: str, hint: str) -> None:
+        super().__init__(message)
+        self.message = message
+        self.hint = hint
+
+
+def _handled(fn: Callable[..., Any]) -> Callable[..., Any]:
+    """Turn expected failures into `error:` / `next:` output and exit code 1."""
+
+    @functools.wraps(fn)
+    def wrapper(*args: Any, **kwargs: Any) -> Any:
+        try:
+            return fn(*args, **kwargs)
+        except CliError as e:
+            err = e
+        except FileNotFoundError as e:
+            err = CliError(str(e), "run `seams scan` or `seams demo` to create the store")
+        except Exception as e:  # relate.Error and pymongo errors are not worth importing eagerly
+            kind = type(e).__module__.split(".")[0]
+            if kind == "relate" and "locked" in str(e).lower():
+                err = CliError("the Relate store is locked by another process", LOCKED_HINT)
+            elif kind == "relate":
+                err = CliError(f"Relate error: {e}", "check the store path, or rescan with `seams scan`")
+            elif kind == "pymongo":
+                err = CliError(f"MongoDB error: {e}",
+                               "check --uri and --db, and that the server is reachable")
+            else:
+                raise
+        if kwargs.get("json_out"):
+            typer.echo(json.dumps({"error": err.message, "next": err.hint}, indent=2))
+        else:
+            typer.echo(f"error: {err.message}", err=True)
+            typer.echo(f"next: {err.hint}", err=True)
+        raise typer.Exit(code=1)
+
+    return wrapper
+
+
+def _emit(data: Any) -> None:
+    typer.echo(json.dumps(data, indent=2, default=str))
+
+
+def _ref_dict(r: Reference) -> dict[str, Any]:
+    d = asdict(r)
+    d["class"] = d.pop("cls")
+    return d
+
+
+def _path_dict(p: JoinPath) -> dict[str, Any]:
+    return asdict(p)
+
+
+def _count_by(items: list[Any], attr: str) -> dict[str, int]:
+    return dict(sorted(Counter(getattr(i, attr) for i in items).items()))
+
+
+def _hazard_line(h: Hazard, guidance: bool = False) -> str:
+    where = f"{h.collection}.{h.path}" if h.path else h.collection
+    if h.aliases:
+        extra = f" (names: {', '.join(h.aliases)})"
+    else:
+        extra = f" ({h.count} docs, {h.ratio:.1%})" if h.count else ""
+    line = f"[{h.severity}] {h.type} {where}{extra}"
+    return f"{line}\n    {h.guidance}" if guidance and h.guidance else line
+
+
+def _strip_credentials(uri: str) -> str:
+    parts = urlsplit(uri)
+    if "@" not in parts.netloc:
+        return uri
+    return urlunsplit(parts._replace(netloc=parts.netloc.rsplit("@", 1)[1]))
+
+
+def _require_store(store: Path) -> None:
+    if not Path(store).exists():
+        raise CliError(f"no Seams store at {store}", "run `seams scan` or `seams demo` first")
+
+
+def _known_collections(store: Path) -> list[str]:
+    from seams.store import read_scan_header
+
+    return [c.name for c in read_scan_header(store).collections]
+
+
+def _run_scan(
+    from_json: Path | None, uri: str | None, db: str | None, sample: int, store: Path,
+) -> ScanResult:
+    """Profile, infer, detect hazards and write the store."""
+    from seams.hazards import detect_hazards
+    from seams.infer import JsonIdResolver, MongoIdResolver, infer_references
+    from seams.profile import profile_json_dir, profile_mongo
+    from seams.store import write_scan
+
+    if (from_json is None) == (uri is None):
+        raise CliError("give exactly one source: --from-json DIR, or --uri with --db",
+                       "e.g. `seams scan --from-json fixtures/collections`")
+    started = time.monotonic()
+    fixed = False  # bundled fixtures get a fixed timestamp so reruns are byte-identical
+    if from_json is not None:
+        if not from_json.is_dir() or not any(from_json.glob("*.json")):
+            raise CliError(f"no <collection>.json files in {from_json}",
+                           "point --from-json at a folder of Extended JSON exports")
+        profiles = profile_json_dir(from_json, sample=sample)
+        refs = infer_references(profiles, JsonIdResolver(from_json))
+        fixed = from_json.resolve() == FIXTURES_DIR.resolve()
+        source = FIXTURES_LABEL if fixed else str(from_json)
+    else:
+        if not db:
+            raise CliError("--uri needs --db", "add `--db <database name>`")
+        from pymongo import MongoClient
+
+        profiles = profile_mongo(uri, db, sample=sample)
+        client: MongoClient = MongoClient(uri)
+        try:
+            refs = infer_references(profiles, MongoIdResolver(client[db]))
+        finally:
+            client.close()
+        source = f"{_strip_credentials(uri)}/{db}"
+
+    scan = ScanResult(
+        source=source, scanned_at=FIXTURE_SCANNED_AT if fixed else _now(), sample_size=sample,
+        collections=profiles, references=refs, hazards=detect_hazards(profiles, refs),
+        duration_ms=0 if fixed else int((time.monotonic() - started) * 1000),
+    )
+    write_scan(store, scan)
+    return scan
+
+
+def _now() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _scan_summary(scan: ScanResult, store: Path) -> dict[str, Any]:
+    return {
+        "source": scan.source,
+        "scanned_at": scan.scanned_at,
+        "store": str(store),
+        "collections": [c.name for c in scan.collections],
+        "references": _count_by(scan.references, "cls"),
+        "hazards": _count_by(scan.hazards, "type"),
+    }
+
+
+def _print_scan_summary(s: dict[str, Any]) -> None:
+    refs = ", ".join(f"{n} {c}" for c, n in s["references"].items()) or "none"
+    hazards = ", ".join(f"{n} {t}" for t, n in s["hazards"].items()) or "none"
+    typer.echo(f"Scanned {s['source']}")
+    typer.echo(f"  collections: {len(s['collections'])} ({', '.join(s['collections'])})")
+    typer.echo(f"  references:  {refs}")
+    typer.echo(f"  hazards:     {hazards}")
+    typer.echo(f"  store:       {s['store']}")
+
 
 @app.command()
-def version() -> None:
+def version(json_out: JsonOpt = False) -> None:
     """Print the Seams and Relate versions."""
     import relate
 
-    typer.echo(f"seams {__version__} (relate-db {relate.__version__})")
+    if json_out:
+        _emit({"seams": __version__, "relate-db": relate.__version__})
+    else:
+        typer.echo(f"seams {__version__} (relate-db {relate.__version__})")
 
 
 @app.command()
-def demo() -> None:
-    """Run the full pipeline on the bundled fixtures (not implemented yet)."""
-    typer.echo("demo: not implemented yet")
-    raise typer.Exit(code=1)
+@_handled
+def scan(
+    from_json: Annotated[Path | None, typer.Option("--from-json", help="Folder of <collection>.json exports.")] = None,
+    uri: Annotated[str | None, typer.Option("--uri", envvar="MONGODB_URI", help="MongoDB URI (or set MONGODB_URI).")] = None,
+    db: Annotated[str | None, typer.Option("--db", help="Database name (with --uri).")] = None,
+    sample: Annotated[int, typer.Option("--sample", min=1, help="Documents sampled per collection.")] = 500,
+    store: StoreOpt = DEFAULT_STORE,
+    json_out: JsonOpt = False,
+) -> None:
+    """Profile a database or JSON folder, infer references and hazards, write the store."""
+    if from_json is not None:  # an explicit folder wins over MONGODB_URI from the environment
+        uri = None
+    summary = _scan_summary(_run_scan(from_json, uri, db, sample, store), store)
+    if json_out:
+        _emit(summary)
+    else:
+        _print_scan_summary(summary)
+        typer.echo("Next: `seams hazards`, `seams path A B`, `seams context`, `seams serve`")
+
+
+def _path_text(p: JoinPath) -> list[str]:
+    chain = " -> ".join([p.start] + [s.to_collection for s in p.steps])
+    lines = [f"{chain}  ({len(p.steps)} hops, cost {p.cost:.2f})"]
+    for s in p.steps:
+        flags = f"  [{', '.join(s.hazards)}]" if s.hazards else ""
+        lines.append(f"  {s.from_collection}.{s.local_field} -> "
+                     f"{s.to_collection}.{s.foreign_field}  conf {s.confidence:.2f}{flags}")
+    return lines
+
+
+def _path_result(store: Path, a: str, b: str, include_weak: bool) -> JoinPath:
+    from seams.store import find_join_path
+
+    _require_store(store)
+    names = _known_collections(store)
+    for n in (a, b):
+        if n not in names:
+            raise CliError(f"unknown collection '{n}'", f"pick from: {', '.join(names)}")
+    found = find_join_path(store, a, b, include_weak=include_weak)
+    if found is None:
+        hint = ("no weak edges connect them either; they likely do not join"
+                if include_weak else "retry with --include-weak to allow weak edges")
+        raise CliError(f"no join path from {a} to {b}", hint)
+    return found
+
+
+@app.command()
+@_handled
+def path(
+    a: Annotated[str, typer.Argument(help="Start collection.")],
+    b: Annotated[str, typer.Argument(help="End collection.")],
+    include_weak: Annotated[bool, typer.Option("--include-weak", help="Allow weak references.")] = False,
+    pipeline: Annotated[bool, typer.Option("--pipeline", help="Print the aggregation pipeline.")] = False,
+    store: StoreOpt = DEFAULT_STORE,
+    json_out: JsonOpt = False,
+) -> None:
+    """Find the most confident join path between two collections."""
+    from seams.pipeline import render_pipeline
+    from seams.store import list_hazards
+
+    found = _path_result(store, a, b, include_weak)
+    stages = render_pipeline(found, list_hazards(store)) if pipeline else None
+    if json_out:
+        out = _path_dict(found)
+        if stages is not None:
+            out["pipeline"] = stages
+        _emit(out)
+        return
+    typer.echo("\n".join(_path_text(found)))
+    if stages is not None:
+        typer.echo(f"\ndb.{a}.aggregate(")
+        typer.echo(json.dumps(stages, indent=2))
+        typer.echo(")")
+
+
+@app.command()
+@_handled
+def hazards(
+    type_: Annotated[str | None, typer.Option("--type", help="Only this hazard type, e.g. ORPHAN.")] = None,
+    store: StoreOpt = DEFAULT_STORE,
+    json_out: JsonOpt = False,
+) -> None:
+    """List hazards, high severity first."""
+    from seams.store import list_hazards
+
+    valid = list(get_args(HazardType))
+    if type_ is not None:
+        type_ = type_.upper()
+        if type_ not in valid:
+            raise CliError(f"unknown hazard type '{type_}'", f"use one of: {', '.join(valid)}")
+    _require_store(store)
+    found = list_hazards(store, type_)
+    if json_out:
+        _emit([asdict(h) for h in found])
+        return
+    if not found:
+        typer.echo("No hazards found.")
+        return
+    for h in found:
+        typer.echo(_hazard_line(h, guidance=True))
+
+
+@app.command()
+@_handled
+def explain(
+    collection: Annotated[str, typer.Argument(help="Collection name.")],
+    store: StoreOpt = DEFAULT_STORE,
+    json_out: JsonOpt = False,
+) -> None:
+    """Show a collection's fields, references in and out, and hazards."""
+    from seams.store import explain_collection
+
+    _require_store(store)
+    try:
+        info = explain_collection(store, collection)
+    except KeyError:
+        raise CliError(f"unknown collection '{collection}'",
+                       f"pick from: {', '.join(_known_collections(store))}") from None
+    if json_out:
+        _emit(info)
+        return
+    typer.echo(f"{info['name']}: {info['doc_count']} documents, {info['sampled']} sampled")
+    typer.echo("Fields:")
+    for f in info["fields"]:
+        total = sum(f["types"].values()) or 1
+        mix = ", ".join(f"{t} {n / total:.0%}" for t, n in sorted(f["types"].items(), key=lambda x: -x[1]))
+        typer.echo(f"  {f['path']}  {mix}{' (array)' if f['is_array'] else ''}  presence {f['presence']:.0%}")
+    for title, rows, fmt in (
+        ("References out:", info["outbound"],
+         lambda r: f"{r['source_path']} -> {r['target_collection']}.{r['target_key']}"),
+        ("References in:", info["inbound"],
+         lambda r: f"{r['source_collection']}.{r['source_path']} -> {r['target_key']}"),
+    ):
+        typer.echo(title + ("" if rows else " none"))
+        for r in rows:
+            typer.echo(f"  {fmt(r)}  conf {r['confidence']:.2f} ({r['class']}, {r['cardinality']})")
+    typer.echo("Hazards:" + ("" if info["hazards"] else " none"))
+    for h in info["hazards"]:
+        typer.echo("  " + _hazard_line(Hazard(**h), guidance=True).replace("\n", "\n  "))
+
+
+@app.command()
+@_handled
+def context(
+    out: Annotated[Path, typer.Option("--out", help="Where to write the Markdown.")] = Path("DATABASE.md"),
+    recipes: Annotated[int, typer.Option("--recipes", min=0, help="Join recipes to include.")] = 5,
+    store: StoreOpt = DEFAULT_STORE,
+    json_out: JsonOpt = False,
+) -> None:
+    """Write DATABASE.md, the briefing an agent reads before querying."""
+    from seams.context import write_database_md
+
+    _require_store(store)
+    write_database_md(store, out, recipes=recipes)
+    if json_out:
+        _emit({"out": str(out), "recipes": recipes})
+    else:
+        typer.echo(f"Wrote {out}")
+
+
+def _mermaid(store: Path) -> str:
+    from seams.store import list_references, read_scan_header
+
+    lines = ["flowchart LR"]
+    for c in read_scan_header(store).collections:
+        lines.append(f"    {c.name}")
+    for r in sorted(list_references(store), key=lambda r: r.id):
+        arrow = "-.->" if r.cls == "weak" else "-->"
+        lines.append(f'    {r.source_collection} {arrow}|"{r.source_path} {r.confidence:.2f}"| '
+                     f"{r.target_collection}")
+    return "\n".join(lines) + "\n"
+
+
+def _graph_json(store: Path) -> dict[str, Any]:
+    from seams.store import list_hazards, list_references, read_scan_header
+
+    head = read_scan_header(store)
+    return {
+        "source": head.source,
+        "scanned_at": head.scanned_at,
+        "collections": [{"name": c.name, "doc_count": c.doc_count, "sampled": c.sampled}
+                        for c in head.collections],
+        "references": [_ref_dict(r) for r in list_references(store)],
+        "hazards": [asdict(h) for h in list_hazards(store)],
+    }
+
+
+@app.command()
+@_handled
+def graph(
+    format_: Annotated[str, typer.Option("--format", help="mermaid, json or html.")] = "mermaid",
+    out: Annotated[Path | None, typer.Option("--out", help="Write to a file (html defaults to docs/graph.html).")] = None,
+    store: StoreOpt = DEFAULT_STORE,
+    json_out: JsonOpt = False,
+) -> None:
+    """Export the collection graph as Mermaid, JSON or interactive HTML."""
+    fmt = "json" if json_out else format_.lower()
+    if fmt not in ("mermaid", "json", "html"):
+        raise CliError(f"unknown format '{format_}'", "use --format mermaid, json or html")
+    _require_store(store)
+    if fmt == "html":
+        from seams.store import visualization_graph
+
+        try:
+            html = visualization_graph(store).render().data
+        except ImportError:
+            raise CliError("the html graph needs neo4j-viz, which is not installed",
+                           "run `uv sync --extra viz` (or `pip install 'seams[viz]'`)") from None
+        target = out or Path("docs/graph.html")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html, encoding="utf-8")
+        typer.echo(f"Wrote {target}")
+        return
+    text = _mermaid(store) if fmt == "mermaid" else json.dumps(_graph_json(store), indent=2) + "\n"
+    if out is not None:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(text, encoding="utf-8")
+        typer.echo(f"Wrote {out}")
+    else:
+        typer.echo(text, nl=False)
+
+
+@app.command()
+@_handled
+def serve(
+    store: StoreOpt = DEFAULT_STORE,
+    json_out: JsonOpt = False,
+) -> None:
+    """Serve the store to agents over MCP (stdio, read-only) using the relate CLI."""
+    relate_bin = shutil.which("relate")
+    if relate_bin is None:
+        typer.echo("error: the `relate` CLI is not installed", err=True)
+        typer.echo(f"next: install it with `{RELATE_INSTALL}`", err=True)
+        raise typer.Exit(code=1)
+    _require_store(store)
+    # Nothing may be printed here: stdout carries the MCP protocol.
+    code = subprocess.run(
+        [relate_bin, "serve", "--mcp", "stdio", "--database", str(store), "--read-only"]
+    ).returncode
+    raise typer.Exit(code=code)
+
+
+@app.command()
+@_handled
+def demo(
+    store: StoreOpt = DEFAULT_STORE,
+    out: Annotated[Path, typer.Option("--out", help="Where to write DATABASE.md.")] = Path("DATABASE.md"),
+    json_out: JsonOpt = False,
+) -> None:
+    """Scan the bundled fixtures and show hazards, a 4-hop path and DATABASE.md. Offline."""
+    from seams.context import write_database_md
+    from seams.pipeline import render_pipeline
+    from seams.store import list_hazards
+
+    if not FIXTURES_DIR.is_dir():
+        raise CliError(f"bundled fixtures not found at {FIXTURES_DIR}",
+                       "run the demo from a Seams source checkout")
+    start, end = "batch_jobs", "workflow_qc_results"
+    scan_result = _run_scan(FIXTURES_DIR, None, None, 500, store)
+    found = _path_result(store, start, end, include_weak=False)
+    all_hazards = list_hazards(store)
+    stages = render_pipeline(found, all_hazards)
+    write_database_md(store, out)
+    summary = _scan_summary(scan_result, store)
+
+    if json_out:
+        _emit({"scan": summary, "hazards": [asdict(h) for h in all_hazards],
+               "path": {**_path_dict(found), "pipeline": stages}, "database_md": str(out)})
+        return
+    _print_scan_summary(summary)
+    typer.echo("\nHazards:")
+    for h in all_hazards:
+        typer.echo("  " + _hazard_line(h))
+    typer.echo(f"\nPath {start} -> {end}:")
+    typer.echo("\n".join("  " + line for line in _path_text(found)))
+    typer.echo(f"\ndb.{start}.aggregate(")
+    typer.echo(json.dumps(stages, indent=2))
+    typer.echo(")")
+    typer.echo(f"\nWrote {out}. Next: `seams serve` to give agents the map over MCP.")
 
 
 def main() -> None:
