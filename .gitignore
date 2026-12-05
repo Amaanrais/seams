@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.pytest_cache/
+.coverage
+
+# Secrets: never commit an API key
+.env
+
+# Scratch Relate stores. The real one, data/seams.rl, MUST be committed.
+*.rl
+!data/seams.rl
