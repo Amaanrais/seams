@@ -120,6 +120,7 @@ class JoinPath:
     end: str
     steps: list[PathStep] = field(default_factory=list)
     cost: float = 0.0                           # sum of (1 - confidence)
+    meaning: str = ""                           # plain-English description of the whole path
 
 
 @dataclass

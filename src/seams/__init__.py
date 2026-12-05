@@ -227,6 +227,8 @@ def scan(
 def _path_text(p: JoinPath) -> list[str]:
     chain = " -> ".join([p.start] + [s.to_collection for s in p.steps])
     lines = [f"{chain}  ({len(p.steps)} hops, cost {p.cost:.2f})"]
+    if p.meaning:
+        lines.append(f"  {p.meaning}")
     for s in p.steps:
         flags = f"  [{', '.join(s.hazards)}]" if s.hazards else ""
         lines.append(f"  {s.from_collection}.{s.local_field} -> "
@@ -253,6 +255,8 @@ def _ambiguity_lines(search: PathSearch) -> list[str]:
     for i, p in enumerate(search.paths, 1):
         lines.append(f"  {i}. " + _path_text(p)[0])
         lines.append("     " + ("lowest cost" if i == 1 else "via " + ", ".join(_distinguishing(p, shown))))
+        if p.meaning:
+            lines.append(f"     {p.meaning}")
         lines += [f"     - {s.meaning}" for s in p.steps]
     alt = next((_distinguishing(p, shown)[0] for p in search.paths[1:]), "COLLECTION")
     lines.append(f"Shown below: candidate 1 (lowest cost). To pick another, force a collection "
@@ -262,14 +266,18 @@ def _ambiguity_lines(search: PathSearch) -> list[str]:
 
 def _path_search(store: Path, a: str, b: str, include_weak: bool,
                  via: str | None = None) -> PathSearch:
-    from seams.store import find_join_paths
+    from seams.store import find_join_paths, read_recipes
 
     _require_store(store)
     names = _known_collections(store)
     for n in (a, b) + ((via,) if via else ()):
         if n not in names:
             raise CliError(f"unknown collection '{n}'", f"pick from: {', '.join(names)}")
-    found = find_join_paths(store, a, b, k=3, include_weak=include_weak, via=via)
+    # The default question is answered from the JoinRecipe nodes agents query over MCP.
+    # --via and --include-weak ask something the stored recipes do not cover: compute live.
+    found = read_recipes(store, a, b) if via is None and not include_weak else None
+    if found is None or not found.paths:
+        found = find_join_paths(store, a, b, k=3, include_weak=include_weak, via=via)
     if not found.paths:
         if via:
             raise CliError(f"no join path from {a} to {b} through {via}",

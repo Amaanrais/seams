@@ -50,8 +50,9 @@ def test_query_returns_rows(store: Path, params: dict, query: str) -> None:
     assert _run(store, query, params)
 
 
-def test_join_path_query_finds_four_hops(store: Path) -> None:
+def test_join_recipe_query_returns_ranked_candidates(store: Path) -> None:
     params, query = QUERIES[0]
-    row = _run(store, query, params)[0]
-    assert row["hops"][0] == "batch_jobs" and row["hops"][-1] == "workflow_qc_results"
-    assert len(row["fields"]) == 4
+    rows = _run(store, query, params)
+    assert [r["rank"] for r in rows] == [1, 2, 3]
+    assert all(r["hops"] >= 4 for r in rows)
+    assert all(json.loads(r["pipeline_json"]) for r in rows)

@@ -196,6 +196,8 @@ Affected: 220 documents (100.0%).
 
 5 hops, path cost 0.03. Hazards on this path: ORPHAN.
 
+workflow_qc_results for every workflow_run in the same project, not only this batch_asset's own (broad: climbs to the shared project and back down). Route: batch_assets -> batch_jobs -> projects -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
+
 - Hop 1: each batch_asset's batch_job
 - Hop 2: each batch_job's project
 - Hop 3: every workflow_run in the same project
@@ -205,12 +207,14 @@ Affected: 220 documents (100.0%).
 > **Warning: ambiguous path.** 2 candidate paths between `batch_assets` and `workflow_qc_results` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. batch_assets → batch_jobs → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    workflow_qc_results for every workflow_run in the same project, not only this batch_asset's own (broad: climbs to the shared project and back down). Route: batch_assets -> batch_jobs -> projects -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - each batch_asset's batch_job
 >    - each batch_job's project
 >    - every workflow_run in the same project
 >    - every workflow_run_node whose run_id points at the workflow_run
 >    - every workflow_qc_result whose node_id points at the workflow_run_node
 > 2. batch_assets → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.05)
+>    workflow_qc_results for this batch_asset's own records only, through workflow_runs, workflow_run_nodes (narrow: follows direct references, no shared parent). Route: batch_assets -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - each batch_asset's workflow_runs
 >    - every workflow_run_node whose run_id points at the workflow_run
 >    - every workflow_qc_result whose node_id points at the workflow_run_node
@@ -298,6 +302,8 @@ db.batch_assets.aggregate(
 
 4 hops, path cost 0.00.
 
+clients for this batch_asset's own records only, through batch_jobs, projects, users (narrow: follows direct references, no shared parent). Route: batch_assets -> batch_jobs -> projects -> users -> clients.
+
 - Hop 1: each batch_asset's batch_job
 - Hop 2: each batch_job's project
 - Hop 3: each project's user
@@ -306,16 +312,19 @@ db.batch_assets.aggregate(
 > **Warning: ambiguous path.** 3 candidate paths between `batch_assets` and `clients` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. batch_assets → batch_jobs → projects → users → clients (cost 0.00)
+>    clients for this batch_asset's own records only, through batch_jobs, projects, users (narrow: follows direct references, no shared parent). Route: batch_assets -> batch_jobs -> projects -> users -> clients.
 >    - each batch_asset's batch_job
 >    - each batch_job's project
 >    - each project's user
 >    - each user's client
 > 2. batch_assets → batch_jobs → projects → storyboards → clients (cost 0.00)
+>    clients for every storyboard in the same project, not only this batch_asset's own (broad: climbs to the shared project and back down). Route: batch_assets -> batch_jobs -> projects -> storyboards -> clients.
 >    - each batch_asset's batch_job
 >    - each batch_job's project
 >    - every storyboard in the same project
 >    - each storyboard's client
 > 3. batch_assets → batch_jobs → projects → workflow_runs → users → clients (cost 0.00)
+>    clients for every workflow_run in the same project, not only this batch_asset's own (broad: climbs to the shared project and back down). Route: batch_assets -> batch_jobs -> projects -> workflow_runs -> users -> clients.
 >    - each batch_asset's batch_job
 >    - each batch_job's project
 >    - every workflow_run in the same project
@@ -391,6 +400,8 @@ db.batch_assets.aggregate(
 
 4 hops, path cost 0.03. Hazards on this path: ORPHAN.
 
+workflow_qc_results for this client's own records only, through users, workflow_runs, workflow_run_nodes (narrow: follows direct references, no shared parent). Route: clients -> users -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
+
 - Hop 1: every user whose client_id points at the client
 - Hop 2: every workflow_run whose user_id points at the user
 - Hop 3: every workflow_run_node whose run_id points at the workflow_run
@@ -399,17 +410,20 @@ db.batch_assets.aggregate(
 > **Warning: ambiguous path.** 3 candidate paths between `clients` and `workflow_qc_results` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. clients → users → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    workflow_qc_results for this client's own records only, through users, workflow_runs, workflow_run_nodes (narrow: follows direct references, no shared parent). Route: clients -> users -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - every user whose client_id points at the client
 >    - every workflow_run whose user_id points at the user
 >    - every workflow_run_node whose run_id points at the workflow_run
 >    - every workflow_qc_result whose node_id points at the workflow_run_node
 > 2. clients → storyboards → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    workflow_qc_results for every workflow_run in the same project, not only this client's own (broad: climbs to the shared project and back down). Route: clients -> storyboards -> projects -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - every storyboard whose client points at the client
 >    - each storyboard's project
 >    - every workflow_run in the same project
 >    - every workflow_run_node whose run_id points at the workflow_run
 >    - every workflow_qc_result whose node_id points at the workflow_run_node
 > 3. clients → users → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    workflow_qc_results for this client's own records only, through users, projects, workflow_runs, workflow_run_nodes (narrow: follows direct references, no shared parent). Route: clients -> users -> projects -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - every user whose client_id points at the client
 >    - every project whose user_id points at the user
 >    - every workflow_run whose project_id points at the project
@@ -487,6 +501,8 @@ db.clients.aggregate(
 
 4 hops, path cost 0.03. Hazards on this path: ORPHAN.
 
+workflow_qc_results for every workflow_run in the same project, not only this storyboard's own (broad: climbs to the shared project and back down). Route: storyboards -> projects -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
+
 - Hop 1: each storyboard's project
 - Hop 2: every workflow_run in the same project
 - Hop 3: every workflow_run_node whose run_id points at the workflow_run
@@ -495,17 +511,20 @@ db.clients.aggregate(
 > **Warning: ambiguous path.** 3 candidate paths between `storyboards` and `workflow_qc_results` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. storyboards → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    workflow_qc_results for every workflow_run in the same project, not only this storyboard's own (broad: climbs to the shared project and back down). Route: storyboards -> projects -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - each storyboard's project
 >    - every workflow_run in the same project
 >    - every workflow_run_node whose run_id points at the workflow_run
 >    - every workflow_qc_result whose node_id points at the workflow_run_node
 > 2. storyboards → clients → users → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    workflow_qc_results for every user in the same client, not only this storyboard's own (broad: climbs to the shared client and back down). Route: storyboards -> clients -> users -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - each storyboard's client
 >    - every user in the same client
 >    - every workflow_run whose user_id points at the user
 >    - every workflow_run_node whose run_id points at the workflow_run
 >    - every workflow_qc_result whose node_id points at the workflow_run_node
 > 3. storyboards → projects → users → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    workflow_qc_results for every workflow_run in the same user, not only this storyboard's own (broad: climbs to the shared user and back down). Route: storyboards -> projects -> users -> workflow_runs -> workflow_run_nodes -> workflow_qc_results.
 >    - each storyboard's project
 >    - each project's user
 >    - every workflow_run in the same user
@@ -583,6 +602,8 @@ db.storyboards.aggregate(
 
 3 hops, path cost 0.00.
 
+storyboards for every storyboard in the same project, not only this batch_asset's own (broad: climbs to the shared project and back down). Route: batch_assets -> batch_jobs -> projects -> storyboards.
+
 - Hop 1: each batch_asset's batch_job
 - Hop 2: each batch_job's project
 - Hop 3: every storyboard in the same project
@@ -590,16 +611,19 @@ db.storyboards.aggregate(
 > **Warning: ambiguous path.** 3 candidate paths between `batch_assets` and `storyboards` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. batch_assets → batch_jobs → projects → storyboards (cost 0.00)
+>    storyboards for every storyboard in the same project, not only this batch_asset's own (broad: climbs to the shared project and back down). Route: batch_assets -> batch_jobs -> projects -> storyboards.
 >    - each batch_asset's batch_job
 >    - each batch_job's project
 >    - every storyboard in the same project
 > 2. batch_assets → batch_jobs → projects → users → clients → storyboards (cost 0.00)
+>    storyboards for every storyboard in the same client, not only this batch_asset's own (broad: climbs to the shared client and back down). Route: batch_assets -> batch_jobs -> projects -> users -> clients -> storyboards.
 >    - each batch_asset's batch_job
 >    - each batch_job's project
 >    - each project's user
 >    - each user's client
 >    - every storyboard in the same client
 > 3. batch_assets → batch_jobs → projects → clients → storyboards (cost 0.01)
+>    storyboards for every storyboard in the same client, not only this batch_asset's own (broad: climbs to the shared client and back down). Route: batch_assets -> batch_jobs -> projects -> clients -> storyboards.
 >    - each batch_asset's batch_job
 >    - each batch_job's project
 >    - each project's client

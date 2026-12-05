@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
@@ -188,6 +189,151 @@ def write_scan(store_path: Path, scan: ScanResult) -> None:
             MATCH (h:Hazard {id: row.id}), (r:Reference {id: row.reference_id})
             MERGE (h)-[:ON_REFERENCE]->(r)
             """, {"rows": hazards})
+        _rows(con, "CREATE (:Guide {text: $text})", {"text": GUIDE_TEXT})
+
+    write_recipes(path, scan.hazards)
+
+
+GUIDE_TEXT = (
+    "To join collections, do not write your own path query. Run: "
+    "MATCH (r:JoinRecipe {from: $a, to: $b}) RETURN r ORDER BY r.rank. "
+    "Each recipe has hops, cost, hazard_types, meaning and a ready aggregation pipeline in "
+    "pipeline_json (a JSON string; parse it). Rank 1 is the cheapest. If r.ambiguous is true, "
+    "several candidates cost almost the same: read every meaning and pick the one that matches "
+    "the question (a path that climbs to a shared parent and back down returns every sibling "
+    "row, not just this record's). Per-hop references: (r)-[u:USES]->(ref:Reference), ordered "
+    "by u.step. Hazards hang off references: (:Hazard)-[:ON_REFERENCE]->(ref:Reference); read "
+    "their guidance before running a pipeline."
+)
+MAX_RECIPES_PER_PAIR = 3
+
+
+def _path_meaning(path: JoinPath) -> str:
+    """One sentence that tells candidate paths apart: scope first, then the route."""
+    steps = path.steps
+    start_one = _singular(path.start)
+    via = [s.to_collection for s in steps[:-1]]
+    route = f" Route: {' -> '.join([path.start] + [s.to_collection for s in steps])}."
+    for i, s in enumerate(steps):
+        prev = steps[i - 1] if i else None
+        if (not s.forward and prev is not None and prev.forward and not prev.is_array
+                and prev.to_collection == s.from_collection):
+            return (f"{path.end} for every {_singular(s.to_collection)} in the same "
+                    f"{_singular(s.from_collection)}, not only this {start_one}'s own "
+                    f"(broad: climbs to the shared {_singular(s.from_collection)} and back "
+                    f"down).{route}")
+    through = f", through {', '.join(via)}" if via else ""
+    return (f"{path.end} for this {start_one}'s own records only{through} "
+            f"(narrow: follows direct references, no shared parent).{route}")
+
+
+def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) -> int:
+    """Precompute up to 3 JoinRecipe nodes for every ordered pair of connected collections.
+
+    Reads the finished graph first (a writer cannot open a store a reader holds), then
+    writes the recipes in a second connection. Returns the number written.
+    """
+    from seams.pipeline import render_pipeline
+
+    recipes: list[dict[str, Any]] = []
+    uses: list[dict[str, Any]] = []
+    with _connect(store_path, read_only=True) as con:
+        names = sorted(r["name"] for r in _rows(con, "MATCH (c:Collection) RETURN c.name AS name"))
+        for a in names:
+            for b in names:
+                if a == b:
+                    continue
+                search = _search(con, a, b, MAX_RECIPES_PER_PAIR, False, max_hops, None)
+                for rank, p in enumerate(search.paths, 1):
+                    rid = f"{a}->{b}#{rank}"
+                    p.meaning = _path_meaning(p)
+                    recipes.append({
+                        "id": rid, "from": a, "to": b, "rank": rank, "hops": len(p.steps),
+                        "cost": round(p.cost, 6), "ambiguous": search.ambiguous,
+                        "meaning": p.meaning,
+                        "pipeline_json": json.dumps(render_pipeline(p, hazards)),
+                        "hazard_types": sorted({t for s in p.steps for t in s.hazards}),
+                    })
+                    uses += [
+                        {"rid": rid, "ref_id": s.reference_id, "step": n, "from": s.from_collection,
+                         "to": s.to_collection, "forward": s.forward, "is_array": s.is_array,
+                         "meaning": s.meaning}
+                        for n, s in enumerate(p.steps, 1)
+                    ]
+    if not recipes:
+        return 0
+    with _connect(store_path, read_only=False) as con:
+        _rows(con, "CREATE INDEX joinrecipe_id IF NOT EXISTS FOR (n:JoinRecipe) ON (n.id)")
+        _rows(con, """
+            UNWIND $rows AS row
+            MERGE (r:JoinRecipe {id: row.id})
+            SET r.`from` = row.from, r.`to` = row.to, r.rank = row.rank, r.hops = row.hops,
+                r.cost = row.cost, r.ambiguous = row.ambiguous, r.meaning = row.meaning,
+                r.pipeline_json = row.pipeline_json, r.hazard_types = row.hazard_types
+            """, {"rows": recipes})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (r:JoinRecipe {id: row.id}), (c:Collection {name: row.from})
+            MERGE (r)-[:STARTS_AT]->(c)
+            """, {"rows": recipes})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (r:JoinRecipe {id: row.id}), (c:Collection {name: row.to})
+            MERGE (r)-[:ENDS_AT]->(c)
+            """, {"rows": recipes})
+        _rows(con, """
+            UNWIND $rows AS row
+            MATCH (r:JoinRecipe {id: row.rid}), (ref:Reference {id: row.ref_id})
+            MERGE (r)-[u:USES {step: row.step}]->(ref)
+            SET u.`from` = row.from, u.`to` = row.to, u.forward = row.forward,
+                u.is_array = row.is_array, u.meaning = row.meaning
+            """, {"rows": uses})
+    return len(recipes)
+
+
+def read_recipes(store_path: Path, start: str, end: str) -> PathSearch:
+    """The JoinRecipe candidates for (start, end), rank order: what MCP agents see.
+
+    Empty `paths` if the store holds no recipe for the pair (or predates recipes).
+    """
+    result = PathSearch(start=start, end=end)
+    with _connect(store_path, read_only=True) as con:
+        heads = _rows(con, """
+            MATCH (r:JoinRecipe {`from`: $a, `to`: $b})
+            RETURN r.id AS id, r.cost AS cost, r.ambiguous AS ambiguous, r.meaning AS meaning
+            ORDER BY r.rank
+            """, {"a": start, "b": end})
+        if not heads:
+            return result
+        rows = _rows(con, """
+            MATCH (r:JoinRecipe {`from`: $a, `to`: $b})-[u:USES]->(ref:Reference)
+            OPTIONAL MATCH (h:Hazard)-[:ON_REFERENCE]->(ref)
+            OPTIONAL MATCH (h2:Hazard)-[:ON_FIELD]->(:Field)<-[:FROM]-(ref)
+            RETURN r.id AS rid, u.step AS step, u.`from` AS here, u.`to` AS there,
+                   u.forward AS forward, u.is_array AS is_array, u.meaning AS meaning,
+                   ref.id AS ref_id, ref.source_path AS source_path,
+                   ref.target_key AS target_key, ref.confidence AS confidence,
+                   collect(DISTINCT h.type) AS ref_hazards,
+                   collect(DISTINCT h2.type) AS field_hazards
+            ORDER BY rid, step
+            """, {"a": start, "b": end})
+    by_recipe: dict[str, list[PathStep]] = {}
+    for r in rows:
+        target_key = r["target_key"] or "_id"
+        fwd = bool(r["forward"])
+        by_recipe.setdefault(r["rid"], []).append(PathStep(
+            from_collection=r["here"], to_collection=r["there"],
+            local_field=r["source_path"] if fwd else target_key,
+            foreign_field=target_key if fwd else r["source_path"],
+            reference_id=r["ref_id"], confidence=r["confidence"],
+            hazards=sorted(set(r["ref_hazards"]) | set(r["field_hazards"])),
+            is_array=bool(r["is_array"]), forward=fwd, meaning=r["meaning"] or "",
+        ))
+    for h in heads:
+        result.paths.append(JoinPath(start=start, end=end, steps=by_recipe.get(h["id"], []),
+                                     cost=h["cost"], meaning=h["meaning"] or ""))
+    result.ambiguous = bool(heads[0]["ambiguous"])
+    return result
 
 
 def _singular(name: str) -> str:
@@ -228,56 +374,62 @@ def find_join_paths(store_path: Path, start: str, end: str, k: int = 3,
 
     `ambiguous` is set when the runner-up costs within AMBIGUITY_MARGIN of the best.
     `via` keeps only paths that pass through that collection.
+    This computes live; `read_recipes` returns the same answer precomputed at scan time.
     """
+    with _connect(store_path, read_only=True) as con:
+        return _search(con, start, end, k, include_weak, max_hops, via)
+
+
+def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops: int,
+            via: str | None) -> PathSearch:
     max_hops = max(1, int(max_hops))
     k = max(1, int(k))
     result = PathSearch(start=start, end=end, via=via)
-    with _connect(store_path, read_only=True) as con:
-        wanted = [start, end] + ([via] if via else [])
-        exists = _rows(con, "MATCH (c:Collection) WHERE c.name IN $names RETURN c.name AS name",
-                       {"names": wanted})
-        if {r["name"] for r in exists} != set(wanted):
-            return result
-        if start == end:
-            result.paths = [JoinPath(start=start, end=end, steps=[], cost=0.0)]
-            return result
+    wanted = [start, end] + ([via] if via else [])
+    exists = _rows(con, "MATCH (c:Collection) WHERE c.name IN $names RETURN c.name AS name",
+                   {"names": wanted})
+    if {r["name"] for r in exists} != set(wanted):
+        return result
+    if start == end:
+        result.paths = [JoinPath(start=start, end=end, steps=[], cost=0.0)]
+        return result
 
-        # Hop bound cannot be a parameter in a pattern, so it is inlined as a checked int.
-        got = _rows(con, f"""
-            MATCH p = (a:Collection {{name: $a}})-[:JOINS*1..{max_hops}]-(b:Collection {{name: $b}})
-            WHERE ($include_weak OR all(r IN relationships(p) WHERE r.class <> 'weak'))
-              AND all(n IN nodes(p) WHERE size([m IN nodes(p) WHERE m = n]) = 1)
-              AND ($via IS NULL OR any(n IN nodes(p) WHERE n.name = $via))
-            RETURN [n IN nodes(p) | n.name] AS hops,
-                   [r IN relationships(p) | [startNode(r).name, r.ref_id, r.field, r.confidence]] AS steps,
-                   reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence) AS cost,
-                   reduce(t = '', r IN relationships(p) | t + r.ref_id + ';') AS tiebreak
-            ORDER BY cost, size(hops), tiebreak
-            LIMIT {k}
-            """, {"a": start, "b": end, "include_weak": include_weak, "via": via})
-        if not got:
-            return result
+    # Hop bound cannot be a parameter in a pattern, so it is inlined as a checked int.
+    got = _rows(con, f"""
+        MATCH p = (a:Collection {{name: $a}})-[:JOINS*1..{max_hops}]-(b:Collection {{name: $b}})
+        WHERE ($include_weak OR all(r IN relationships(p) WHERE r.class <> 'weak'))
+          AND all(n IN nodes(p) WHERE size([m IN nodes(p) WHERE m = n]) = 1)
+          AND ($via IS NULL OR any(n IN nodes(p) WHERE n.name = $via))
+        RETURN [n IN nodes(p) | n.name] AS hops,
+               [r IN relationships(p) | [startNode(r).name, r.ref_id, r.field, r.confidence]] AS steps,
+               reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence) AS cost,
+               reduce(t = '', r IN relationships(p) | t + r.ref_id + ';') AS tiebreak
+        ORDER BY cost, size(hops), tiebreak
+        LIMIT {k}
+        """, {"a": start, "b": end, "include_weak": include_weak, "via": via})
+    if not got:
+        return result
 
-        ref_ids = sorted({s[1] for row in got for s in row["steps"]})
-        details = {
-            r["id"]: r for r in _rows(con, """
-                MATCH (r:Reference) WHERE r.id IN $ids
-                OPTIONAL MATCH (h:Hazard)-[:ON_REFERENCE]->(r)
-                OPTIONAL MATCH (h2:Hazard)-[:ON_FIELD]->(:Field)<-[:FROM]-(r)
-                RETURN r.id AS id, r.target_key AS target_key,
-                       collect(DISTINCT h.type) AS ref_hazards,
-                       collect(DISTINCT h2.type) AS field_hazards
-                """, {"ids": ref_ids})
-        }
-        local_keys = sorted({
-            f"{row['hops'][i]}.{s[2]}" for row in got for i, s in enumerate(row["steps"])
-            if s[0] == row["hops"][i]
-        })
-        array_keys = {
-            r["key"] for r in _rows(
-                con, "MATCH (f:Field) WHERE f.key IN $keys AND f.is_array = true "
-                     "RETURN f.key AS key", {"keys": local_keys})
-        }
+    ref_ids = sorted({s[1] for row in got for s in row["steps"]})
+    details = {
+        r["id"]: r for r in _rows(con, """
+            MATCH (r:Reference) WHERE r.id IN $ids
+            OPTIONAL MATCH (h:Hazard)-[:ON_REFERENCE]->(r)
+            OPTIONAL MATCH (h2:Hazard)-[:ON_FIELD]->(:Field)<-[:FROM]-(r)
+            RETURN r.id AS id, r.target_key AS target_key,
+                   collect(DISTINCT h.type) AS ref_hazards,
+                   collect(DISTINCT h2.type) AS field_hazards
+            """, {"ids": ref_ids})
+    }
+    local_keys = sorted({
+        f"{row['hops'][i]}.{s[2]}" for row in got for i, s in enumerate(row["steps"])
+        if s[0] == row["hops"][i]
+    })
+    array_keys = {
+        r["key"] for r in _rows(
+            con, "MATCH (f:Field) WHERE f.key IN $keys AND f.is_array = true "
+                 "RETURN f.key AS key", {"keys": local_keys})
+    }
 
     for row in got:
         steps: list[PathStep] = []

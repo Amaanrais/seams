@@ -7,20 +7,21 @@ so they stay correct.
 
 Read `DATABASE.md` first: it lists the hazards to apply to whatever these queries return.
 
-## 1. Join path between two collections
+## 1. Join recipes between two collections
 
-Cheapest route over `JOINS` edges, ignoring weak references. Each hop costs `1 - confidence`.
-`shortestPath()` is not used because it counts hops and ignores confidence.
+Precomputed at scan time: up to 3 candidate paths per ordered pair, cheapest first (each hop
+costs `1 - confidence`; weak references are excluded). Use this instead of writing your own
+path query. If `ambiguous` is true, several candidates cost almost the same: read every
+`meaning` and pick the one that matches the question. `pipeline_json` is a ready aggregation
+pipeline as a JSON string (parse it). Hazards for each hop hang off its reference:
+`(:Hazard)-[:ON_REFERENCE]->(:Reference)`; the `USES` edges lead to those references.
 
 <!-- params: {"from": "batch_jobs", "to": "workflow_qc_results"} -->
 ```cypher
-MATCH p = (a:Collection {name: $from})-[:JOINS*1..5]-(b:Collection {name: $to})
-WHERE all(r IN relationships(p) WHERE r.class <> 'weak')
-RETURN [n IN nodes(p) | n.name] AS hops,
-       [r IN relationships(p) | r.field] AS fields,
-       reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence) AS cost
-ORDER BY cost, size(hops)
-LIMIT 1
+MATCH (r:JoinRecipe {from: $from, to: $to})
+RETURN r.rank AS rank, r.hops AS hops, r.cost AS cost, r.ambiguous AS ambiguous,
+       r.meaning AS meaning, r.hazard_types AS hazard_types, r.pipeline_json AS pipeline_json
+ORDER BY r.rank
 ```
 
 ## 2. All hazards for a collection
