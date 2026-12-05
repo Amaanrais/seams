@@ -59,7 +59,7 @@ def test_mixed_type_flags_string_share_and_severity() -> None:
 def test_mixed_type_medium_and_array_elements() -> None:
     src = _coll("a", [_ref_field("a", "b_ids", oid=190, string=10, array=True)])
     h = _by_type(detect_hazards([src, _coll("b", [], ids=5)], [_ref("a", "b_ids", "b")]), "MIXED_TYPE")
-    assert [(x.severity, x.count) for x in h] == [("medium", 10)]
+    assert [(x.severity, x.count) for x in h] == [("high", 10)]  # MIXED_TYPE is always high
 
 
 def test_mixed_type_ignores_noise_and_pure_fields() -> None:
@@ -133,7 +133,7 @@ def test_array_index_detected_beside_sibling_array() -> None:
         FieldProfile("s", "shots", types={"array": 100}, presence=1.0, is_array=True),
     ]
     h = _by_type(detect_hazards([CollectionProfile("s", 100, 100, fields)], []), "ARRAY_INDEX")
-    assert [(x.id, x.severity, x.count, x.ratio) for x in h] == [("ARRAY_INDEX:s.shot_index", "low", 50, 0.5)]
+    assert [(x.id, x.severity, x.count, x.ratio) for x in h] == [("ARRAY_INDEX:s.shot_index", "medium", 50, 0.5)]
     assert "shots[]" in h[0].guidance
 
 

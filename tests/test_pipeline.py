@@ -96,3 +96,25 @@ def test_repeated_collection_gets_unique_alias() -> None:
     ])
     stages = render_pipeline(path, [])
     assert stages[2]["$lookup"]["as"] == "a_2"
+
+
+def test_orphan_on_backward_hop_is_not_preserved_and_is_noted() -> None:
+    from seams.pipeline import pipeline_notes
+
+    step = _step("b", "a", "_id", foreign="b_id", ref_id="r1")
+    step.forward = False
+    path = JoinPath(start="b", end="a", steps=[step])
+    orphan = Hazard(id="ORPHAN:a.b_id", type="ORPHAN", severity="medium", collection="a",
+                    path="b_id", reference_id="r1", count=15, ratio=0.03)
+    assert render_pipeline(path, [orphan])[1]["$unwind"]["preserveNullAndEmptyArrays"] is False
+    notes = pipeline_notes(path, [orphan])
+    assert len(notes) == 1 and "3.0% of a documents" in notes[0] and "will not appear" in notes[0]
+
+
+def test_no_notes_without_orphans_or_on_forward_hops() -> None:
+    from seams.pipeline import pipeline_notes
+
+    path = JoinPath(start="a", end="b", steps=[_step("a", "b", "b_id", ref_id="r1")])
+    orphan = Hazard(id="ORPHAN:a.b_id", type="ORPHAN", severity="high", collection="a",
+                    path="b_id", reference_id="r1", ratio=0.2)
+    assert pipeline_notes(path, [orphan]) == [] and pipeline_notes(path, []) == []

@@ -9,21 +9,47 @@ from seams.models import Hazard, JoinPath, PathStep
 Stage = dict[str, Any]
 
 
+def _matching(step: PathStep, hazards: list[Hazard], kind: str) -> list[Hazard]:
+    """Hazards of `kind` recorded against this hop's reference or its fields."""
+    return [
+        h for h in hazards
+        if h.type == kind and (
+            (h.reference_id is not None and h.reference_id == step.reference_id)
+            or (h.path is not None and (
+                (h.collection == step.from_collection and h.path == step.local_field)
+                or (h.collection == step.to_collection and h.path == step.foreign_field)))
+        )
+    ]
+
+
 def _has_hazard(step: PathStep, hazards: list[Hazard], kind: str) -> bool:
     """True if `kind` applies to this hop, from the step itself or the hazard list."""
-    if kind in step.hazards:
-        return True
-    for h in hazards:
-        if h.type != kind:
+    return kind in step.hazards or bool(_matching(step, hazards, kind))
+
+
+def _keeps_orphans(step: PathStep, hazards: list[Hazard]) -> bool:
+    """Only a forward hop (child -> parent) can keep orphans: the child is the row we hold.
+
+    Walking backward, an orphan child has no parent to be reached from, so it cannot
+    appear in the result whatever `preserveNullAndEmptyArrays` says.
+    """
+    return step.forward and _has_hazard(step, hazards, "ORPHAN")
+
+
+def pipeline_notes(path: JoinPath, hazards: list[Hazard]) -> list[str]:
+    """Caveats for rendered pipelines: orphan children dropped on backward hops."""
+    notes: list[str] = []
+    for step in path.steps:
+        if step.forward or not _has_hazard(step, hazards, "ORPHAN"):
             continue
-        if h.reference_id is not None and h.reference_id == step.reference_id:
-            return True
-        if h.path is not None and (
-            (h.collection == step.from_collection and h.path == step.local_field)
-            or (h.collection == step.to_collection and h.path == step.foreign_field)
-        ):
-            return True
-    return False
+        child, ref = step.to_collection, step.foreign_field
+        found = _matching(step, hazards, "ORPHAN")
+        share = (f"{found[0].ratio:.1%} of {child} documents ({found[0].count} docs)"
+                 if found else f"Some {child} documents")
+        notes.append(
+            f"{share} are orphans: {child}.{ref} points at no {step.from_collection} "
+            f"document, so they will not appear in this result.")
+    return notes
 
 
 def _coercion_stage(local_field: str, is_array: bool) -> Stage:
@@ -67,7 +93,7 @@ def render_pipeline(path: JoinPath, hazards: list[Hazard]) -> list[dict]:
         }})
         stages.append({"$unwind": {
             "path": f"${alias}",
-            "preserveNullAndEmptyArrays": _has_hazard(step, hazards, "ORPHAN"),
+            "preserveNullAndEmptyArrays": _keeps_orphans(step, hazards),
         }})
         prefix = f"{alias}."
     return stages

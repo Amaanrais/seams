@@ -14,7 +14,9 @@ from urllib.parse import urlsplit, urlunsplit
 
 import typer
 
-from seams.models import Hazard, HazardType, JoinPath, Reference, ScanResult
+from seams.models import (
+    AMBIGUITY_MARGIN, Hazard, HazardType, JoinPath, PathSearch, Reference, ScanResult,
+)
 
 __version__ = "0.1.0"
 
@@ -229,23 +231,64 @@ def _path_text(p: JoinPath) -> list[str]:
         flags = f"  [{', '.join(s.hazards)}]" if s.hazards else ""
         lines.append(f"  {s.from_collection}.{s.local_field} -> "
                      f"{s.to_collection}.{s.foreign_field}  conf {s.confidence:.2f}{flags}")
+        if s.meaning:
+            lines.append(f"      = {s.meaning}")
     return lines
 
 
-def _path_result(store: Path, a: str, b: str, include_weak: bool) -> JoinPath:
-    from seams.store import find_join_path
+def _distinguishing(p: JoinPath, shown: JoinPath) -> list[str]:
+    """Intermediate collections on `p` that `shown` does not pass through."""
+    mine = [s.to_collection for s in p.steps[:-1]]
+    other = {s.to_collection for s in shown.steps}
+    return [c for c in mine if c not in other] or mine
+
+
+def _ambiguity_lines(search: PathSearch) -> list[str]:
+    """The warning printed when several paths cost within AMBIGUITY_MARGIN of the best."""
+    shown = search.paths[0]
+    lines = [f"WARNING: {search.start} -> {search.end} is ambiguous: {len(search.paths)} "
+             f"candidate paths, the runner-up within {AMBIGUITY_MARGIN} cost of the best. "
+             "A path that climbs to a shared parent and back down returns every sibling "
+             "row, not just this record's."]
+    for i, p in enumerate(search.paths, 1):
+        lines.append(f"  {i}. " + _path_text(p)[0])
+        lines.append("     " + ("lowest cost" if i == 1 else "via " + ", ".join(_distinguishing(p, shown))))
+        lines += [f"     - {s.meaning}" for s in p.steps]
+    alt = next((_distinguishing(p, shown)[0] for p in search.paths[1:]), "COLLECTION")
+    lines.append(f"Shown below: candidate 1 (lowest cost). To pick another, force a collection "
+                 f"onto the path, e.g. `seams path {search.start} {search.end} --via {alt}`.")
+    return lines
+
+
+def _path_search(store: Path, a: str, b: str, include_weak: bool,
+                 via: str | None = None) -> PathSearch:
+    from seams.store import find_join_paths
 
     _require_store(store)
     names = _known_collections(store)
-    for n in (a, b):
+    for n in (a, b) + ((via,) if via else ()):
         if n not in names:
             raise CliError(f"unknown collection '{n}'", f"pick from: {', '.join(names)}")
-    found = find_join_path(store, a, b, include_weak=include_weak)
-    if found is None:
+    found = find_join_paths(store, a, b, k=3, include_weak=include_weak, via=via)
+    if not found.paths:
+        if via:
+            raise CliError(f"no join path from {a} to {b} through {via}",
+                           "try another --via, or drop it to see all candidates")
         hint = ("no weak edges connect them either; they likely do not join"
                 if include_weak else "retry with --include-weak to allow weak edges")
         raise CliError(f"no join path from {a} to {b}", hint)
     return found
+
+
+def _path_payload(search: PathSearch, shown: JoinPath,
+                  stages: list[dict] | None, notes: list[str] | None) -> dict[str, Any]:
+    out = _path_dict(shown)
+    out.update(ambiguous=search.ambiguous, via=search.via,
+               candidates=[_path_dict(p) for p in search.paths])
+    if stages is not None:
+        out["pipeline"] = stages
+        out["notes"] = notes or []
+    return out
 
 
 @app.command()
@@ -253,28 +296,34 @@ def _path_result(store: Path, a: str, b: str, include_weak: bool) -> JoinPath:
 def path(
     a: Annotated[str, typer.Argument(help="Start collection.")],
     b: Annotated[str, typer.Argument(help="End collection.")],
+    via: Annotated[str | None, typer.Option("--via", help="Force the path through this collection.")] = None,
     include_weak: Annotated[bool, typer.Option("--include-weak", help="Allow weak references.")] = False,
     pipeline: Annotated[bool, typer.Option("--pipeline", help="Print the aggregation pipeline.")] = False,
     store: StoreOpt = DEFAULT_STORE,
     json_out: JsonOpt = False,
 ) -> None:
-    """Find the most confident join path between two collections."""
-    from seams.pipeline import render_pipeline
+    """Find the most confident join path between two collections (3 candidates if unclear)."""
+    from seams.pipeline import pipeline_notes, render_pipeline
     from seams.store import list_hazards
 
-    found = _path_result(store, a, b, include_weak)
-    stages = render_pipeline(found, list_hazards(store)) if pipeline else None
+    search = _path_search(store, a, b, include_weak, via)
+    found = search.paths[0]
+    stages = notes = None
+    if pipeline:
+        all_hazards = list_hazards(store)
+        stages, notes = render_pipeline(found, all_hazards), pipeline_notes(found, all_hazards)
     if json_out:
-        out = _path_dict(found)
-        if stages is not None:
-            out["pipeline"] = stages
-        _emit(out)
+        _emit(_path_payload(search, found, stages, notes))
         return
+    if search.ambiguous and via is None:
+        typer.echo("\n".join(_ambiguity_lines(search)) + "\n")
     typer.echo("\n".join(_path_text(found)))
     if stages is not None:
         typer.echo(f"\ndb.{a}.aggregate(")
         typer.echo(json.dumps(stages, indent=2))
         typer.echo(")")
+        for n in notes or []:
+            typer.echo(f"Note: {n}")
 
 
 @app.command()
@@ -451,35 +500,44 @@ def demo(
     out: Annotated[Path, typer.Option("--out", help="Where to write DATABASE.md.")] = Path("DATABASE.md"),
     json_out: JsonOpt = False,
 ) -> None:
-    """Scan the bundled fixtures and show hazards, a 4-hop path and DATABASE.md. Offline."""
+    """Scan the bundled fixtures; show hazards, an ambiguous path, the --via fix and DATABASE.md. Offline."""
     from seams.context import write_database_md
-    from seams.pipeline import render_pipeline
+    from seams.pipeline import pipeline_notes, render_pipeline
     from seams.store import list_hazards
 
     if not FIXTURES_DIR.is_dir():
         raise CliError(f"bundled fixtures not found at {FIXTURES_DIR}",
                        "run the demo from a Seams source checkout")
-    start, end = "batch_jobs", "workflow_qc_results"
+    start, end, via = "batch_jobs", "workflow_qc_results", "batch_assets"
     scan_result = _run_scan(FIXTURES_DIR, None, None, 500, store)
-    found = _path_result(store, start, end, include_weak=False)
+    ambiguous = _path_search(store, start, end, include_weak=False)
+    search = _path_search(store, start, end, include_weak=False, via=via)
+    found = search.paths[0]
     all_hazards = list_hazards(store)
     stages = render_pipeline(found, all_hazards)
+    notes = pipeline_notes(found, all_hazards)
     write_database_md(store, out)
     summary = _scan_summary(scan_result, store)
 
     if json_out:
+        payload = _path_payload(search, found, stages, notes)
+        payload["ambiguity"] = _path_payload(ambiguous, ambiguous.paths[0], None, None)
         _emit({"scan": summary, "hazards": [asdict(h) for h in all_hazards],
-               "path": {**_path_dict(found), "pipeline": stages}, "database_md": str(out)})
+               "path": payload, "database_md": str(out)})
         return
     _print_scan_summary(summary)
     typer.echo("\nHazards:")
     for h in all_hazards:
         typer.echo("  " + _hazard_line(h))
-    typer.echo(f"\nPath {start} -> {end}:")
+    typer.echo(f"\n$ seams path {start} {end}")
+    typer.echo("\n".join("  " + line for line in _ambiguity_lines(ambiguous)))
+    typer.echo(f"\n$ seams path {start} {end} --via {via} --pipeline")
     typer.echo("\n".join("  " + line for line in _path_text(found)))
     typer.echo(f"\ndb.{start}.aggregate(")
     typer.echo(json.dumps(stages, indent=2))
     typer.echo(")")
+    for n in notes:
+        typer.echo(f"Note: {n}")
     typer.echo(f"\nWrote {out}. Next: `seams serve` to give agents the map over MCP.")
 
 

@@ -161,7 +161,7 @@ def _build_collections(g: _Gen) -> tuple[dict[str, list[dict[str, Any]]], Ground
         Hazard(
             id="MIXED_TYPE:projects.client_id",
             type="MIXED_TYPE",
-            severity="medium",
+            severity="high",
             collection="projects",
             path="client_id",
             reference_id="projects.client_id->clients",
@@ -340,7 +340,7 @@ def _build_collections(g: _Gen) -> tuple[dict[str, list[dict[str, Any]]], Ground
         Hazard(
             id="ARRAY_INDEX:storyboards.shot_index",
             type="ARRAY_INDEX",
-            severity="low",
+            severity="medium",
             collection="storyboards",
             path="shot_index",
             count=n,

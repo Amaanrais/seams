@@ -304,7 +304,7 @@
     {
       "id": "MIXED_TYPE:projects.client_id",
       "type": "MIXED_TYPE",
-      "severity": "medium",
+      "severity": "high",
       "collection": "projects",
       "path": "client_id",
       "reference_id": "projects.client_id->clients",
@@ -367,7 +367,7 @@
     {
       "id": "ARRAY_INDEX:storyboards.shot_index",
       "type": "ARRAY_INDEX",
-      "severity": "low",
+      "severity": "medium",
       "collection": "storyboards",
       "path": "shot_index",
       "reference_id": null,

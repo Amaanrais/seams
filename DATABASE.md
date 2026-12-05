@@ -156,7 +156,7 @@ Affected: 145 documents (12.0%).
 
 **Safe query:** run_ids mixes ObjectId and string values (12% are strings): $toObjectId the string rows before $lookup.
 
-### MIXED_TYPE: `projects.client_id` (medium)
+### MIXED_TYPE: `projects.client_id` (high)
 
 Affected: 21 documents (8.1%).
 
@@ -180,7 +180,7 @@ Affected: 2 documents (0.0%). Field names in use: `client`, `client_id`.
 
 **Safe query:** clients is referenced as client and client_id: query every name.
 
-### ARRAY_INDEX: `storyboards.shot_index` (low)
+### ARRAY_INDEX: `storyboards.shot_index` (medium)
 
 Affected: 220 documents (100.0%).
 
@@ -195,6 +195,27 @@ Affected: 220 documents (100.0%).
 ### Recipe 1: batch_assets → batch_jobs → projects → workflow_runs → workflow_run_nodes → workflow_qc_results
 
 5 hops, path cost 0.03. Hazards on this path: ORPHAN.
+
+- Hop 1: each batch_asset's batch_job
+- Hop 2: each batch_job's project
+- Hop 3: every workflow_run in the same project
+- Hop 4: every workflow_run_node whose run_id points at the workflow_run
+- Hop 5: every workflow_qc_result whose node_id points at the workflow_run_node
+
+> **Warning: ambiguous path.** 2 candidate paths between `batch_assets` and `workflow_qc_results` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
+>
+> 1. batch_assets → batch_jobs → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    - each batch_asset's batch_job
+>    - each batch_job's project
+>    - every workflow_run in the same project
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+> 2. batch_assets → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.05)
+>    - each batch_asset's workflow_runs
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+
+> **Note:** 3.0% of workflow_qc_results documents (15 docs) are orphans: workflow_qc_results.node_id points at no workflow_run_nodes document, so they will not appear in this result.
 
 ```js
 db.batch_assets.aggregate(
@@ -266,7 +287,7 @@ db.batch_assets.aggregate(
   {
     "$unwind": {
       "path": "$workflow_qc_results",
-      "preserveNullAndEmptyArrays": true
+      "preserveNullAndEmptyArrays": false
     }
   }
 ]
@@ -276,6 +297,32 @@ db.batch_assets.aggregate(
 ### Recipe 2: batch_assets → batch_jobs → projects → users → clients
 
 4 hops, path cost 0.00.
+
+- Hop 1: each batch_asset's batch_job
+- Hop 2: each batch_job's project
+- Hop 3: each project's user
+- Hop 4: each user's client
+
+> **Warning: ambiguous path.** 3 candidate paths between `batch_assets` and `clients` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
+>
+> 1. batch_assets → batch_jobs → projects → users → clients (cost 0.00)
+>    - each batch_asset's batch_job
+>    - each batch_job's project
+>    - each project's user
+>    - each user's client
+> 2. batch_assets → batch_jobs → projects → storyboards → clients (cost 0.00)
+>    - each batch_asset's batch_job
+>    - each batch_job's project
+>    - every storyboard in the same project
+>    - each storyboard's client
+> 3. batch_assets → batch_jobs → projects → workflow_runs → users → clients (cost 0.00)
+>    - each batch_asset's batch_job
+>    - each batch_job's project
+>    - every workflow_run in the same project
+>    - each workflow_run's user
+>    - each user's client
+>
+> Force another with `seams path batch_assets clients --via storyboards --pipeline`.
 
 ```js
 db.batch_assets.aggregate(
@@ -344,6 +391,35 @@ db.batch_assets.aggregate(
 
 4 hops, path cost 0.03. Hazards on this path: ORPHAN.
 
+- Hop 1: every user whose client_id points at the client
+- Hop 2: every workflow_run whose user_id points at the user
+- Hop 3: every workflow_run_node whose run_id points at the workflow_run
+- Hop 4: every workflow_qc_result whose node_id points at the workflow_run_node
+
+> **Warning: ambiguous path.** 3 candidate paths between `clients` and `workflow_qc_results` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
+>
+> 1. clients → users → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    - every user whose client_id points at the client
+>    - every workflow_run whose user_id points at the user
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+> 2. clients → storyboards → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    - every storyboard whose client points at the client
+>    - each storyboard's project
+>    - every workflow_run in the same project
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+> 3. clients → users → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    - every user whose client_id points at the client
+>    - every project whose user_id points at the user
+>    - every workflow_run whose project_id points at the project
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+>
+> Force another with `seams path clients workflow_qc_results --via storyboards --pipeline`.
+
+> **Note:** 3.0% of workflow_qc_results documents (15 docs) are orphans: workflow_qc_results.node_id points at no workflow_run_nodes document, so they will not appear in this result.
+
 ```js
 db.clients.aggregate(
 [
@@ -400,7 +476,7 @@ db.clients.aggregate(
   {
     "$unwind": {
       "path": "$workflow_qc_results",
-      "preserveNullAndEmptyArrays": true
+      "preserveNullAndEmptyArrays": false
     }
   }
 ]
@@ -410,6 +486,35 @@ db.clients.aggregate(
 ### Recipe 4: storyboards → projects → workflow_runs → workflow_run_nodes → workflow_qc_results
 
 4 hops, path cost 0.03. Hazards on this path: ORPHAN.
+
+- Hop 1: each storyboard's project
+- Hop 2: every workflow_run in the same project
+- Hop 3: every workflow_run_node whose run_id points at the workflow_run
+- Hop 4: every workflow_qc_result whose node_id points at the workflow_run_node
+
+> **Warning: ambiguous path.** 3 candidate paths between `storyboards` and `workflow_qc_results` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
+>
+> 1. storyboards → projects → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    - each storyboard's project
+>    - every workflow_run in the same project
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+> 2. storyboards → clients → users → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    - each storyboard's client
+>    - every user in the same client
+>    - every workflow_run whose user_id points at the user
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+> 3. storyboards → projects → users → workflow_runs → workflow_run_nodes → workflow_qc_results (cost 0.03)
+>    - each storyboard's project
+>    - each project's user
+>    - every workflow_run in the same user
+>    - every workflow_run_node whose run_id points at the workflow_run
+>    - every workflow_qc_result whose node_id points at the workflow_run_node
+>
+> Force another with `seams path storyboards workflow_qc_results --via clients --pipeline`.
+
+> **Note:** 3.0% of workflow_qc_results documents (15 docs) are orphans: workflow_qc_results.node_id points at no workflow_run_nodes document, so they will not appear in this result.
 
 ```js
 db.storyboards.aggregate(
@@ -467,7 +572,7 @@ db.storyboards.aggregate(
   {
     "$unwind": {
       "path": "$workflow_qc_results",
-      "preserveNullAndEmptyArrays": true
+      "preserveNullAndEmptyArrays": false
     }
   }
 ]
@@ -477,6 +582,30 @@ db.storyboards.aggregate(
 ### Recipe 5: batch_assets → batch_jobs → projects → storyboards
 
 3 hops, path cost 0.00.
+
+- Hop 1: each batch_asset's batch_job
+- Hop 2: each batch_job's project
+- Hop 3: every storyboard in the same project
+
+> **Warning: ambiguous path.** 3 candidate paths between `batch_assets` and `storyboards` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
+>
+> 1. batch_assets → batch_jobs → projects → storyboards (cost 0.00)
+>    - each batch_asset's batch_job
+>    - each batch_job's project
+>    - every storyboard in the same project
+> 2. batch_assets → batch_jobs → projects → users → clients → storyboards (cost 0.00)
+>    - each batch_asset's batch_job
+>    - each batch_job's project
+>    - each project's user
+>    - each user's client
+>    - every storyboard in the same client
+> 3. batch_assets → batch_jobs → projects → clients → storyboards (cost 0.01)
+>    - each batch_asset's batch_job
+>    - each batch_job's project
+>    - each project's client
+>    - every storyboard in the same client
+>
+> Force another with `seams path batch_assets storyboards --via users --pipeline`.
 
 ```js
 db.batch_assets.aggregate(

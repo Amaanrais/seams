@@ -10,7 +10,8 @@ from typing import Any
 import relate
 
 from seams.models import (
-    CollectionProfile, Hazard, JoinPath, PathStep, Reference, ScanResult,
+    AMBIGUITY_MARGIN, CollectionProfile, Hazard, JoinPath, PathSearch, PathStep, Reference,
+    ScanResult,
 )
 
 Row = dict[str, Any]
@@ -189,33 +190,75 @@ def write_scan(store_path: Path, scan: ScanResult) -> None:
             """, {"rows": hazards})
 
 
-def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = False,
-                   max_hops: int = 5) -> JoinPath | None:
-    """Lowest-cost path (sum of 1 - confidence) over JOINS edges, computed in Cypher."""
+def _singular(name: str) -> str:
+    if len(name) > 3 and name.endswith("ies"):
+        return name[:-3] + "y"
+    if len(name) > 3 and name.endswith("ses"):
+        return name[:-2]
+    if name.endswith("s") and not name.endswith("ss"):
+        return name[:-1]
+    return name
+
+
+def _describe_steps(steps: list[PathStep]) -> None:
+    """Fill in PathStep.meaning from hop direction and collection names."""
+    for i, s in enumerate(steps):
+        child_one = _singular(s.from_collection)
+        if s.forward:
+            # child -> parent: each child points at its parent(s)
+            target = s.to_collection if s.is_array else _singular(s.to_collection)
+            s.meaning = f"each {child_one}'s {target}"
+            continue
+        field_name = s.foreign_field
+        prev = steps[i - 1] if i else None
+        if (prev is not None and prev.forward and not prev.is_array
+                and prev.to_collection == s.from_collection):
+            # up a scalar reference to a shared parent, then back down to all its children
+            s.meaning = (f"every {_singular(s.to_collection)} in the same "
+                         f"{_singular(s.from_collection)}")
+        else:
+            s.meaning = (f"every {_singular(s.to_collection)} whose {field_name} "
+                         f"points at the {child_one}")
+
+
+def find_join_paths(store_path: Path, start: str, end: str, k: int = 3,
+                    include_weak: bool = False, max_hops: int = 5,
+                    via: str | None = None) -> PathSearch:
+    """Up to k cheapest simple paths (sum of 1 - confidence) over JOINS edges, in Cypher.
+
+    `ambiguous` is set when the runner-up costs within AMBIGUITY_MARGIN of the best.
+    `via` keeps only paths that pass through that collection.
+    """
     max_hops = max(1, int(max_hops))
+    k = max(1, int(k))
+    result = PathSearch(start=start, end=end, via=via)
     with _connect(store_path, read_only=True) as con:
-        exists = _rows(con, "MATCH (c:Collection) WHERE c.name IN [$a, $b] RETURN c.name AS name",
-                       {"a": start, "b": end})
-        if {r["name"] for r in exists} != {start, end}:
-            return None
+        wanted = [start, end] + ([via] if via else [])
+        exists = _rows(con, "MATCH (c:Collection) WHERE c.name IN $names RETURN c.name AS name",
+                       {"names": wanted})
+        if {r["name"] for r in exists} != set(wanted):
+            return result
         if start == end:
-            return JoinPath(start=start, end=end, steps=[], cost=0.0)
+            result.paths = [JoinPath(start=start, end=end, steps=[], cost=0.0)]
+            return result
 
         # Hop bound cannot be a parameter in a pattern, so it is inlined as a checked int.
         got = _rows(con, f"""
             MATCH p = (a:Collection {{name: $a}})-[:JOINS*1..{max_hops}]-(b:Collection {{name: $b}})
-            WHERE $include_weak OR all(r IN relationships(p) WHERE r.class <> 'weak')
+            WHERE ($include_weak OR all(r IN relationships(p) WHERE r.class <> 'weak'))
+              AND all(n IN nodes(p) WHERE size([m IN nodes(p) WHERE m = n]) = 1)
+              AND ($via IS NULL OR any(n IN nodes(p) WHERE n.name = $via))
             RETURN [n IN nodes(p) | n.name] AS hops,
                    [r IN relationships(p) | [startNode(r).name, r.ref_id, r.field, r.confidence]] AS steps,
-                   reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence) AS cost
-            ORDER BY cost, size(hops)
-            LIMIT 1
-            """, {"a": start, "b": end, "include_weak": include_weak})
+                   reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence) AS cost,
+                   reduce(t = '', r IN relationships(p) | t + r.ref_id + ';') AS tiebreak
+            ORDER BY cost, size(hops), tiebreak
+            LIMIT {k}
+            """, {"a": start, "b": end, "include_weak": include_weak, "via": via})
         if not got:
-            return None
-        best = got[0]
+            return result
 
-        ref_ids = [s[1] for s in best["steps"]]
+        ref_ids = sorted({s[1] for row in got for s in row["steps"]})
         details = {
             r["id"]: r for r in _rows(con, """
                 MATCH (r:Reference) WHERE r.id IN $ids
@@ -226,34 +269,48 @@ def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = 
                        collect(DISTINCT h2.type) AS field_hazards
                 """, {"ids": ref_ids})
         }
-        local_keys = [
-            f"{best['hops'][i]}.{s[2]}" for i, s in enumerate(best["steps"])
-            if s[0] == best["hops"][i]
-        ]
+        local_keys = sorted({
+            f"{row['hops'][i]}.{s[2]}" for row in got for i, s in enumerate(row["steps"])
+            if s[0] == row["hops"][i]
+        })
         array_keys = {
             r["key"] for r in _rows(
                 con, "MATCH (f:Field) WHERE f.key IN $keys AND f.is_array = true "
                      "RETURN f.key AS key", {"keys": local_keys})
         }
 
-    steps: list[PathStep] = []
-    for i, (src, ref_id, field_name, confidence) in enumerate(best["steps"]):
-        here, there = best["hops"][i], best["hops"][i + 1]
-        d = details.get(ref_id, {})
-        target_key = d.get("target_key") or "_id"
-        # JOINS runs source -> target. Walking against it swaps local and foreign.
-        forward = src == here
-        steps.append(PathStep(
-            from_collection=here,
-            to_collection=there,
-            local_field=field_name if forward else target_key,
-            foreign_field=target_key if forward else field_name,
-            reference_id=ref_id,
-            confidence=confidence,
-            hazards=sorted(set(d.get("ref_hazards", [])) | set(d.get("field_hazards", []))),
-            is_array=forward and f"{here}.{field_name}" in array_keys,
-        ))
-    return JoinPath(start=start, end=end, steps=steps, cost=best["cost"])
+    for row in got:
+        steps: list[PathStep] = []
+        for i, (src, ref_id, field_name, confidence) in enumerate(row["steps"]):
+            here, there = row["hops"][i], row["hops"][i + 1]
+            d = details.get(ref_id, {})
+            target_key = d.get("target_key") or "_id"
+            # JOINS runs source -> target. Walking against it swaps local and foreign.
+            forward = src == here
+            steps.append(PathStep(
+                from_collection=here,
+                to_collection=there,
+                local_field=field_name if forward else target_key,
+                foreign_field=target_key if forward else field_name,
+                reference_id=ref_id,
+                confidence=confidence,
+                hazards=sorted(set(d.get("ref_hazards", [])) | set(d.get("field_hazards", []))),
+                is_array=forward and f"{here}.{field_name}" in array_keys,
+                forward=forward,
+            ))
+        _describe_steps(steps)
+        result.paths.append(JoinPath(start=start, end=end, steps=steps, cost=row["cost"]))
+    result.ambiguous = any(
+        p.cost - result.paths[0].cost <= AMBIGUITY_MARGIN + 1e-9 for p in result.paths[1:])
+    return result
+
+
+def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = False,
+                   max_hops: int = 5) -> JoinPath | None:
+    """The single lowest-cost path, or None (see find_join_paths for alternatives)."""
+    found = find_join_paths(store_path, start, end, k=1, include_weak=include_weak,
+                            max_hops=max_hops)
+    return found.paths[0] if found.paths else None
 
 
 def _hazard_from_row(r: Row) -> Hazard:

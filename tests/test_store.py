@@ -214,3 +214,30 @@ def test_explain_unknown_collection_raises(store):
 def test_missing_store_raises(tmp_path):
     with pytest.raises(FileNotFoundError):
         list_hazards(tmp_path / "missing.rl")
+
+
+def test_find_join_paths_returns_candidates_cheapest_first(store):
+    from seams.store import find_join_paths
+
+    found = find_join_paths(store, "batch_jobs", "workflow_runs", k=3)
+    assert found.paths and found.paths == sorted(found.paths, key=lambda p: p.cost)
+    assert found.paths[0].start == "batch_jobs" and found.paths[0].end == "workflow_runs"
+    assert not found.ambiguous  # only one non-weak route in this graph
+
+
+def test_find_join_paths_weak_shortcut_is_a_far_second_not_ambiguous(store):
+    from seams.store import find_join_paths
+
+    found = find_join_paths(store, "batch_jobs", "workflow_qc_results", include_weak=True)
+    assert len(found.paths) == 2 and not found.ambiguous  # 0.70 against ~0.18
+
+
+def test_find_join_paths_via_and_meanings(store):
+    from seams.store import find_join_paths
+
+    found = find_join_paths(store, "batch_jobs", "workflow_runs", via="batch_assets")
+    first, second = found.paths[0].steps
+    assert found.via == "batch_assets" and not first.forward and second.forward
+    assert first.meaning == "every batch_asset whose batch_id points at the batch_job"
+    assert second.meaning == "each batch_asset's workflow_runs"
+    assert find_join_paths(store, "batch_jobs", "workflow_runs", via="nope").paths == []

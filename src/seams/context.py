@@ -6,10 +6,10 @@ import json
 from itertools import combinations
 from pathlib import Path
 
-from seams.models import Hazard, JoinPath
-from seams.pipeline import render_pipeline
+from seams.models import AMBIGUITY_MARGIN, Hazard, JoinPath
+from seams.pipeline import pipeline_notes, render_pipeline
 from seams.store import (
-    explain_collection, find_join_path, list_hazards, list_references, read_scan_header,
+    explain_collection, find_join_path, find_join_paths, list_hazards, list_references, read_scan_header,
 )
 
 _HAZARD_ORDER = ["MIXED_TYPE", "ORPHAN", "NAMING_DRIFT", "ARRAY_INDEX", "LOW_CONFIDENCE",
@@ -40,6 +40,28 @@ def pick_recipes(store_path: Path, names: list[str], recipes: int) -> list[JoinP
 
 def _label(h: Hazard) -> str:
     return f"{h.collection}.{h.path}" if h.path else h.collection
+
+
+def _ambiguity_note(store_path: Path, shown: JoinPath) -> list[str]:
+    """A warning block when other paths cost within AMBIGUITY_MARGIN of this recipe."""
+    search = find_join_paths(store_path, shown.start, shown.end, k=3)
+    if not search.ambiguous:
+        return []
+    out = [f"> **Warning: ambiguous path.** {len(search.paths)} candidate paths between "
+           f"`{shown.start}` and `{shown.end}` cost within {AMBIGUITY_MARGIN} of each other. "
+           "A path that climbs to a shared parent and back down returns every sibling row, "
+           "not only this record's. Pick the one that matches the question:", ">"]
+    for n, c in enumerate(search.paths, 1):
+        chain = " → ".join([c.start] + [s.to_collection for s in c.steps])
+        out.append(f"> {n}. {chain} (cost {c.cost:.2f})")
+        out += [f">    - {s.meaning}" for s in c.steps]
+    first = {s.to_collection for s in search.paths[0].steps}
+    alt = next((x.to_collection for c in search.paths[1:] for x in c.steps[:-1]
+                if x.to_collection not in first), None)
+    if alt:
+        out += [">", f"> Force another with `seams path {shown.start} {shown.end} "
+                     f"--via {alt} --pipeline`."]
+    return out + [""]
 
 
 def write_database_md(store_path: Path, out_path: Path, recipes: int = 5) -> None:
@@ -107,8 +129,12 @@ def write_database_md(store_path: Path, out_path: Path, recipes: int = 5) -> Non
         line = f"{len(p.steps)} hops, path cost {p.cost:.2f}."
         if notes:
             line += f" Hazards on this path: {', '.join(notes)}."
-        out += [f"### Recipe {i}: {chain}", "", line, "",
-                "```js", f"db.{p.start}.aggregate(",
+        out += [f"### Recipe {i}: {chain}", "", line, ""]
+        out += [f"- Hop {n}: {st.meaning}" for n, st in enumerate(p.steps, 1)] + [""]
+        out += _ambiguity_note(store_path, p)
+        notes_md = [f"> **Note:** {n}" for n in pipeline_notes(p, hazards)]
+        out += notes_md + [""] * bool(notes_md)
+        out += ["```js", f"db.{p.start}.aggregate(",
                 json.dumps(render_pipeline(p, hazards), indent=2), ")", "```", ""]
 
     out += ["---", "",

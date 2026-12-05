@@ -21,6 +21,7 @@ HazardType = Literal[
     "MIXED_TYPE", "ORPHAN", "NAMING_DRIFT", "ARRAY_INDEX", "UNREFERENCED", "LOW_CONFIDENCE",
 ]
 Severity = Literal["high", "medium", "low"]
+AMBIGUITY_MARGIN = 0.1
 
 
 @dataclass
@@ -109,6 +110,8 @@ class PathStep:
     confidence: float
     hazards: list[str] = field(default_factory=list)   # hazard types on this hop
     is_array: bool = False                      # local_field holds an array of ids
+    forward: bool = True                        # walks a reference child -> parent (source -> target)
+    meaning: str = ""                           # plain-English reading of the hop
 
 
 @dataclass
@@ -117,6 +120,17 @@ class JoinPath:
     end: str
     steps: list[PathStep] = field(default_factory=list)
     cost: float = 0.0                           # sum of (1 - confidence)
+
+
+@dataclass
+class PathSearch:
+    """Up to k candidate paths between two collections, cheapest first."""
+
+    start: str
+    end: str
+    paths: list[JoinPath] = field(default_factory=list)
+    ambiguous: bool = False                     # another path costs within AMBIGUITY_MARGIN of the best
+    via: str | None = None                      # collection the paths were forced through
 
 
 @dataclass

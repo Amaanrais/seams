@@ -26,7 +26,6 @@ from seams.models import CollectionProfile, FieldProfile, Hazard, Reference
 MIXED_MIN_SHARE = 0.01        # each of ObjectId / string must exceed this share
 ORPHAN_MIN_RATIO = 0.01       # more than 1% missing
 ORPHAN_HIGH_RATIO = 0.10      # high above 10%
-MIXED_HIGH_RATIO = 0.10
 LOW_CONFIDENCE_MAX = 0.8
 
 _ID_TYPES = ("objectId", "string")
@@ -97,7 +96,7 @@ def _mixed_type(cp: CollectionProfile, fp: FieldProfile, ref: Reference) -> list
         Hazard(
             id=f"MIXED_TYPE:{fp.key}",
             type="MIXED_TYPE",
-            severity="high" if ratio > MIXED_HIGH_RATIO else "medium",
+            severity="high",
             collection=cp.name,
             path=fp.path,
             reference_id=ref.id,
@@ -214,7 +213,7 @@ def _array_index(cp: CollectionProfile) -> list[Hazard]:
             Hazard(
                 id=f"ARRAY_INDEX:{fp.key}",
                 type="ARRAY_INDEX",
-                severity="low",
+                severity="medium",
                 collection=cp.name,
                 path=fp.path,
                 count=round(ints * _scale(cp)),
