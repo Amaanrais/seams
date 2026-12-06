@@ -27,10 +27,10 @@ a graph in one Relate file that agents query to get a join route plus an aggrega
 with the type fixes already in it.
 
 **Does it matter?** Ask for the sessions booked on each order
-(`orders ← tickets.order_id`, then `tickets.session_ids → sessions`). On the bundled sample, Seams'
-pipeline returns **1,202 rows** and a plain `$lookup` chain returns **1,058**. The plain join
-silently drops 144 rows because 12% of `tickets.session_ids` are strings. (Counted from the sample
-files; `scripts/live_check.py` runs both pipelines on a real MongoDB.)
+(`orders ← tickets.order_id`, then `tickets.session_ids → sessions`). Measured on a real MongoDB
+9.0.8 loaded with the bundled sample, Seams' pipeline returns **1,202 rows** and a plain `$lookup`
+chain returns **1,058**. The plain join silently drops 144 rows because 12% of
+`tickets.session_ids` are strings.
 
 ## How it uses Relate
 
@@ -129,6 +129,15 @@ uv run python scripts/live_check.py      # needs MongoDB on localhost:27017
 
 `live_check.py` loads the fixtures into a scratch database, checks that the live scan matches
 the fixture scan, and runs every stored join pipeline against MongoDB.
+
+Measured on a real MongoDB 9.0.8, it passed:
+
+| Check | Result |
+|---|---|
+| References, live scan vs fixture scan | 14 vs 14 |
+| Hazards, live scan vs fixture scan | 7 vs 7 |
+| Stored join pipelines run | 346 |
+| Sessions booked on each order: Seams vs plain `$lookup` chain | 1,202 vs 1,058 rows |
 
 ## Where the data lives
 
