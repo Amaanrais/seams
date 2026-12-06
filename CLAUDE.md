@@ -37,7 +37,10 @@ MCP. Entry for the Relate by Neo4j Hackathon, deadline 11 Dec 2026, 18:00 Pacifi
 - **Map properties are rejected.** Store a type histogram as two parallel lists:
   `type_names: list[str]` and `type_counts: list[int]`.
 - **A writer cannot open a store while any reader holds it** ("storage locked").
-  Always close connections. Only `store.py` opens `.rl` files.
+  Always close connections. Only `store.py` opens `.rl` files. So `write_scan` builds a
+  temp file beside the store and `os.replace`s it in (keep the `.rl` suffix: without it
+  Relate makes a directory store), and `seams serve` (`serve.py`) runs Relate's MCP server
+  on a snapshot copy, restarting it on a fresh copy when the store file changes.
 - `shortestPath()` counts hops and ignores confidence. For join paths use a
   variable-length match, filter out weak edges, and order by
   `reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence)`.
@@ -88,5 +91,5 @@ Relationships:
 | `src/seams/store.py` | store |
 | `src/seams/infer.py` | inference (phase 2) |
 | `src/seams/hazards.py` | hazards (phase 2) |
-| `src/seams/pipeline.py`, `src/seams/context.py` | outputs (phase 2) |
+| `src/seams/pipeline.py`, `src/seams/context.py`, `src/seams/viz.py`, `src/seams/serve.py` | outputs (phase 2) |
 | `src/seams/__init__.py` (CLI) | human, or the last merge |

@@ -3,7 +3,7 @@
 import functools
 import json
 import shutil
-import subprocess
+import sys
 import time
 from collections import Counter
 from dataclasses import asdict
@@ -40,7 +40,7 @@ def _find_relate() -> str | None:
     if found is None and RELATE_DEFAULT_BIN.is_file():
         found = str(RELATE_DEFAULT_BIN)
     return found
-LOCKED_HINT = "stop `seams serve` or the MCP server, then retry"
+LOCKED_HINT = "close the program holding the store open, then retry"
 
 StoreOpt = Annotated[Path, typer.Option("--store", help="Relate store file.")]
 JsonOpt = Annotated[bool, typer.Option("--json", help="Print machine-readable JSON.")]
@@ -503,17 +503,17 @@ def serve(
     store: StoreOpt = DEFAULT_STORE,
     json_out: JsonOpt = False,
 ) -> None:
-    """Serve the store to agents over MCP (stdio, read-only) using the relate CLI."""
+    """Serve the store to agents over MCP (stdio, read-only); rescans are picked up automatically."""
     relate_bin = _find_relate()
     if relate_bin is None:
         typer.echo("error: the `relate` CLI is not installed", err=True)
         typer.echo(f"next: install it with `{RELATE_INSTALL}`", err=True)
         raise typer.Exit(code=1)
     _require_store(store)
-    # Nothing may be printed here: stdout carries the MCP protocol.
-    code = subprocess.run(
-        [relate_bin, "serve", "--mcp", "stdio", "--database", str(store), "--read-only"]
-    ).returncode
+    from seams.serve import Proxy, relate_command
+
+    # Nothing may be printed to stdout here: it carries the MCP protocol.
+    code = Proxy(store, relate_command(relate_bin), sys.stdout.buffer).run(sys.stdin.buffer)
     raise typer.Exit(code=code)
 
 

@@ -59,16 +59,17 @@ def test_scan_empty_folder(tmp_path: Path) -> None:
     assert r.exit_code == 1 and "next:" in r.output
 
 
-def test_scan_reports_locked_store(tmp_path: Path) -> None:
+def test_scan_succeeds_while_store_is_open(tmp_path: Path) -> None:
     path = tmp_path / "s.rl"
     assert invoke("scan", "--from-json", str(FIXTURES), "--store", str(path)).exit_code == 0
     holder = relate.connect(str(path), read_only=True)
     try:
         r = invoke("scan", "--from-json", str(FIXTURES), "--store", str(path))
+        assert holder.execute("MATCH (c:Collection) RETURN count(c) AS n", {}).fetchall() == [{"n": 10}]
     finally:
         holder.close()
-    assert r.exit_code == 1
-    assert "stop `seams serve` or the MCP server, then retry" in r.output
+    assert r.exit_code == 0, r.output
+    assert [p.name for p in tmp_path.iterdir()] == ["s.rl"]
 
 
 def test_missing_store_says_to_scan(tmp_path: Path) -> None:
@@ -166,32 +167,39 @@ def test_serve_without_relate_cli(store: Path, monkeypatch) -> None:
     assert "curl -sSfL https://relatedb.ai/install.sh | bash" in r.output
 
 
-def test_serve_runs_relate_read_only(store: Path, monkeypatch) -> None:
-    calls: list[list[str]] = []
+class _FakeProxy:
+    calls: list[tuple[Path, list[str]]] = []
 
-    class Done:
-        returncode = 0
+    def __init__(self, store: Path, command, out) -> None:
+        self.store, self.command = store, command
 
+    def run(self, inp) -> int:
+        _FakeProxy.calls.append((self.store, self.command(Path("/snap.rl"))))
+        return 0
+
+
+def test_serve_runs_relate_read_only_on_a_snapshot(store: Path, monkeypatch) -> None:
+    import seams.serve
+
+    _FakeProxy.calls = []
     monkeypatch.setattr(seams.shutil, "which", lambda _: "/bin/relate")
-    monkeypatch.setattr(seams.subprocess, "run", lambda cmd: calls.append(cmd) or Done())
+    monkeypatch.setattr(seams.serve, "Proxy", _FakeProxy)
     assert invoke("serve", "--store", str(store)).exit_code == 0
-    assert calls == [["/bin/relate", "serve", "--mcp", "stdio", "--database", str(store),
-                      "--read-only"]]
+    assert _FakeProxy.calls == [(store, ["/bin/relate", "serve", "--mcp", "stdio",
+                                         "--database", "/snap.rl", "--read-only"])]
 
 
 def test_serve_finds_relate_off_path(store: Path, tmp_path: Path, monkeypatch) -> None:
+    import seams.serve
+
     fake = tmp_path / "relate"
     fake.write_text("")
-    calls: list[list[str]] = []
-
-    class Done:
-        returncode = 0
-
+    _FakeProxy.calls = []
     monkeypatch.setattr(seams.shutil, "which", lambda _: None)
     monkeypatch.setattr(seams, "RELATE_DEFAULT_BIN", fake)
-    monkeypatch.setattr(seams.subprocess, "run", lambda cmd: calls.append(cmd) or Done())
+    monkeypatch.setattr(seams.serve, "Proxy", _FakeProxy)
     assert invoke("serve", "--store", str(store)).exit_code == 0
-    assert calls[0][0] == str(fake)
+    assert _FakeProxy.calls[0][1][0] == str(fake)
 
 
 def test_version_json() -> None:

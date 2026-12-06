@@ -115,8 +115,8 @@ starts, giving the agent `get_schema` and `read_cypher` on the store. Then ask: 
 orders to feedback?"* Five ready queries are in
 [`docs/queries.md`](docs/queries.md).
 
-A running MCP server holds the store open, so stop it before you run `seams scan` or
-`seams demo` again.
+Rescans need no restart: `seams serve` runs Relate's server on a private copy of the store,
+and after a new `seams scan` the agent's next query sees the new map in the same session.
 
 **Tests**
 
