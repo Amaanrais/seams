@@ -91,7 +91,7 @@ def test_path_cli_prints_every_candidate_and_how_to_pick(demo) -> None:
     store = str(demo["store"])
     out = runner.invoke(app, ["path", "batch_jobs", "workflow_qc_results", "--store", store])
     assert out.exit_code == 0, out.output
-    assert "ambiguous" in out.output and "--via" in out.output
+    assert "ambiguous: choose by meaning or use --via" in out.output
     assert out.output.count("candidate") >= 1 and "every workflow_run in the same project" in out.output
     via = runner.invoke(app, ["path", "batch_jobs", "workflow_qc_results", "--via", "batch_assets",
                               "--store", store, "--json"])

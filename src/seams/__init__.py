@@ -248,18 +248,19 @@ def _distinguishing(p: JoinPath, shown: JoinPath) -> list[str]:
 def _ambiguity_lines(search: PathSearch) -> list[str]:
     """The warning printed when several paths cost within AMBIGUITY_MARGIN of the best."""
     shown = search.paths[0]
-    lines = [f"WARNING: {search.start} -> {search.end} is ambiguous: {len(search.paths)} "
+    lines = ["ambiguous: choose by meaning or use --via",
+             f"WARNING: {search.start} -> {search.end} is ambiguous: {len(search.paths)} "
              f"candidate paths, the runner-up within {AMBIGUITY_MARGIN} cost of the best. "
              "A path that climbs to a shared parent and back down returns every sibling "
              "row, not just this record's."]
     for i, p in enumerate(search.paths, 1):
         lines.append(f"  {i}. " + _path_text(p)[0])
-        lines.append("     " + ("lowest cost" if i == 1 else "via " + ", ".join(_distinguishing(p, shown))))
+        lines.append("     " + ("cheapest, not a recommendation" if i == 1 else "via " + ", ".join(_distinguishing(p, shown))))
         if p.meaning:
             lines.append(f"     {p.meaning}")
         lines += [f"     - {s.meaning}" for s in p.steps]
     alt = next((_distinguishing(p, shown)[0] for p in search.paths[1:]), "COLLECTION")
-    lines.append(f"Shown below: candidate 1 (lowest cost). To pick another, force a collection "
+    lines.append(f"Shown below: candidate 1 only because it is listed first (rank is cost order, not a recommendation). To pick another, force a collection "
                  f"onto the path, e.g. `seams path {search.start} {search.end} --via {alt}`.")
     return lines
 
@@ -291,7 +292,7 @@ def _path_search(store: Path, a: str, b: str, include_weak: bool,
 def _path_payload(search: PathSearch, shown: JoinPath,
                   stages: list[dict] | None, notes: list[str] | None) -> dict[str, Any]:
     out = _path_dict(shown)
-    out.update(ambiguous=search.ambiguous, via=search.via,
+    out.update(ambiguous=search.ambiguous, recommended=not search.ambiguous, via=search.via,
                candidates=[_path_dict(p) for p in search.paths])
     if stages is not None:
         out["pipeline"] = stages

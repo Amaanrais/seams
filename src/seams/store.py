@@ -198,9 +198,10 @@ GUIDE_TEXT = (
     "To join collections, do not write your own path query. Run: "
     "MATCH (r:JoinRecipe {from: $a, to: $b}) RETURN r ORDER BY r.rank. "
     "Each recipe has hops, cost, hazard_types, meaning and a ready aggregation pipeline in "
-    "pipeline_json (a JSON string; parse it). Rank 1 is the cheapest. If r.ambiguous is true, "
-    "several candidates cost almost the same: read every meaning and pick the one that matches "
-    "the question (a path that climbs to a shared parent and back down returns every sibling "
+    "pipeline_json (a JSON string; parse it). Rank is cost order, not a recommendation: "
+    "r.recommended is true only when the pair is unambiguous. When r.ambiguous is true, "
+    "recommended is false on every candidate and several cost almost the same: choose by "
+    "meaning. Read every meaning and pick the one that matches the question (a path that climbs to a shared parent and back down returns every sibling "
     "row, not just this record's). Per-hop references: (r)-[u:USES]->(ref:Reference), ordered "
     "by u.step. Hazards hang off references: (:Hazard)-[:ON_REFERENCE]->(ref:Reference); read "
     "their guidance before running a pipeline."
@@ -250,6 +251,7 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
                     recipes.append({
                         "id": rid, "from": a, "to": b, "rank": rank, "hops": len(p.steps),
                         "cost": round(p.cost, 6), "ambiguous": search.ambiguous,
+                        "recommended": not search.ambiguous,
                         "meaning": p.meaning,
                         "pipeline_json": json.dumps(render_pipeline(p, hazards)),
                         "hazard_types": sorted({t for s in p.steps for t in s.hazards}),
@@ -268,7 +270,8 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
             UNWIND $rows AS row
             MERGE (r:JoinRecipe {id: row.id})
             SET r.`from` = row.from, r.`to` = row.to, r.rank = row.rank, r.hops = row.hops,
-                r.cost = row.cost, r.ambiguous = row.ambiguous, r.meaning = row.meaning,
+                r.cost = row.cost, r.ambiguous = row.ambiguous,
+                r.recommended = row.recommended, r.meaning = row.meaning,
                 r.pipeline_json = row.pipeline_json, r.hazard_types = row.hazard_types
             """, {"rows": recipes})
         _rows(con, """
