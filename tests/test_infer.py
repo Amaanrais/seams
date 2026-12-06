@@ -7,12 +7,12 @@ from unittest.mock import MagicMock
 
 from bson import ObjectId
 
-from seams.fixtures import load_ground_truth
+from seams.fixtures import SAMPLE_DIR, load_ground_truth
 from seams.infer import JsonIdResolver, MongoIdResolver, infer_references
 from seams.models import CollectionProfile, FieldProfile
 from seams.profile import profile_json_dir
 
-FIXTURES = Path(__file__).resolve().parent.parent / "fixtures"
+FIXTURES = SAMPLE_DIR
 
 
 def _hex(n: int) -> str:

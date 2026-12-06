@@ -9,11 +9,12 @@ import pytest
 import relate
 from typer.testing import CliRunner
 
+from seams.fixtures import SAMPLE_DIR
 import seams
 from seams import app
 
 runner = CliRunner()
-FIXTURES = Path(seams.__file__).resolve().parents[2] / "fixtures" / "collections"
+FIXTURES = SAMPLE_DIR / "collections"
 
 
 @pytest.fixture(scope="module")
@@ -81,20 +82,20 @@ def test_strip_credentials() -> None:
 
 
 def test_path_text_and_pipeline(store: Path) -> None:
-    r = invoke("path", "batch_jobs", "workflow_qc_results", "--pipeline", "--store", str(store))
+    r = invoke("path", "orders", "feedback", "--pipeline", "--store", str(store))
     assert r.exit_code == 0
     assert "4 hops" in r.output and "$lookup" in r.output
 
 
 def test_path_json(store: Path) -> None:
-    r = invoke("path", "batch_jobs", "projects", "--json", "--store", str(store))
+    r = invoke("path", "orders", "events", "--json", "--store", str(store))
     data = json.loads(r.output)
-    assert data["steps"][0]["local_field"] == "project_id" and "pipeline" not in data
+    assert data["steps"][0]["local_field"] == "event_id" and "pipeline" not in data
 
 
 def test_path_unknown_collection_lists_names(store: Path) -> None:
-    r = invoke("path", "batch_jobs", "nope", "--store", str(store))
-    assert r.exit_code == 1 and "clients" in r.output
+    r = invoke("path", "orders", "nope", "--store", str(store))
+    assert r.exit_code == 1 and "organizers" in r.output
 
 
 def test_hazards_filter_and_json(store: Path) -> None:
@@ -109,9 +110,9 @@ def test_hazards_rejects_unknown_type(store: Path) -> None:
 
 
 def test_explain(store: Path) -> None:
-    r = invoke("explain", "clients", "--store", str(store))
+    r = invoke("explain", "organizers", "--store", str(store))
     assert r.exit_code == 0 and "References in:" in r.output
-    assert json.loads(invoke("explain", "clients", "--json", "--store", str(store)).output)["name"] == "clients"
+    assert json.loads(invoke("explain", "organizers", "--json", "--store", str(store)).output)["name"] == "organizers"
     assert invoke("explain", "zzz", "--store", str(store)).exit_code == 1
 
 
@@ -123,7 +124,7 @@ def test_context_writes_file(store: Path, tmp_path: Path) -> None:
 
 def test_graph_mermaid_json_and_bad_format(store: Path, tmp_path: Path) -> None:
     m = invoke("graph", "--store", str(store)).output
-    assert m.startswith("flowchart LR") and "batch_jobs -->" in m
+    assert m.startswith("flowchart LR") and "orders -->" in m
     data = json.loads(invoke("graph", "--format", "json", "--store", str(store)).output)
     assert len(data["collections"]) == 10 and data["references"][0]["class"]
     assert invoke("graph", "--format", "svg", "--store", str(store)).exit_code == 1
@@ -136,15 +137,25 @@ def test_graph_html_without_neo4j_viz_prints_hint(store: Path, monkeypatch, tmp_
         raise ImportError("no neo4j_viz")
 
     monkeypatch.setattr(st, "visualization_graph", boom)
-    r = invoke("graph", "--format", "html", "--out", str(tmp_path / "g.html"), "--store", str(store))
+    r = invoke("graph", "--format", "viz", "--out", str(tmp_path / "g.html"), "--store", str(store))
     assert r.exit_code == 1 and "uv sync --extra viz" in r.output
 
 
-def test_graph_html_renders(store: Path, tmp_path: Path) -> None:
+def test_graph_viz_renders(store: Path, tmp_path: Path) -> None:
     pytest.importorskip("neo4j_viz")
     out = tmp_path / "g.html"
+    r = invoke("graph", "--format", "viz", "--out", str(out), "--store", str(store))
+    assert r.exit_code == 0 and "orders" in out.read_text()
+
+
+def test_graph_html_is_standalone_join_map(store: Path, tmp_path: Path) -> None:
+    out = tmp_path / "map.html"
     r = invoke("graph", "--format", "html", "--out", str(out), "--store", str(store))
-    assert r.exit_code == 0 and "batch_jobs" in out.read_text()
+    assert r.exit_code == 0, r.output
+    html = out.read_text()
+    assert "Seams join map" in html and "orders" in html
+    assert "http://" not in html.replace("http://www.w3.org/2000/svg", "")
+    assert "https://" not in html
 
 
 def test_serve_without_relate_cli(store: Path, monkeypatch) -> None:

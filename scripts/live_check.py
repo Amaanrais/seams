@@ -1,6 +1,6 @@
 """Check Seams against a real MongoDB using the bundled fixtures.
 
-Loads fixtures/collections into a scratch database, scans it with `seams scan --uri`,
+Loads the bundled sample collections into a scratch database, scans it with `seams scan --uri`,
 compares the result with the fixture-mode scan, then runs every stored join recipe as a
 real aggregation and reports its row count next to a naive pipeline without type fixes.
 
@@ -21,11 +21,11 @@ from pathlib import Path
 from bson import json_util
 from pymongo import MongoClient
 
+from seams.fixtures import SAMPLE_DIR
 from seams.pipeline import render_pipeline
 from seams.store import list_hazards, list_references, read_recipes
 
-ROOT = Path(__file__).resolve().parent.parent
-FIXTURES = ROOT / "fixtures" / "collections"
+FIXTURES = SAMPLE_DIR / "collections"
 
 
 def load(client: MongoClient, db: str) -> list[str]:

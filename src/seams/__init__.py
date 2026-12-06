@@ -14,6 +14,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 import typer
 
+from seams.fixtures import SAMPLE_DIR
 from seams.models import (
     AMBIGUITY_MARGIN, Hazard, HazardType, JoinPath, PathSearch, Reference, ScanResult,
 )
@@ -26,8 +27,8 @@ app = typer.Typer(
 )
 
 DEFAULT_STORE = Path("data/seams.rl")
-FIXTURES_DIR = Path(__file__).resolve().parents[2] / "fixtures" / "collections"
-FIXTURES_LABEL = "fixtures/collections"
+FIXTURES_DIR = SAMPLE_DIR / "collections"
+FIXTURES_LABEL = "bundled sample (seams/sample/collections)"
 FIXTURE_SCANNED_AT = "2026-12-05T00:00:00Z"
 RELATE_INSTALL = "curl -sSfL https://relatedb.ai/install.sh | bash"
 RELATE_DEFAULT_BIN = Path.home() / ".local" / "bin" / "relate"
@@ -143,7 +144,7 @@ def _run_scan(
 
     if (from_json is None) == (uri is None):
         raise CliError("give exactly one source: --from-json DIR, or --uri with --db",
-                       "e.g. `seams scan --from-json fixtures/collections`")
+                       "e.g. `seams scan --from-json src/seams/sample/collections`")
     started = time.monotonic()
     fixed = False  # bundled fixtures get a fixed timestamp so reruns are byte-identical
     if from_json is not None:
@@ -459,24 +460,29 @@ def _graph_json(store: Path) -> dict[str, Any]:
 @app.command()
 @_handled
 def graph(
-    format_: Annotated[str, typer.Option("--format", help="mermaid, json or html.")] = "mermaid",
+    format_: Annotated[str, typer.Option("--format", help="mermaid, json, html (join map) or viz (raw Relate graph, needs neo4j-viz).")] = "mermaid",
     out: Annotated[Path | None, typer.Option("--out", help="Write to a file (html defaults to docs/graph.html).")] = None,
     store: StoreOpt = DEFAULT_STORE,
     json_out: JsonOpt = False,
 ) -> None:
-    """Export the collection graph as Mermaid, JSON or interactive HTML."""
+    """Export the collection graph as Mermaid, JSON or an interactive HTML join map."""
     fmt = "json" if json_out else format_.lower()
-    if fmt not in ("mermaid", "json", "html"):
-        raise CliError(f"unknown format '{format_}'", "use --format mermaid, json or html")
+    if fmt not in ("mermaid", "json", "html", "viz"):
+        raise CliError(f"unknown format '{format_}'", "use --format mermaid, json, html or viz")
     _require_store(store)
-    if fmt == "html":
-        from seams.store import visualization_graph
+    if fmt in ("html", "viz"):
+        if fmt == "html":
+            from seams.viz import render_html
 
-        try:
-            html = visualization_graph(store).render().data
-        except ImportError:
-            raise CliError("the html graph needs neo4j-viz, which is not installed",
-                           "run `uv sync --extra viz` (or `pip install 'seams[viz]'`)") from None
+            html = render_html(store)
+        else:
+            from seams.store import visualization_graph
+
+            try:
+                html = visualization_graph(store).render().data
+            except ImportError:
+                raise CliError("the raw graph view needs neo4j-viz, which is not installed",
+                               "run `uv sync --extra viz`, or use `--format html`") from None
         target = out or Path("docs/graph.html")
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html, encoding="utf-8")
@@ -516,17 +522,19 @@ def serve(
 def demo(
     store: StoreOpt = DEFAULT_STORE,
     out: Annotated[Path, typer.Option("--out", help="Where to write DATABASE.md.")] = Path("DATABASE.md"),
+    map_out: Annotated[Path, typer.Option("--map", help="Where to write the HTML join map.")] = Path("docs/graph.html"),
     json_out: JsonOpt = False,
 ) -> None:
-    """Scan the bundled fixtures; show hazards, an ambiguous path, the --via fix and DATABASE.md. Offline."""
+    """Scan the bundled fixtures; show hazards, an ambiguous path, the --via fix, DATABASE.md and the map. Offline."""
     from seams.context import write_database_md
+    from seams.viz import render_html
     from seams.pipeline import pipeline_notes, render_pipeline
     from seams.store import list_hazards
 
     if not FIXTURES_DIR.is_dir():
         raise CliError(f"bundled fixtures not found at {FIXTURES_DIR}",
                        "run the demo from a Seams source checkout")
-    start, end, via = "batch_jobs", "workflow_qc_results", "batch_assets"
+    start, end, via = "orders", "feedback", "tickets"
     scan_result = _run_scan(FIXTURES_DIR, None, None, 500, store)
     ambiguous = _path_search(store, start, end, include_weak=False)
     search = _path_search(store, start, end, include_weak=False, via=via)
@@ -535,13 +543,15 @@ def demo(
     stages = render_pipeline(found, all_hazards)
     notes = pipeline_notes(found, all_hazards)
     write_database_md(store, out)
+    map_out.parent.mkdir(parents=True, exist_ok=True)
+    map_out.write_text(render_html(store), encoding="utf-8")
     summary = _scan_summary(scan_result, store)
 
     if json_out:
         payload = _path_payload(search, found, stages, notes)
         payload["ambiguity"] = _path_payload(ambiguous, ambiguous.paths[0], None, None)
         _emit({"scan": summary, "hazards": [asdict(h) for h in all_hazards],
-               "path": payload, "database_md": str(out)})
+               "path": payload, "database_md": str(out), "map": str(map_out)})
         return
     _print_scan_summary(summary)
     typer.echo("\nHazards:")
@@ -556,7 +566,8 @@ def demo(
     typer.echo(")")
     for n in notes:
         typer.echo(f"Note: {n}")
-    typer.echo(f"\nWrote {out}. Next: `seams serve` to give agents the map over MCP.")
+    typer.echo(f"\nWrote {out} and {map_out} (open it in a browser to see the join map).")
+    typer.echo("Next: `seams serve` to give agents the map over MCP.")
 
 
 def main() -> None:

@@ -7,7 +7,7 @@ from typing import Any
 import pytest
 from bson import ObjectId, json_util
 
-from seams.fixtures import SIZES, generate, load_ground_truth
+from seams.fixtures import SAMPLE_DIR, SIZES, generate, load_ground_truth
 
 
 @pytest.fixture(scope="module")
@@ -33,7 +33,7 @@ def test_same_seed_is_byte_identical(tmp_path: Path) -> None:
 def test_different_seed_differs(tmp_path: Path) -> None:
     generate(tmp_path / "a", seed=1)
     generate(tmp_path / "b", seed=2)
-    assert (tmp_path / "a/collections/users.json").read_bytes() != (tmp_path / "b/collections/users.json").read_bytes()
+    assert (tmp_path / "a/collections/hosts.json").read_bytes() != (tmp_path / "b/collections/hosts.json").read_bytes()
 
 
 def test_collections_and_sizes(fx: tuple[Path, Any]) -> None:
@@ -62,17 +62,17 @@ def test_ground_truth_roundtrip(fx: tuple[Path, Any]) -> None:
 def test_mixed_type_counts_match_files(fx: tuple[Path, Any]) -> None:
     d, truth = fx
     haz = {h.id: h for h in truth.hazards}
-    ids = {x["_id"] for x in _load(d, "workflow_runs")}
+    ids = {x["_id"] for x in _load(d, "sessions")}
 
-    vals = [v for a in _load(d, "batch_assets") for v in a["run_ids"]]
+    vals = [v for a in _load(d, "tickets") for v in a["session_ids"]]
     strs = [v for v in vals if isinstance(v, str)]
-    h = haz["MIXED_TYPE:batch_assets.run_ids"]
+    h = haz["MIXED_TYPE:tickets.session_ids"]
     assert h.count == len(strs) and h.ratio == pytest.approx(len(strs) / len(vals), abs=1e-4)
     assert 0.11 < h.ratio < 0.13
     assert all(ObjectId(s) in ids for s in strs)  # strings still resolve
 
-    pvals = [p["client_id"] for p in _load(d, "projects")]
-    h = haz["MIXED_TYPE:projects.client_id"]
+    pvals = [p["organizer_id"] for p in _load(d, "events")]
+    h = haz["MIXED_TYPE:events.organizer_id"]
     assert h.count == sum(isinstance(v, str) for v in pvals)
     assert h.count > 0.01 * len(pvals)
 
@@ -81,8 +81,8 @@ def test_orphan_counts_match_files(fx: tuple[Path, Any]) -> None:
     d, truth = fx
     haz = {h.id: h for h in truth.hazards}
     cases = [
-        ("ORPHAN:workflow_qc_results.node_id", "workflow_qc_results", "node_id", "workflow_run_nodes"),
-        ("ORPHAN:batch_jobs.client_id", "batch_jobs", "client_id", "clients"),
+        ("ORPHAN:feedback.checkin_id", "feedback", "checkin_id", "checkins"),
+        ("ORPHAN:orders.organizer_id", "orders", "organizer_id", "organizers"),
     ]
     for hid, src, path, tgt in cases:
         targets = {x["_id"] for x in _load(d, tgt)}
@@ -90,7 +90,7 @@ def test_orphan_counts_match_files(fx: tuple[Path, Any]) -> None:
         missing = sum(r[path] not in targets for r in rows)
         assert haz[hid].count == missing
         assert haz[hid].ratio == pytest.approx(missing / len(rows), abs=1e-4)
-    assert haz["ORPHAN:workflow_qc_results.node_id"].ratio == pytest.approx(0.03, abs=0.005)
+    assert haz["ORPHAN:feedback.checkin_id"].ratio == pytest.approx(0.03, abs=0.005)
 
 
 def test_references_resolve_per_overlap(fx: tuple[Path, Any]) -> None:
@@ -111,17 +111,17 @@ def test_naming_drift_and_array_index(fx: tuple[Path, Any]) -> None:
     drift = next(h for h in truth.hazards if h.type == "NAMING_DRIFT")
     names = {r.source_path for r in truth.references if r.target_collection == drift.collection}
     assert set(drift.aliases) == names
-    boards = _load(d, "storyboards")
-    assert all(isinstance(b["shots"], list) and 0 <= b["shot_index"] < len(b["shots"]) for b in boards)
+    boards = _load(d, "seating_charts")
+    assert all(isinstance(b["sections"], list) and 0 <= b["section_index"] < len(b["sections"]) for b in boards)
 
 
-def test_audit_logs_unreferenced(fx: tuple[Path, Any]) -> None:
+def test_email_logs_unreferenced(fx: tuple[Path, Any]) -> None:
     _, truth = fx
-    assert all("audit_logs" not in (r.source_collection, r.target_collection) for r in truth.references)
+    assert all("email_logs" not in (r.source_collection, r.target_collection) for r in truth.references)
 
 
 def test_committed_fixtures_match_generator(tmp_path: Path) -> None:
-    committed = Path(__file__).parent.parent / "fixtures"
+    committed = SAMPLE_DIR
     generate(tmp_path)
     files = sorted(tmp_path.rglob("*.json"))
     assert len(files) == 11

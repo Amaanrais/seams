@@ -3,9 +3,9 @@
 Writes one JSON file per collection (MongoDB Extended JSON, so ObjectIds survive as
 {"$oid": "..."}) plus ground_truth.json describing every planted reference and hazard.
 
-The data models a small SaaS workflow app (clients, users, projects, batch jobs and
-assets, workflow runs/nodes/QC results, storyboards, audit logs). Everything is
-synthetic and fully determined by ``seed``.
+The data models an event-ticketing platform (organizers, hosts, events, orders, tickets,
+sessions, check-ins, feedback, seating charts, email logs). Everything is synthetic and
+fully determined by ``seed``.
 """
 
 from __future__ import annotations
@@ -23,29 +23,30 @@ from bson import ObjectId, json_util
 from seams.models import Evidence, GroundTruth, Hazard, Reference
 
 GROUND_TRUTH_FILE = "ground_truth.json"
+SAMPLE_DIR = Path(__file__).resolve().parent / "sample"
 COLLECTIONS_DIR = "collections"
 
 # Documents per collection (all within 200-500).
 SIZES: dict[str, int] = {
-    "clients": 200,
-    "users": 320,
-    "projects": 260,
-    "batch_jobs": 300,
-    "batch_assets": 500,
-    "workflow_runs": 450,
-    "workflow_run_nodes": 500,
-    "workflow_qc_results": 500,
-    "storyboards": 220,
-    "audit_logs": 400,
+    "organizers": 200,
+    "hosts": 320,
+    "events": 260,
+    "orders": 300,
+    "tickets": 500,
+    "sessions": 450,
+    "checkins": 500,
+    "feedback": 500,
+    "seating_charts": 220,
+    "email_logs": 400,
 }
 
 _BASE_TIME = datetime(2026, 1, 1, tzinfo=timezone.utc)
-_COMPANIES = ["Northwind", "Lumen", "Harbor", "Quartz", "Alder", "Vireo", "Basalt", "Kestrel"]
-_SUFFIXES = ["Studios", "Labs", "Media", "Works", "Collective", "Pictures"]
+_BRANDS = ["Northwind", "Lumen", "Harbor", "Quartz", "Alder", "Vireo", "Basalt", "Kestrel"]
+_KINDS = ["Live", "Events", "Presents", "Festivals", "Concerts", "Summits"]
 _FIRST = ["Ada", "Ben", "Chen", "Dara", "Eli", "Fay", "Gus", "Hana", "Ivo", "Jun", "Kai", "Lea"]
 _LAST = ["Ng", "Okafor", "Silva", "Meyer", "Haddad", "Ito", "Novak", "Reyes", "Berg", "Khan"]
-_NODE_TYPES = ["ingest", "transcode", "upscale", "denoise", "review", "export"]
-_STATUSES = ["queued", "running", "succeeded", "failed"]
+_GATES = ["north", "south", "east", "west", "vip", "staff"]
+_TIERS = ["general", "early_bird", "vip", "student"]
 
 
 class _Gen:
@@ -108,257 +109,256 @@ def _build_collections(g: _Gen) -> tuple[dict[str, list[dict[str, Any]]], Ground
         bad = g.indexes(len(values), k)
         return [g.oid() if i in bad else v for i, v in enumerate(values)], k
 
-    # clients
-    cols["clients"] = [
+    # organizers
+    cols["organizers"] = [
         {
             "_id": g.oid(),
-            "name": f"{g.pick(_COMPANIES)} {g.pick(_SUFFIXES)} {i}",
-            "plan": g.pick(["free", "team", "enterprise"]),
-            "seats": g.rng.randint(1, 200),
+            "name": f"{g.pick(_BRANDS)} {g.pick(_KINDS)} {i}",
+            "plan": g.pick(["starter", "pro", "enterprise"]),
+            "payout_currency": g.pick(["USD", "EUR", "GBP"]),
             "created_at": g.date(),
         }
-        for i in range(SIZES["clients"])
+        for i in range(SIZES["organizers"])
     ]
-    client_ids = ids("clients")
+    organizer_ids = ids("organizers")
 
-    # users -> clients
-    cols["users"] = [
+    # hosts -> organizers
+    cols["hosts"] = [
         {
             "_id": g.oid(),
-            "client_id": g.pick(client_ids),
+            "organizer_id": g.pick(organizer_ids),
             "name": f"{g.pick(_FIRST)} {g.pick(_LAST)}",
-            "email": f"user{i}@example.test",
-            "role": g.pick(["admin", "editor", "viewer"]),
+            "email": f"host{i}@example.test",
+            "role": g.pick(["owner", "manager", "staff"]),
             "created_at": g.date(),
         }
-        for i in range(SIZES["users"])
+        for i in range(SIZES["hosts"])
     ]
-    user_ids = ids("users")
-    refs.append(_ref("users", "client_id", "clients", "one-to-many", 1.0, 1.0))
+    host_ids = ids("hosts")
+    refs.append(_ref("hosts", "organizer_id", "organizers", "one-to-many", 1.0, 1.0))
 
-    # projects -> clients (MIXED_TYPE, ~8% hex strings), users
-    n = SIZES["projects"]
+    # events -> organizers (MIXED_TYPE, ~8% hex strings), hosts
+    n = SIZES["events"]
     n_str = round(n * 0.08)
     str_idx = g.indexes(n, n_str)
-    projects = []
+    events = []
     for i in range(n):
-        cid = g.pick(client_ids)
-        projects.append(
+        oid = g.pick(organizer_ids)
+        events.append(
             {
                 "_id": g.oid(),
-                "client_id": str(cid) if i in str_idx else cid,
-                "user_id": g.pick(user_ids),
-                "name": f"Project {i}",
-                "status": g.pick(["active", "paused", "done"]),
-                "created_at": g.date(),
+                "organizer_id": str(oid) if i in str_idx else oid,
+                "host_id": g.pick(host_ids),
+                "name": f"Event {i}",
+                "status": g.pick(["draft", "on_sale", "sold_out", "ended"]),
+                "starts_at": g.date(),
             }
         )
-    cols["projects"] = projects
-    project_ids = ids("projects")
-    refs.append(_ref("projects", "client_id", "clients", "one-to-many", 1.0, 1 - n_str / n))
-    refs.append(_ref("projects", "user_id", "users", "one-to-many", 1.0, 1.0))
+    cols["events"] = events
+    event_ids = ids("events")
+    refs.append(_ref("events", "organizer_id", "organizers", "one-to-many", 1.0, 1 - n_str / n))
+    refs.append(_ref("events", "host_id", "hosts", "one-to-many", 1.0, 1.0))
     hazards.append(
         Hazard(
-            id="MIXED_TYPE:projects.client_id",
+            id="MIXED_TYPE:events.organizer_id",
             type="MIXED_TYPE",
             severity="high",
-            collection="projects",
-            path="client_id",
-            reference_id="projects.client_id->clients",
+            collection="events",
+            path="organizer_id",
+            reference_id="events.organizer_id->organizers",
             count=n_str,
             ratio=round(n_str / n, 4),
             guidance="Mixed ObjectId and string values: $toObjectId the string rows before $lookup.",
         )
     )
 
-    # batch_jobs -> projects, clients (ORPHAN, ~12% missing)
-    n = SIZES["batch_jobs"]
-    job_clients, n_orphan = orphan_some([g.pick(client_ids) for _ in range(n)], 0.12)
-    cols["batch_jobs"] = [
+    # orders -> events, organizers (ORPHAN, ~12% point at deleted organizers)
+    n = SIZES["orders"]
+    order_organizers, n_orphan = orphan_some([g.pick(organizer_ids) for _ in range(n)], 0.12)
+    cols["orders"] = [
         {
             "_id": g.oid(),
-            "project_id": g.pick(project_ids),
-            "client_id": job_clients[i],
-            "status": g.pick(_STATUSES),
+            "event_id": g.pick(event_ids),
+            "organizer_id": order_organizers[i],
+            "status": g.pick(["pending", "paid", "refunded", "cancelled"]),
+            "total_cents": g.rng.randint(1_500, 60_000),
+            "placed_at": g.date(),
+        }
+        for i in range(n)
+    ]
+    order_ids = ids("orders")
+    refs.append(_ref("orders", "event_id", "events", "one-to-many", 1.0, 1.0))
+    refs.append(_ref("orders", "organizer_id", "organizers", "one-to-many", 1 - n_orphan / n, 1.0))
+    hazards.append(
+        Hazard(
+            id="ORPHAN:orders.organizer_id",
+            type="ORPHAN",
+            severity="high",
+            collection="orders",
+            path="organizer_id",
+            reference_id="orders.organizer_id->organizers",
+            count=n_orphan,
+            ratio=round(n_orphan / n, 4),
+            guidance="Rows point at organizers that do not exist: use $lookup then filter, expect empty joins.",
+        )
+    )
+
+    # sessions -> events, hosts
+    cols["sessions"] = [
+        {
+            "_id": g.oid(),
+            "event_id": g.pick(event_ids),
+            "host_id": g.pick(host_ids),
+            "title": f"Session {i}",
+            "starts_at": g.date(),
+            "capacity": g.rng.randint(20, 2000),
+        }
+        for i in range(SIZES["sessions"])
+    ]
+    session_ids = ids("sessions")
+    refs.append(_ref("sessions", "event_id", "events", "one-to-many", 1.0, 1.0))
+    refs.append(_ref("sessions", "host_id", "hosts", "one-to-many", 1.0, 1.0))
+
+    # tickets -> orders, sessions (array, MIXED_TYPE ~12% of elements as strings)
+    n = SIZES["tickets"]
+    session_lists = [[g.pick(session_ids) for _ in range(g.rng.randint(1, 4))] for _ in range(n)]
+    total = sum(len(r) for r in session_lists)
+    n_str = round(total * 0.12)
+    flat_str = g.indexes(total, n_str)
+    pos = 0
+    tickets = []
+    for i in range(n):
+        out: list[Any] = []
+        for sid in session_lists[i]:
+            out.append(str(sid) if pos in flat_str else sid)
+            pos += 1
+        tickets.append(
+            {
+                "_id": g.oid(),
+                "order_id": g.pick(order_ids),
+                "session_ids": out,
+                "tier": g.pick(_TIERS),
+                "price_cents": g.rng.randint(1_500, 25_000),
+            }
+        )
+    cols["tickets"] = tickets
+    refs.append(_ref("tickets", "order_id", "orders", "one-to-many", 1.0, 1.0))
+    refs.append(
+        _ref("tickets", "session_ids", "sessions", "many-to-many", 1.0, 1 - n_str / total)
+    )
+    hazards.append(
+        Hazard(
+            id="MIXED_TYPE:tickets.session_ids",
+            type="MIXED_TYPE",
+            severity="high",
+            collection="tickets",
+            path="session_ids",
+            reference_id="tickets.session_ids->sessions",
+            count=n_str,
+            ratio=round(n_str / total, 4),
+            guidance="About 12% of session_ids elements are hex strings, not ObjectIds: convert before $lookup.",
+        )
+    )
+
+    # checkins -> sessions
+    cols["checkins"] = [
+        {
+            "_id": g.oid(),
+            "session_id": g.pick(session_ids),
+            "gate": g.pick(_GATES),
+            "scanned_at": g.date(),
+            "seq": g.rng.randint(0, 12),
+        }
+        for _ in range(SIZES["checkins"])
+    ]
+    checkin_ids = ids("checkins")
+    refs.append(_ref("checkins", "session_id", "sessions", "one-to-many", 1.0, 1.0))
+
+    # feedback -> checkins (ORPHAN ~3%)
+    n = SIZES["feedback"]
+    fb_checkins, n_orphan = orphan_some([g.pick(checkin_ids) for _ in range(n)], 0.03)
+    cols["feedback"] = [
+        {
+            "_id": g.oid(),
+            "checkin_id": fb_checkins[i],
+            "rating": g.rng.randint(1, 5),
+            "would_return": g.rng.random() > 0.2,
             "submitted_at": g.date(),
         }
         for i in range(n)
     ]
-    job_ids = ids("batch_jobs")
-    refs.append(_ref("batch_jobs", "project_id", "projects", "one-to-many", 1.0, 1.0))
-    refs.append(_ref("batch_jobs", "client_id", "clients", "one-to-many", 1 - n_orphan / n, 1.0))
+    refs.append(_ref("feedback", "checkin_id", "checkins", "one-to-many", 1 - n_orphan / n, 1.0))
     hazards.append(
         Hazard(
-            id="ORPHAN:batch_jobs.client_id",
-            type="ORPHAN",
-            severity="high",
-            collection="batch_jobs",
-            path="client_id",
-            reference_id="batch_jobs.client_id->clients",
-            count=n_orphan,
-            ratio=round(n_orphan / n, 4),
-            guidance="Rows point at clients that do not exist: use $lookup then filter, expect empty joins.",
-        )
-    )
-
-    # workflow_runs -> projects, users
-    cols["workflow_runs"] = [
-        {
-            "_id": g.oid(),
-            "project_id": g.pick(project_ids),
-            "user_id": g.pick(user_ids),
-            "status": g.pick(_STATUSES),
-            "started_at": g.date(),
-            "duration_s": g.rng.randint(5, 3600),
-        }
-        for _ in range(SIZES["workflow_runs"])
-    ]
-    run_ids = ids("workflow_runs")
-    refs.append(_ref("workflow_runs", "project_id", "projects", "one-to-many", 1.0, 1.0))
-    refs.append(_ref("workflow_runs", "user_id", "users", "one-to-many", 1.0, 1.0))
-
-    # batch_assets -> batch_jobs, runs (array, MIXED_TYPE ~12% of elements as strings)
-    n = SIZES["batch_assets"]
-    run_lists = [[g.pick(run_ids) for _ in range(g.rng.randint(1, 4))] for _ in range(n)]
-    total = sum(len(r) for r in run_lists)
-    n_str = round(total * 0.12)
-    flat_str = g.indexes(total, n_str)
-    pos = 0
-    assets = []
-    for i in range(n):
-        out: list[Any] = []
-        for rid in run_lists[i]:
-            out.append(str(rid) if pos in flat_str else rid)
-            pos += 1
-        assets.append(
-            {
-                "_id": g.oid(),
-                "batch_id": g.pick(job_ids),
-                "run_ids": out,
-                "filename": f"asset_{i:04d}.mov",
-                "size_bytes": g.rng.randint(10_000, 5_000_000),
-            }
-        )
-    cols["batch_assets"] = assets
-    refs.append(_ref("batch_assets", "batch_id", "batch_jobs", "one-to-many", 1.0, 1.0))
-    refs.append(
-        _ref("batch_assets", "run_ids", "workflow_runs", "many-to-many", 1.0, 1 - n_str / total)
-    )
-    hazards.append(
-        Hazard(
-            id="MIXED_TYPE:batch_assets.run_ids",
-            type="MIXED_TYPE",
-            severity="high",
-            collection="batch_assets",
-            path="run_ids",
-            reference_id="batch_assets.run_ids->workflow_runs",
-            count=n_str,
-            ratio=round(n_str / total, 4),
-            guidance="About 12% of run_ids elements are hex strings, not ObjectIds: convert before $lookup.",
-        )
-    )
-
-    # workflow_run_nodes -> runs
-    cols["workflow_run_nodes"] = [
-        {
-            "_id": g.oid(),
-            "run_id": g.pick(run_ids),
-            "type": g.pick(_NODE_TYPES),
-            "status": g.pick(_STATUSES),
-            "order": g.rng.randint(0, 12),
-        }
-        for _ in range(SIZES["workflow_run_nodes"])
-    ]
-    node_ids = ids("workflow_run_nodes")
-    refs.append(_ref("workflow_run_nodes", "run_id", "workflow_runs", "one-to-many", 1.0, 1.0))
-
-    # workflow_qc_results -> nodes (ORPHAN ~3%)
-    n = SIZES["workflow_qc_results"]
-    qc_nodes, n_orphan = orphan_some([g.pick(node_ids) for _ in range(n)], 0.03)
-    cols["workflow_qc_results"] = [
-        {
-            "_id": g.oid(),
-            "node_id": qc_nodes[i],
-            "score": round(g.rng.random(), 4),
-            "passed": g.rng.random() > 0.2,
-            "checked_at": g.date(),
-        }
-        for i in range(n)
-    ]
-    refs.append(
-        _ref("workflow_qc_results", "node_id", "workflow_run_nodes", "one-to-many", 1 - n_orphan / n, 1.0)
-    )
-    hazards.append(
-        Hazard(
-            id="ORPHAN:workflow_qc_results.node_id",
+            id="ORPHAN:feedback.checkin_id",
             type="ORPHAN",
             severity="medium",
-            collection="workflow_qc_results",
-            path="node_id",
-            reference_id="workflow_qc_results.node_id->workflow_run_nodes",
+            collection="feedback",
+            path="checkin_id",
+            reference_id="feedback.checkin_id->checkins",
             count=n_orphan,
             ratio=round(n_orphan / n, 4),
-            guidance="About 3% of QC rows reference deleted nodes: inner joins silently drop them.",
+            guidance="About 3% of feedback rows reference deleted check-ins: inner joins silently drop them.",
         )
     )
 
-    # storyboards -> projects, clients via `client` (NAMING_DRIFT); shots[] + shot_index
-    n = SIZES["storyboards"]
-    boards = []
+    # seating_charts -> events, organizers via `organizer` (NAMING_DRIFT); sections[] + section_index
+    n = SIZES["seating_charts"]
+    charts = []
     for i in range(n):
-        shots = [
-            {"label": f"shot {j}", "duration_s": g.rng.randint(1, 30)}
+        sections = [
+            {"label": f"section {j}", "seats": g.rng.randint(20, 400)}
             for j in range(g.rng.randint(2, 6))
         ]
-        boards.append(
+        charts.append(
             {
                 "_id": g.oid(),
-                "project_id": g.pick(project_ids),
-                "client": g.pick(client_ids),
-                "title": f"Storyboard {i}",
-                "shots": shots,
-                "shot_index": g.rng.randrange(len(shots)),
+                "event_id": g.pick(event_ids),
+                "organizer": g.pick(organizer_ids),
+                "title": f"Seating chart {i}",
+                "sections": sections,
+                "section_index": g.rng.randrange(len(sections)),
             }
         )
-    cols["storyboards"] = boards
-    refs.append(_ref("storyboards", "project_id", "projects", "one-to-many", 1.0, 1.0))
-    refs.append(_ref("storyboards", "client", "clients", "one-to-many", 1.0, 1.0))
+    cols["seating_charts"] = charts
+    refs.append(_ref("seating_charts", "event_id", "events", "one-to-many", 1.0, 1.0))
+    refs.append(_ref("seating_charts", "organizer", "organizers", "one-to-many", 1.0, 1.0))
     hazards.append(
         Hazard(
-            id="NAMING_DRIFT:clients",
+            id="NAMING_DRIFT:organizers",
             type="NAMING_DRIFT",
             severity="medium",
-            collection="clients",
+            collection="organizers",
             reference_id=None,
             count=2,
             ratio=0.0,
-            guidance="clients is referenced as client_id and as client: query both names.",
-            aliases=["client", "client_id"],
+            guidance="organizers is referenced as organizer_id and as organizer: query both names.",
+            aliases=["organizer", "organizer_id"],
         )
     )
     hazards.append(
         Hazard(
-            id="ARRAY_INDEX:storyboards.shot_index",
+            id="ARRAY_INDEX:seating_charts.section_index",
             type="ARRAY_INDEX",
             severity="medium",
-            collection="storyboards",
-            path="shot_index",
+            collection="seating_charts",
+            path="section_index",
             count=n,
             ratio=1.0,
-            guidance="shot_index is a position in shots[], not a document reference.",
+            guidance="section_index is a position in sections[], not a document reference.",
         )
     )
 
-    # audit_logs: nothing references it, it references nothing
-    cols["audit_logs"] = [
+    # email_logs: nothing references it, it references nothing
+    cols["email_logs"] = [
         {
             "_id": g.oid(),
-            "event": g.pick(["login", "export", "delete", "update"]),
-            "level": g.pick(["info", "warn", "error"]),
-            "message": f"event {i}",
+            "template": g.pick(["receipt", "reminder", "refund", "survey"]),
+            "delivery": g.pick(["sent", "bounced", "opened"]),
+            "recipient": f"guest{i}@example.test",
             "ts": g.date(),
         }
-        for i in range(SIZES["audit_logs"])
+        for i in range(SIZES["email_logs"])
     ]
 
     return cols, GroundTruth(references=refs, hazards=hazards)
@@ -396,6 +396,6 @@ def load_ground_truth(path: Path) -> GroundTruth:
 
 
 if __name__ == "__main__":
-    target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("fixtures")
+    target = Path(sys.argv[1]) if len(sys.argv) > 1 else SAMPLE_DIR
     generate(target)
     print(f"wrote fixtures to {target}")
