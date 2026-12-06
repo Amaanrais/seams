@@ -14,14 +14,17 @@ costs `1 - confidence`; weak references are excluded). Use this instead of writi
 path query. `rank` is cost order, not a recommendation. `recommended` is true only when the
 pair is unambiguous; when `ambiguous` is true, `recommended` is false on every candidate:
 choose by meaning (read every `meaning` and pick the one that matches the question). `pipeline_json` is a ready aggregation
-pipeline as a JSON string (parse it). Hazards for each hop hang off its reference:
+pipeline as a JSON string (parse it). `broad` is true when the path climbs to a shared parent
+and back down, so it returns every sibling row; prefer narrow recipes unless the question asks
+for that. Hazards for each hop hang off its reference:
 `(:Hazard)-[:ON_REFERENCE]->(:Reference)`; the `USES` edges lead to those references.
 
 <!-- params: {"from": "orders", "to": "feedback"} -->
 ```cypher
 MATCH (r:JoinRecipe {from: $from, to: $to})
 RETURN r.rank AS rank, r.hops AS hops, r.cost AS cost, r.ambiguous AS ambiguous,
-       r.recommended AS recommended, r.meaning AS meaning, r.hazard_types AS hazard_types, r.pipeline_json AS pipeline_json
+       r.recommended AS recommended, r.broad AS broad,
+       r.meaning AS meaning, r.hazard_types AS hazard_types, r.pipeline_json AS pipeline_json
 ORDER BY r.rank
 ```
 

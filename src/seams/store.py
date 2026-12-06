@@ -225,16 +225,19 @@ def _write_scan(path: Path, scan: ScanResult) -> None:
 
 
 GUIDE_TEXT = (
-    "To join collections, do not write your own path query. Run: "
+    "This server is a MongoDB join map built by Seams. To join two collections, do NOT compute "
+    "paths from JOINS or Reference yourself. Run: "
     "MATCH (r:JoinRecipe {from: $a, to: $b}) RETURN r ORDER BY r.rank. "
-    "Each recipe has hops, cost, hazard_types, meaning and a ready aggregation pipeline in "
-    "pipeline_json (a JSON string; parse it). Rank is cost order, not a recommendation: "
-    "r.recommended is true only when the pair is unambiguous. When r.ambiguous is true, "
-    "recommended is false on every candidate and several cost almost the same: choose by "
-    "meaning. Read every meaning and pick the one that matches the question (a path that climbs to a shared parent and back down returns every sibling "
-    "row, not just this record's). Per-hop references: (r)-[u:USES]->(ref:Reference), ordered "
-    "by u.step. Hazards hang off references: (:Hazard)-[:ON_REFERENCE]->(ref:Reference); read "
-    "their guidance before running a pipeline."
+    "Each recipe has hops, cost, broad, hazard_types, meaning and a ready aggregation pipeline "
+    "in pipeline_json (a JSON string; parse it and use it as given, because it already contains "
+    "the type fixes). r.broad is true when the path climbs to a shared parent and back down, so "
+    "it returns every sibling row, not just this record's. Rank is cost order, not a "
+    "recommendation: r.recommended is true only when the pair is unambiguous. When r.ambiguous "
+    "is true, recommended is false on every candidate: choose by meaning. Read every meaning and "
+    "pick the one that matches the user's question, preferring narrow recipes (broad = false) "
+    "over broad ones. Per-hop references: (r)-[u:USES]->(ref:Reference), ordered by u.step. "
+    "Hazards hang off references: (:Hazard)-[:ON_REFERENCE]->(ref:Reference); read their "
+    "guidance before running a pipeline."
 )
 MAX_RECIPES_PER_PAIR = 3
 
@@ -291,7 +294,7 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
                     recipes.append({
                         "id": rid, "from": a, "to": b, "rank": rank, "hops": len(p.steps),
                         "cost": round(p.cost, 6), "ambiguous": search.ambiguous,
-                        "recommended": not search.ambiguous,
+                        "recommended": not search.ambiguous, "broad": is_broad_path(p),
                         "meaning": p.meaning,
                         "pipeline_json": json.dumps(render_pipeline(p, hazards)),
                         "hazard_types": sorted({t for s in p.steps for t in s.hazards}),
@@ -311,7 +314,7 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
             MERGE (r:JoinRecipe {id: row.id})
             SET r.`from` = row.from, r.`to` = row.to, r.rank = row.rank, r.hops = row.hops,
                 r.cost = row.cost, r.ambiguous = row.ambiguous,
-                r.recommended = row.recommended, r.meaning = row.meaning,
+                r.recommended = row.recommended, r.broad = row.broad, r.meaning = row.meaning,
                 r.pipeline_json = row.pipeline_json, r.hazard_types = row.hazard_types
             """, {"rows": recipes})
         _rows(con, """
@@ -332,6 +335,13 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
                 u.is_array = row.is_array, u.meaning = row.meaning
             """, {"rows": uses})
     return len(recipes)
+
+
+def read_guide(store_path: Path) -> str | None:
+    """The Guide node's text, or None if the store has no Guide."""
+    with _connect(store_path, read_only=True) as con:
+        got = _rows(con, "MATCH (g:Guide) RETURN g.text AS text LIMIT 1")
+    return got[0]["text"] if got else None
 
 
 def read_recipes(store_path: Path, start: str, end: str) -> PathSearch:

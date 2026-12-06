@@ -4,6 +4,10 @@ Relate's MCP server keeps its database open for the whole session. So it runs on
 copy of the store, and this proxy relays MCP messages between the agent and it. When the
 store file changes (a new `seams scan`), the next request is served by a fresh Relate server
 on a fresh copy: the proxy replays the agent's MCP handshake to it, so the session carries on.
+
+The proxy also tells the agent to use JoinRecipe nodes for joins: it sets the `initialize`
+result's `instructions` to the store's Guide text and adds a sentence to the `read_cypher` tool
+description.
 """
 
 from __future__ import annotations
@@ -19,9 +23,13 @@ from collections.abc import Callable, Iterable
 from pathlib import Path
 from typing import Any, BinaryIO, TextIO
 
+from seams.store import GUIDE_TEXT, read_guide
+
 Command = Callable[[Path], list[str]]
 Fingerprint = tuple[int, int, int]
 RELOAD_TIMEOUT_S = 30.0
+JOIN_HINT = (" For joins between collections, do not compute paths yourself: run "
+             "MATCH (r:JoinRecipe {from: $a, to: $b}) RETURN r ORDER BY r.rank.")
 
 
 def relate_command(relate_bin: str) -> Command:
@@ -48,12 +56,34 @@ def _key(msg_id: Any) -> str:
     return json.dumps(msg_id)
 
 
+def _guide(snapshot: Path) -> str:
+    try:
+        return read_guide(snapshot) or GUIDE_TEXT
+    except Exception:  # an unreadable Guide must not stop the server
+        return GUIDE_TEXT
+
+
+def _annotate(method: str, msg: dict[str, Any], guide: str) -> bytes | None:
+    """The reply to `initialize` or `tools/list` with the join guidance added, else None."""
+    result = msg.get("result")
+    if not isinstance(result, dict):
+        return None
+    if method == "initialize":
+        result["instructions"] = guide
+    else:
+        for tool in result.get("tools", []):
+            if tool.get("name") == "read_cypher":
+                tool["description"] = tool.get("description", "") + JOIN_HINT
+    return json.dumps(msg).encode() + b"\n"
+
+
 class _Child:
     """One Relate MCP server process and the snapshot it serves."""
 
-    def __init__(self, proc: subprocess.Popen[bytes], snapshot: Path) -> None:
+    def __init__(self, proc: subprocess.Popen[bytes], snapshot: Path, guide: str) -> None:
         self.proc = proc
         self.snapshot = snapshot
+        self.guide = guide
         self.retired = False
 
 
@@ -69,6 +99,7 @@ class Proxy:
         self.dir = Path(tempfile.mkdtemp(prefix="seams-serve-"))
         self.lock = threading.Lock()
         self.inflight: set[str] = set()
+        self.annotate: dict[str, str] = {}  # request id -> method whose reply gets guidance
         self.swallow: dict[str, threading.Event] = {}
         self.init_msg: dict[str, Any] | None = None
         self.initialized_msg: dict[str, Any] | None = None
@@ -115,6 +146,8 @@ class Proxy:
                 self._maybe_reload()
             with self.lock:
                 self.inflight.add(_key(msg["id"]))
+                if method in ("initialize", "tools/list"):
+                    self.annotate[_key(msg["id"])] = method
 
     def _snapshot(self) -> tuple[Path, Fingerprint]:
         self.snapshots += 1
@@ -125,9 +158,10 @@ class Proxy:
         return target, (st.st_ino, st.st_mtime_ns, st.st_size)
 
     def _start(self, snapshot: Path) -> _Child:
+        guide = _guide(snapshot)  # read before the server opens the snapshot
         proc = subprocess.Popen(self.command(snapshot), stdin=subprocess.PIPE,
                                 stdout=subprocess.PIPE)
-        child = _Child(proc, snapshot)
+        child = _Child(proc, snapshot, guide)
         threading.Thread(target=self._relay, args=(child,), daemon=True).start()
         return child
 
@@ -141,9 +175,12 @@ class Proxy:
                 with self.lock:
                     done = self.swallow.pop(key, None)
                     self.inflight.discard(key)
+                    method = None if done is not None else self.annotate.pop(key, None)
                 if done is not None:
                     done.set()
                     continue
+                if method is not None:
+                    line = _annotate(method, msg, child.guide) or line
             with self.lock:
                 try:
                     self.out.write(line)

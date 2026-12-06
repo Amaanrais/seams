@@ -13,7 +13,7 @@ from seams.hazards import detect_hazards
 from seams.infer import JsonIdResolver, infer_references
 from seams.models import ScanResult
 from seams.profile import profile_json_dir
-from seams.store import find_join_paths, read_recipes, write_scan
+from seams.store import find_join_paths, read_guide, read_recipes, write_scan
 
 FIXTURES = SAMPLE_DIR / "collections"
 A, B = "orders", "feedback"
@@ -71,6 +71,16 @@ def test_recipe_edges_and_guide(store: Path) -> None:
     guide = _cypher(store, "MATCH (g:Guide) RETURN g.text AS text")
     assert len(guide) == 1 and "JoinRecipe" in guide[0]["text"]
     assert "not a recommendation" in guide[0]["text"] and "choose by meaning" in guide[0]["text"]
+    for phrase in ("join map built by Seams", "do NOT compute paths from JOINS or Reference",
+                   "r.broad", "preferring narrow recipes", "use it as given", "ON_REFERENCE"):
+        assert phrase in guide[0]["text"]
+    assert read_guide(store) == guide[0]["text"]
+
+
+def test_broad_is_stored_on_every_recipe(store: Path) -> None:
+    rows = _cypher(store, "MATCH (r:JoinRecipe) RETURN r.broad AS broad, r.meaning AS meaning")
+    assert {r["broad"] for r in rows} == {True, False}
+    assert all(r["broad"] == ("(broad:" in r["meaning"]) for r in rows)
 
 
 def test_read_recipes_matches_live_search(store: Path) -> None:
