@@ -37,7 +37,10 @@ MCP. Entry for the Relate by Neo4j Hackathon, deadline 11 Dec 2026, 18:00 Pacifi
 - **Map properties are rejected.** Store a type histogram as two parallel lists:
   `type_names: list[str]` and `type_counts: list[int]`.
 - **A writer cannot open a store while any reader holds it** ("storage locked").
-  Always close connections. Only `store.py` opens `.rl` files.
+  Always close connections. Only `store.py` opens `.rl` files. So `write_scan` builds a
+  temp file beside the store and `os.replace`s it in (keep the `.rl` suffix: without it
+  Relate makes a directory store), and `seams serve` (`serve.py`) runs Relate's MCP server
+  on a snapshot copy, restarting it on a fresh copy when the store file changes.
 - `shortestPath()` counts hops and ignores confidence. For join paths use a
   variable-length match, filter out weak edges, and order by
   `reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence)`.
@@ -75,7 +78,7 @@ Relationships:
   (+0.1 code evidence, cap 1.0). Class: confirmed >= 0.8, probable >= 0.5, else weak.
 - Hazards: MIXED_TYPE (ObjectId and string each > 1%), ORPHAN (> 1% miss; high above
   10%), NAMING_DRIFT (2+ path names to the same target), ARRAY_INDEX (int field named
-  like a sibling array, e.g. `shot_index` beside `shots[]`), UNREFERENCED,
+  like a sibling array, e.g. `section_index` beside `sections[]`), UNREFERENCED,
   LOW_CONFIDENCE (probable edge < 0.8).
 
 ## Module ownership
@@ -83,10 +86,10 @@ Relationships:
 | File(s) | Owner task |
 |---|---|
 | `src/seams/models.py` | shared contract (additive changes only) |
-| `src/seams/fixtures.py`, `fixtures/` | fixtures |
+| `src/seams/fixtures.py`, `src/seams/sample/` | fixtures |
 | `src/seams/profile.py` | profiler |
 | `src/seams/store.py` | store |
 | `src/seams/infer.py` | inference (phase 2) |
 | `src/seams/hazards.py` | hazards (phase 2) |
-| `src/seams/pipeline.py`, `src/seams/context.py` | outputs (phase 2) |
+| `src/seams/pipeline.py`, `src/seams/context.py`, `src/seams/viz.py`, `src/seams/serve.py` | outputs (phase 2) |
 | `src/seams/__init__.py` (CLI) | human, or the last merge |

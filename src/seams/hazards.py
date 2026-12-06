@@ -112,6 +112,14 @@ def _orphan(
 ) -> list[Hazard]:
     if target is None or ref.target_key != "_id" or not target.id_values:
         return []
+    if target.sampled < target.doc_count:
+        # Only a sample of the target's ids is known here; the overlap was resolved
+        # against the whole target collection, so it is the reliable miss rate.
+        ratio = round(1.0 - ref.overlap, 4)
+        base = sum(_type_counts(fp).get(t, 0) for t in _ID_TYPES)
+        if ratio <= ORPHAN_MIN_RATIO or not base:
+            return []
+        return [_orphan_hazard(cp, fp, ref, ratio, base)]
     known = {v.lower() for v in target.id_values}
     weights = fp.value_counts if len(fp.value_counts) == len(fp.values) else None
     seen: list[str] = []

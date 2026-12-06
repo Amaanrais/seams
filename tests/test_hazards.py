@@ -7,12 +7,12 @@ from pathlib import Path
 import pytest
 
 from seams import profile
-from seams.fixtures import load_ground_truth
+from seams.fixtures import SAMPLE_DIR, load_ground_truth
 from seams.hazards import detect_hazards
 from seams.models import CollectionProfile, FieldProfile, Reference
 from seams.profile import profile_json_dir
 
-FIXTURES = Path(__file__).resolve().parent.parent / "fixtures"
+FIXTURES = SAMPLE_DIR
 
 
 def _hex(i: int) -> str:
@@ -198,3 +198,24 @@ def test_fixtures_no_extra_hazards_of_planted_types(fixture_hazards) -> None:
     checked = {"MIXED_TYPE", "ORPHAN", "NAMING_DRIFT", "ARRAY_INDEX"}
     extra = [h.id for h in found if h.type in checked and h.id not in planted]
     assert extra == []
+
+
+def test_orphan_uses_overlap_when_target_was_only_sampled() -> None:
+    # The target has 20,000 docs but only 500 were sampled, so its sampled ids miss most real
+    # targets; the overlap (resolved against the whole collection) is the miss rate to trust.
+    src = _coll("a", [_ref_field("a", "b_id", oid=500)], n=50_000)
+    src.sampled = 500
+    target = CollectionProfile(name="b", doc_count=20_000, sampled=500,
+                               id_values=[_hex(9000 + i) for i in range(500)])
+    ref = _ref("a", "b_id", "b")
+    ref.overlap = 0.82
+    h = _by_type(detect_hazards([src, target], [ref]), "ORPHAN")
+    assert [(x.severity, x.ratio, x.count) for x in h] == [("high", 0.18, 9000)]
+
+
+def test_no_orphan_when_sampled_target_fully_resolves() -> None:
+    src = _coll("a", [_ref_field("a", "b_id", oid=500)])
+    target = CollectionProfile(name="b", doc_count=20_000, sampled=500, id_values=[_hex(9000)])
+    ref = _ref("a", "b_id", "b")
+    ref.overlap = 1.0
+    assert not _by_type(detect_hazards([src, target], [ref]), "ORPHAN")

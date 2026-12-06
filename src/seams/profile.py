@@ -191,13 +191,36 @@ class _Accumulator:
         )
 
 
+class ExportFormatError(ValueError):
+    """A <collection>.json file that is not a JSON array or one document per line."""
+
+
+def load_json_docs(file: Path) -> list[dict[str, Any]]:
+    """Documents from a mongoexport file: a JSON array (--jsonArray), one document, or one per line."""
+    text = Path(file).read_text(encoding="utf-8")
+    try:
+        docs = json_util.loads(text) if text.strip() else []
+    except ValueError:
+        docs = []
+        for n, line in enumerate(text.splitlines(), 1):
+            if not line.strip():
+                continue
+            try:
+                docs.append(json_util.loads(line))
+            except ValueError as e:
+                raise ExportFormatError(f"{file}: line {n} is not valid JSON ({e})") from None
+    if isinstance(docs, dict):
+        docs = [docs]
+    if not isinstance(docs, list) or not all(isinstance(d, dict) for d in docs):
+        raise ExportFormatError(f"{file}: expected JSON documents (objects)")
+    return docs
+
+
 def profile_json_dir(directory: Path, sample: int = 500, seed: int = 42) -> list[CollectionProfile]:
-    """Profile every <collection>.json (Extended JSON array) in directory."""
+    """Profile every <collection>.json (mongoexport output, array or one doc per line) in directory."""
     profiles: list[CollectionProfile] = []
     for file in sorted(Path(directory).glob("*.json")):
-        docs = json_util.loads(file.read_text(encoding="utf-8"))
-        if isinstance(docs, dict):
-            docs = [docs]
+        docs = load_json_docs(file)
         chosen = random.Random(seed).sample(docs, min(sample, len(docs)))
         acc = _Accumulator(file.stem, len(docs))
         for doc in chosen:

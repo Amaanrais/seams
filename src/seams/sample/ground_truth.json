@@ -1,10 +1,10 @@
 {
   "references": [
     {
-      "id": "users.client_id->clients",
-      "source_collection": "users",
-      "source_path": "client_id",
-      "target_collection": "clients",
+      "id": "hosts.organizer_id->organizers",
+      "source_collection": "hosts",
+      "source_path": "organizer_id",
+      "target_collection": "organizers",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -14,7 +14,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:users.client_id",
+          "id": "data:hosts.organizer_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -24,10 +24,10 @@
       ]
     },
     {
-      "id": "projects.client_id->clients",
-      "source_collection": "projects",
-      "source_path": "client_id",
-      "target_collection": "clients",
+      "id": "events.organizer_id->organizers",
+      "source_collection": "events",
+      "source_path": "organizer_id",
+      "target_collection": "organizers",
       "target_key": "_id",
       "confidence": 0.9879,
       "overlap": 1.0,
@@ -37,7 +37,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:projects.client_id",
+          "id": "data:events.organizer_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -47,10 +47,10 @@
       ]
     },
     {
-      "id": "projects.user_id->users",
-      "source_collection": "projects",
-      "source_path": "user_id",
-      "target_collection": "users",
+      "id": "events.host_id->hosts",
+      "source_collection": "events",
+      "source_path": "host_id",
+      "target_collection": "hosts",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -60,7 +60,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:projects.user_id",
+          "id": "data:events.host_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -70,10 +70,10 @@
       ]
     },
     {
-      "id": "batch_jobs.project_id->projects",
-      "source_collection": "batch_jobs",
-      "source_path": "project_id",
-      "target_collection": "projects",
+      "id": "orders.event_id->events",
+      "source_collection": "orders",
+      "source_path": "event_id",
+      "target_collection": "events",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -83,7 +83,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:batch_jobs.project_id",
+          "id": "data:orders.event_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -93,10 +93,10 @@
       ]
     },
     {
-      "id": "batch_jobs.client_id->clients",
-      "source_collection": "batch_jobs",
-      "source_path": "client_id",
-      "target_collection": "clients",
+      "id": "orders.organizer_id->organizers",
+      "source_collection": "orders",
+      "source_path": "organizer_id",
+      "target_collection": "organizers",
       "target_key": "_id",
       "confidence": 0.928,
       "overlap": 0.88,
@@ -106,7 +106,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:batch_jobs.client_id",
+          "id": "data:orders.organizer_id",
           "kind": "data",
           "hit_ratio": 0.88,
           "file": null,
@@ -116,10 +116,10 @@
       ]
     },
     {
-      "id": "workflow_runs.project_id->projects",
-      "source_collection": "workflow_runs",
-      "source_path": "project_id",
-      "target_collection": "projects",
+      "id": "sessions.event_id->events",
+      "source_collection": "sessions",
+      "source_path": "event_id",
+      "target_collection": "events",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -129,7 +129,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:workflow_runs.project_id",
+          "id": "data:sessions.event_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -139,10 +139,10 @@
       ]
     },
     {
-      "id": "workflow_runs.user_id->users",
-      "source_collection": "workflow_runs",
-      "source_path": "user_id",
-      "target_collection": "users",
+      "id": "sessions.host_id->hosts",
+      "source_collection": "sessions",
+      "source_path": "host_id",
+      "target_collection": "hosts",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -152,7 +152,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:workflow_runs.user_id",
+          "id": "data:sessions.host_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -162,10 +162,10 @@
       ]
     },
     {
-      "id": "batch_assets.batch_id->batch_jobs",
-      "source_collection": "batch_assets",
-      "source_path": "batch_id",
-      "target_collection": "batch_jobs",
+      "id": "tickets.order_id->orders",
+      "source_collection": "tickets",
+      "source_path": "order_id",
+      "target_collection": "orders",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -175,7 +175,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:batch_assets.batch_id",
+          "id": "data:tickets.order_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -185,12 +185,12 @@
       ]
     },
     {
-      "id": "batch_assets.run_ids->workflow_runs",
-      "source_collection": "batch_assets",
-      "source_path": "run_ids",
-      "target_collection": "workflow_runs",
+      "id": "tickets.session_ids->sessions",
+      "source_collection": "tickets",
+      "source_path": "session_ids",
+      "target_collection": "sessions",
       "target_key": "_id",
-      "confidence": 0.982,
+      "confidence": 0.9821,
       "overlap": 1.0,
       "name_match": true,
       "type_match": true,
@@ -198,7 +198,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:batch_assets.run_ids",
+          "id": "data:tickets.session_ids",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -208,10 +208,10 @@
       ]
     },
     {
-      "id": "workflow_run_nodes.run_id->workflow_runs",
-      "source_collection": "workflow_run_nodes",
-      "source_path": "run_id",
-      "target_collection": "workflow_runs",
+      "id": "checkins.session_id->sessions",
+      "source_collection": "checkins",
+      "source_path": "session_id",
+      "target_collection": "sessions",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -221,7 +221,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:workflow_run_nodes.run_id",
+          "id": "data:checkins.session_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -231,10 +231,10 @@
       ]
     },
     {
-      "id": "workflow_qc_results.node_id->workflow_run_nodes",
-      "source_collection": "workflow_qc_results",
-      "source_path": "node_id",
-      "target_collection": "workflow_run_nodes",
+      "id": "feedback.checkin_id->checkins",
+      "source_collection": "feedback",
+      "source_path": "checkin_id",
+      "target_collection": "checkins",
       "target_key": "_id",
       "confidence": 0.982,
       "overlap": 0.97,
@@ -244,7 +244,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:workflow_qc_results.node_id",
+          "id": "data:feedback.checkin_id",
           "kind": "data",
           "hit_ratio": 0.97,
           "file": null,
@@ -254,10 +254,10 @@
       ]
     },
     {
-      "id": "storyboards.project_id->projects",
-      "source_collection": "storyboards",
-      "source_path": "project_id",
-      "target_collection": "projects",
+      "id": "seating_charts.event_id->events",
+      "source_collection": "seating_charts",
+      "source_path": "event_id",
+      "target_collection": "events",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -267,7 +267,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:storyboards.project_id",
+          "id": "data:seating_charts.event_id",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -277,10 +277,10 @@
       ]
     },
     {
-      "id": "storyboards.client->clients",
-      "source_collection": "storyboards",
-      "source_path": "client",
-      "target_collection": "clients",
+      "id": "seating_charts.organizer->organizers",
+      "source_collection": "seating_charts",
+      "source_path": "organizer",
+      "target_collection": "organizers",
       "target_key": "_id",
       "confidence": 1.0,
       "overlap": 1.0,
@@ -290,7 +290,7 @@
       "cls": "confirmed",
       "evidence": [
         {
-          "id": "data:storyboards.client",
+          "id": "data:seating_charts.organizer",
           "kind": "data",
           "hit_ratio": 1.0,
           "file": null,
@@ -302,78 +302,78 @@
   ],
   "hazards": [
     {
-      "id": "MIXED_TYPE:projects.client_id",
+      "id": "MIXED_TYPE:events.organizer_id",
       "type": "MIXED_TYPE",
       "severity": "high",
-      "collection": "projects",
-      "path": "client_id",
-      "reference_id": "projects.client_id->clients",
+      "collection": "events",
+      "path": "organizer_id",
+      "reference_id": "events.organizer_id->organizers",
       "count": 21,
       "ratio": 0.0808,
       "guidance": "Mixed ObjectId and string values: $toObjectId the string rows before $lookup.",
       "aliases": []
     },
     {
-      "id": "ORPHAN:batch_jobs.client_id",
+      "id": "ORPHAN:orders.organizer_id",
       "type": "ORPHAN",
       "severity": "high",
-      "collection": "batch_jobs",
-      "path": "client_id",
-      "reference_id": "batch_jobs.client_id->clients",
+      "collection": "orders",
+      "path": "organizer_id",
+      "reference_id": "orders.organizer_id->organizers",
       "count": 36,
       "ratio": 0.12,
-      "guidance": "Rows point at clients that do not exist: use $lookup then filter, expect empty joins.",
+      "guidance": "Rows point at organizers that do not exist: use $lookup then filter, expect empty joins.",
       "aliases": []
     },
     {
-      "id": "MIXED_TYPE:batch_assets.run_ids",
+      "id": "MIXED_TYPE:tickets.session_ids",
       "type": "MIXED_TYPE",
       "severity": "high",
-      "collection": "batch_assets",
-      "path": "run_ids",
-      "reference_id": "batch_assets.run_ids->workflow_runs",
-      "count": 145,
-      "ratio": 0.1202,
-      "guidance": "About 12% of run_ids elements are hex strings, not ObjectIds: convert before $lookup.",
+      "collection": "tickets",
+      "path": "session_ids",
+      "reference_id": "tickets.session_ids->sessions",
+      "count": 144,
+      "ratio": 0.1196,
+      "guidance": "About 12% of session_ids elements are hex strings, not ObjectIds: convert before $lookup.",
       "aliases": []
     },
     {
-      "id": "ORPHAN:workflow_qc_results.node_id",
+      "id": "ORPHAN:feedback.checkin_id",
       "type": "ORPHAN",
       "severity": "medium",
-      "collection": "workflow_qc_results",
-      "path": "node_id",
-      "reference_id": "workflow_qc_results.node_id->workflow_run_nodes",
+      "collection": "feedback",
+      "path": "checkin_id",
+      "reference_id": "feedback.checkin_id->checkins",
       "count": 15,
       "ratio": 0.03,
-      "guidance": "About 3% of QC rows reference deleted nodes: inner joins silently drop them.",
+      "guidance": "About 3% of feedback rows reference deleted check-ins: inner joins silently drop them.",
       "aliases": []
     },
     {
-      "id": "NAMING_DRIFT:clients",
+      "id": "NAMING_DRIFT:organizers",
       "type": "NAMING_DRIFT",
       "severity": "medium",
-      "collection": "clients",
+      "collection": "organizers",
       "path": null,
       "reference_id": null,
       "count": 2,
       "ratio": 0.0,
-      "guidance": "clients is referenced as client_id and as client: query both names.",
+      "guidance": "organizers is referenced as organizer_id and as organizer: query both names.",
       "aliases": [
-        "client",
-        "client_id"
+        "organizer",
+        "organizer_id"
       ]
     },
     {
-      "id": "ARRAY_INDEX:storyboards.shot_index",
+      "id": "ARRAY_INDEX:seating_charts.section_index",
       "type": "ARRAY_INDEX",
       "severity": "medium",
-      "collection": "storyboards",
-      "path": "shot_index",
+      "collection": "seating_charts",
+      "path": "section_index",
       "reference_id": null,
       "count": 220,
       "ratio": 1.0,
-      "guidance": "shot_index is a position in shots[], not a document reference.",
+      "guidance": "section_index is a position in sections[], not a document reference.",
       "aliases": []
     }
   ]

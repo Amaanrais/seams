@@ -1,5 +1,5 @@
 [project]
-name = "seams"
+name = "seams-mongo"
 version = "0.1.0"
 description = "Infer how MongoDB collections reference each other and give AI agents a queryable join map in Relate."
 readme = "README.md"
@@ -11,6 +11,7 @@ license-files = ["LICENSE"]
 keywords = ["relate", "neo4j", "mongodb", "mcp", "ai-agents"]
 requires-python = ">=3.12"
 dependencies = [
+    "inflection>=0.6.1",
     "pymongo>=4.20.2",
     "relate-db==1.5.0",
     "typer>=0.29.3",
@@ -25,6 +26,9 @@ seams = "seams:main"
 [build-system]
 requires = ["uv_build>=0.11.32,<0.12.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "seams"
 
 [dependency-groups]
 dev = [

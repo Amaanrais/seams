@@ -20,9 +20,14 @@ runner = CliRunner()
 def demo(tmp_path_factory) -> dict:
     root = tmp_path_factory.mktemp("demo")
     store, out = root / "seams.rl", root / "DATABASE.md"
-    result = runner.invoke(app, ["demo", "--store", str(store), "--out", str(out), "--json"])
+    result = runner.invoke(app, ["demo", "--store", str(store), "--out", str(out),
+                                 "--map", str(root / "graph.html"), "--json"])
     assert result.exit_code == 0, result.output
-    return {"store": store, "out": out, "json": json.loads(result.output)}
+    return {"store": store, "out": out, "map": root / "graph.html", "json": json.loads(result.output)}
+
+
+def test_demo_writes_the_map(demo) -> None:
+    assert "Seams join map" in demo["map"].read_text()
 
 
 def test_ten_collections(demo) -> None:
@@ -42,8 +47,8 @@ def test_hazard_counts(demo) -> None:
     assert counts["ARRAY_INDEX"] == 1
 
 
-INTENDED = ["batch_jobs", "batch_assets", "workflow_runs", "workflow_run_nodes",
-            "workflow_qc_results"]
+INTENDED = ["orders", "tickets", "sessions", "checkins",
+            "feedback"]
 
 
 def _chain(p) -> list[str]:
@@ -51,27 +56,27 @@ def _chain(p) -> list[str]:
 
 
 def test_intended_path_is_among_candidates_and_ambiguity_flagged(demo) -> None:
-    found = find_join_paths(demo["store"], "batch_jobs", "workflow_qc_results", k=3)
+    found = find_join_paths(demo["store"], "orders", "feedback", k=3)
     assert len(found.paths) == 3
     assert INTENDED in [_chain(p) for p in found.paths]
     assert found.ambiguous
     costs = [p.cost for p in found.paths]
     assert any(c - costs[0] <= 0.1 for c in costs[1:])
-    shared = found.paths[0].steps[1]  # projects -> workflow_runs walks back down
-    assert shared.meaning == "every workflow_run in the same project"
+    shared = found.paths[0].steps[1]  # events -> sessions walks back down
+    assert shared.meaning == "every session in the same event"
     shown = demo["json"]["path"]["ambiguity"]
     assert shown["ambiguous"] and len(shown["candidates"]) == 3
 
 
-def test_via_batch_assets_returns_exactly_the_intended_path(demo) -> None:
-    found = find_join_paths(demo["store"], "batch_jobs", "workflow_qc_results", via="batch_assets")
+def test_via_tickets_returns_exactly_the_intended_path(demo) -> None:
+    found = find_join_paths(demo["store"], "orders", "feedback", via="tickets")
     assert _chain(found.paths[0]) == INTENDED and len(found.paths[0].steps) == 4
     shown = demo["json"]["path"]
     assert [shown["start"]] + [s["to_collection"] for s in shown["steps"]] == INTENDED
-    assert shown["via"] == "batch_assets"
+    assert shown["via"] == "tickets"
     coercion = shown["pipeline"][_coercion_index(shown["pipeline"])]["$addFields"][
-        "batch_assets.run_ids"]  # reached through the batch_assets alias
-    assert coercion["$map"]["input"] == "$batch_assets.run_ids"
+        "tickets.session_ids"]  # reached through the tickets alias
+    assert coercion["$map"]["input"] == "$tickets.session_ids"
     assert coercion["$map"]["in"]["$convert"]["to"] == "objectId"
 
 
@@ -84,26 +89,26 @@ def test_via_pipeline_notes_orphans_on_backward_hop(demo) -> None:
     flags = [s["$unwind"]["preserveNullAndEmptyArrays"]
              for s in shown["pipeline"] if "$unwind" in s]
     assert flags == [False, False, False, False]  # no forward hop has an ORPHAN hazard
-    assert any("workflow_qc_results" in n and "will not appear" in n for n in shown["notes"])
+    assert any("feedback" in n and "will not appear" in n for n in shown["notes"])
 
 
 def test_path_cli_prints_every_candidate_and_how_to_pick(demo) -> None:
     store = str(demo["store"])
-    out = runner.invoke(app, ["path", "batch_jobs", "workflow_qc_results", "--store", store])
+    out = runner.invoke(app, ["path", "orders", "feedback", "--store", store])
     assert out.exit_code == 0, out.output
     assert "ambiguous: choose by meaning or use --via" in out.output
-    assert out.output.count("candidate") >= 1 and "every workflow_run in the same project" in out.output
-    via = runner.invoke(app, ["path", "batch_jobs", "workflow_qc_results", "--via", "batch_assets",
+    assert out.output.count("candidate") >= 1 and "every session in the same event" in out.output
+    via = runner.invoke(app, ["path", "orders", "feedback", "--via", "tickets",
                               "--store", store, "--json"])
-    assert via.exit_code == 0 and json.loads(via.output)["via"] == "batch_assets"
+    assert via.exit_code == 0 and json.loads(via.output)["via"] == "tickets"
 
 
-def test_pipeline_coerces_batch_assets_run_ids(demo) -> None:
-    path = find_join_path(demo["store"], "batch_assets", "workflow_runs", max_hops=1)
-    assert path is not None and path.steps[0].local_field == "run_ids"
+def test_pipeline_coerces_tickets_session_ids(demo) -> None:
+    path = find_join_path(demo["store"], "tickets", "sessions", max_hops=1)
+    assert path is not None and path.steps[0].local_field == "session_ids"
     stages = render_pipeline(path, list_hazards(demo["store"]))
-    coercion = stages[0]["$addFields"]["run_ids"]
-    assert coercion["$map"]["input"] == "$run_ids"
+    coercion = stages[0]["$addFields"]["session_ids"]
+    assert coercion["$map"]["input"] == "$session_ids"
     assert coercion["$map"]["in"]["$convert"]["to"] == "objectId"
 
 
@@ -120,9 +125,11 @@ def test_demo_writes_database_md(demo) -> None:
 
 def test_demo_is_reproducible(demo, tmp_path: Path) -> None:
     again = tmp_path / "DATABASE.md"
-    result = runner.invoke(app, ["demo", "--store", str(tmp_path / "s.rl"), "--out", str(again)])
+    result = runner.invoke(app, ["demo", "--store", str(tmp_path / "s.rl"), "--out", str(again),
+                                 "--map", str(tmp_path / "g.html")])
     assert result.exit_code == 0, result.output
     assert again.read_text() == demo["out"].read_text()
     third = tmp_path / "third.md"
-    assert runner.invoke(app, ["demo", "--store", str(tmp_path / "t.rl"), "--out", str(third)]).exit_code == 0
+    assert runner.invoke(app, ["demo", "--store", str(tmp_path / "t.rl"), "--out", str(third),
+                              "--map", str(tmp_path / "g.html")]).exit_code == 0
     assert third.read_text() == again.read_text()

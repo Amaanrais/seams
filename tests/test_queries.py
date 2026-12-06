@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 import relate
 
+from seams.fixtures import SAMPLE_DIR
 from seams.hazards import detect_hazards
 from seams.infer import JsonIdResolver, infer_references
 from seams.models import ScanResult
@@ -16,7 +17,7 @@ from seams.profile import profile_json_dir
 from seams.store import write_scan
 
 ROOT = Path(__file__).resolve().parents[1]
-FIXTURES = ROOT / "fixtures" / "collections"
+FIXTURES = SAMPLE_DIR / "collections"
 DOC = ROOT / "docs" / "queries.md"
 BLOCK = re.compile(r"<!-- params: (?P<params>\{.*?\}) -->\s*```cypher\n(?P<query>.*?)```", re.S)
 QUERIES = [(json.loads(m["params"]), m["query"]) for m in BLOCK.finditer(DOC.read_text())]

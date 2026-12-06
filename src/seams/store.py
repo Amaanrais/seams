@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import json
+import os
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
+import inflection
 import relate
 
 from seams.models import (
@@ -39,9 +41,23 @@ def _rows(con: Any, query: str, params: dict[str, Any] | None = None) -> list[Ro
 
 
 def write_scan(store_path: Path, scan: ScanResult) -> None:
-    """Replace the store's contents with this scan (nodes and relationships per CLAUDE.md)."""
-    path = Path(store_path)
-    path.parent.mkdir(parents=True, exist_ok=True)
+    """Replace the store's contents with this scan (nodes and relationships per CLAUDE.md).
+
+    Builds a new file beside the store and swaps it in with one rename, so readers (and
+    `seams serve`) never see a half-written store and never block the scan.
+    """
+    final = Path(store_path)
+    final.parent.mkdir(parents=True, exist_ok=True)
+    path = final.with_name(f".{final.stem}.{os.getpid()}.tmp.rl")  # .rl keeps single-file mode
+    path.unlink(missing_ok=True)
+    try:
+        _write_scan(path, scan)
+        os.replace(path, final)
+    finally:
+        path.unlink(missing_ok=True)
+
+
+def _write_scan(path: Path, scan: ScanResult) -> None:
 
     collections = [
         {"name": c.name, "doc_count": c.doc_count, "sampled": c.sampled}
@@ -340,13 +356,7 @@ def read_recipes(store_path: Path, start: str, end: str) -> PathSearch:
 
 
 def _singular(name: str) -> str:
-    if len(name) > 3 and name.endswith("ies"):
-        return name[:-3] + "y"
-    if len(name) > 3 and name.endswith("ses"):
-        return name[:-2]
-    if name.endswith("s") and not name.endswith("ss"):
-        return name[:-1]
-    return name
+    return inflection.singularize(name)
 
 
 def _describe_steps(steps: list[PathStep]) -> None:

@@ -11,7 +11,8 @@ import re
 from pathlib import Path
 from typing import Any, Iterable, Protocol
 
-from bson import ObjectId, json_util
+import inflection
+from bson import ObjectId
 
 from seams.models import (
     CollectionProfile,
@@ -19,6 +20,7 @@ from seams.models import (
     FieldProfile,
     Reference,
 )
+from seams.profile import load_json_docs
 
 HEX_RATIO_MIN = 0.8
 MIN_OVERLAP = 0.2          # below this a named candidate is forced weak; unnamed is dropped
@@ -50,9 +52,7 @@ class JsonIdResolver:
     def __init__(self, directory: Path) -> None:
         self._ids: dict[str, set[str]] = {}
         for file in sorted(Path(directory).glob("*.json")):
-            docs = json_util.loads(file.read_text(encoding="utf-8"))
-            if isinstance(docs, dict):
-                docs = [docs]
+            docs = load_json_docs(file)
             self._ids[file.stem] = {
                 _norm(d["_id"]) for d in docs if isinstance(d, dict) and "_id" in d
             }
@@ -88,19 +88,18 @@ class MongoIdResolver:
 # --- name handling -----------------------------------------------------------------------
 
 
-def _singular(token: str) -> str:
-    if len(token) > 3 and token.endswith("ies"):
-        return token[:-3] + "y"
-    if len(token) > 3 and token.endswith("ses"):
-        return token[:-2]
-    if len(token) > 1 and token.endswith("s") and not token.endswith("ss"):
-        return token[:-1]
-    return token
+def _forms(token: str) -> frozenset[str]:
+    """The token and its singular, so movies matches movie and people matches person."""
+    return frozenset({token, inflection.singularize(token)})
 
 
-def _tokens(name: str) -> list[str]:
+def _tokens(name: str) -> list[frozenset[str]]:
     snake = _CAMEL.sub("_", name).lower()
-    return [_singular(t) for t in snake.split("_") if t]
+    return [_forms(t) for t in snake.split("_") if t]
+
+
+def _same(a: list[frozenset[str]], b: list[frozenset[str]]) -> bool:
+    return len(a) == len(b) and all(x & y for x, y in zip(a, b))
 
 
 def _stem(path: str) -> str | None:
@@ -110,24 +109,24 @@ def _stem(path: str) -> str | None:
     return m.group("stem") if m else None
 
 
-def _name_tier(stem_tokens: list[str], collection: str) -> int | None:
+def _name_tier(stem_tokens: list[frozenset[str]], collection: str) -> int | None:
     """0 = whole name, 1 = trailing tokens, 2 = leading tokens, 3 = inside; None = no match."""
     col = _tokens(collection)
     n = len(stem_tokens)
     if not n or n > len(col):
         return None
-    if stem_tokens == col:
+    if _same(stem_tokens, col):
         return 0
-    if col[-n:] == stem_tokens:
+    if _same(col[-n:], stem_tokens):
         return 1
-    if col[:n] == stem_tokens:
+    if _same(col[:n], stem_tokens):
         return 2
-    if any(col[i : i + n] == stem_tokens for i in range(len(col) - n + 1)):
+    if any(_same(col[i : i + n], stem_tokens) for i in range(len(col) - n + 1)):
         return 3
     return None
 
 
-def _name_tokens(path: str) -> list[str]:
+def _name_tokens(path: str) -> list[frozenset[str]]:
     stem = _stem(path)
     return _tokens(stem if stem is not None else path.rsplit(".", 1)[-1])
 

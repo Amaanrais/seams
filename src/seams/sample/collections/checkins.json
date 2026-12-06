@@ -1,0 +1,6502 @@
+[
+  {
+    "_id": {
+      "$oid": "6c3566811ab5c4681fa5472c"
+    },
+    "session_id": {
+      "$oid": "5081b6d3f3b59f47de1074e6"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-02T06:03:12Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "5c571546efd1808f527ac659"
+    },
+    "session_id": {
+      "$oid": "95d98d8f431e97b5780b09c6"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-01T01:47:10Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "a9040bd6683440b254560a16"
+    },
+    "session_id": {
+      "$oid": "9de256d4377176d5d5a34864"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-04T05:43:44Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "61c602eb9b0d2f172162b82e"
+    },
+    "session_id": {
+      "$oid": "fa57998dce2936689cdec110"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-14T02:27:58Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "8f825597e47d6aa01f6a3cf7"
+    },
+    "session_id": {
+      "$oid": "2134287dc78061a72a50e104"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-01-05T01:17:44Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "646750a3572be15f4d70d975"
+    },
+    "session_id": {
+      "$oid": "fcd205da6d412d77af6d6575"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-06T19:42:36Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "9fd659d69fd84eae9ee96ea4"
+    },
+    "session_id": {
+      "$oid": "f4140161e881a5a719f893c9"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-18T06:21:05Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "d1cef4bca0e8fa2191147c4f"
+    },
+    "session_id": {
+      "$oid": "e51bc68e8ad6523cde8b2031"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-02T03:35:42Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "23ac912d33256a478ff6f223"
+    },
+    "session_id": {
+      "$oid": "9de256d4377176d5d5a34864"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-10T18:35:56Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "9b99d4d5f4d73030cd2ed645"
+    },
+    "session_id": {
+      "$oid": "4535d0953455cd4d885e7d7e"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-04-25T12:58:07Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "fb2b93b200848970023bb943"
+    },
+    "session_id": {
+      "$oid": "7757edfaf346520b1949410a"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-18T22:16:00Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "29c1155d1ad64e596f13bac5"
+    },
+    "session_id": {
+      "$oid": "1454a155d89dd6633711a0b9"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-24T15:15:26Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "45d8e1af4f49ecd4e639a42b"
+    },
+    "session_id": {
+      "$oid": "7acdeec1df8d476a6761052b"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-30T18:48:16Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "ed02b7897c10979138ffed35"
+    },
+    "session_id": {
+      "$oid": "648fd7a42ebf318f1a86cc15"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-15T17:32:34Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "16b097cf22b798ae5e71d8cb"
+    },
+    "session_id": {
+      "$oid": "2c6ab96c75bda6b923aec57f"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-13T21:21:34Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "84fdeef76cc2f6805964368d"
+    },
+    "session_id": {
+      "$oid": "3fe6d27133ad982fa03d3f3e"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-15T10:47:48Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "cfd26583d621fec54be0f135"
+    },
+    "session_id": {
+      "$oid": "72fd5e19cd6bd0d191910094"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-07-01T15:10:11Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "aafa0c0881e802ec8f2e841d"
+    },
+    "session_id": {
+      "$oid": "ca895faa5dc39a18da6a01d5"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-03T02:24:20Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "de59a7792fefca23b47d9d77"
+    },
+    "session_id": {
+      "$oid": "519f0b35b91d4f48f18dd1b0"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-25T13:55:36Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "5db8be60fca986a826c7a096"
+    },
+    "session_id": {
+      "$oid": "616fd497bd10672c9592e355"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-30T08:28:50Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "1b1525a1ced4df5b135a8cde"
+    },
+    "session_id": {
+      "$oid": "724b7e0636d140b828fe12ff"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-13T15:48:18Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "83b7af5521203056a38cdba5"
+    },
+    "session_id": {
+      "$oid": "96c5094e03e96b2953c30bb4"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-20T00:50:38Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "d7b2a9293fe882776da6f98b"
+    },
+    "session_id": {
+      "$oid": "38cc3737fd9854ba252e47e3"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-06-20T11:51:27Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "364eda9db19fd974d683f497"
+    },
+    "session_id": {
+      "$oid": "8a9993e4fe01f7a52885c96a"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-18T22:12:00Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "09b83a66f7043c79a35787d5"
+    },
+    "session_id": {
+      "$oid": "639fb34e6d8e1620e423b835"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-08T22:19:11Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "7754d79996307f56efe4887b"
+    },
+    "session_id": {
+      "$oid": "0fbfd485f4f63e27975a241e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-04-27T13:49:04Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "5d1984f80042d2ed246e9fe0"
+    },
+    "session_id": {
+      "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-02-11T21:17:03Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "7467076da69c29c64fd7f444"
+    },
+    "session_id": {
+      "$oid": "c3f95ff0560a6ca57588c558"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-19T07:52:10Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "089bfd2902d31f839030982a"
+    },
+    "session_id": {
+      "$oid": "0603c69a4856e0ad8b61b353"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-09-28T22:23:48Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "3d6ace32451a95f36b06f1f8"
+    },
+    "session_id": {
+      "$oid": "bf8a62a1b83ffed837408db6"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-20T10:40:12Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "072149557cafdfc9c0e0bcf5"
+    },
+    "session_id": {
+      "$oid": "e51bc68e8ad6523cde8b2031"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-01T02:38:17Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "defb0cc4dec836248b6c2ecd"
+    },
+    "session_id": {
+      "$oid": "20a03bf5738c8a17aaa2bbb7"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-03T18:55:49Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "d813e975ae423700c5929aa8"
+    },
+    "session_id": {
+      "$oid": "f6c0c721c8cdf5e549ba12ca"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-08T19:47:38Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "da12ba4e4a799314bc87412f"
+    },
+    "session_id": {
+      "$oid": "ccf88e131f3fd71d31cf9fd1"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-19T12:55:49Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "1fdf60b965caa63e7e957527"
+    },
+    "session_id": {
+      "$oid": "3c2eb2d112615abdcb94217d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-26T08:20:08Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "e038337a8cd6c9287d093f58"
+    },
+    "session_id": {
+      "$oid": "96c5094e03e96b2953c30bb4"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-02T12:46:42Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "8048e064d93ae3b21bde6536"
+    },
+    "session_id": {
+      "$oid": "fade1ded1b1e1a6e57ce6d48"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-27T03:17:30Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "421acbb41157243e20a657c3"
+    },
+    "session_id": {
+      "$oid": "647c45156000f98eedc3c9c0"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-19T21:43:44Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "e2de56c34b5b6def11c72e22"
+    },
+    "session_id": {
+      "$oid": "6e29245e390045d22752e44e"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-20T23:33:53Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "9daaf9ba913468df0b17b26c"
+    },
+    "session_id": {
+      "$oid": "94243d6e71172d1d989a189e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-07-27T10:18:51Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "bb49cc5806d7017db2097dab"
+    },
+    "session_id": {
+      "$oid": "fc9a41002a6b09d0c76ff376"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-11T10:41:29Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "4de7b5e2a51ec89b42e59b2d"
+    },
+    "session_id": {
+      "$oid": "dd6899c461b1d6cf039170b2"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-24T08:33:53Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "c1780057696a5f8031bcbfd2"
+    },
+    "session_id": {
+      "$oid": "ddd0981438ad57d7b0ecaa75"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-08-21T16:40:15Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "842cef65fd4e22ea40f1c713"
+    },
+    "session_id": {
+      "$oid": "1e49bca2498df728bcf7fe05"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-23T14:59:52Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "89d61e30e6d4530ba0521336"
+    },
+    "session_id": {
+      "$oid": "1052a9188f989ac289a29613"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-06T01:25:40Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "262f52623c7d6fa788540c2e"
+    },
+    "session_id": {
+      "$oid": "ba3c5f1c3b0d6728f404e63f"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-04-21T16:03:29Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "65570663cdafdeac4f143fd2"
+    },
+    "session_id": {
+      "$oid": "37deb96f75c0b31d898ac5fe"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-12T08:52:40Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "87e3f42d29f2dd29337ef165"
+    },
+    "session_id": {
+      "$oid": "1865740c6d7ad3ef95c2ede4"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-02-11T08:00:16Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "0b0565ce08ed27159041a658"
+    },
+    "session_id": {
+      "$oid": "cae84b111746d4de974f700b"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-02-09T09:09:50Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "719acadc1f948b672a78b5cd"
+    },
+    "session_id": {
+      "$oid": "def69bc3c5e07d1834db16a0"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-04T11:32:43Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "8d12f520895f1e9368d0c881"
+    },
+    "session_id": {
+      "$oid": "1fc0fb2373316d3c7299a71c"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-26T14:02:14Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "66a1737ce79060a7cd62bdf5"
+    },
+    "session_id": {
+      "$oid": "212f7b816a328b201585197c"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-14T01:35:06Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "bb73f40d5e6d8e4d6391cb6c"
+    },
+    "session_id": {
+      "$oid": "72fd5e19cd6bd0d191910094"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-04T06:24:01Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "4de4879aebbf9fcea04a6bcd"
+    },
+    "session_id": {
+      "$oid": "54357373dfa946e819c4913f"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-25T18:59:01Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "0c653a79a82b47b6d6b8c655"
+    },
+    "session_id": {
+      "$oid": "ab3d1dda0fba129412baeb90"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-22T16:45:30Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "b72e16c9f86dc82db66a11fb"
+    },
+    "session_id": {
+      "$oid": "ba3c5f1c3b0d6728f404e63f"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-10-23T00:05:08Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "eaeaccdee260baac337a7b14"
+    },
+    "session_id": {
+      "$oid": "575bf77b6cfd345f185f81f8"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-11T22:08:45Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "b74414978b930142c0c49632"
+    },
+    "session_id": {
+      "$oid": "900aaf6e6c3d63bcbf296dce"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-10-10T13:59:29Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "b9d2546f715a6d0c28b8fa76"
+    },
+    "session_id": {
+      "$oid": "ce5330ad97f2c215800f851e"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-02-17T04:56:29Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "a9fdd2753389fa5d0c9ed10c"
+    },
+    "session_id": {
+      "$oid": "be6f827caaa10042deaf60fe"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-24T10:05:31Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "6fd7fa6c90e46356708eccac"
+    },
+    "session_id": {
+      "$oid": "1923173b7decdca0c75241f1"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-07-30T18:46:57Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "4321c12d81c1114bc5d65c5b"
+    },
+    "session_id": {
+      "$oid": "41efce4293239f816471fd10"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-06-23T12:11:58Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "def9344c2dc3cfa2df111e09"
+    },
+    "session_id": {
+      "$oid": "94243d6e71172d1d989a189e"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-19T17:45:35Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "436d5f09fc36018804271abd"
+    },
+    "session_id": {
+      "$oid": "98b7def2fe08eb1c357c0551"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-10T01:17:45Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "54caf4889be83518bd1d4520"
+    },
+    "session_id": {
+      "$oid": "dc8c92626e1009f301f9751d"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-09-03T19:14:31Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "e79a5c6e9f1489e4167e5246"
+    },
+    "session_id": {
+      "$oid": "6d34e143e4032b0c432e1d4c"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-25T13:52:13Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "3e627d3eded834ebd7a558d3"
+    },
+    "session_id": {
+      "$oid": "b050c857b52a834a60a46b5e"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-23T07:55:16Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "3dfc5a759272670a7edf9713"
+    },
+    "session_id": {
+      "$oid": "c4c8853e65a0633f6d31103c"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-01-15T20:51:51Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "0a97fe9b976712fa15a04bb9"
+    },
+    "session_id": {
+      "$oid": "3ba28334526d38e3aa745f8b"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-29T07:41:13Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "80bef2faeec0b3b931ef2914"
+    },
+    "session_id": {
+      "$oid": "f3348a5293e49192a78c0419"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-10-18T23:40:28Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "89eb2a6ca0de966678ecba05"
+    },
+    "session_id": {
+      "$oid": "bed8de48f7b04c584c67f259"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-10T18:05:24Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "a62724a7259920be956507e2"
+    },
+    "session_id": {
+      "$oid": "91f9fc555ef39020f8593708"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-15T05:09:49Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "b58e0f31cf2e26926d4ecf42"
+    },
+    "session_id": {
+      "$oid": "31f17ea9ce4f767f210c817d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-19T15:11:45Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "3ab6afda187631cbb88e663e"
+    },
+    "session_id": {
+      "$oid": "af58dd164674c0cc66f4f09f"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-26T08:08:09Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "222e11794bf41737ac7bbec2"
+    },
+    "session_id": {
+      "$oid": "609ccc6d8d56b39951b39942"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-18T01:19:51Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "d2413fc701eb8a2f3fe4df46"
+    },
+    "session_id": {
+      "$oid": "970df24430c51d98fe1973a8"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-18T18:20:52Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "5f470f661224e5e81715672e"
+    },
+    "session_id": {
+      "$oid": "0fbfd485f4f63e27975a241e"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-16T21:33:22Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "a9213d6837e30635d1c3ca04"
+    },
+    "session_id": {
+      "$oid": "851df8be9812a710f24f9f20"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-13T05:40:01Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "383d5746879a5d444e8c6276"
+    },
+    "session_id": {
+      "$oid": "be6f827caaa10042deaf60fe"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-04T13:27:37Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "55aba838c01d8e39556da004"
+    },
+    "session_id": {
+      "$oid": "ccc607528939dc6683b1c196"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-03-27T20:24:26Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "aecf839c0050af4929f468ba"
+    },
+    "session_id": {
+      "$oid": "a25fe06fc8c5352e0746396a"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-28T21:30:52Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "ac3db76b0f7680a20b0b6198"
+    },
+    "session_id": {
+      "$oid": "1b3220b09e9fc41070d972de"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-01T02:06:39Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "03230cee079ec28e0b9b3703"
+    },
+    "session_id": {
+      "$oid": "1be3ead8e6175ff900a382c9"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-05T03:17:12Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "66cb97d2be16c371d1f6da26"
+    },
+    "session_id": {
+      "$oid": "17e6a19eab218561281f714d"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-13T18:46:50Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "8ae7408826219eb2b7ff852b"
+    },
+    "session_id": {
+      "$oid": "1e5fffdcbfca7587210f391e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-04-10T07:13:39Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "209e42085d8923a99bc92fda"
+    },
+    "session_id": {
+      "$oid": "c81c717cc3476b838d594e97"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-03T04:55:33Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "070bb38ff17f25fc21876558"
+    },
+    "session_id": {
+      "$oid": "b6524838d2b2ebe275b48f4b"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-18T11:58:00Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "da54835ec816d54d29eab44a"
+    },
+    "session_id": {
+      "$oid": "e1bfb2ff3a948a4769e9d6e0"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-25T08:16:38Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "1839a677358b91074f18e927"
+    },
+    "session_id": {
+      "$oid": "fc91a4aead3e9d5c2ef698f1"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-06T18:04:34Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "b02f045a67ca9c9059cd786e"
+    },
+    "session_id": {
+      "$oid": "eaeb2eed357d56d765482d55"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-19T19:26:51Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "7cd1728e68317abe1b3ea27d"
+    },
+    "session_id": {
+      "$oid": "ccf88e131f3fd71d31cf9fd1"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-07-28T18:43:38Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "73b6e06094546c9bcfcee5f2"
+    },
+    "session_id": {
+      "$oid": "db3e9036075a303de52e127b"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-02-07T15:55:02Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "86dce2377c1818369d4afcfd"
+    },
+    "session_id": {
+      "$oid": "9fe1cc9cf906dd8a4f3b4293"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-04-23T08:55:40Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "96a569ddfbecbb2862e551c4"
+    },
+    "session_id": {
+      "$oid": "7f8c70a379e76565d9fd661c"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-05T18:40:36Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "4f8494680d491e5a53f253c0"
+    },
+    "session_id": {
+      "$oid": "6bb9cd452c35755c0b45656b"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-21T17:24:04Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "6e6dc4517f773fc50004f95c"
+    },
+    "session_id": {
+      "$oid": "b36e5ac28df97e09334e01a9"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-15T23:06:53Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "c63fd2f5435214a2d54002c3"
+    },
+    "session_id": {
+      "$oid": "5081b6d3f3b59f47de1074e6"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-15T01:49:07Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "7c785288457965640b1aa039"
+    },
+    "session_id": {
+      "$oid": "a4a8a432fbd5ba485adf942c"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-07-12T04:10:47Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "7110c376d7de4949f3ce7dd3"
+    },
+    "session_id": {
+      "$oid": "54357373dfa946e819c4913f"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-10T23:36:00Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "2c18d549f8b7da0093c75c88"
+    },
+    "session_id": {
+      "$oid": "3fe6d27133ad982fa03d3f3e"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-24T07:04:07Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "ad1bfca73dee192c4b24f0ae"
+    },
+    "session_id": {
+      "$oid": "8879c05be2ebb84b6431333d"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-14T07:27:46Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "4b98086be74668f91db7136b"
+    },
+    "session_id": {
+      "$oid": "f2c324e11178efcfb62149c4"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-09-05T03:50:06Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "d7a76e9ee6af64390a757923"
+    },
+    "session_id": {
+      "$oid": "211975ba7e92c84aba314ab5"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-15T11:40:00Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "a94c7d99ccd61192060d6ebb"
+    },
+    "session_id": {
+      "$oid": "44e8234c96e3db3529bc02dc"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-07T05:24:31Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "131efc3f6a0c9d2a2a0cbe91"
+    },
+    "session_id": {
+      "$oid": "b6ff8b02ee51b6b7cb3166ce"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-23T18:43:33Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "5e2facf393b6cb5e3af2d005"
+    },
+    "session_id": {
+      "$oid": "764dfaee7ac9fbeb158f707b"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-09-12T00:48:12Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "90a1538d4de1e6826e4a0add"
+    },
+    "session_id": {
+      "$oid": "79a106fd172c16de1a217a86"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-27T18:42:55Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "93771ab95713e9dffec4433d"
+    },
+    "session_id": {
+      "$oid": "ca247e5be9d7ac17cac08c53"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-04T19:42:28Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "a00d9e52a55af521fcdc004b"
+    },
+    "session_id": {
+      "$oid": "42cb6d0d99b6c3ec9c779089"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-22T09:26:51Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "95dd0f76eeaa8d75f165bb3e"
+    },
+    "session_id": {
+      "$oid": "3c2eb2d112615abdcb94217d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-22T07:08:50Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "9f0af8cb92de472d6cc409f9"
+    },
+    "session_id": {
+      "$oid": "17e6a19eab218561281f714d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-09-07T02:05:16Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "e66dbecd7830a09a7d017fd6"
+    },
+    "session_id": {
+      "$oid": "48d80b0523afd589b0647c53"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-04-06T02:17:34Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "1906d8b8b9b264f6e92ee111"
+    },
+    "session_id": {
+      "$oid": "c69bfea1eab31f70af343ebc"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-13T13:16:05Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "008247ad7856066863d2f7dd"
+    },
+    "session_id": {
+      "$oid": "8c5a4e6cdecf1817e25ea9c1"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-30T15:24:05Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "067d75c87262c66a959f23f5"
+    },
+    "session_id": {
+      "$oid": "1142093117fed9f640c42748"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-28T16:23:07Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "c3543eb7bf07cfc6d2d6629b"
+    },
+    "session_id": {
+      "$oid": "9c71c83d7ef50cd561342fc6"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-10-05T14:05:07Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "9eeb42705334167bd9ace7d3"
+    },
+    "session_id": {
+      "$oid": "7e4bd5986a00069687ae8a3c"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-24T18:36:49Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "1254fd65dcf90bd4044983d2"
+    },
+    "session_id": {
+      "$oid": "7e4bd5986a00069687ae8a3c"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-22T02:53:03Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "1db674b7b36c69ed9093f582"
+    },
+    "session_id": {
+      "$oid": "b36e5ac28df97e09334e01a9"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-20T21:31:27Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "ab9694c99930c21fbd09871a"
+    },
+    "session_id": {
+      "$oid": "c2a665b25cf9b8873d4687d7"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-22T08:31:00Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "677aeac05783a7cad3db9d1c"
+    },
+    "session_id": {
+      "$oid": "7d4b78247bc1ae69dd5e9ce4"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-23T07:41:48Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "1bcf12a8fd66ff5667d75624"
+    },
+    "session_id": {
+      "$oid": "639fb34e6d8e1620e423b835"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-23T14:08:02Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "ea3add1830907c5478715ca4"
+    },
+    "session_id": {
+      "$oid": "af58dd164674c0cc66f4f09f"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-06-27T23:07:30Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "59fcd77d8800a4c0f685a63e"
+    },
+    "session_id": {
+      "$oid": "598b80f546ba799936c61554"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-13T23:47:57Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "81066fb04407d6718b36a654"
+    },
+    "session_id": {
+      "$oid": "5f9519f0d15f576dd15d16a4"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-29T16:23:14Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "729977916efe794629712c98"
+    },
+    "session_id": {
+      "$oid": "7acdeec1df8d476a6761052b"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-27T11:41:00Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "b193d6493b09a40606de9438"
+    },
+    "session_id": {
+      "$oid": "3b01733c9ad4e667fd3f0d3d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-21T20:50:05Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "53488d4ada72814ef6e1ddf1"
+    },
+    "session_id": {
+      "$oid": "cc6ddf241164c32e62056c41"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-09T10:47:15Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "ad87034e6d44ac79b2558cb6"
+    },
+    "session_id": {
+      "$oid": "e46684ebc613a4edd7322674"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-25T12:28:38Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "f94b65beb37f21ce9bedf0b1"
+    },
+    "session_id": {
+      "$oid": "b1e2691f7ba85c78241cb7b5"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-24T21:50:20Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "4119f1dbe5ad5c624ccade41"
+    },
+    "session_id": {
+      "$oid": "3ba28334526d38e3aa745f8b"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-01-11T21:01:21Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "fb954e95db8f8e4d2124fb25"
+    },
+    "session_id": {
+      "$oid": "3349f2f060c250ac9d400aa7"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-11T17:58:50Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "e9969cb86e0e33821449d6be"
+    },
+    "session_id": {
+      "$oid": "6624fae1e97395ec9ec27b21"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-07T14:44:46Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "dc64539eb4a966e66aff9f2b"
+    },
+    "session_id": {
+      "$oid": "6d34e143e4032b0c432e1d4c"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-02T12:52:39Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "00ae44dae1c74780d1b77550"
+    },
+    "session_id": {
+      "$oid": "cb90216f85a774a1e6740f6d"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-27T19:01:01Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "b500fca571814b2b0196ebde"
+    },
+    "session_id": {
+      "$oid": "065728f9f190a976822c2bad"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-10T02:43:43Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "5a8caae5db503f614bbfa403"
+    },
+    "session_id": {
+      "$oid": "9d65656c4d651bff7714a970"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-13T23:05:30Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "ebd32e4f518cd83435616c39"
+    },
+    "session_id": {
+      "$oid": "575bf77b6cfd345f185f81f8"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-08-25T08:56:50Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "752290ba8ee00dca008b9d1e"
+    },
+    "session_id": {
+      "$oid": "1d7263bb939a580f300372d7"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-19T10:50:04Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "931b9675c6b8c49113dfa6e9"
+    },
+    "session_id": {
+      "$oid": "3ba28334526d38e3aa745f8b"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-17T19:36:55Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "42c0a5c9669e2c866c27ece5"
+    },
+    "session_id": {
+      "$oid": "86c2c4d2cbabca24fd424d03"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-20T15:42:58Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "87e60baabf3c68084f850366"
+    },
+    "session_id": {
+      "$oid": "b6ff8b02ee51b6b7cb3166ce"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-08T23:18:11Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "d4de3311844a7f45270da48d"
+    },
+    "session_id": {
+      "$oid": "ed0fba82f021c76cc4a3bb69"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-28T19:59:54Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "d6926ef8785744cc515d540e"
+    },
+    "session_id": {
+      "$oid": "928a7048278a09ba493c5cad"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-23T02:14:09Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "b826a43e73f08d41ace019cc"
+    },
+    "session_id": {
+      "$oid": "f0b332c82ae7c23e4bef9b89"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-09-25T20:27:39Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "029a86db6c06be3e447c743a"
+    },
+    "session_id": {
+      "$oid": "6a1d54b88f476cd5a7ca0f9b"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-27T02:50:37Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "31b24c0ab67bb8fae772f09b"
+    },
+    "session_id": {
+      "$oid": "8248916c3aa9da3621f4a583"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-04-18T18:16:08Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "847c3cbeb0c4a43067fdbbbb"
+    },
+    "session_id": {
+      "$oid": "3f66c94fd940a3952abe936f"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-02-21T11:26:44Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "5ebc814d38db940f78ed2d35"
+    },
+    "session_id": {
+      "$oid": "86c2c4d2cbabca24fd424d03"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-16T10:54:32Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "b723ce94572c2f7ac37bda76"
+    },
+    "session_id": {
+      "$oid": "8879c05be2ebb84b6431333d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-20T20:07:34Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "3a7f3ecaf5a447a2ebb3b312"
+    },
+    "session_id": {
+      "$oid": "f9d0498e7c7e4d767fbfd2b5"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-15T04:59:10Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "6dcc5815957bdd79788f8832"
+    },
+    "session_id": {
+      "$oid": "96c5094e03e96b2953c30bb4"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-08-17T21:22:52Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "c7c729992726bb7cda3dca4c"
+    },
+    "session_id": {
+      "$oid": "1e252394d9f08898bcf627bb"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-08-14T21:57:47Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "bc9c73dc5b59ade798d48c1c"
+    },
+    "session_id": {
+      "$oid": "eeb0f406acde9ab603f9f90e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-07T13:43:15Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "449cc496f3ab46ce8df08aa2"
+    },
+    "session_id": {
+      "$oid": "22873dd9be15af3377696970"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-01T04:36:53Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "55dc2ac106383c687c58f299"
+    },
+    "session_id": {
+      "$oid": "65cced7e355e24c3efe87a5c"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-03T02:32:28Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "2cb62154eaf3dd813c37b87b"
+    },
+    "session_id": {
+      "$oid": "900aaf6e6c3d63bcbf296dce"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-08T14:26:31Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "cd9aa24386d004de039b3d88"
+    },
+    "session_id": {
+      "$oid": "cb64da97b7012c0fdfc71578"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-17T21:52:24Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "ba04af8f83b0c880bcc70d4f"
+    },
+    "session_id": {
+      "$oid": "b6ff8b02ee51b6b7cb3166ce"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-13T06:58:34Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "253319f2f65da32e6312d27c"
+    },
+    "session_id": {
+      "$oid": "c69bfea1eab31f70af343ebc"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-17T21:19:51Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "39f5eb7ef9f1c2292185c52d"
+    },
+    "session_id": {
+      "$oid": "42cb6d0d99b6c3ec9c779089"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-19T08:35:33Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "4b9b3518bb27e0eca8fdaddc"
+    },
+    "session_id": {
+      "$oid": "bd5501349b80c730227c30f2"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-05T17:30:00Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "5a0ae189e22393d2a685c22e"
+    },
+    "session_id": {
+      "$oid": "e69e3260fa8ba41626c6b101"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-24T06:18:07Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "615a953673aea44eeda17480"
+    },
+    "session_id": {
+      "$oid": "8d2f3acf047c13dc921b608a"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-25T15:33:25Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "88d7cc78aec6581aff884baf"
+    },
+    "session_id": {
+      "$oid": "0603c69a4856e0ad8b61b353"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-23T16:03:46Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "5ecd00ac27b693278e4ae252"
+    },
+    "session_id": {
+      "$oid": "c70baa426bd5a25e182b3b2f"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-25T15:20:28Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "0ceb2ac9ad98f92b531634da"
+    },
+    "session_id": {
+      "$oid": "c70baa426bd5a25e182b3b2f"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-09-15T07:47:36Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "d2d85f53a5bfeaf486223784"
+    },
+    "session_id": {
+      "$oid": "e3a385436b525884bd712150"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-08-20T03:56:32Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "0c8fba6a9b049ec776d3f9b9"
+    },
+    "session_id": {
+      "$oid": "cd940ffc13ac74505142a51f"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-04-13T01:59:24Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "d03f30ef076232dbfacb9dd5"
+    },
+    "session_id": {
+      "$oid": "31f17ea9ce4f767f210c817d"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-26T07:22:20Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "d1d06e5584a409baf8639b5a"
+    },
+    "session_id": {
+      "$oid": "3fe6d27133ad982fa03d3f3e"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-03T11:14:37Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "cc31da4eef52e06cb4893390"
+    },
+    "session_id": {
+      "$oid": "8902e7dc2239e8968320510e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-03T04:52:18Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "1902a3f017dc716788a0280e"
+    },
+    "session_id": {
+      "$oid": "44e8234c96e3db3529bc02dc"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-08T19:13:27Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "9d78d223a1aa98f97eb9f674"
+    },
+    "session_id": {
+      "$oid": "f5345a60d3ddd4d37f82ef99"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-01-08T13:33:47Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "d13cc433ec6667356b697ca9"
+    },
+    "session_id": {
+      "$oid": "cc6ddf241164c32e62056c41"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-25T11:42:22Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "b6d30f066f7c64521b88706d"
+    },
+    "session_id": {
+      "$oid": "564cbffeca04296872322746"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-07T11:36:19Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "87575a8f393730bdae4b0f33"
+    },
+    "session_id": {
+      "$oid": "8dc930f518860e13fa32c0ea"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-28T20:02:15Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "9299aa709b413ddbcb702246"
+    },
+    "session_id": {
+      "$oid": "295e5900800942dcf40f97a0"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-05T10:12:31Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "34db525347a40cb93b7ccc7a"
+    },
+    "session_id": {
+      "$oid": "7d4b78247bc1ae69dd5e9ce4"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-02T11:31:19Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "ee8dfec738a2cfa86d2bdb63"
+    },
+    "session_id": {
+      "$oid": "7ee8d5907ccfce734b3a79e6"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-09T03:33:15Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "176db7474d64a7fc3202519b"
+    },
+    "session_id": {
+      "$oid": "519f0b35b91d4f48f18dd1b0"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-24T00:52:22Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "26865d0e45b4bea388a8ba57"
+    },
+    "session_id": {
+      "$oid": "c10f644aa67d26fc993ef9da"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-24T11:30:45Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "e77271ec9da5c34882836c1c"
+    },
+    "session_id": {
+      "$oid": "fade1ded1b1e1a6e57ce6d48"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-19T04:53:12Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "236a1553166328fab35176c6"
+    },
+    "session_id": {
+      "$oid": "fc690f96622fd3ac7985fc19"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-28T22:37:22Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "96adfd9672cd814c7270f792"
+    },
+    "session_id": {
+      "$oid": "4535d0953455cd4d885e7d7e"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-02-04T04:16:03Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "ca2cc73ef675ed5305a49e92"
+    },
+    "session_id": {
+      "$oid": "23503dbfd78d70fb8035a39a"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-12T06:04:42Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "b56af1874d3a3bd1f0759a4a"
+    },
+    "session_id": {
+      "$oid": "6a1d54b88f476cd5a7ca0f9b"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-02-24T13:15:09Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "4d8d18c533b46811d7dae7de"
+    },
+    "session_id": {
+      "$oid": "1e86f0fd6e8445f8b18467b1"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-10-04T06:45:13Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "60c35f5068110bf54f9b7ada"
+    },
+    "session_id": {
+      "$oid": "a04316cf8bc74a9d6b704fda"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-18T05:05:27Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "0ccd232f1f903e52333de477"
+    },
+    "session_id": {
+      "$oid": "86c2c4d2cbabca24fd424d03"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-21T15:59:02Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "5cb1f032c5b37bad5734b0f8"
+    },
+    "session_id": {
+      "$oid": "4311f3c1ed2c890d382411f5"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-10T04:06:25Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "250266bfd032c4ee7e64ec05"
+    },
+    "session_id": {
+      "$oid": "5f83dabc290a0aa520dd7f05"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-07T10:06:46Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "448f656d8d70746572435ace"
+    },
+    "session_id": {
+      "$oid": "66e42734c39740de12dbbb48"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-07-25T05:01:14Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "9e33b9e9a43f59fdb5942383"
+    },
+    "session_id": {
+      "$oid": "8562c5fd1c68a66f0472096c"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-08-08T16:50:31Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "0736e3fe65a83608e1aeb4f5"
+    },
+    "session_id": {
+      "$oid": "b6d7ffdc9270760c12e732cd"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-29T06:04:03Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "1f845b48561b2793fcce7055"
+    },
+    "session_id": {
+      "$oid": "198a4daed1ff66b3af69b98d"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-13T05:25:09Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "6ff2b790b1b79617c2f966f9"
+    },
+    "session_id": {
+      "$oid": "2dd328256c5955a6e24ee53d"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-07-26T12:23:06Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "517570cc73c27483cb12a7d8"
+    },
+    "session_id": {
+      "$oid": "db3e9036075a303de52e127b"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-08-11T21:22:15Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "eb052b9c81cd71a608f431fe"
+    },
+    "session_id": {
+      "$oid": "c26e519690501299d1340916"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-25T22:01:57Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "5586526e367158d17d9ee046"
+    },
+    "session_id": {
+      "$oid": "3ac02a7e0ee829ee5249d456"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-14T23:23:17Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "727a83a62b0697547ed1b112"
+    },
+    "session_id": {
+      "$oid": "cb6649b740e792dabfd8796d"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-08-12T09:28:26Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "e66d3c74224318870b04f7c7"
+    },
+    "session_id": {
+      "$oid": "9ae9ff757761fdc280922e73"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-17T22:14:01Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "fa7ac666fb0422937d61374b"
+    },
+    "session_id": {
+      "$oid": "c69bfea1eab31f70af343ebc"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-01T10:34:26Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "478a2f025eaba8392ec78752"
+    },
+    "session_id": {
+      "$oid": "e59aeaca71b67df03b24c451"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-04-11T12:41:03Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "67b29995f88aaeac6c278dc4"
+    },
+    "session_id": {
+      "$oid": "c4c8853e65a0633f6d31103c"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-27T18:34:12Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "e4c657aaa0ed483378fd19c5"
+    },
+    "session_id": {
+      "$oid": "a559ed19fb1af15645c9a2a6"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-18T17:32:01Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "36a503de1bd7ac93601b1127"
+    },
+    "session_id": {
+      "$oid": "f429ee294a9240ce66405eba"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-22T01:24:10Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "b0777c2e555ad419f4a5b606"
+    },
+    "session_id": {
+      "$oid": "ed0fba82f021c76cc4a3bb69"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-16T07:43:29Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "89469820f06f428a9e943859"
+    },
+    "session_id": {
+      "$oid": "edeb725361ed476b175fe132"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-03T11:08:48Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "afa27da8776474357bb4a233"
+    },
+    "session_id": {
+      "$oid": "31f17ea9ce4f767f210c817d"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-14T18:36:36Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "7e80a43b4981b1ef48247deb"
+    },
+    "session_id": {
+      "$oid": "6bb9cd452c35755c0b45656b"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-01-11T14:25:16Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "75dbace0a3f91ce69452c3f1"
+    },
+    "session_id": {
+      "$oid": "e46684ebc613a4edd7322674"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-26T16:18:55Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "48dea671eaa016dee90173be"
+    },
+    "session_id": {
+      "$oid": "f4759e5b8a3baf07e244008e"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-23T00:08:49Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "c14e990ce84b6272519b4470"
+    },
+    "session_id": {
+      "$oid": "6e29245e390045d22752e44e"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-21T20:37:53Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "a8c4686143791897b00883d0"
+    },
+    "session_id": {
+      "$oid": "6790714400b3e980f35623ae"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-10T00:01:13Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "abedcce94db30b94ba087ab9"
+    },
+    "session_id": {
+      "$oid": "ca895faa5dc39a18da6a01d5"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-05T06:10:46Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "97d5aa3589cdcf1e1b70d1f0"
+    },
+    "session_id": {
+      "$oid": "0f1094d2cbaad5450cfb3090"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-08-23T21:35:44Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "a432ebbfdbc0cffe33051f51"
+    },
+    "session_id": {
+      "$oid": "eaeb2eed357d56d765482d55"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-23T16:23:38Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "fe1dbfcca8ddc4817baf1f5c"
+    },
+    "session_id": {
+      "$oid": "722858cc8328a3703df89f0d"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-17T13:45:22Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "7ac2e4f1ddebfa74f21b2204"
+    },
+    "session_id": {
+      "$oid": "c69bfea1eab31f70af343ebc"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-13T02:48:49Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "b45e29f696aa84db5eed9d19"
+    },
+    "session_id": {
+      "$oid": "e7a1fd9fe93cef8332ca0674"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-01T09:14:20Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "8961246fb62929f289f409d9"
+    },
+    "session_id": {
+      "$oid": "fac3be5ac435b21fa538380c"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-03-31T01:46:45Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "9f9c9e15fbc082a666c9c1a4"
+    },
+    "session_id": {
+      "$oid": "2c827af9f62d890f2fcbadea"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-07-03T01:24:26Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "f7fe88f3ef11d8f6d3cb5346"
+    },
+    "session_id": {
+      "$oid": "fa57998dce2936689cdec110"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-06T13:06:12Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "30430724412df0d85657be3f"
+    },
+    "session_id": {
+      "$oid": "46c35b95425ec4866e6bde38"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-04T14:26:22Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "b169c484e0c6df27507be523"
+    },
+    "session_id": {
+      "$oid": "af58dd164674c0cc66f4f09f"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-24T01:02:15Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "9596a90f61dba09839cb68cd"
+    },
+    "session_id": {
+      "$oid": "e0b9c094dd1f017b007fc990"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-14T16:31:15Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "e1fe275f2016189e7d56356a"
+    },
+    "session_id": {
+      "$oid": "bbef7a96a6744631ed51a61b"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-12T19:35:31Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "b90ab52c3bceb0efc4f2c284"
+    },
+    "session_id": {
+      "$oid": "c042cd48ec99b774706ecaf4"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-17T16:26:08Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "d418755d81370be15ad1c9ec"
+    },
+    "session_id": {
+      "$oid": "9fe1cc9cf906dd8a4f3b4293"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-01-12T15:26:06Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "3f623e3492435a4e4ce35567"
+    },
+    "session_id": {
+      "$oid": "b6ff8b02ee51b6b7cb3166ce"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-13T23:40:09Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "a5d231528f584a07884f84c8"
+    },
+    "session_id": {
+      "$oid": "85a3d9d5838f4e97aa865f10"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-01-12T01:36:36Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "ced2c208e1bc25bc653d3ddf"
+    },
+    "session_id": {
+      "$oid": "92ebdfa7f49c63a55e526dc9"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-19T01:24:22Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "5f7b8560b95933c331c93799"
+    },
+    "session_id": {
+      "$oid": "7d4b78247bc1ae69dd5e9ce4"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-07T22:05:37Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "2327a119cf01d30395334259"
+    },
+    "session_id": {
+      "$oid": "4cbb308bf35c9652ff6e58df"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-06-13T01:35:31Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "a0f0c61c35b7fef757c7c679"
+    },
+    "session_id": {
+      "$oid": "95593f8fc22a870a46ca9a94"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-07-28T10:39:36Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "5f6468225ad35edb65f96f9a"
+    },
+    "session_id": {
+      "$oid": "2c827af9f62d890f2fcbadea"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-01T06:43:33Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "9717eb796c4c3078aed748e6"
+    },
+    "session_id": {
+      "$oid": "05491a294a54eadab1932980"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-06T09:25:36Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "43873c8a59d4965ddcbff7f4"
+    },
+    "session_id": {
+      "$oid": "22873dd9be15af3377696970"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-10-06T04:32:32Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "606f507aa140287ef70aacbf"
+    },
+    "session_id": {
+      "$oid": "3f66c94fd940a3952abe936f"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-18T05:31:42Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "2bc62438149cc58341123b21"
+    },
+    "session_id": {
+      "$oid": "c6dd4acb843b9b3c81558cf1"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-29T14:17:43Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "43560a155f6341bebd1a4418"
+    },
+    "session_id": {
+      "$oid": "a1444368814ab9add71a502b"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-04-20T15:13:28Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "733cf01ad280f13fefc6e939"
+    },
+    "session_id": {
+      "$oid": "d0a8384da1f1e6aa2936a102"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-11T12:22:31Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "626c154d49d12054bfbce0b5"
+    },
+    "session_id": {
+      "$oid": "17e6a19eab218561281f714d"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-08-18T10:30:43Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "03d853842f39c193ba2ad6fc"
+    },
+    "session_id": {
+      "$oid": "8248916c3aa9da3621f4a583"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-08T08:39:35Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "ebf8f05fe08544a904342d25"
+    },
+    "session_id": {
+      "$oid": "1313bb4981d7e8b9b81a3431"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-14T07:00:10Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "6e91f0e75ed1bdccbf539162"
+    },
+    "session_id": {
+      "$oid": "7c5de4fa7c629fb6cee68fcc"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-18T20:31:32Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "d296aa03f2a998249b2777a2"
+    },
+    "session_id": {
+      "$oid": "616fd497bd10672c9592e355"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-04T20:52:46Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "6d7b91525497ff02b6467492"
+    },
+    "session_id": {
+      "$oid": "37deb96f75c0b31d898ac5fe"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-14T13:23:48Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "7054f3a0cd3e99de053926d1"
+    },
+    "session_id": {
+      "$oid": "c3f95ff0560a6ca57588c558"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-25T13:54:56Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "c77e04740b570e9f282a4743"
+    },
+    "session_id": {
+      "$oid": "23503dbfd78d70fb8035a39a"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-15T18:09:13Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "878b80477442cca7eb23bdc4"
+    },
+    "session_id": {
+      "$oid": "900aaf6e6c3d63bcbf296dce"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-11T23:26:26Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "ff515a4142a94a575ecc96ce"
+    },
+    "session_id": {
+      "$oid": "4b2dc1b11932cf5fca466551"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-27T19:38:02Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "2420d1743da0caa99872b418"
+    },
+    "session_id": {
+      "$oid": "9d65656c4d651bff7714a970"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-24T10:11:08Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "3d034b43787c2810a3272ec8"
+    },
+    "session_id": {
+      "$oid": "772535dcffed88d4af5340e9"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-07T10:36:06Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "a116faf6a7f0168b457d5020"
+    },
+    "session_id": {
+      "$oid": "fa97f7877c2af2643365b17a"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-27T15:35:19Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "b385ca1e4f42eb8ce03373b6"
+    },
+    "session_id": {
+      "$oid": "1923173b7decdca0c75241f1"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-16T00:05:34Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "d049db736973a86f16f9a48d"
+    },
+    "session_id": {
+      "$oid": "b6524838d2b2ebe275b48f4b"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-12T22:04:14Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "ba43edd1c1bdf5f0b745b8e2"
+    },
+    "session_id": {
+      "$oid": "ec154e35147bb62914ed7463"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-25T00:49:05Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "5ea0cb388520a2c659b64704"
+    },
+    "session_id": {
+      "$oid": "fba5bb6119421a4a0839ca8d"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-10-17T04:08:09Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "05108c8609f6d69930ffa9c7"
+    },
+    "session_id": {
+      "$oid": "c042cd48ec99b774706ecaf4"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-26T01:11:31Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "e3e0070cb3d6ddccb9ed7c88"
+    },
+    "session_id": {
+      "$oid": "8167540faa75b38546ab5d33"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-31T11:42:11Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "8b4e79f2d3d946ffe219e787"
+    },
+    "session_id": {
+      "$oid": "789da94bad35527949c75ee5"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-03-03T15:39:19Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "d27d2eaed416672a9e4989a2"
+    },
+    "session_id": {
+      "$oid": "198a4daed1ff66b3af69b98d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-29T20:52:21Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "f66851b7dcd1ec263e48738a"
+    },
+    "session_id": {
+      "$oid": "211975ba7e92c84aba314ab5"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-20T12:36:16Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "3882850c73be84f511fa19f8"
+    },
+    "session_id": {
+      "$oid": "8c934cbd9b7987a91c6b87cc"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-01T08:56:31Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "a792d5f864f7d76b6570cce4"
+    },
+    "session_id": {
+      "$oid": "e1d09bfe122fc47d4a3b80c3"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-06T00:31:25Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "b858b7b856292af0fe5acc4c"
+    },
+    "session_id": {
+      "$oid": "ddd0981438ad57d7b0ecaa75"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-08T14:33:29Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "8b1d468e62ec09ab4c5ec54f"
+    },
+    "session_id": {
+      "$oid": "198a387eab9a8cfedee67af8"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-08-27T02:40:01Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "841893f571c61a111d30290f"
+    },
+    "session_id": {
+      "$oid": "0d55e5737a30e445fe27f53e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-24T11:43:16Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "135e1e7b9a828bd27d560629"
+    },
+    "session_id": {
+      "$oid": "a87203d5d415e9d0b2d5eeab"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-01T22:36:17Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "db41d12841cd65a52a31446b"
+    },
+    "session_id": {
+      "$oid": "c929581bdfe8d62cd5d2cf36"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-17T02:21:04Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "589696d5984bb459835c0e12"
+    },
+    "session_id": {
+      "$oid": "a6ffadb2527c37b05d49ce5c"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-24T12:59:55Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "b4d29b1fdcc1d9b960075abd"
+    },
+    "session_id": {
+      "$oid": "3349f2f060c250ac9d400aa7"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-02-28T23:18:33Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "c27081710fe1742447cb17ac"
+    },
+    "session_id": {
+      "$oid": "c10f644aa67d26fc993ef9da"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-01-05T04:22:28Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "6ad9061ee15e47857038a84f"
+    },
+    "session_id": {
+      "$oid": "065728f9f190a976822c2bad"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-27T16:22:26Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "27ca3399009f9a78b039703b"
+    },
+    "session_id": {
+      "$oid": "858384250a112eb6cf28fa6c"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-04-27T01:13:29Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "2cfb8f8a85762fbea94c2b9c"
+    },
+    "session_id": {
+      "$oid": "4825c665e78fd5af88e55336"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-01-28T08:12:03Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "82ee16e9e35d52b8cf7e6457"
+    },
+    "session_id": {
+      "$oid": "5461a20dea3b24a11639adcb"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-01-16T21:52:59Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "8bb085d6343a20e4a1536541"
+    },
+    "session_id": {
+      "$oid": "0016f05595d15abca87ea7ee"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-01T04:20:04Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "e627c195cdee1f2baa6a51e0"
+    },
+    "session_id": {
+      "$oid": "ccc607528939dc6683b1c196"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-09T06:00:12Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "d1fb854a5493813908ccd885"
+    },
+    "session_id": {
+      "$oid": "1ef63f0641b6f6f94c727074"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-12T04:29:27Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "e127b1f585245b99173776dd"
+    },
+    "session_id": {
+      "$oid": "8167540faa75b38546ab5d33"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-09-16T05:24:57Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "9d9132d6b6fe9bb3bb2f97f6"
+    },
+    "session_id": {
+      "$oid": "71dd4e052249b7f22f5ee105"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-23T00:02:23Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "fdbced1aa6997bdd75271bc5"
+    },
+    "session_id": {
+      "$oid": "f6aadc7d07730eac708bec1a"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-10-12T10:51:36Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "7d799ce77c7f6d40416fe8a3"
+    },
+    "session_id": {
+      "$oid": "ab1d922d23e4753da0780df7"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-12T23:22:41Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "cb8217d6dadb51407a90abfb"
+    },
+    "session_id": {
+      "$oid": "78432784c18cdadc0304c12f"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-01-06T00:28:48Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "386f8db64e7555ce7dec4c7c"
+    },
+    "session_id": {
+      "$oid": "639fb34e6d8e1620e423b835"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-12T05:30:41Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "494f51972b5b0b6feda066aa"
+    },
+    "session_id": {
+      "$oid": "8248916c3aa9da3621f4a583"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-03T03:58:11Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "631e888fb0cc4c9b75a260d6"
+    },
+    "session_id": {
+      "$oid": "9de256d4377176d5d5a34864"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-24T14:10:52Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "151bd2de27bbdcec9004e5aa"
+    },
+    "session_id": {
+      "$oid": "d3060a5d69b3f2ab255f4da8"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-08-22T15:53:57Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "8fb8209727a594d6195e29cb"
+    },
+    "session_id": {
+      "$oid": "274eb736fc05c31708e9fc82"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-08-12T13:13:07Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "edbb121e42977bf7ae8397c3"
+    },
+    "session_id": {
+      "$oid": "b09a7ac36d3959f815459057"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-08-14T07:07:46Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "070895b564c15ee7ea03939a"
+    },
+    "session_id": {
+      "$oid": "a2d210c32359560de40131a4"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-06T22:56:19Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "7096340adbf1e8580597a7a5"
+    },
+    "session_id": {
+      "$oid": "5f9519f0d15f576dd15d16a4"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-28T22:26:08Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "458508ddeef3d38572ef8a09"
+    },
+    "session_id": {
+      "$oid": "6e29245e390045d22752e44e"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-10-17T02:11:00Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "7f458a6e6d1048ab580478e8"
+    },
+    "session_id": {
+      "$oid": "85a3d9d5838f4e97aa865f10"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-09T04:10:14Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "24542e0699d769a17bc329f2"
+    },
+    "session_id": {
+      "$oid": "1b3220b09e9fc41070d972de"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-24T12:13:03Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "c90149cd608e4307fa80a3ba"
+    },
+    "session_id": {
+      "$oid": "29009841ebc5b3126a3b6418"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-05-20T06:17:27Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "96a413584579355a85823cf9"
+    },
+    "session_id": {
+      "$oid": "cb64da97b7012c0fdfc71578"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-23T05:05:11Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "0f903c0ca13e135311e54c75"
+    },
+    "session_id": {
+      "$oid": "2fc95aa518e5a9163322afdd"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-13T04:57:23Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "fb0e2ccb94901c2991fe9935"
+    },
+    "session_id": {
+      "$oid": "2dd328256c5955a6e24ee53d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-09-09T18:28:19Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "fcd39ebdf0f6bc663f86d9c0"
+    },
+    "session_id": {
+      "$oid": "8b973811d27101910d811acd"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-07-14T02:48:46Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "6682715561df0f5ab091cc9d"
+    },
+    "session_id": {
+      "$oid": "eb08c6c44dbee180642f2a04"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-30T09:06:53Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "909324d4aa364b4e26adee19"
+    },
+    "session_id": {
+      "$oid": "7d4b78247bc1ae69dd5e9ce4"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-06T08:07:19Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "44cf1b504a442e9f3605487f"
+    },
+    "session_id": {
+      "$oid": "e5a280c676f98132938e87e1"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-21T19:41:31Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "7d0bc0331f18c243313e21db"
+    },
+    "session_id": {
+      "$oid": "e1a2af34d61bcb3e849966d4"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-17T03:46:19Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "664c4fcebea211707ada51e5"
+    },
+    "session_id": {
+      "$oid": "8167540faa75b38546ab5d33"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-07T10:56:11Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "49d013043cfe891cbb0f9630"
+    },
+    "session_id": {
+      "$oid": "fd6df481a4693e3819cd7096"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-16T13:22:24Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "a2476ea4c2f67b8f5201d44b"
+    },
+    "session_id": {
+      "$oid": "598b80f546ba799936c61554"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-29T00:53:39Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "4671e1653e1d549ef73415b2"
+    },
+    "session_id": {
+      "$oid": "9b9956378c028aed5cd6039c"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-06T06:12:45Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "eeb62fb67d851499229a29ea"
+    },
+    "session_id": {
+      "$oid": "5461a20dea3b24a11639adcb"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-07T03:29:27Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "49e25025587144b70bfc1457"
+    },
+    "session_id": {
+      "$oid": "188e8b9180eb370cf6f60d8d"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-04T02:02:27Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "f595d7eb62199f62253c871a"
+    },
+    "session_id": {
+      "$oid": "ab3d1dda0fba129412baeb90"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-25T03:27:38Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "8584f29126c382f8d8d10b15"
+    },
+    "session_id": {
+      "$oid": "c874f7bd3cdc7e9561e8e206"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-21T20:44:05Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "ba89f33ef4e3488caedaae27"
+    },
+    "session_id": {
+      "$oid": "830e61c7d67610658a5c3cdf"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-01-11T05:41:07Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "37c6763902bd4fd529b4f0b1"
+    },
+    "session_id": {
+      "$oid": "7eac9487dbff91a3fd78b2ef"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-03-29T16:54:46Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "3d73dca5bc1fc0cf64af4937"
+    },
+    "session_id": {
+      "$oid": "c2a665b25cf9b8873d4687d7"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-26T06:18:45Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "e466eff6027151058f2c87db"
+    },
+    "session_id": {
+      "$oid": "479cd8def1586b19c6ec7f27"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-20T11:18:34Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "39246b8e2e281d8da35895ff"
+    },
+    "session_id": {
+      "$oid": "bf8a62a1b83ffed837408db6"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-10T03:08:03Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "8c4910d92618c1843993b594"
+    },
+    "session_id": {
+      "$oid": "6e29245e390045d22752e44e"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-08-12T11:38:48Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "cbcf2dbf7b28f1421d4dedb4"
+    },
+    "session_id": {
+      "$oid": "cbd6d131da47af55926df114"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-13T08:31:56Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "9e4bc75eebd2505d22dd69e6"
+    },
+    "session_id": {
+      "$oid": "ccf88e131f3fd71d31cf9fd1"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-29T20:36:18Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "30ecb8132a7545f57d7e75b1"
+    },
+    "session_id": {
+      "$oid": "6a1e2e2ae12ea4468aa4ad1c"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-30T19:10:01Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "f0a0a9cb086bcc895d9f3694"
+    },
+    "session_id": {
+      "$oid": "b1e2691f7ba85c78241cb7b5"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-07-17T01:48:45Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "46f2c979e5580d89fa894050"
+    },
+    "session_id": {
+      "$oid": "819a582f3c2e34cacb041edf"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-30T11:28:39Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "25fe2c59204fb2b7abbdbfb3"
+    },
+    "session_id": {
+      "$oid": "1e49bca2498df728bcf7fe05"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-28T23:29:38Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "ddede544dca50293e44b2cd6"
+    },
+    "session_id": {
+      "$oid": "e51bc68e8ad6523cde8b2031"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-29T07:41:21Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "dd1a447f68e64f977cc5a96f"
+    },
+    "session_id": {
+      "$oid": "42cb6d0d99b6c3ec9c779089"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-01-09T14:07:42Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "1fd1ce724a5d1a8f539778a6"
+    },
+    "session_id": {
+      "$oid": "e6f55fa031aac9a8b19c4635"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-05T02:28:49Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "d178db25baad5310fa0298ae"
+    },
+    "session_id": {
+      "$oid": "e7a1fd9fe93cef8332ca0674"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-07T04:20:34Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "bc5fdb91f3dc8340739a85f2"
+    },
+    "session_id": {
+      "$oid": "dc8c92626e1009f301f9751d"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-05T03:20:51Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "48b6a57d71e04a6e709e47b4"
+    },
+    "session_id": {
+      "$oid": "a87203d5d415e9d0b2d5eeab"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-03T21:16:50Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "61c76ba90f98bd7398b5504f"
+    },
+    "session_id": {
+      "$oid": "eb08c6c44dbee180642f2a04"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-20T00:21:28Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "b5d39d544456893b1e2ce291"
+    },
+    "session_id": {
+      "$oid": "8dc930f518860e13fa32c0ea"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-08T02:50:18Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "ce402cc4570d248a4cfbecfa"
+    },
+    "session_id": {
+      "$oid": "ba5b424bc99d657c478d2907"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-03T02:57:59Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "64268cf892610e9c8d808f0d"
+    },
+    "session_id": {
+      "$oid": "a25fe06fc8c5352e0746396a"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-08-17T03:24:33Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "708e4dc6a5dc33fa06ef2d12"
+    },
+    "session_id": {
+      "$oid": "22873dd9be15af3377696970"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-07-25T17:49:57Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "da34faba59e04429e7cf88bb"
+    },
+    "session_id": {
+      "$oid": "e69e3260fa8ba41626c6b101"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-22T14:37:25Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "c51742c244c855fd9247e92d"
+    },
+    "session_id": {
+      "$oid": "b050c857b52a834a60a46b5e"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-01-12T10:50:38Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "7b8dc7ed51afb67ea3ed89ba"
+    },
+    "session_id": {
+      "$oid": "5971258aaf1d121d676127a6"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-04T14:31:32Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "eeb236f235664f6769daf192"
+    },
+    "session_id": {
+      "$oid": "dc0fd1cb434287c54f1718b5"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-31T11:18:22Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "22c8566896449c61dd4148b2"
+    },
+    "session_id": {
+      "$oid": "e3a385436b525884bd712150"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-14T07:44:40Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "557f8a183680aa4ff690eb5a"
+    },
+    "session_id": {
+      "$oid": "46c35b95425ec4866e6bde38"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-17T03:15:15Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "e225eb7f3d603a1711be3f2f"
+    },
+    "session_id": {
+      "$oid": "1142093117fed9f640c42748"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-19T21:47:43Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "b649e85968a452fc268eb0a5"
+    },
+    "session_id": {
+      "$oid": "198a4daed1ff66b3af69b98d"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-12T22:25:17Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "2df976c02f3612186f2a1c86"
+    },
+    "session_id": {
+      "$oid": "05491a294a54eadab1932980"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-08-24T09:48:55Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "ea0365fb4af79f8e9134240f"
+    },
+    "session_id": {
+      "$oid": "1865740c6d7ad3ef95c2ede4"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-07T02:02:03Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "0f4e71003679aef64d6531fc"
+    },
+    "session_id": {
+      "$oid": "7e584514a0c33ee8780832cd"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-01-02T19:26:38Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "eb347f62724f674ea94d1407"
+    },
+    "session_id": {
+      "$oid": "1af9904f658d16101d3041a0"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-08-07T18:56:22Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "4aedfedb197ec311b085a9f4"
+    },
+    "session_id": {
+      "$oid": "9d97eb1db679de4e0a015906"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-09-05T04:26:23Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "ca1f8a7fcc92892ec7c80389"
+    },
+    "session_id": {
+      "$oid": "6bb9cd452c35755c0b45656b"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-07T15:47:11Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "c01ca1e99b87982784238799"
+    },
+    "session_id": {
+      "$oid": "8562c5fd1c68a66f0472096c"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-10T17:05:28Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "3a81d4b4a4b091d8392e32e1"
+    },
+    "session_id": {
+      "$oid": "f2e027c2e46df84746cf38ae"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-07-17T00:38:47Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "4efe79d091afa9d10f7ff271"
+    },
+    "session_id": {
+      "$oid": "96d7bfcfd746fdd5f3fb70fb"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-16T01:24:08Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "fc4563e3228b41f51d7b2ccb"
+    },
+    "session_id": {
+      "$oid": "5971258aaf1d121d676127a6"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-24T04:19:59Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "bc9a5b594630dbaee7ca2f2e"
+    },
+    "session_id": {
+      "$oid": "978767fe4fc4647e7c21bc4d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-07T00:08:38Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "240f667ff8e972316f327f9a"
+    },
+    "session_id": {
+      "$oid": "6d4bee1dcae6880ae9e867fe"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-12T00:45:54Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "5027b9ed6fab92a81872488c"
+    },
+    "session_id": {
+      "$oid": "3f66c94fd940a3952abe936f"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-23T23:03:43Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "844130ab3a36f18dba38c210"
+    },
+    "session_id": {
+      "$oid": "5d68b634a5f60156e7c9297f"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-05-23T00:30:38Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "01af4c3d2ceddbf590484dd1"
+    },
+    "session_id": {
+      "$oid": "522050c46f261f929ac2392e"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-07T00:12:23Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "acf3ba5b85fe010f45fca6ea"
+    },
+    "session_id": {
+      "$oid": "8959e22eb7442e096c246278"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-10-02T19:39:32Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "cdc7ccd6a38154978aab4919"
+    },
+    "session_id": {
+      "$oid": "351482eb964af200d13c86a3"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-02-05T07:44:52Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "623ea1a7e7c30f52001e70e9"
+    },
+    "session_id": {
+      "$oid": "19d12aa12490b0a586485186"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-08-12T08:11:50Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "12482c8892598c856a4de964"
+    },
+    "session_id": {
+      "$oid": "598b80f546ba799936c61554"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-09-07T19:02:40Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "4af45548ca4100528888ae22"
+    },
+    "session_id": {
+      "$oid": "ece3decac7825c25d4ac5d07"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-04-24T18:34:37Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "5541236db0257c670142656f"
+    },
+    "session_id": {
+      "$oid": "5ad13eda89bdcf0accbcbaf6"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-07-10T11:28:06Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "a0ddc17d059eb41a3cc64e52"
+    },
+    "session_id": {
+      "$oid": "cd3ed01db1e3852a15b104e7"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-25T18:28:23Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "d04d4f4eb8ab637f4e8b06fe"
+    },
+    "session_id": {
+      "$oid": "1e86f0fd6e8445f8b18467b1"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-27T08:46:30Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "1938ebb24d0d1c0e61860d87"
+    },
+    "session_id": {
+      "$oid": "3f66c94fd940a3952abe936f"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-15T01:01:20Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "a7679f4e312d60e4a56c6496"
+    },
+    "session_id": {
+      "$oid": "2ee2a4824c0404482be3a40b"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-07-30T19:08:30Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "de2514a4bb9a4b5054f33fbd"
+    },
+    "session_id": {
+      "$oid": "68f65c454f05e98510ab4e73"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-11T20:38:06Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "e61e7ef72ddd8d4ddae58862"
+    },
+    "session_id": {
+      "$oid": "f429ee294a9240ce66405eba"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-28T20:19:14Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "a406e1d2ae094dd32c7625af"
+    },
+    "session_id": {
+      "$oid": "f102b49d0ffd5a96ddff6830"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-10-14T19:41:33Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "1ed82386c98866d9c56ba42d"
+    },
+    "session_id": {
+      "$oid": "ab1d922d23e4753da0780df7"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-22T12:37:23Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "efd0720bdb2621e93706e936"
+    },
+    "session_id": {
+      "$oid": "8879c05be2ebb84b6431333d"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-14T02:53:58Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "318a60b6f6deff511bbcad12"
+    },
+    "session_id": {
+      "$oid": "6a67d641876b4d178c59591d"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-07-12T08:17:58Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "8e943692dba3f2a374afee9c"
+    },
+    "session_id": {
+      "$oid": "e2b9745691daabc9f83d94b8"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-05-29T03:43:57Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "d36a7be6edd47bb0abdec71d"
+    },
+    "session_id": {
+      "$oid": "c5119dc118321cca734d0dcd"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-04T08:34:22Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "2a904ad0d87e4dea6257d0d4"
+    },
+    "session_id": {
+      "$oid": "48d80b0523afd589b0647c53"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-01T10:16:42Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "b8382d5fdac3e6eab43a79d6"
+    },
+    "session_id": {
+      "$oid": "8c934cbd9b7987a91c6b87cc"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-02T13:21:48Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "8ac947994c34053fbae82b9f"
+    },
+    "session_id": {
+      "$oid": "9d65656c4d651bff7714a970"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-14T05:09:36Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "51e40e9234dccdb532491edd"
+    },
+    "session_id": {
+      "$oid": "b6ff8b02ee51b6b7cb3166ce"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-03-21T13:35:07Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "6e0494bc499deae9af17ca45"
+    },
+    "session_id": {
+      "$oid": "44e8234c96e3db3529bc02dc"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-04T23:19:34Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "c77ed4d2264de46908b58b60"
+    },
+    "session_id": {
+      "$oid": "44984fd7dd786ccd5af4c579"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-07-09T14:30:27Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "6f18a2996585ab022abc64a0"
+    },
+    "session_id": {
+      "$oid": "9ae9ff757761fdc280922e73"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-17T05:35:53Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "d66862c4f710fa72f3d1fe20"
+    },
+    "session_id": {
+      "$oid": "7160c56c675875e373d44b21"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-28T14:16:25Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "8e8f39a34308481da8e2821d"
+    },
+    "session_id": {
+      "$oid": "2fb361aafa392351dbaf5ffa"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-26T19:49:40Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "6ae17489e114cf53ca8bd82a"
+    },
+    "session_id": {
+      "$oid": "f0b332c82ae7c23e4bef9b89"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-22T10:30:00Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "4e113deec2c7ecb199bbf065"
+    },
+    "session_id": {
+      "$oid": "3ec22e976e1542fa80760a1a"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-04-22T05:48:16Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "149402dba49ef2917b9cf142"
+    },
+    "session_id": {
+      "$oid": "1b65ea87d1f45f083c52ed4b"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-06-03T08:47:34Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "f1e640f3891025164418048e"
+    },
+    "session_id": {
+      "$oid": "ce602054782e8b29d44fd71a"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-19T23:28:53Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "126eaa8465ebdcfed9512309"
+    },
+    "session_id": {
+      "$oid": "0a364e0b621080faa02fbc20"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-12T11:09:32Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "ed7b883a806abc0954b245d5"
+    },
+    "session_id": {
+      "$oid": "d8e38d99ce884d1f70d6efc5"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-02T11:16:59Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "a4de90b1f7d370ceaf264111"
+    },
+    "session_id": {
+      "$oid": "cbed87d0a85d5c1eaa71ec38"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-27T23:12:20Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "f1e12770f04304bdaad58b24"
+    },
+    "session_id": {
+      "$oid": "bd5501349b80c730227c30f2"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-10-26T16:46:45Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "994ab2a9796e01ef9c31ed80"
+    },
+    "session_id": {
+      "$oid": "f5345a60d3ddd4d37f82ef99"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-26T11:23:52Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "5fb693b9914a6351a0b7330b"
+    },
+    "session_id": {
+      "$oid": "1e252394d9f08898bcf627bb"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-01T07:21:55Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "5e6007dca15b4ef302923440"
+    },
+    "session_id": {
+      "$oid": "ca247e5be9d7ac17cac08c53"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-06-29T10:28:56Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "01d2cce6fd0ae6a46513720e"
+    },
+    "session_id": {
+      "$oid": "c929581bdfe8d62cd5d2cf36"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-01T10:58:20Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "c2a56e8172534b10450aa939"
+    },
+    "session_id": {
+      "$oid": "bed8de48f7b04c584c67f259"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-17T11:22:17Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "147d73a8d2529fb887e35970"
+    },
+    "session_id": {
+      "$oid": "aef397e7d3a8ad4e33f71bd2"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-27T22:41:43Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "b964069a5c7c4f877bb0ad49"
+    },
+    "session_id": {
+      "$oid": "2dd328256c5955a6e24ee53d"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-25T16:14:39Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "1c46d4f6a9304b5170c0840e"
+    },
+    "session_id": {
+      "$oid": "0016f05595d15abca87ea7ee"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-26T07:04:05Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "a5bf9e84792ac68888607804"
+    },
+    "session_id": {
+      "$oid": "b699194427fd575f8d5417b7"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-07T23:43:29Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "8704ccee861058528cb5d05e"
+    },
+    "session_id": {
+      "$oid": "237e5f3e4512f9ec9405fd94"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-10T07:25:01Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "5845d13b81c482017c339761"
+    },
+    "session_id": {
+      "$oid": "ac9b110ae8edaef7e98c5862"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-23T16:29:27Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "4939c9c4c5f223912ddda01e"
+    },
+    "session_id": {
+      "$oid": "9e6cc43185249fa11b8bef95"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-23T23:59:51Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "d78d020934a14a901b4cab8b"
+    },
+    "session_id": {
+      "$oid": "dd5a7d38e6d7d21245d19278"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-09T23:50:16Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "520eedef864a4d92b4f710a5"
+    },
+    "session_id": {
+      "$oid": "1d2338d44f63969425de1df3"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-09-24T06:20:53Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "d42b0363eca61d73298f05e9"
+    },
+    "session_id": {
+      "$oid": "97a2f64cac91f716aeb33265"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-09-23T04:54:49Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "31e9d39cebc5024028815b58"
+    },
+    "session_id": {
+      "$oid": "5081b6d3f3b59f47de1074e6"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-07-06T01:48:24Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "a1f84774ec1755893f4323e1"
+    },
+    "session_id": {
+      "$oid": "a04316cf8bc74a9d6b704fda"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-26T01:58:28Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "658a18a3c46821bb8768a22c"
+    },
+    "session_id": {
+      "$oid": "d8e38d99ce884d1f70d6efc5"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-03-04T06:15:34Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "7f0171bdad225c05f149866e"
+    },
+    "session_id": {
+      "$oid": "c6dd4acb843b9b3c81558cf1"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-25T22:01:33Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "a71bbe757e1a0e698b81efb5"
+    },
+    "session_id": {
+      "$oid": "382752b4a2a0324cd6c95e50"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-06T05:03:51Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "2e1c13d7484c62a0ac5d5a5a"
+    },
+    "session_id": {
+      "$oid": "198a387eab9a8cfedee67af8"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-13T13:18:55Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "feabe8753b55c3bbe3b4ca73"
+    },
+    "session_id": {
+      "$oid": "fb91cf614abe54215b3d6a6e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-30T00:17:34Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "f8257a56b0747553afe955aa"
+    },
+    "session_id": {
+      "$oid": "6e29245e390045d22752e44e"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-10-08T21:42:59Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "dad9b6348c52fa3e26a58a37"
+    },
+    "session_id": {
+      "$oid": "a25fe06fc8c5352e0746396a"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-09T17:44:49Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "a374b0f2daa6a4dfa3d9b3ba"
+    },
+    "session_id": {
+      "$oid": "eee5643fdf26f01a4fc7ed53"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-22T03:16:20Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "4332578c01c8c8dc06f893c3"
+    },
+    "session_id": {
+      "$oid": "2a6b895ce6f26a844c3f4fc2"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-26T13:32:39Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "87ee904e3dd5a836637a9064"
+    },
+    "session_id": {
+      "$oid": "20df2ddf75284fcd1eda793b"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-02-12T04:41:35Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "6408f9a63f3bcb7316cae14c"
+    },
+    "session_id": {
+      "$oid": "c764888a51e286c6dca84725"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-10T01:13:00Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "61840c3380fc983735677256"
+    },
+    "session_id": {
+      "$oid": "b64c844d8df9559e3c7329d0"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-09-14T04:23:50Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "dd39e7efa5ef7a846562896e"
+    },
+    "session_id": {
+      "$oid": "50238f7d75935851cf78699a"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-01-10T06:09:43Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "501fda3459f9ce625da94091"
+    },
+    "session_id": {
+      "$oid": "830e61c7d67610658a5c3cdf"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-04-17T03:31:36Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "42c73dae819f389032eaecc4"
+    },
+    "session_id": {
+      "$oid": "6d4bee1dcae6880ae9e867fe"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-06T01:45:37Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "c0e727c802a403cdfba8a332"
+    },
+    "session_id": {
+      "$oid": "c042cd48ec99b774706ecaf4"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-03T21:54:25Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "7218e63e773837de56160cbd"
+    },
+    "session_id": {
+      "$oid": "fd7fc6cc2dd05dac337603f2"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-03T19:20:01Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "bc69daeeecb26dc30153c19c"
+    },
+    "session_id": {
+      "$oid": "a7322faf19b124e7d794e74c"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-01T22:10:56Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "d5bf1aadeb39d918df5b76c9"
+    },
+    "session_id": {
+      "$oid": "42cb6d0d99b6c3ec9c779089"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-01-09T08:04:41Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "cb6090eb3f5ebcdc1d2d95de"
+    },
+    "session_id": {
+      "$oid": "e51bc68e8ad6523cde8b2031"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-04T22:21:59Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "bbe37aee769cdce6c773505b"
+    },
+    "session_id": {
+      "$oid": "6e58a000671d6e272ccd3e43"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-02-28T11:43:15Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "605fbc4e0eb536d783e3e610"
+    },
+    "session_id": {
+      "$oid": "8167540faa75b38546ab5d33"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-03T12:40:24Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "f04d8ee7d17c08d44e7e5572"
+    },
+    "session_id": {
+      "$oid": "e1d09bfe122fc47d4a3b80c3"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-01T06:03:26Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "30782c4a022ba14dd2defb19"
+    },
+    "session_id": {
+      "$oid": "bff5dccefc672606b018b097"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-03-04T01:33:34Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "b131cb290b9f496a481d521e"
+    },
+    "session_id": {
+      "$oid": "188e8b9180eb370cf6f60d8d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-09T02:29:36Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "7837c98f21ec648dfb55f1a0"
+    },
+    "session_id": {
+      "$oid": "0a364e0b621080faa02fbc20"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-20T05:17:47Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "442e16d955b655e77f02d83f"
+    },
+    "session_id": {
+      "$oid": "398552e39634330db04d681c"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-02-26T22:50:32Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "7982d918d9d173c109b3140a"
+    },
+    "session_id": {
+      "$oid": "b7214a34fac84b854823bdf3"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-07-03T14:56:14Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "98cf147aef21a32b9a2963c4"
+    },
+    "session_id": {
+      "$oid": "2134287dc78061a72a50e104"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-09-25T05:45:25Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "033a52ee3437e170096ebb95"
+    },
+    "session_id": {
+      "$oid": "c81c717cc3476b838d594e97"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-23T17:26:58Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "615d65f8bf71e47d0ea554f2"
+    },
+    "session_id": {
+      "$oid": "212f7b816a328b201585197c"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-05-14T12:43:00Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "a176e1fcae3fc315160ef1e2"
+    },
+    "session_id": {
+      "$oid": "3b01733c9ad4e667fd3f0d3d"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-10T19:57:15Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "8680c09fa4a6d34cc65368ad"
+    },
+    "session_id": {
+      "$oid": "8902e7dc2239e8968320510e"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-13T02:19:56Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "d2b7ddf5ac483dab283b7732"
+    },
+    "session_id": {
+      "$oid": "198a4daed1ff66b3af69b98d"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-04-24T12:53:40Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "94c0f3ca2f0de2f293205dc9"
+    },
+    "session_id": {
+      "$oid": "b6524838d2b2ebe275b48f4b"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-08-23T02:37:12Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "ededa77e61a915044c5c329f"
+    },
+    "session_id": {
+      "$oid": "978767fe4fc4647e7c21bc4d"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-07T15:45:17Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "95b4ebd920fbb140c86d2831"
+    },
+    "session_id": {
+      "$oid": "73af55f417c270a79d5e7527"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-07-22T02:46:26Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "df04577d88a48d51b899e3e7"
+    },
+    "session_id": {
+      "$oid": "789da94bad35527949c75ee5"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-10T04:53:39Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "9df154b37fb47f4e25665b43"
+    },
+    "session_id": {
+      "$oid": "ece3decac7825c25d4ac5d07"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-12T01:53:39Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "a69dd84500d8ffbf34a8befe"
+    },
+    "session_id": {
+      "$oid": "9e2f8600ca72d99b33cdfd79"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-06-27T21:41:06Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "02e28a14ad2b3a55f64c208d"
+    },
+    "session_id": {
+      "$oid": "e6927293301bbf8b1e052823"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-08-31T09:40:58Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "3c7311bca7e5da929416eb04"
+    },
+    "session_id": {
+      "$oid": "1052a9188f989ac289a29613"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-19T12:48:07Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "39ca4861bafe6d632c313609"
+    },
+    "session_id": {
+      "$oid": "af58dd164674c0cc66f4f09f"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-15T23:13:35Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "b34d0960782bec556734e65d"
+    },
+    "session_id": {
+      "$oid": "bf4f3c79f41b053d5b1774f5"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-06-14T20:45:33Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "1a5610b5e7be9557e80ae121"
+    },
+    "session_id": {
+      "$oid": "20a03bf5738c8a17aaa2bbb7"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-12T14:10:34Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "951e62319afd237d3aa21948"
+    },
+    "session_id": {
+      "$oid": "8248916c3aa9da3621f4a583"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-06-24T17:07:53Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "1025b515e09e33ce4c908daa"
+    },
+    "session_id": {
+      "$oid": "64fc8af8a959b7603fc2ef9d"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-02-14T02:07:56Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "2ba58dcf8a11e720bede64ce"
+    },
+    "session_id": {
+      "$oid": "fbd58cc9b9bd70e0303d2ba6"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-04-05T08:33:39Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "16e6562d0d60965f0b2aa110"
+    },
+    "session_id": {
+      "$oid": "b4830a8993eb05496cefa92e"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-04-03T00:29:25Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "d1ff5e1672d01addd92b4e13"
+    },
+    "session_id": {
+      "$oid": "724b7e0636d140b828fe12ff"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-06T05:20:13Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "98a696ce439c545775c7c2de"
+    },
+    "session_id": {
+      "$oid": "b699194427fd575f8d5417b7"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-03-02T16:17:51Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "64d149a0847734f7abc010df"
+    },
+    "session_id": {
+      "$oid": "792860cd9bbc2599611da6b5"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-09T12:13:02Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "be6139aab8da171b6b12d19c"
+    },
+    "session_id": {
+      "$oid": "73facfc04a6ab9be286bc9c2"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-10-01T11:07:53Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "02d41333a03002eb220efebe"
+    },
+    "session_id": {
+      "$oid": "fcd205da6d412d77af6d6575"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-02-05T14:44:31Z"
+    },
+    "seq": 11
+  },
+  {
+    "_id": {
+      "$oid": "c36b8ef3f02c721790bbfb00"
+    },
+    "session_id": {
+      "$oid": "71dd4e052249b7f22f5ee105"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-04-01T12:25:24Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "c6b5cc0c9df28bb78f575414"
+    },
+    "session_id": {
+      "$oid": "d8e38d99ce884d1f70d6efc5"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-08-31T21:37:57Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "23c35031cb06de799b044bd1"
+    },
+    "session_id": {
+      "$oid": "fba5bb6119421a4a0839ca8d"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-12T08:32:02Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "315fceb4bcf2a12f352d1e78"
+    },
+    "session_id": {
+      "$oid": "2c6ab96c75bda6b923aec57f"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-20T14:15:42Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "c52d71dd5edf63dcb426af0f"
+    },
+    "session_id": {
+      "$oid": "bd5501349b80c730227c30f2"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-07-17T03:01:46Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "c7ee5d14a790042d0f8a64f9"
+    },
+    "session_id": {
+      "$oid": "fba5bb6119421a4a0839ca8d"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-02-25T21:10:40Z"
+    },
+    "seq": 8
+  },
+  {
+    "_id": {
+      "$oid": "c8a54f93e76b04f9d0f37830"
+    },
+    "session_id": {
+      "$oid": "dc0fd1cb434287c54f1718b5"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-30T23:12:19Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "764d66132bc72d308061e22f"
+    },
+    "session_id": {
+      "$oid": "351482eb964af200d13c86a3"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-21T17:05:55Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "75979429c4f50865a6d1a2a2"
+    },
+    "session_id": {
+      "$oid": "e317a5ade4870425905eac0e"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-04-26T05:37:34Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "f44f8b69371bb4815b08fea3"
+    },
+    "session_id": {
+      "$oid": "5290b056eb774433565a4f98"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-06-15T15:29:07Z"
+    },
+    "seq": 4
+  },
+  {
+    "_id": {
+      "$oid": "4f5f10d3f1204258bd0046bc"
+    },
+    "session_id": {
+      "$oid": "cbed87d0a85d5c1eaa71ec38"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-01-03T17:05:12Z"
+    },
+    "seq": 10
+  },
+  {
+    "_id": {
+      "$oid": "877bfbe3c0f5d7f7b3e3fbae"
+    },
+    "session_id": {
+      "$oid": "d0a8384da1f1e6aa2936a102"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-20T22:33:30Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "041f8d10f04cc60f968b1210"
+    },
+    "session_id": {
+      "$oid": "0430847f72e049ad15632418"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-12T15:15:19Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "eb2fae9e4f4972c1750455d1"
+    },
+    "session_id": {
+      "$oid": "1b701c6a5f011b5e5c4b902e"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-09-19T18:27:42Z"
+    },
+    "seq": 12
+  },
+  {
+    "_id": {
+      "$oid": "0f400de653f752b7a2992872"
+    },
+    "session_id": {
+      "$oid": "496d91d540b0d0cf23cd0573"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-19T22:48:22Z"
+    },
+    "seq": 1
+  },
+  {
+    "_id": {
+      "$oid": "dd888251b04090965d8f79c5"
+    },
+    "session_id": {
+      "$oid": "8167540faa75b38546ab5d33"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-09-22T12:07:59Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "2f399eade46d94f5066fdd10"
+    },
+    "session_id": {
+      "$oid": "1e252394d9f08898bcf627bb"
+    },
+    "gate": "east",
+    "scanned_at": {
+      "$date": "2026-10-10T09:31:09Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "06c666733143ad5b5d5600be"
+    },
+    "session_id": {
+      "$oid": "2c5a02d9034880b173b0a510"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-05-24T20:46:57Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "afffdc4c08006fc3ecd5347d"
+    },
+    "session_id": {
+      "$oid": "7a5bfd4f8aa239b771c79a63"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-10-17T07:37:03Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "0386653ae4a55496905ba92b"
+    },
+    "session_id": {
+      "$oid": "8fe6a97ca33caa144720a001"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-05-18T01:13:10Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "949f0677df0446e1a30d2e76"
+    },
+    "session_id": {
+      "$oid": "174b5b585024f0fde8577c5b"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-30T01:17:15Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "57d5c173b65a16274a8b5f24"
+    },
+    "session_id": {
+      "$oid": "17b9c3a217561c8076c01534"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-12T22:55:44Z"
+    },
+    "seq": 0
+  },
+  {
+    "_id": {
+      "$oid": "f8a294df24d1b12348c1cbc9"
+    },
+    "session_id": {
+      "$oid": "b5fe0328871cb681dcc9440e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-09-03T12:27:58Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "4a4640668c2c9f5dfa3c9203"
+    },
+    "session_id": {
+      "$oid": "b5380443ded985b3849611da"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-09T02:25:33Z"
+    },
+    "seq": 2
+  },
+  {
+    "_id": {
+      "$oid": "d1baca97b8de2ff269b3142f"
+    },
+    "session_id": {
+      "$oid": "6bb9cd452c35755c0b45656b"
+    },
+    "gate": "north",
+    "scanned_at": {
+      "$date": "2026-01-07T08:45:35Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "90e1e778c1d55f26600d5945"
+    },
+    "session_id": {
+      "$oid": "f3348a5293e49192a78c0419"
+    },
+    "gate": "south",
+    "scanned_at": {
+      "$date": "2026-01-09T10:04:42Z"
+    },
+    "seq": 7
+  },
+  {
+    "_id": {
+      "$oid": "534f69647f6b872844a0b34d"
+    },
+    "session_id": {
+      "$oid": "3fe6d27133ad982fa03d3f3e"
+    },
+    "gate": "vip",
+    "scanned_at": {
+      "$date": "2026-04-18T20:04:05Z"
+    },
+    "seq": 3
+  },
+  {
+    "_id": {
+      "$oid": "0b4ea030ef8a8d7c0ae2589b"
+    },
+    "session_id": {
+      "$oid": "21dce6d300bb45e62ea5f71e"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-06-18T02:30:45Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "fa4684f2444402da9201ea28"
+    },
+    "session_id": {
+      "$oid": "66e42734c39740de12dbbb48"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-01-24T05:00:26Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "c0e420f6f091231bb7c12011"
+    },
+    "session_id": {
+      "$oid": "c874f7bd3cdc7e9561e8e206"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-07-05T03:10:06Z"
+    },
+    "seq": 9
+  },
+  {
+    "_id": {
+      "$oid": "5aff104a80e33724eef2323c"
+    },
+    "session_id": {
+      "$oid": "8e830872c76daae2ced55963"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-03-26T01:01:48Z"
+    },
+    "seq": 6
+  },
+  {
+    "_id": {
+      "$oid": "ccdb917d00d85103dc8ff4f4"
+    },
+    "session_id": {
+      "$oid": "ff7339eaad927f1e44913562"
+    },
+    "gate": "staff",
+    "scanned_at": {
+      "$date": "2026-03-03T14:16:53Z"
+    },
+    "seq": 5
+  },
+  {
+    "_id": {
+      "$oid": "7dc365a14643844f96651eaf"
+    },
+    "session_id": {
+      "$oid": "b699194427fd575f8d5417b7"
+    },
+    "gate": "west",
+    "scanned_at": {
+      "$date": "2026-08-26T12:46:28Z"
+    },
+    "seq": 1
+  }
+]

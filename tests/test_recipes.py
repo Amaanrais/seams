@@ -8,14 +8,15 @@ from pathlib import Path
 import pytest
 import relate
 
+from seams.fixtures import SAMPLE_DIR
 from seams.hazards import detect_hazards
 from seams.infer import JsonIdResolver, infer_references
 from seams.models import ScanResult
 from seams.profile import profile_json_dir
 from seams.store import find_join_paths, read_recipes, write_scan
 
-FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "collections"
-A, B = "batch_jobs", "workflow_qc_results"
+FIXTURES = SAMPLE_DIR / "collections"
+A, B = "orders", "feedback"
 
 
 @pytest.fixture(scope="module")
@@ -37,7 +38,7 @@ def _cypher(path: Path, query: str, params: dict | None = None) -> list[dict]:
         con.close()
 
 
-def test_batch_jobs_to_qc_results_recipes_are_ambiguous(store: Path) -> None:
+def test_orders_to_feedback_recipes_are_ambiguous(store: Path) -> None:
     rows = _cypher(store, "MATCH (r:JoinRecipe {from: $a, to: $b}) "
                           "RETURN r.rank AS rank, r.ambiguous AS amb, r.recommended AS rec, "
                           "r.meaning AS meaning "
@@ -46,17 +47,17 @@ def test_batch_jobs_to_qc_results_recipes_are_ambiguous(store: Path) -> None:
     assert all(r["amb"] is True for r in rows)
     assert all(r["rec"] is False for r in rows)
     assert len({r["meaning"] for r in rows}) == 3
-    assert "same project" in rows[0]["meaning"]
+    assert "same event" in rows[0]["meaning"]
     assert "own records only" in rows[2]["meaning"]
 
 
-def test_batch_assets_recipe_pipeline_has_run_ids_convert(store: Path) -> None:
+def test_tickets_recipe_pipeline_has_session_ids_convert(store: Path) -> None:
     rows = _cypher(store, "MATCH (r:JoinRecipe {from: $a, to: $b})-[u:USES {step: 1}]->(:Reference) "
-                          "WHERE u.to = 'batch_assets' RETURN r.pipeline_json AS pj",
+                          "WHERE u.to = 'tickets' RETURN r.pipeline_json AS pj",
                    {"a": A, "b": B})
     assert len(rows) == 1
     stages = json.loads(rows[0]["pj"])
-    assert any("run_ids" in json.dumps(s) and "$convert" in json.dumps(s) for s in stages)
+    assert any("session_ids" in json.dumps(s) and "$convert" in json.dumps(s) for s in stages)
 
 
 def test_recipe_edges_and_guide(store: Path) -> None:
@@ -64,7 +65,7 @@ def test_recipe_edges_and_guide(store: Path) -> None:
                        "-[:ENDS_AT]->(:Collection {name: $b}) RETURN count(r) AS n",
                 {"a": A, "b": B})
     assert n[0]["n"] == 3
-    steps = _cypher(store, "MATCH (:JoinRecipe {id: 'batch_jobs->workflow_qc_results#1'})"
+    steps = _cypher(store, "MATCH (:JoinRecipe {id: 'orders->feedback#1'})"
                            "-[u:USES]->(:Reference) RETURN u.step AS step ORDER BY step")
     assert [s["step"] for s in steps] == [1, 2, 3, 4]
     guide = _cypher(store, "MATCH (g:Guide) RETURN g.text AS text")

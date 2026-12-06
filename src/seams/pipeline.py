@@ -61,12 +61,24 @@ def _coercion_stage(local_field: str, is_array: bool) -> Stage:
             "in": {"$convert": {"input": "$$v", "to": "objectId", "onError": None}},
         }}
     else:
-        value = {"$toObjectId": ref}
+        value = {"$convert": {"input": ref, "to": "objectId", "onError": None}}
     return {"$addFields": {local_field: value}}
+
+
+KEY_FORMS = "_seams_key"
+
+
+def _both_forms_stage(local_field: str) -> Stage:
+    """Hold the local id as [ObjectId, string] so a mixed foreign field matches either form."""
+    ref = f"${local_field}"
+    return {"$addFields": {KEY_FORMS: [ref, {"$toString": ref}]}}
 
 
 def render_pipeline(path: JoinPath, hazards: list[Hazard]) -> list[dict]:
     """One $lookup + $unwind per hop, with a coercion stage first on MIXED_TYPE hops.
+
+    Forward hops cast the local field to ObjectId. Backward hops cannot cast the
+    foreign field, so they match the local id in both ObjectId and string form.
 
     Each hop joins into a field named after the target collection, so later hops reach
     through it with dotted paths (e.g. "workflow_runs.batch_id"). Array-ness of a
@@ -83,8 +95,13 @@ def render_pipeline(path: JoinPath, hazards: list[Hazard]) -> list[dict]:
         used.add(alias)
 
         local = f"{prefix}{step.local_field}"
+        both = False
         if _has_hazard(step, hazards, "MIXED_TYPE"):
-            stages.append(_coercion_stage(local, step.is_array))
+            if step.forward:
+                stages.append(_coercion_stage(local, step.is_array))
+            else:
+                stages.append(_both_forms_stage(local))
+                local, both = KEY_FORMS, True
         stages.append({"$lookup": {
             "from": step.to_collection,
             "localField": local,
@@ -95,5 +112,7 @@ def render_pipeline(path: JoinPath, hazards: list[Hazard]) -> list[dict]:
             "path": f"${alias}",
             "preserveNullAndEmptyArrays": _keeps_orphans(step, hazards),
         }})
+        if both:
+            stages.append({"$unset": KEY_FORMS})
         prefix = f"{alias}."
     return stages
