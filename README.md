@@ -141,6 +141,16 @@ Inspect the store directly:
 relate --database data/seams.rl --read-only "MATCH (c:Collection) RETURN count(c)"   # 10
 ```
 
+## Security
+
+Seams only reads, but it can read whatever its credentials allow.
+
+- **Your AI agent never sees your data.** It gets only the map (collection names, field names, links, hazard counts), never a document or a value.
+- Use a database user with only the `read` role, and pass the URI via `MONGODB_URI`, not `--uri`.
+- For production, scan a secondary or staging copy, or scan `mongoexport` files instead.
+- The store holds structure only, so it is safe to commit and share.
+- The `relate` CLI sends anonymous usage metrics; `relate telemetry off` disables them.
+
 ## AI tools used
 
 - **Claude Code** (Anthropic) helped write the code, tests and docs.
