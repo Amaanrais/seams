@@ -30,6 +30,15 @@ FIXTURES_DIR = Path(__file__).resolve().parents[2] / "fixtures" / "collections"
 FIXTURES_LABEL = "fixtures/collections"
 FIXTURE_SCANNED_AT = "2026-12-05T00:00:00Z"
 RELATE_INSTALL = "curl -sSfL https://relatedb.ai/install.sh | bash"
+RELATE_DEFAULT_BIN = Path.home() / ".local" / "bin" / "relate"
+
+
+def _find_relate() -> str | None:
+    """The relate CLI on PATH, else where its installer puts it (often not on PATH)."""
+    found = shutil.which("relate")
+    if found is None and RELATE_DEFAULT_BIN.is_file():
+        found = str(RELATE_DEFAULT_BIN)
+    return found
 LOCKED_HINT = "stop `seams serve` or the MCP server, then retry"
 
 StoreOpt = Annotated[Path, typer.Option("--store", help="Relate store file.")]
@@ -489,7 +498,7 @@ def serve(
     json_out: JsonOpt = False,
 ) -> None:
     """Serve the store to agents over MCP (stdio, read-only) using the relate CLI."""
-    relate_bin = shutil.which("relate")
+    relate_bin = _find_relate()
     if relate_bin is None:
         typer.echo("error: the `relate` CLI is not installed", err=True)
         typer.echo(f"next: install it with `{RELATE_INSTALL}`", err=True)

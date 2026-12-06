@@ -149,6 +149,7 @@ def test_graph_html_renders(store: Path, tmp_path: Path) -> None:
 
 def test_serve_without_relate_cli(store: Path, monkeypatch) -> None:
     monkeypatch.setattr(seams.shutil, "which", lambda _: None)
+    monkeypatch.setattr(seams, "RELATE_DEFAULT_BIN", store.parent / "missing")
     r = invoke("serve", "--store", str(store))
     assert r.exit_code == 1
     assert "curl -sSfL https://relatedb.ai/install.sh | bash" in r.output
@@ -165,6 +166,21 @@ def test_serve_runs_relate_read_only(store: Path, monkeypatch) -> None:
     assert invoke("serve", "--store", str(store)).exit_code == 0
     assert calls == [["/bin/relate", "serve", "--mcp", "stdio", "--database", str(store),
                       "--read-only"]]
+
+
+def test_serve_finds_relate_off_path(store: Path, tmp_path: Path, monkeypatch) -> None:
+    fake = tmp_path / "relate"
+    fake.write_text("")
+    calls: list[list[str]] = []
+
+    class Done:
+        returncode = 0
+
+    monkeypatch.setattr(seams.shutil, "which", lambda _: None)
+    monkeypatch.setattr(seams, "RELATE_DEFAULT_BIN", fake)
+    monkeypatch.setattr(seams.subprocess, "run", lambda cmd: calls.append(cmd) or Done())
+    assert invoke("serve", "--store", str(store)).exit_code == 0
+    assert calls[0][0] == str(fake)
 
 
 def test_version_json() -> None:
