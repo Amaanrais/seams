@@ -277,7 +277,7 @@ def _ambiguity_lines(search: PathSearch) -> list[str]:
     alt = next((s.to_collection for p in search.paths[1:] for s in p.steps[:-1]
                 if s.to_collection not in seen), "COLLECTION")
     lines.append("Shown below: candidate 1 only because it is listed first (narrow routes first, then "
-                 "fewest estimated rows; not a recommendation). To pick another, force a collection onto the "
+                 "fewer hops and rows; not a recommendation). To pick another, force a collection onto the "
                  f"path, e.g. `seams path {search.start} {search.end} --via {alt}`.")
     return lines
 
@@ -295,7 +295,7 @@ def _path_search(store: Path, a: str, b: str, include_weak: bool,
     # --via and --include-weak ask something the stored recipes do not cover: compute live.
     found = read_recipes(store, a, b) if via is None and not include_weak else None
     if found is None or not found.paths:
-        found = find_join_paths(store, a, b, k=3, include_weak=include_weak, via=via)
+        found = find_join_paths(store, a, b, include_weak=include_weak, via=via)
     if not found.paths:
         if via:
             raise CliError(f"no join path from {a} to {b} through {via}",
@@ -328,7 +328,7 @@ def path(
     store: StoreOpt = DEFAULT_STORE,
     json_out: JsonOpt = False,
 ) -> None:
-    """Find the most confident join path between two collections (3 candidates if unclear)."""
+    """Find the most confident join path between two collections (several candidates if unclear)."""
     from seams.pipeline import pipeline_notes, render_pipeline
     from seams.store import list_hazards
 
@@ -532,7 +532,7 @@ def demo(
     map_out: Annotated[Path, typer.Option("--map", help="Where to write the HTML join map.")] = Path("docs/graph.html"),
     json_out: JsonOpt = False,
 ) -> None:
-    """Scan the bundled fixtures; show hazards, an ambiguous path, the --via fix, DATABASE.md and the map. Offline."""
+    """Scan the bundled fixtures; show hazards, an ambiguous join, a type-fixed join, DATABASE.md and the map. Offline."""
     from seams.context import write_database_md
     from seams.viz import render_html
     from seams.pipeline import pipeline_notes, render_pipeline
@@ -541,10 +541,11 @@ def demo(
     if not FIXTURES_DIR.is_dir():
         raise CliError(f"bundled fixtures not found at {FIXTURES_DIR}",
                        "run the demo from a Seams source checkout")
-    start, end, via = "orders", "feedback", "tickets"
+    start, end = "orders", "feedback"       # the ambiguity example
+    booked, via = "sessions", "tickets"      # sessions booked on an order: needs the type fix
     scan_result = _run_scan(FIXTURES_DIR, None, None, 500, store)
     ambiguous = _path_search(store, start, end, include_weak=False)
-    search = _path_search(store, start, end, include_weak=False, via=via)
+    search = _path_search(store, start, booked, include_weak=False, via=via)
     found = search.paths[0]
     all_hazards = list_hazards(store)
     stages = render_pipeline(found, all_hazards)
@@ -566,7 +567,8 @@ def demo(
         typer.echo("  " + _hazard_line(h))
     typer.echo(f"\n$ seams path {start} {end}")
     typer.echo("\n".join("  " + line for line in _ambiguity_lines(ambiguous)))
-    typer.echo(f"\n$ seams path {start} {end} --via {via} --pipeline")
+    typer.echo(f"\n# {booked} booked on an order")
+    typer.echo(f"$ seams path {start} {booked} --via {via} --pipeline")
     typer.echo("\n".join("  " + line for line in _path_text(found)))
     typer.echo(f"\ndb.{start}.aggregate(")
     typer.echo(json.dumps(stages, indent=2))

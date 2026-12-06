@@ -54,7 +54,7 @@ def test_query_returns_rows(store: Path, params: dict, query: str) -> None:
 def test_join_recipe_query_returns_ranked_candidates(store: Path) -> None:
     params, query = QUERIES[0]
     rows = _run(store, query, params)
-    assert [r["rank"] for r in rows] == [1, 2, 3]
-    assert [r["hops"] for r in rows] == [3, 5, 4]
-    assert [r["broad"] for r in rows] == [False, True, True]
+    assert [r["rank"] for r in rows] == [1, 2, 3, 4, 5]
+    assert (rows[0]["hops"], rows[0]["broad"]) == (3, False)
+    assert [r["broad"] for r in rows] == sorted(r["broad"] for r in rows)
     assert all(json.loads(r["pipeline_json"]) for r in rows)

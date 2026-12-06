@@ -9,12 +9,13 @@ Read `DATABASE.md` first: it lists the hazards to apply to whatever these querie
 
 ## 1. Join recipes between two collections
 
-Precomputed at scan time: up to 3 candidate paths per ordered pair, the cheapest by cost (each
-hop costs `1 - confidence`; weak references are excluded). Use this instead of writing your own
-path query. `rank` is not a recommendation. `recommended` is true only when the pair is
-unambiguous; when `ambiguous` is true, `recommended` is false on every candidate and `rank`
-lists narrow ones first, then by `est_rows_per_start` (fewest first), then cost: choose by meaning (read every
-`meaning` and pick the one that matches the question). `pipeline_json` is a ready aggregation
+Precomputed at scan time for every ordered pair: the 5 cheapest paths, plus any direct reference
+between the two. A hop costs `1 - path_confidence`: confidence without its type-mix term, because
+the pipelines coerce mixed ids. Weak references are excluded. Use this instead of writing your own
+path query. `rank` is not a recommendation. `recommended` is true only on rank 1 of an unambiguous
+pair; when `ambiguous` is true, `recommended` is false on every candidate and `rank` lists narrow
+ones first, then fewer hops, then fewer `est_rows_per_start`, then cost: choose by meaning (read
+every `meaning` and pick the one that matches the question). `pipeline_json` is a ready aggregation
 pipeline as a JSON string (parse it).
 
 `broad` is true when the path goes up a reference (a single id or an array of ids) and later

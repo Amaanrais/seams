@@ -365,7 +365,7 @@ function showJoin(pick) {
   }
   const kids = [];
   if (rec.ambiguous) kids.push(el("p", { class: "warn" },
-    `${rec.paths.length} routes cost about the same. They return different rows: read each meaning and pick the one that matches your question.`));
+    `${rec.paths.length} candidate routes, at least two of about the same cost. They return different rows: read each meaning and pick the one that matches your question.`));
   const cards = rec.paths.map((p, i) => {
     const card = el("div", { class: "cand" },
       el("div", {}, el("b", {}, `${i + 1}. `), p.nodes.join(" → ")),

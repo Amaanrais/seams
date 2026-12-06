@@ -49,8 +49,8 @@ def _ambiguity_note(store_path: Path, shown: JoinPath) -> list[str]:
         return []
     out = [f"> **Warning: ambiguous path.** {len(search.paths)} candidate paths between "
            f"`{shown.start}` and `{shown.end}`, the runner-up within {AMBIGUITY_MARGIN} cost of "
-           "the cheapest. Narrow routes are listed first, then fewest estimated rows; that "
-           "order is not a recommendation. A path that goes up a reference and back down also returns other "
+           "the cheapest. Narrow routes are listed first, then fewer hops, then fewer "
+           "estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other "
            "records' rows. Pick the one that matches the question:", ">"]
     for n, c in enumerate(search.paths, 1):
         chain = " → ".join([c.start] + [s.to_collection for s in c.steps])

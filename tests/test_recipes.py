@@ -41,30 +41,38 @@ def _cypher(path: Path, query: str, params: dict | None = None) -> list[dict]:
         con.close()
 
 
-def test_orders_to_feedback_recipes_are_ambiguous_and_ranked_narrow_first(store: Path) -> None:
+def test_orders_to_feedback_recipes_are_ambiguous_and_ranked(store: Path) -> None:
     rows = _cypher(store, "MATCH (r:JoinRecipe {from: $a, to: $b}) "
                           "RETURN r.rank AS rank, r.ambiguous AS amb, r.recommended AS rec, "
-                          "r.broad AS broad, r.shared_parents AS shared, "
+                          "r.broad AS broad, r.shared_parents AS shared, r.hops AS hops, "
                           "r.est_rows_per_start AS rows, r.meaning AS meaning "
                           "ORDER BY r.rank", {"a": A, "b": B})
-    assert [r["rank"] for r in rows] == [1, 2, 3]
+    assert [r["rank"] for r in rows] == [1, 2, 3, 4, 5]
     assert all(r["amb"] is True and r["rec"] is False for r in rows)
-    own, host, event = rows
+    order = [(r["broad"], r["hops"], r["rows"]) for r in rows]
+    assert order == sorted(order)
+    own = rows[0]
     assert (own["broad"], own["shared"]) == (False, [])
     assert "own records only, through tickets, checkins" in own["meaning"]
-    assert (event["broad"], event["shared"]) == (True, ["events"])
+    assert own["rows"] == pytest.approx(500 / 300, abs=1e-3)  # tickets per order
+    by_route = {r["meaning"].split("Route: ")[1]: r for r in rows}
+    event = by_route["orders -> events -> sessions -> checkins -> feedback."]
     assert event["meaning"].startswith(
-        "feedback for every session at this order's event (shared at: events).")
-    assert (host["broad"], host["shared"]) == (True, ["hosts"])
-    # tickets per order; sessions per event x checkins per session
-    assert own["rows"] == pytest.approx(500 / 300, abs=1e-3)
+        "feedback for every session at this order's event, through checkins (shared at: events).")
     assert event["rows"] == pytest.approx(450 / 260 * 500 / 450, abs=1e-3)
     # the broad host route estimates fewer rows than the own-records one, yet ranks below it
-    assert host["rows"] < own["rows"] < event["rows"]
+    host = by_route["orders -> events -> hosts -> sessions -> checkins -> feedback."]
+    assert host["rows"] < own["rows"]
+
+
+def test_candidates_of_a_pair_never_share_a_meaning(store: Path) -> None:
+    rows = _cypher(store, "MATCH (r:JoinRecipe) RETURN r.from AS a, r.to AS b, r.meaning AS m")
+    scopes = [(r["a"], r["b"], r["m"].split(" Route:")[0]) for r in rows]
+    assert len(set(scopes)) == len(scopes), sorted(s for s in scopes if scopes.count(s) > 1)[:6]
 
 
 def test_array_climb_meaning_names_the_shared_level(store: Path) -> None:
-    found = find_join_paths(store, A, B, k=10)
+    found = find_join_paths(store, A, B)
     route = next(p for p in found.paths if [s.to_collection for s in p.steps]
                  == ["tickets", "sessions", "checkins", "feedback"])
     assert route.shared_parents == ["sessions"] and route.steps[1].is_array
@@ -112,7 +120,7 @@ def test_recipe_edges_and_guide(store: Path) -> None:
     n = _cypher(store, "MATCH (:Collection {name: $a})<-[:STARTS_AT]-(r:JoinRecipe)"
                        "-[:ENDS_AT]->(:Collection {name: $b}) RETURN count(r) AS n",
                 {"a": A, "b": B})
-    assert n[0]["n"] == 3
+    assert n[0]["n"] == 5
     steps = _cypher(store, "MATCH (:JoinRecipe {id: 'orders->feedback#1'})"
                            "-[u:USES]->(:Reference) RETURN u.step AS step ORDER BY step")
     assert [s["step"] for s in steps] == [1, 2, 3]

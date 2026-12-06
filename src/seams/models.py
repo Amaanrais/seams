@@ -86,6 +86,9 @@ class Reference:
     evidence: list[Evidence] = field(default_factory=list)
     fanout: float = 0.0                         # average source documents per target document
     avg_array_length: float = 0.0               # ids per document for array fields, else 0
+    # Confidence used for path cost: leaves out type consistency, because pipelines coerce
+    # mixed types. None means "same as confidence".
+    path_confidence: float | None = None
 
 
 @dataclass
@@ -123,7 +126,7 @@ class JoinPath:
     start: str
     end: str
     steps: list[PathStep] = field(default_factory=list)
-    cost: float = 0.0                           # sum of (1 - confidence)
+    cost: float = 0.0                           # sum of (1 - path_confidence)
     meaning: str = ""                           # plain-English description of the whole path
     est_rows_per_start: float = 0.0             # estimated result rows per start document
     shared_parents: list[str] = field(default_factory=list)  # climbed to, then back down from
@@ -131,7 +134,7 @@ class JoinPath:
 
 @dataclass
 class PathSearch:
-    """Up to k cheapest paths; if ambiguous: narrow first, then fewest rows, then cost."""
+    """k cheapest paths plus direct references; if ambiguous: narrow, hops, rows, cost."""
 
     start: str
     end: str

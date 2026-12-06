@@ -109,6 +109,8 @@ def _write_scan(path: Path, scan: ScanResult) -> None:
             "target_collection": r.target_collection,
             "target_key": r.target_key,
             "confidence": r.confidence,
+            "path_confidence": (r.confidence if r.path_confidence is None
+                                else r.path_confidence),
             "overlap": r.overlap,
             "name_match": r.name_match,
             "type_match": r.type_match,
@@ -187,7 +189,8 @@ def _write_scan(path: Path, scan: ScanResult) -> None:
                 r.confidence = row.confidence, r.overlap = row.overlap,
                 r.name_match = row.name_match, r.type_match = row.type_match,
                 r.cardinality = row.cardinality, r.class = row.cls,
-                r.fanout = row.fanout, r.avg_array_length = row.avg_array_length
+                r.fanout = row.fanout, r.avg_array_length = row.avg_array_length,
+                r.path_confidence = row.path_confidence
             """, {"rows": refs})
         _rows(con, """
             UNWIND $rows AS row
@@ -204,7 +207,8 @@ def _write_scan(path: Path, scan: ScanResult) -> None:
             MATCH (a:Collection {name: row.source_collection}),
                   (b:Collection {name: row.target_collection})
             MERGE (a)-[j:JOINS {ref_id: row.id}]->(b)
-            SET j.field = row.source_path, j.confidence = row.confidence, j.class = row.cls
+            SET j.field = row.source_path, j.confidence = row.confidence, j.class = row.cls,
+                j.path_confidence = row.path_confidence
             """, {"rows": refs})
         _rows(con, """
             UNWIND $rows AS row
@@ -249,15 +253,15 @@ GUIDE_TEXT = (
     "r.shared_parents. r.est_rows_per_start estimates the result rows for one start document. "
     "Rank is not a recommendation: r.recommended is true only when the pair is unambiguous. "
     "When r.ambiguous is true, recommended is false on every candidate and rank lists narrow "
-    "ones first, then by est_rows_per_start (fewest first), then cost: choose by meaning. Read "
-    "every meaning and "
+    "ones first, then fewer hops, then fewer est_rows_per_start, then cost: choose by meaning. "
+    "Read every meaning and "
     "pick the one that matches the user's question, preferring narrow recipes (broad = false) "
     "over broad ones. Per-hop references: (r)-[u:USES]->(ref:Reference), ordered by u.step; "
     "ref.fanout is the average number of referencing documents per referenced document. "
     "Hazards hang off references: (:Hazard)-[:ON_REFERENCE]->(ref:Reference); read their "
     "guidance before running a pipeline."
 )
-MAX_RECIPES_PER_PAIR = 3
+MAX_RECIPES_PER_PAIR = 5  # plus any direct reference not among them
 
 
 def _climbs(steps: list[PathStep], i: int) -> bool:
@@ -314,7 +318,8 @@ def _path_meaning(path: JoinPath) -> str:
         last = climbs[-1]
         scope = _records(path.start, steps[:last + 1])
         if last < len(steps) - 1:
-            scope = f"{path.end} for {scope}"
+            after = [s.to_collection for s in steps[last + 1:-1]]
+            scope = f"{path.end} for {scope}" + (f", through {', '.join(after)}" if after else "")
         return f"{scope} (shared at: {', '.join(shared_parents(path))}).{route}"
     via = [s.to_collection for s in steps[:-1]]
     through = f", through {', '.join(via)}" if via else ""
@@ -323,7 +328,8 @@ def _path_meaning(path: JoinPath) -> str:
 
 
 def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) -> int:
-    """Precompute up to 3 JoinRecipe nodes for every ordered pair of connected collections.
+    """Precompute JoinRecipe nodes for every ordered pair of connected collections: the
+    MAX_RECIPES_PER_PAIR cheapest paths plus every direct reference between the two.
 
     Reads the finished graph first (a writer cannot open a store a reader holds), then
     writes the recipes in a second connection. Returns the number written.
@@ -344,7 +350,7 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
                     recipes.append({
                         "id": rid, "from": a, "to": b, "rank": rank, "hops": len(p.steps),
                         "cost": round(p.cost, 6), "ambiguous": search.ambiguous,
-                        "recommended": not search.ambiguous, "broad": is_broad_path(p),
+                        "recommended": not search.ambiguous and rank == 1, "broad": is_broad_path(p),
                         "shared_parents": p.shared_parents,
                         "est_rows_per_start": p.est_rows_per_start,
                         "meaning": p.meaning,
@@ -469,14 +475,15 @@ def _describe_steps(steps: list[PathStep]) -> None:
                          f"points at the {child_one}")
 
 
-def find_join_paths(store_path: Path, start: str, end: str, k: int = 3,
+def find_join_paths(store_path: Path, start: str, end: str, k: int = MAX_RECIPES_PER_PAIR,
                     include_weak: bool = False, max_hops: int = 5,
                     via: str | None = None) -> PathSearch:
-    """Up to k cheapest simple paths (sum of 1 - confidence) over JOINS edges, in Cypher.
+    """The k cheapest simple paths over JOINS edges, plus every direct reference, in Cypher.
 
+    A hop costs 1 - path_confidence, which ignores type mix (pipelines coerce it).
     `ambiguous` is set when the runner-up costs within AMBIGUITY_MARGIN of the best; the
-    candidates are then ordered narrow before broad, then by estimated rows per start
-    document, then cost.
+    candidates are then ordered narrow before broad, then by fewer hops, fewer estimated
+    rows per start document, and cost.
     `via` keeps only paths that pass through that collection.
     This computes live; `read_recipes` returns the same answer precomputed at scan time.
     """
@@ -498,19 +505,25 @@ def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops
         result.paths = [JoinPath(start=start, end=end, steps=[], cost=0.0)]
         return result
 
-    # Hop bound cannot be a parameter in a pattern, so it is inlined as a checked int.
-    got = _rows(con, f"""
-        MATCH p = (a:Collection {{name: $a}})-[:JOINS*1..{max_hops}]-(b:Collection {{name: $b}})
+    def match(hops: int, limit: str) -> list[Row]:
+        # Hop bound cannot be a parameter in a pattern, so it is inlined as a checked int.
+        return _rows(con, f"""
+        MATCH p = (a:Collection {{name: $a}})-[:JOINS*1..{hops}]-(b:Collection {{name: $b}})
         WHERE ($include_weak OR all(r IN relationships(p) WHERE r.class <> 'weak'))
           AND all(n IN nodes(p) WHERE size([m IN nodes(p) WHERE m = n]) = 1)
           AND ($via IS NULL OR any(n IN nodes(p) WHERE n.name = $via))
         RETURN [n IN nodes(p) | n.name] AS hops,
                [r IN relationships(p) | [startNode(r).name, r.ref_id, r.field, r.confidence]] AS steps,
-               reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence) AS cost,
+               reduce(c = 0.0, r IN relationships(p) | c + 1 - r.path_confidence) AS cost,
                reduce(t = '', r IN relationships(p) | t + r.ref_id + ';') AS tiebreak
         ORDER BY cost, size(hops), tiebreak
-        LIMIT {k}
+        {limit}
         """, {"a": start, "b": end, "include_weak": include_weak, "via": via})
+
+    cheapest = match(max_hops, f"LIMIT {k}")
+    unique = {row["tiebreak"]: row for row in cheapest + match(1, "")}
+    got = sorted(unique.values(),
+                 key=lambda row: (row["cost"], len(row["hops"]), row["tiebreak"]))
     if not got:
         return result
 
@@ -565,7 +578,7 @@ def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops
         p.cost - result.paths[0].cost <= AMBIGUITY_MARGIN + 1e-9 for p in result.paths[1:])
     if result.ambiguous:  # stable: equal rows and cost keep the Cypher order
         result.paths.sort(key=lambda p: (
-            is_broad_path(p), p.est_rows_per_start, round(p.cost, 6)))
+            is_broad_path(p), len(p.steps), p.est_rows_per_start, round(p.cost, 6)))
     return result
 
 
@@ -574,7 +587,7 @@ def find_join_path(store_path: Path, start: str, end: str, include_weak: bool = 
     """The single lowest-cost path, or None (see find_join_paths for alternatives)."""
     found = find_join_paths(store_path, start, end, k=1, include_weak=include_weak,
                             max_hops=max_hops)
-    return found.paths[0] if found.paths else None
+    return min(found.paths, key=lambda p: p.cost, default=None)
 
 
 def _hazard_from_row(r: Row) -> Hazard:
@@ -664,7 +677,8 @@ def list_references(store_path: Path, include_weak: bool = True) -> list[Referen
                    r.overlap AS overlap, r.name_match AS name_match,
                    r.type_match AS type_match, r.cardinality AS cardinality,
                    r.class AS cls, r.fanout AS fanout,
-                   r.avg_array_length AS avg_array_length
+                   r.avg_array_length AS avg_array_length,
+                   r.path_confidence AS path_confidence
             ORDER BY r.confidence DESC, r.id
             """, {"include_weak": include_weak})
     return [
@@ -676,6 +690,7 @@ def list_references(store_path: Path, include_weak: bool = True) -> list[Referen
             type_match=bool(r["type_match"]), cardinality=r["cardinality"] or "unknown",
             cls=r["cls"] or "weak", fanout=r["fanout"] or 0.0,
             avg_array_length=r["avg_array_length"] or 0.0,
+            path_confidence=r["path_confidence"],
         )
         for r in got
     ]

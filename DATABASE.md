@@ -195,154 +195,54 @@ Affected: 220 documents (100.0%).
 
 ## Join recipes
 
-### Recipe 1: seating_charts → events → hosts → sessions → checkins → tickets
+### Recipe 1: feedback → checkins → sessions → events → organizers
 
-5 hops, path cost 0.00, about 1.6 rows per start document.
+4 hops, path cost 0.03, about 1.0 rows per start document. Hazards on this path: MIXED_TYPE, ORPHAN.
 
-tickets for every session at the host of this seating_chart's event (shared at: hosts). Route: seating_charts -> events -> hosts -> sessions -> checkins -> tickets.
-
-- Hop 1: each seating_chart's event
-- Hop 2: each event's host
-- Hop 3: every session of the same host
-- Hop 4: every checkin whose session_id points at the session
-- Hop 5: each checkin's ticket
-
-> **Warning: ambiguous path.** 3 candidate paths between `seating_charts` and `tickets`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewest estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
->
-> 1. seating_charts → events → hosts → sessions → checkins → tickets (cost 0.00, about 1.6 rows per start document)
->    tickets for every session at the host of this seating_chart's event (shared at: hosts). Route: seating_charts -> events -> hosts -> sessions -> checkins -> tickets.
->    - each seating_chart's event
->    - each event's host
->    - every session of the same host
->    - every checkin whose session_id points at the session
->    - each checkin's ticket
-> 2. seating_charts → events → orders → tickets (cost 0.00, about 1.9 rows per start document)
->    tickets for every order at this seating_chart's event (shared at: events). Route: seating_charts -> events -> orders -> tickets.
->    - each seating_chart's event
->    - every order of the same event
->    - every ticket whose order_id points at the order
-> 3. seating_charts → events → sessions → checkins → tickets (cost 0.00, about 1.9 rows per start document)
->    tickets for every session at this seating_chart's event (shared at: events). Route: seating_charts -> events -> sessions -> checkins -> tickets.
->    - each seating_chart's event
->    - every session of the same event
->    - every checkin whose session_id points at the session
->    - each checkin's ticket
->
-> Force another with `seams path seating_charts tickets --via orders --pipeline`.
-
-```js
-db.seating_charts.aggregate(
-[
-  {
-    "$lookup": {
-      "from": "events",
-      "localField": "event_id",
-      "foreignField": "_id",
-      "as": "events"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$events",
-      "preserveNullAndEmptyArrays": false
-    }
-  },
-  {
-    "$lookup": {
-      "from": "hosts",
-      "localField": "events.host_id",
-      "foreignField": "_id",
-      "as": "hosts"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$hosts",
-      "preserveNullAndEmptyArrays": false
-    }
-  },
-  {
-    "$lookup": {
-      "from": "sessions",
-      "localField": "hosts._id",
-      "foreignField": "host_id",
-      "as": "sessions"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$sessions",
-      "preserveNullAndEmptyArrays": false
-    }
-  },
-  {
-    "$lookup": {
-      "from": "checkins",
-      "localField": "sessions._id",
-      "foreignField": "session_id",
-      "as": "checkins"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$checkins",
-      "preserveNullAndEmptyArrays": false
-    }
-  },
-  {
-    "$lookup": {
-      "from": "tickets",
-      "localField": "checkins.ticket_id",
-      "foreignField": "_id",
-      "as": "tickets"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$tickets",
-      "preserveNullAndEmptyArrays": false
-    }
-  }
-]
-)
-```
-
-### Recipe 2: feedback → checkins → sessions → hosts → events → seating_charts
-
-5 hops, path cost 0.03, about 0.7 rows per start document. Hazards on this path: ORPHAN.
-
-seating_charts for every event at the host of the session of this feedback's checkin (shared at: hosts). Route: feedback -> checkins -> sessions -> hosts -> events -> seating_charts.
+organizers for this feedback's own records only, through checkins, sessions, events (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> events -> organizers.
 
 - Hop 1: each feedback's checkin
 - Hop 2: each checkin's session
-- Hop 3: each session's host
-- Hop 4: every event of the same host
-- Hop 5: every seating_chart whose event_id points at the event
+- Hop 3: each session's event
+- Hop 4: each event's organizer
 
-> **Warning: ambiguous path.** 3 candidate paths between `feedback` and `seating_charts`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewest estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
+> **Warning: ambiguous path.** 5 candidate paths between `feedback` and `organizers`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewer hops, then fewer estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
 >
-> 1. feedback → checkins → sessions → hosts → events → seating_charts (cost 0.03, about 0.7 rows per start document)
->    seating_charts for every event at the host of the session of this feedback's checkin (shared at: hosts). Route: feedback -> checkins -> sessions -> hosts -> events -> seating_charts.
->    - each feedback's checkin
->    - each checkin's session
->    - each session's host
->    - every event of the same host
->    - every seating_chart whose event_id points at the event
-> 2. feedback → checkins → sessions → events → seating_charts (cost 0.03, about 0.8 rows per start document)
->    every seating_chart at the event of the session of this feedback's checkin (shared at: events). Route: feedback -> checkins -> sessions -> events -> seating_charts.
+> 1. feedback → checkins → sessions → events → organizers (cost 0.03, about 1.0 rows per start document)
+>    organizers for this feedback's own records only, through checkins, sessions, events (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> events -> organizers.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's event
->    - every seating_chart of the same event
-> 3. feedback → checkins → sessions → hosts → organizers → seating_charts (cost 0.03, about 1.1 rows per start document)
->    every seating_chart at the organizer of the host of the session of this feedback's checkin (shared at: organizers). Route: feedback -> checkins -> sessions -> hosts -> organizers -> seating_charts.
+>    - each event's organizer
+> 2. feedback → checkins → sessions → hosts → organizers (cost 0.03, about 1.0 rows per start document)
+>    organizers for this feedback's own records only, through checkins, sessions, hosts (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> hosts -> organizers.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's host
 >    - each host's organizer
->    - every seating_chart of the same organizer
+> 3. feedback → checkins → sessions → events → hosts → organizers (cost 0.03, about 1.0 rows per start document)
+>    organizers for this feedback's own records only, through checkins, sessions, events, hosts (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> events -> hosts -> organizers.
+>    - each feedback's checkin
+>    - each checkin's session
+>    - each session's event
+>    - each event's host
+>    - each host's organizer
+> 4. feedback → checkins → sessions → hosts → events → organizers (cost 0.03, about 0.8 rows per start document)
+>    organizers for every event at the host of the session of this feedback's checkin (shared at: hosts). Route: feedback -> checkins -> sessions -> hosts -> events -> organizers.
+>    - each feedback's checkin
+>    - each checkin's session
+>    - each session's host
+>    - every event of the same host
+>    - each event's organizer
+> 5. feedback → checkins → sessions → events → seating_charts → organizers (cost 0.03, about 0.8 rows per start document)
+>    organizers for every seating_chart at the event of the session of this feedback's checkin (shared at: events). Route: feedback -> checkins -> sessions -> events -> seating_charts -> organizers.
+>    - each feedback's checkin
+>    - each checkin's session
+>    - each session's event
+>    - every seating_chart of the same event
+>    - each seating_chart's organizer
 >
-> Force another with `seams path feedback seating_charts --via organizers --pipeline`.
+> Force another with `seams path feedback organizers --via hosts --pipeline`.
 
 ```js
 db.feedback.aggregate(
@@ -377,23 +277,133 @@ db.feedback.aggregate(
   },
   {
     "$lookup": {
-      "from": "hosts",
-      "localField": "sessions.host_id",
+      "from": "events",
+      "localField": "sessions.event_id",
       "foreignField": "_id",
-      "as": "hosts"
+      "as": "events"
     }
   },
   {
     "$unwind": {
-      "path": "$hosts",
+      "path": "$events",
+      "preserveNullAndEmptyArrays": false
+    }
+  },
+  {
+    "$addFields": {
+      "events.organizer_id": {
+        "$convert": {
+          "input": "$events.organizer_id",
+          "to": "objectId",
+          "onError": null
+        }
+      }
+    }
+  },
+  {
+    "$lookup": {
+      "from": "organizers",
+      "localField": "events.organizer_id",
+      "foreignField": "_id",
+      "as": "organizers"
+    }
+  },
+  {
+    "$unwind": {
+      "path": "$organizers",
+      "preserveNullAndEmptyArrays": false
+    }
+  }
+]
+)
+```
+
+### Recipe 2: feedback → checkins → sessions → events → seating_charts
+
+4 hops, path cost 0.03, about 0.8 rows per start document. Hazards on this path: ORPHAN.
+
+every seating_chart at the event of the session of this feedback's checkin (shared at: events). Route: feedback -> checkins -> sessions -> events -> seating_charts.
+
+- Hop 1: each feedback's checkin
+- Hop 2: each checkin's session
+- Hop 3: each session's event
+- Hop 4: every seating_chart of the same event
+
+> **Warning: ambiguous path.** 5 candidate paths between `feedback` and `seating_charts`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewer hops, then fewer estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
+>
+> 1. feedback → checkins → sessions → events → seating_charts (cost 0.03, about 0.8 rows per start document)
+>    every seating_chart at the event of the session of this feedback's checkin (shared at: events). Route: feedback -> checkins -> sessions -> events -> seating_charts.
+>    - each feedback's checkin
+>    - each checkin's session
+>    - each session's event
+>    - every seating_chart of the same event
+> 2. feedback → checkins → sessions → hosts → events → seating_charts (cost 0.03, about 0.7 rows per start document)
+>    seating_charts for every event at the host of the session of this feedback's checkin (shared at: hosts). Route: feedback -> checkins -> sessions -> hosts -> events -> seating_charts.
+>    - each feedback's checkin
+>    - each checkin's session
+>    - each session's host
+>    - every event of the same host
+>    - every seating_chart whose event_id points at the event
+> 3. feedback → checkins → tickets → orders → events → seating_charts (cost 0.03, about 0.8 rows per start document)
+>    every seating_chart at the event of the order of the ticket of this feedback's checkin (shared at: events). Route: feedback -> checkins -> tickets -> orders -> events -> seating_charts.
+>    - each feedback's checkin
+>    - each checkin's ticket
+>    - each ticket's order
+>    - each order's event
+>    - every seating_chart of the same event
+> 4. feedback → checkins → sessions → events → organizers → seating_charts (cost 0.03, about 1.1 rows per start document)
+>    every seating_chart at the organizer of the event of the session of this feedback's checkin (shared at: organizers). Route: feedback -> checkins -> sessions -> events -> organizers -> seating_charts.
+>    - each feedback's checkin
+>    - each checkin's session
+>    - each session's event
+>    - each event's organizer
+>    - every seating_chart of the same organizer
+> 5. feedback → checkins → sessions → hosts → organizers → seating_charts (cost 0.03, about 1.1 rows per start document)
+>    every seating_chart at the organizer of the host of the session of this feedback's checkin (shared at: organizers). Route: feedback -> checkins -> sessions -> hosts -> organizers -> seating_charts.
+>    - each feedback's checkin
+>    - each checkin's session
+>    - each session's host
+>    - each host's organizer
+>    - every seating_chart of the same organizer
+>
+> Force another with `seams path feedback seating_charts --via hosts --pipeline`.
+
+```js
+db.feedback.aggregate(
+[
+  {
+    "$lookup": {
+      "from": "checkins",
+      "localField": "checkin_id",
+      "foreignField": "_id",
+      "as": "checkins"
+    }
+  },
+  {
+    "$unwind": {
+      "path": "$checkins",
+      "preserveNullAndEmptyArrays": true
+    }
+  },
+  {
+    "$lookup": {
+      "from": "sessions",
+      "localField": "checkins.session_id",
+      "foreignField": "_id",
+      "as": "sessions"
+    }
+  },
+  {
+    "$unwind": {
+      "path": "$sessions",
       "preserveNullAndEmptyArrays": false
     }
   },
   {
     "$lookup": {
       "from": "events",
-      "localField": "hosts._id",
-      "foreignField": "host_id",
+      "localField": "sessions.event_id",
+      "foreignField": "_id",
       "as": "events"
     }
   },
@@ -421,37 +431,45 @@ db.feedback.aggregate(
 )
 ```
 
-### Recipe 3: organizers → hosts → events → orders → tickets
+### Recipe 3: organizers → events → orders → tickets
 
-4 hops, path cost 0.00, about 2.5 rows per start document.
+3 hops, path cost 0.00, about 2.5 rows per start document. Hazards on this path: MIXED_TYPE.
 
-tickets for this organizer's own records only, through hosts, events, orders (narrow: never goes up a reference and back down). Route: organizers -> hosts -> events -> orders -> tickets.
+tickets for this organizer's own records only, through events, orders (narrow: never goes up a reference and back down). Route: organizers -> events -> orders -> tickets.
 
-- Hop 1: every host whose organizer_id points at the organizer
-- Hop 2: every event whose host_id points at the host
-- Hop 3: every order whose event_id points at the event
-- Hop 4: every ticket whose order_id points at the order
+- Hop 1: every event whose organizer_id points at the organizer
+- Hop 2: every order whose event_id points at the event
+- Hop 3: every ticket whose order_id points at the order
 
-> **Warning: ambiguous path.** 3 candidate paths between `organizers` and `tickets`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewest estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
+> **Warning: ambiguous path.** 5 candidate paths between `organizers` and `tickets`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewer hops, then fewer estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
 >
-> 1. organizers → hosts → events → orders → tickets (cost 0.00, about 2.5 rows per start document)
->    tickets for this organizer's own records only, through hosts, events, orders (narrow: never goes up a reference and back down). Route: organizers -> hosts -> events -> orders -> tickets.
->    - every host whose organizer_id points at the organizer
->    - every event whose host_id points at the host
+> 1. organizers → events → orders → tickets (cost 0.00, about 2.5 rows per start document)
+>    tickets for this organizer's own records only, through events, orders (narrow: never goes up a reference and back down). Route: organizers -> events -> orders -> tickets.
+>    - every event whose organizer_id points at the organizer
 >    - every order whose event_id points at the event
 >    - every ticket whose order_id points at the order
-> 2. organizers → hosts → sessions → checkins → tickets (cost 0.00, about 2.5 rows per start document)
->    tickets for this organizer's own records only, through hosts, sessions, checkins (narrow: never goes up a reference and back down). Route: organizers -> hosts -> sessions -> checkins -> tickets.
+> 2. organizers → events → sessions → tickets (cost 0.00, about 6.0 rows per start document)
+>    tickets for this organizer's own records only, through events, sessions (narrow: never goes up a reference and back down). Route: organizers -> events -> sessions -> tickets.
+>    - every event whose organizer_id points at the organizer
+>    - every session whose event_id points at the event
+>    - every ticket whose session_ids points at the session
+> 3. organizers → hosts → sessions → tickets (cost 0.00, about 6.0 rows per start document)
+>    tickets for this organizer's own records only, through hosts, sessions (narrow: never goes up a reference and back down). Route: organizers -> hosts -> sessions -> tickets.
 >    - every host whose organizer_id points at the organizer
 >    - every session whose host_id points at the host
+>    - every ticket whose session_ids points at the session
+> 4. organizers → events → sessions → checkins → tickets (cost 0.00, about 2.5 rows per start document)
+>    tickets for this organizer's own records only, through events, sessions, checkins (narrow: never goes up a reference and back down). Route: organizers -> events -> sessions -> checkins -> tickets.
+>    - every event whose organizer_id points at the organizer
+>    - every session whose event_id points at the event
 >    - every checkin whose session_id points at the session
 >    - each checkin's ticket
-> 3. organizers → seating_charts → events → orders → tickets (cost 0.00, about 2.1 rows per start document)
->    tickets for every order at the event of this organizer's seating_charts (shared at: events). Route: organizers -> seating_charts -> events -> orders -> tickets.
->    - every seating_chart whose organizer points at the organizer
->    - each seating_chart's event
->    - every order of the same event
->    - every ticket whose order_id points at the order
+> 5. organizers → events → hosts → sessions → tickets (cost 0.00, about 4.9 rows per start document)
+>    tickets for every session at the host of this organizer's events (shared at: hosts). Route: organizers -> events -> hosts -> sessions -> tickets.
+>    - every event whose organizer_id points at the organizer
+>    - each event's host
+>    - every session of the same host
+>    - every ticket whose session_ids points at the session
 >
 > Force another with `seams path organizers tickets --via sessions --pipeline`.
 
@@ -459,24 +477,115 @@ tickets for this organizer's own records only, through hosts, events, orders (na
 db.organizers.aggregate(
 [
   {
-    "$lookup": {
-      "from": "hosts",
-      "localField": "_id",
-      "foreignField": "organizer_id",
-      "as": "hosts"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$hosts",
-      "preserveNullAndEmptyArrays": false
+    "$addFields": {
+      "_seams_key": [
+        "$_id",
+        {
+          "$toString": "$_id"
+        }
+      ]
     }
   },
   {
     "$lookup": {
       "from": "events",
-      "localField": "hosts._id",
-      "foreignField": "host_id",
+      "localField": "_seams_key",
+      "foreignField": "organizer_id",
+      "as": "events"
+    }
+  },
+  {
+    "$unwind": {
+      "path": "$events",
+      "preserveNullAndEmptyArrays": false
+    }
+  },
+  {
+    "$unset": "_seams_key"
+  },
+  {
+    "$lookup": {
+      "from": "orders",
+      "localField": "events._id",
+      "foreignField": "event_id",
+      "as": "orders"
+    }
+  },
+  {
+    "$unwind": {
+      "path": "$orders",
+      "preserveNullAndEmptyArrays": false
+    }
+  },
+  {
+    "$lookup": {
+      "from": "tickets",
+      "localField": "orders._id",
+      "foreignField": "order_id",
+      "as": "tickets"
+    }
+  },
+  {
+    "$unwind": {
+      "path": "$tickets",
+      "preserveNullAndEmptyArrays": false
+    }
+  }
+]
+)
+```
+
+### Recipe 4: seating_charts → events → orders → tickets
+
+3 hops, path cost 0.00, about 1.9 rows per start document.
+
+tickets for every order at this seating_chart's event (shared at: events). Route: seating_charts -> events -> orders -> tickets.
+
+- Hop 1: each seating_chart's event
+- Hop 2: every order of the same event
+- Hop 3: every ticket whose order_id points at the order
+
+> **Warning: ambiguous path.** 5 candidate paths between `seating_charts` and `tickets`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewer hops, then fewer estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
+>
+> 1. seating_charts → events → orders → tickets (cost 0.00, about 1.9 rows per start document)
+>    tickets for every order at this seating_chart's event (shared at: events). Route: seating_charts -> events -> orders -> tickets.
+>    - each seating_chart's event
+>    - every order of the same event
+>    - every ticket whose order_id points at the order
+> 2. seating_charts → events → sessions → tickets (cost 0.00, about 4.6 rows per start document)
+>    tickets for every session at this seating_chart's event (shared at: events). Route: seating_charts -> events -> sessions -> tickets.
+>    - each seating_chart's event
+>    - every session of the same event
+>    - every ticket whose session_ids points at the session
+> 3. seating_charts → events → sessions → checkins → tickets (cost 0.00, about 1.9 rows per start document)
+>    tickets for every session at this seating_chart's event, through checkins (shared at: events). Route: seating_charts -> events -> sessions -> checkins -> tickets.
+>    - each seating_chart's event
+>    - every session of the same event
+>    - every checkin whose session_id points at the session
+>    - each checkin's ticket
+> 4. seating_charts → organizers → events → orders → tickets (cost 0.00, about 2.5 rows per start document)
+>    tickets for every event at this seating_chart's organizer, through orders (shared at: organizers). Route: seating_charts -> organizers -> events -> orders -> tickets.
+>    - each seating_chart's organizer
+>    - every event of the same organizer
+>    - every order whose event_id points at the event
+>    - every ticket whose order_id points at the order
+> 5. seating_charts → events → hosts → sessions → tickets (cost 0.00, about 3.8 rows per start document)
+>    tickets for every session at the host of this seating_chart's event (shared at: hosts). Route: seating_charts -> events -> hosts -> sessions -> tickets.
+>    - each seating_chart's event
+>    - each event's host
+>    - every session of the same host
+>    - every ticket whose session_ids points at the session
+>
+> Force another with `seams path seating_charts tickets --via sessions --pipeline`.
+
+```js
+db.seating_charts.aggregate(
+[
+  {
+    "$lookup": {
+      "from": "events",
+      "localField": "event_id",
+      "foreignField": "_id",
       "as": "events"
     }
   },
@@ -518,41 +627,51 @@ db.organizers.aggregate(
 )
 ```
 
-### Recipe 4: feedback → checkins → sessions → hosts → organizers
+### Recipe 5: feedback → checkins → sessions → hosts
 
-4 hops, path cost 0.03, about 1.0 rows per start document. Hazards on this path: ORPHAN.
+3 hops, path cost 0.03, about 1.0 rows per start document. Hazards on this path: ORPHAN.
 
-organizers for this feedback's own records only, through checkins, sessions, hosts (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> hosts -> organizers.
+hosts for this feedback's own records only, through checkins, sessions (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> hosts.
 
 - Hop 1: each feedback's checkin
 - Hop 2: each checkin's session
 - Hop 3: each session's host
-- Hop 4: each host's organizer
 
-> **Warning: ambiguous path.** 3 candidate paths between `feedback` and `organizers`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewest estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
+> **Warning: ambiguous path.** 5 candidate paths between `feedback` and `hosts`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewer hops, then fewer estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
 >
-> 1. feedback → checkins → sessions → hosts → organizers (cost 0.03, about 1.0 rows per start document)
->    organizers for this feedback's own records only, through checkins, sessions, hosts (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> hosts -> organizers.
+> 1. feedback → checkins → sessions → hosts (cost 0.03, about 1.0 rows per start document)
+>    hosts for this feedback's own records only, through checkins, sessions (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> hosts.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's host
->    - each host's organizer
-> 2. feedback → checkins → sessions → events → hosts → organizers (cost 0.03, about 1.0 rows per start document)
->    organizers for this feedback's own records only, through checkins, sessions, events, hosts (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> events -> hosts -> organizers.
+> 2. feedback → checkins → sessions → events → hosts (cost 0.03, about 1.0 rows per start document)
+>    hosts for this feedback's own records only, through checkins, sessions, events (narrow: never goes up a reference and back down). Route: feedback -> checkins -> sessions -> events -> hosts.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's event
 >    - each event's host
->    - each host's organizer
-> 3. feedback → checkins → sessions → events → seating_charts → organizers (cost 0.03, about 0.8 rows per start document)
->    organizers for every seating_chart at the event of the session of this feedback's checkin (shared at: events). Route: feedback -> checkins -> sessions -> events -> seating_charts -> organizers.
+> 3. feedback → checkins → tickets → sessions → hosts (cost 0.03, about 2.4 rows per start document)
+>    hosts for this feedback's own records only, through checkins, tickets, sessions (narrow: never goes up a reference and back down). Route: feedback -> checkins -> tickets -> sessions -> hosts.
+>    - each feedback's checkin
+>    - each checkin's ticket
+>    - each ticket's sessions
+>    - each session's host
+> 4. feedback → checkins → tickets → orders → events → hosts (cost 0.03, about 1.0 rows per start document)
+>    hosts for this feedback's own records only, through checkins, tickets, orders, events (narrow: never goes up a reference and back down). Route: feedback -> checkins -> tickets -> orders -> events -> hosts.
+>    - each feedback's checkin
+>    - each checkin's ticket
+>    - each ticket's order
+>    - each order's event
+>    - each event's host
+> 5. feedback → checkins → sessions → events → organizers → hosts (cost 0.03, about 1.6 rows per start document)
+>    every host at the organizer of the event of the session of this feedback's checkin (shared at: organizers). Route: feedback -> checkins -> sessions -> events -> organizers -> hosts.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's event
->    - every seating_chart of the same event
->    - each seating_chart's organizer
+>    - each event's organizer
+>    - every host of the same organizer
 >
-> Force another with `seams path feedback organizers --via events --pipeline`.
+> Force another with `seams path feedback hosts --via events --pipeline`.
 
 ```js
 db.feedback.aggregate(
@@ -596,98 +715,6 @@ db.feedback.aggregate(
   {
     "$unwind": {
       "path": "$hosts",
-      "preserveNullAndEmptyArrays": false
-    }
-  },
-  {
-    "$lookup": {
-      "from": "organizers",
-      "localField": "hosts.organizer_id",
-      "foreignField": "_id",
-      "as": "organizers"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$organizers",
-      "preserveNullAndEmptyArrays": false
-    }
-  }
-]
-)
-```
-
-### Recipe 5: hosts → events → seating_charts → organizers
-
-3 hops, path cost 0.00, about 0.7 rows per start document.
-
-organizers for this host's own records only, through events, seating_charts (narrow: never goes up a reference and back down). Route: hosts -> events -> seating_charts -> organizers.
-
-- Hop 1: every event whose host_id points at the host
-- Hop 2: every seating_chart whose event_id points at the event
-- Hop 3: each seating_chart's organizer
-
-> **Warning: ambiguous path.** 3 candidate paths between `hosts` and `organizers`, the runner-up within 0.1 cost of the cheapest. Narrow routes are listed first, then fewest estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other records' rows. Pick the one that matches the question:
->
-> 1. hosts → events → seating_charts → organizers (cost 0.00, about 0.7 rows per start document)
->    organizers for this host's own records only, through events, seating_charts (narrow: never goes up a reference and back down). Route: hosts -> events -> seating_charts -> organizers.
->    - every event whose host_id points at the host
->    - every seating_chart whose event_id points at the event
->    - each seating_chart's organizer
-> 2. hosts → organizers (cost 0.00, about 1.0 rows per start document)
->    organizers for this host's own records only (narrow: never goes up a reference and back down). Route: hosts -> organizers.
->    - each host's organizer
-> 3. hosts → sessions → events → seating_charts → organizers (cost 0.00, about 1.2 rows per start document)
->    organizers for every seating_chart at the event of this host's sessions (shared at: events). Route: hosts -> sessions -> events -> seating_charts -> organizers.
->    - every session whose host_id points at the host
->    - each session's event
->    - every seating_chart of the same event
->    - each seating_chart's organizer
->
-> Force another with `seams path hosts organizers --via sessions --pipeline`.
-
-```js
-db.hosts.aggregate(
-[
-  {
-    "$lookup": {
-      "from": "events",
-      "localField": "_id",
-      "foreignField": "host_id",
-      "as": "events"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$events",
-      "preserveNullAndEmptyArrays": false
-    }
-  },
-  {
-    "$lookup": {
-      "from": "seating_charts",
-      "localField": "events._id",
-      "foreignField": "event_id",
-      "as": "seating_charts"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$seating_charts",
-      "preserveNullAndEmptyArrays": false
-    }
-  },
-  {
-    "$lookup": {
-      "from": "organizers",
-      "localField": "seating_charts.organizer",
-      "foreignField": "_id",
-      "as": "organizers"
-    }
-  },
-  {
-    "$unwind": {
-      "path": "$organizers",
       "preserveNullAndEmptyArrays": false
     }
   }

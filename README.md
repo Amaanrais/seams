@@ -26,11 +26,11 @@ collection. Every reference gets a confidence score, and every hazard gets count
 a graph in one Relate file that agents query to get a join route plus an aggregation pipeline
 with the type fixes already in it.
 
-**Does it matter?** On a real MongoDB loaded with the fixtures, the join
-`orders → tickets → sessions → checkins → feedback` (feedback from every
-check-in at the sessions on an order's tickets) returns
-**1,298 rows** with Seams' pipeline and **1,161** with a plain `$lookup` chain. The plain join
-silently drops 137 rows because 12% of `tickets.session_ids` are strings.
+**Does it matter?** Ask for the sessions booked on each order
+(`orders ← tickets.order_id`, then `tickets.session_ids → sessions`). On the bundled sample, Seams'
+pipeline returns **1,202 rows** and a plain `$lookup` chain returns **1,058**. The plain join
+silently drops 144 rows because 12% of `tickets.session_ids` are strings. (Counted from the sample
+files; `scripts/live_check.py` runs both pipelines on a real MongoDB.)
 
 ## How it uses Relate
 
@@ -45,8 +45,8 @@ silently drops 137 rows because 12% of `tickets.session_ids` are strings.
   - Relationships: `(Collection)-[:HAS_FIELD]->(Field)`, `(Reference)-[:FROM]->(Field)`,
     `(Reference)-[:TO]->(Collection)`, `(Hazard)-[:ON_FIELD|ON_REFERENCE]->`, and
     `(Collection)-[:JOINS]->(Collection)` for path finding.
-- **What runs in Cypher:** join path search, ranked by the sum of `1 - confidence` over
-  variable-length `JOINS` paths (`shortestPath` counts hops and ignores confidence), plus hazard
+- **What runs in Cypher:** join path search, costed as the sum of `1 - confidence` (leaving
+  out the type-mix term, which the pipelines fix) over variable-length `JOINS` paths (`shortestPath` counts hops and ignores confidence), plus hazard
   lookups and recipe reads.
 
 **The join map** (`seams graph --format html`, one offline HTML file). Arrows are references
@@ -128,7 +128,7 @@ uv run python scripts/live_check.py      # needs MongoDB on localhost:27017
 ```
 
 `live_check.py` loads the fixtures into a scratch database, checks that the live scan matches
-the fixture scan, and runs all 202 stored join pipelines against MongoDB.
+the fixture scan, and runs every stored join pipeline against MongoDB.
 
 ## Where the data lives
 

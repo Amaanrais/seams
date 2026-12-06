@@ -87,6 +87,7 @@ def _ref(
         target_collection=target,
         target_key="_id",
         confidence=confidence,
+        path_confidence=round(0.6 * overlap + 0.4, 4),
         overlap=round(overlap, 4),
         name_match=True,
         type_match=type_consistency >= 0.8,

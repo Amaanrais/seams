@@ -207,6 +207,7 @@ def infer_references(
                 continue
             if code_hits and ref.id in code_hits:
                 ref.confidence = min(1.0, round(ref.confidence + 0.1, 4))
+                ref.path_confidence = min(1.0, round(ref.path_confidence + 0.1, 4))
                 ref.cls = _classify(ref.confidence, ref.overlap)  # type: ignore[assignment]
             refs.append(ref)
     return sorted(refs, key=lambda r: r.id)
@@ -259,9 +260,8 @@ def _infer_field(
     ids = by_name[target].id_values
     target_hex = bool(ids) and all(_HEX24.match(i) for i in ids[:5])
     consistency = _type_consistency(f, target_hex)
-    confidence = round(
-        min(1.0, 0.6 * overlap + 0.25 * (1.0 if name_match else 0.0) + 0.15 * consistency), 4
-    )
+    base = 0.6 * overlap + 0.25 * (1.0 if name_match else 0.0)
+    confidence = round(min(1.0, base + 0.15 * consistency), 4)
     return Reference(
         id=f"{source.name}.{f.path}->{target}",
         source_collection=source.name,
@@ -269,6 +269,8 @@ def _infer_field(
         target_collection=target,
         target_key="_id",
         confidence=confidence,
+        # overlap is measured after type coercion, so mixed types cost nothing here
+        path_confidence=round(min(1.0, base + 0.15), 4),
         overlap=round(overlap, 4),
         name_match=name_match,
         type_match=consistency >= 0.8,
