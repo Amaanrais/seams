@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 from collections.abc import Iterator
@@ -52,9 +53,22 @@ def write_scan(store_path: Path, scan: ScanResult) -> None:
     path.unlink(missing_ok=True)
     try:
         _write_scan(path, scan)
+        if final.exists() and graph_hash(path) == graph_hash(final):
+            return  # same graph: leave the existing file untouched
         os.replace(path, final)
     finally:
         path.unlink(missing_ok=True)
+
+
+def graph_hash(store_path: Path) -> str:
+    """Hash of every node (labels, properties) and relationship, independent of file bytes."""
+    with _connect(store_path, read_only=True) as con:
+        nodes = _rows(con, "MATCH (n) RETURN labels(n) AS l, properties(n) AS p")
+        rels = _rows(con, "MATCH (a)-[r]->(b) RETURN labels(a) AS al, properties(a) AS ap, "
+                          "type(r) AS t, properties(r) AS rp, labels(b) AS bl, properties(b) AS bp")
+    lines = sorted(json.dumps(r, sort_keys=True, default=str) for r in nodes)
+    lines += sorted("R" + json.dumps(r, sort_keys=True, default=str) for r in rels)
+    return hashlib.sha256("\n".join(lines).encode()).hexdigest()
 
 
 def _write_scan(path: Path, scan: ScanResult) -> None:
@@ -225,6 +239,18 @@ GUIDE_TEXT = (
 MAX_RECIPES_PER_PAIR = 3
 
 
+def _climbs(steps: list[PathStep], i: int) -> bool:
+    """True when hop i goes back down from a shared parent reached by a scalar reference."""
+    prev = steps[i - 1] if i else None
+    return (not steps[i].forward and prev is not None and prev.forward and not prev.is_array
+            and prev.to_collection == steps[i].from_collection)
+
+
+def is_broad_path(path: JoinPath) -> bool:
+    """True when the path climbs to a shared parent and back down (returns sibling rows)."""
+    return any(_climbs(path.steps, i) for i in range(len(path.steps)))
+
+
 def _path_meaning(path: JoinPath) -> str:
     """One sentence that tells candidate paths apart: scope first, then the route."""
     steps = path.steps
@@ -232,10 +258,8 @@ def _path_meaning(path: JoinPath) -> str:
     via = [s.to_collection for s in steps[:-1]]
     route = f" Route: {' -> '.join([path.start] + [s.to_collection for s in steps])}."
     for i, s in enumerate(steps):
-        prev = steps[i - 1] if i else None
-        if (not s.forward and prev is not None and prev.forward and not prev.is_array
-                and prev.to_collection == s.from_collection):
-            return (f"{path.end} for every {_singular(s.to_collection)} in the same "
+        if _climbs(steps, i):
+            return (f"{path.end} for every {_singular(s.to_collection)} of the same "
                     f"{_singular(s.from_collection)}, not only this {start_one}'s own "
                     f"(broad: climbs to the shared {_singular(s.from_collection)} and back "
                     f"down).{route}")
@@ -369,11 +393,9 @@ def _describe_steps(steps: list[PathStep]) -> None:
             s.meaning = f"each {child_one}'s {target}"
             continue
         field_name = s.foreign_field
-        prev = steps[i - 1] if i else None
-        if (prev is not None and prev.forward and not prev.is_array
-                and prev.to_collection == s.from_collection):
+        if _climbs(steps, i):
             # up a scalar reference to a shared parent, then back down to all its children
-            s.meaning = (f"every {_singular(s.to_collection)} in the same "
+            s.meaning = (f"every {_singular(s.to_collection)} of the same "
                          f"{_singular(s.from_collection)}")
         else:
             s.meaning = (f"every {_singular(s.to_collection)} whose {field_name} "

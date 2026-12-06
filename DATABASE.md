@@ -197,28 +197,28 @@ Affected: 220 documents (100.0%).
 
 5 hops, path cost 0.03. Hazards on this path: ORPHAN.
 
-tickets for every order in the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> orders -> tickets.
+tickets for every order of the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> orders -> tickets.
 
 - Hop 1: each feedback's checkin
 - Hop 2: each checkin's session
 - Hop 3: each session's event
-- Hop 4: every order in the same event
+- Hop 4: every order of the same event
 - Hop 5: every ticket whose order_id points at the order
 
 > **Warning: ambiguous path.** 2 candidate paths between `feedback` and `tickets` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. feedback → checkins → sessions → events → orders → tickets (cost 0.03)
->    tickets for every order in the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> orders -> tickets.
+>    tickets for every order of the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> orders -> tickets.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's event
->    - every order in the same event
+>    - every order of the same event
 >    - every ticket whose order_id points at the order
 > 2. feedback → checkins → sessions → tickets (cost 0.05)
->    tickets for every ticket in the same session, not only this feedback's own (broad: climbs to the shared session and back down). Route: feedback -> checkins -> sessions -> tickets.
+>    tickets for every ticket of the same session, not only this feedback's own (broad: climbs to the shared session and back down). Route: feedback -> checkins -> sessions -> tickets.
 >    - each feedback's checkin
 >    - each checkin's session
->    - every ticket in the same session
+>    - every ticket of the same session
 
 ```js
 db.feedback.aggregate(
@@ -317,17 +317,17 @@ tickets for this organizer's own records only, through hosts, events, orders (na
 >    - every order whose event_id points at the event
 >    - every ticket whose order_id points at the order
 > 2. organizers → seating_charts → events → orders → tickets (cost 0.00)
->    tickets for every order in the same event, not only this organizer's own (broad: climbs to the shared event and back down). Route: organizers -> seating_charts -> events -> orders -> tickets.
+>    tickets for every order of the same event, not only this organizer's own (broad: climbs to the shared event and back down). Route: organizers -> seating_charts -> events -> orders -> tickets.
 >    - every seating_chart whose organizer points at the organizer
 >    - each seating_chart's event
->    - every order in the same event
+>    - every order of the same event
 >    - every ticket whose order_id points at the order
 > 3. organizers → hosts → sessions → events → orders → tickets (cost 0.00)
->    tickets for every order in the same event, not only this organizer's own (broad: climbs to the shared event and back down). Route: organizers -> hosts -> sessions -> events -> orders -> tickets.
+>    tickets for every order of the same event, not only this organizer's own (broad: climbs to the shared event and back down). Route: organizers -> hosts -> sessions -> events -> orders -> tickets.
 >    - every host whose organizer_id points at the organizer
 >    - every session whose host_id points at the host
 >    - each session's event
->    - every order in the same event
+>    - every order of the same event
 >    - every ticket whose order_id points at the order
 >
 > Force another with `seams path organizers tickets --via seating_charts --pipeline`.
@@ -422,11 +422,11 @@ organizers for this feedback's own records only, through checkins, sessions, hos
 >    - each event's host
 >    - each host's organizer
 > 3. feedback → checkins → sessions → events → seating_charts → organizers (cost 0.03)
->    organizers for every seating_chart in the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> seating_charts -> organizers.
+>    organizers for every seating_chart of the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> seating_charts -> organizers.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's event
->    - every seating_chart in the same event
+>    - every seating_chart of the same event
 >    - each seating_chart's organizer
 >
 > Force another with `seams path feedback organizers --via events --pipeline`.
@@ -498,35 +498,35 @@ db.feedback.aggregate(
 
 4 hops, path cost 0.03. Hazards on this path: ORPHAN.
 
-seating_charts for every seating_chart in the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> seating_charts.
+seating_charts for every seating_chart of the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> seating_charts.
 
 - Hop 1: each feedback's checkin
 - Hop 2: each checkin's session
 - Hop 3: each session's event
-- Hop 4: every seating_chart in the same event
+- Hop 4: every seating_chart of the same event
 
 > **Warning: ambiguous path.** 3 candidate paths between `feedback` and `seating_charts` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. feedback → checkins → sessions → events → seating_charts (cost 0.03)
->    seating_charts for every seating_chart in the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> seating_charts.
+>    seating_charts for every seating_chart of the same event, not only this feedback's own (broad: climbs to the shared event and back down). Route: feedback -> checkins -> sessions -> events -> seating_charts.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's event
->    - every seating_chart in the same event
+>    - every seating_chart of the same event
 > 2. feedback → checkins → sessions → hosts → events → seating_charts (cost 0.03)
->    seating_charts for every event in the same host, not only this feedback's own (broad: climbs to the shared host and back down). Route: feedback -> checkins -> sessions -> hosts -> events -> seating_charts.
+>    seating_charts for every event of the same host, not only this feedback's own (broad: climbs to the shared host and back down). Route: feedback -> checkins -> sessions -> hosts -> events -> seating_charts.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's host
->    - every event in the same host
+>    - every event of the same host
 >    - every seating_chart whose event_id points at the event
 > 3. feedback → checkins → sessions → hosts → organizers → seating_charts (cost 0.03)
->    seating_charts for every seating_chart in the same organizer, not only this feedback's own (broad: climbs to the shared organizer and back down). Route: feedback -> checkins -> sessions -> hosts -> organizers -> seating_charts.
+>    seating_charts for every seating_chart of the same organizer, not only this feedback's own (broad: climbs to the shared organizer and back down). Route: feedback -> checkins -> sessions -> hosts -> organizers -> seating_charts.
 >    - each feedback's checkin
 >    - each checkin's session
 >    - each session's host
 >    - each host's organizer
->    - every seating_chart in the same organizer
+>    - every seating_chart of the same organizer
 >
 > Force another with `seams path feedback seating_charts --via hosts --pipeline`.
 
@@ -597,30 +597,30 @@ db.feedback.aggregate(
 
 3 hops, path cost 0.00.
 
-tickets for every order in the same event, not only this seating_chart's own (broad: climbs to the shared event and back down). Route: seating_charts -> events -> orders -> tickets.
+tickets for every order of the same event, not only this seating_chart's own (broad: climbs to the shared event and back down). Route: seating_charts -> events -> orders -> tickets.
 
 - Hop 1: each seating_chart's event
-- Hop 2: every order in the same event
+- Hop 2: every order of the same event
 - Hop 3: every ticket whose order_id points at the order
 
 > **Warning: ambiguous path.** 3 candidate paths between `seating_charts` and `tickets` cost within 0.1 of each other. A path that climbs to a shared parent and back down returns every sibling row, not only this record's. Pick the one that matches the question:
 >
 > 1. seating_charts → events → orders → tickets (cost 0.00)
->    tickets for every order in the same event, not only this seating_chart's own (broad: climbs to the shared event and back down). Route: seating_charts -> events -> orders -> tickets.
+>    tickets for every order of the same event, not only this seating_chart's own (broad: climbs to the shared event and back down). Route: seating_charts -> events -> orders -> tickets.
 >    - each seating_chart's event
->    - every order in the same event
+>    - every order of the same event
 >    - every ticket whose order_id points at the order
 > 2. seating_charts → organizers → hosts → events → orders → tickets (cost 0.00)
->    tickets for every host in the same organizer, not only this seating_chart's own (broad: climbs to the shared organizer and back down). Route: seating_charts -> organizers -> hosts -> events -> orders -> tickets.
+>    tickets for every host of the same organizer, not only this seating_chart's own (broad: climbs to the shared organizer and back down). Route: seating_charts -> organizers -> hosts -> events -> orders -> tickets.
 >    - each seating_chart's organizer
->    - every host in the same organizer
+>    - every host of the same organizer
 >    - every event whose host_id points at the host
 >    - every order whose event_id points at the event
 >    - every ticket whose order_id points at the order
 > 3. seating_charts → organizers → events → orders → tickets (cost 0.01)
->    tickets for every event in the same organizer, not only this seating_chart's own (broad: climbs to the shared organizer and back down). Route: seating_charts -> organizers -> events -> orders -> tickets.
+>    tickets for every event of the same organizer, not only this seating_chart's own (broad: climbs to the shared organizer and back down). Route: seating_charts -> organizers -> events -> orders -> tickets.
 >    - each seating_chart's organizer
->    - every event in the same organizer
+>    - every event of the same organizer
 >    - every order whose event_id points at the event
 >    - every ticket whose order_id points at the order
 >

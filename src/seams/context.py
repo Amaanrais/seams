@@ -9,7 +9,7 @@ from pathlib import Path
 from seams.models import AMBIGUITY_MARGIN, Hazard, JoinPath
 from seams.pipeline import pipeline_notes, render_pipeline
 from seams.store import (
-    explain_collection, list_hazards, list_references, read_recipes, read_scan_header,
+    explain_collection, is_broad_path, list_hazards, list_references, read_recipes, read_scan_header,
 )
 
 _HAZARD_ORDER = ["MIXED_TYPE", "ORPHAN", "NAMING_DRIFT", "ARRAY_INDEX", "LOW_CONFIDENCE",
@@ -57,8 +57,11 @@ def _ambiguity_note(store_path: Path, shown: JoinPath) -> list[str]:
         out += [f">    {c.meaning}"] if c.meaning else []
         out += [f">    - {s.meaning}" for s in c.steps]
     first = {s.to_collection for s in search.paths[0].steps}
-    alt = next((x.to_collection for c in search.paths[1:] for x in c.steps[:-1]
-                if x.to_collection not in first), None)
+    narrow = [c for c in search.paths if not is_broad_path(c)]
+    alt = next((x.to_collection for c in narrow for x in c.steps[:-1]
+                if x.to_collection not in first), None) or next(
+        (x.to_collection for c in search.paths[1:] for x in c.steps[:-1]
+         if x.to_collection not in first), None)
     if alt:
         out += [">", f"> Force another with `seams path {shown.start} {shown.end} "
                      f"--via {alt} --pipeline`."]

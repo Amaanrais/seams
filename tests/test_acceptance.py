@@ -63,7 +63,7 @@ def test_intended_path_is_among_candidates_and_ambiguity_flagged(demo) -> None:
     costs = [p.cost for p in found.paths]
     assert any(c - costs[0] <= 0.1 for c in costs[1:])
     shared = found.paths[0].steps[1]  # events -> sessions walks back down
-    assert shared.meaning == "every session in the same event"
+    assert shared.meaning == "every session of the same event"
     shown = demo["json"]["path"]["ambiguity"]
     assert shown["ambiguous"] and len(shown["candidates"]) == 3
 
@@ -96,8 +96,9 @@ def test_path_cli_prints_every_candidate_and_how_to_pick(demo) -> None:
     store = str(demo["store"])
     out = runner.invoke(app, ["path", "orders", "feedback", "--store", store])
     assert out.exit_code == 0, out.output
-    assert "ambiguous: choose by meaning or use --via" in out.output
-    assert out.output.count("candidate") >= 1 and "every session in the same event" in out.output
+    assert out.output.count("is ambiguous") == 1 and "\nambiguous:" not in out.output
+    assert "--via tickets`" in out.output
+    assert out.output.count("candidate") >= 1 and "every session of the same event" in out.output
     via = runner.invoke(app, ["path", "orders", "feedback", "--via", "tickets",
                               "--store", store, "--json"])
     assert via.exit_code == 0 and json.loads(via.output)["via"] == "tickets"

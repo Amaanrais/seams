@@ -251,3 +251,14 @@ def test_singular_for_meanings_handles_common_plurals() -> None:
     assert [_singular(w) for w in words] == ["movie", "course", "category", "status", "address",
                                             "box", "batch", "checkin", "feedback", "person",
                                             "order_item"]
+
+
+def test_write_scan_leaves_file_untouched_when_graph_unchanged(tmp_path) -> None:
+    from seams import FIXTURES_DIR, _run_scan
+
+    store = tmp_path / "s.rl"
+    _run_scan(FIXTURES_DIR, None, None, 500, store)
+    before = (store.stat().st_ino, store.stat().st_mtime_ns)
+    _run_scan(FIXTURES_DIR, None, None, 500, store)
+    assert (store.stat().st_ino, store.stat().st_mtime_ns) == before
+    assert not list(tmp_path.glob(".*.tmp.rl"))
