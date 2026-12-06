@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 from pathlib import Path
+
+import pytest
 from unittest.mock import MagicMock
 
 from bson import ObjectId
@@ -194,3 +196,14 @@ def test_fixtures_ground_truth_recovered() -> None:
     truth_ids = {t.id for t in truth.references}
     false_confirmed = [r.id for r in refs.values() if r.cls == "confirmed" and r.id not in truth_ids]
     assert len(false_confirmed) <= 1, false_confirmed
+
+
+@pytest.mark.parametrize("field,collection", [
+    ("movie_id", "movies"), ("course_id", "courses"), ("category_id", "categories"),
+    ("purchaseId", "purchases"), ("status_id", "statuses"), ("address_id", "addresses"),
+    ("person_id", "people"), ("child_id", "children"), ("analysis_id", "analyses"),
+])
+def test_irregular_plurals_still_name_match(field: str, collection: str) -> None:
+    profiles = [_cp(collection, []), _cp("a", [_oid_field("a", field, [1])])]
+    refs = infer_references(profiles, DictResolver({collection: {_hex(1)}}))
+    assert [(r.target_collection, r.name_match, r.cls) for r in refs] == [(collection, True, "confirmed")]

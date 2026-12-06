@@ -9,6 +9,7 @@ from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
+import inflection
 import relate
 
 from seams.models import (
@@ -355,13 +356,7 @@ def read_recipes(store_path: Path, start: str, end: str) -> PathSearch:
 
 
 def _singular(name: str) -> str:
-    if len(name) > 3 and name.endswith("ies"):
-        return name[:-3] + "y"
-    if len(name) > 3 and name.endswith("ses"):
-        return name[:-2]
-    if name.endswith("s") and not name.endswith("ss"):
-        return name[:-1]
-    return name
+    return inflection.singularize(name)
 
 
 def _describe_steps(steps: list[PathStep]) -> None:

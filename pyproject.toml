@@ -11,6 +11,7 @@ license-files = ["LICENSE"]
 keywords = ["relate", "neo4j", "mongodb", "mcp", "ai-agents"]
 requires-python = ">=3.12"
 dependencies = [
+    "inflection>=0.6.1",
     "pymongo>=4.20.2",
     "relate-db==1.5.0",
     "typer>=0.29.3",

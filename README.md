@@ -141,6 +141,26 @@ Inspect the store directly:
 relate --database data/seams.rl --read-only "MATCH (c:Collection) RETURN count(c)"   # 10
 ```
 
+## Tested on data we did not create
+
+[`sample_mflix`](https://www.mongodb.com/docs/atlas/sample-data/sample-mflix/), MongoDB's public
+sample database (5 collections, 75,000 documents; we used the copy at
+[neelabalan/mongodb-sample-dataset](https://github.com/neelabalan/mongodb-sample-dataset)). Scanned
+live with `--uri` in about 1 second, and from plain `mongoexport` files with the same result.
+
+| Real relationship | Seams |
+|---|---|
+| `comments.movie_id → movies._id` | Found, confirmed (0.89) |
+| `comments.email → users.email` | Missed: Seams only resolves references to `_id` |
+| `sessions.user_id → users.email` | Weak edge to `users`: right target, but the values are emails, not ids |
+
+- **Precision:** 1 of 1 confirmed edges is correct. One more weak edge (`theaters.theaterId`) is
+  a false candidate; weak edges are kept out of join paths.
+- **Recall:** 1 of 1 `_id` references; 1 of 3 counting references by other keys.
+- **Finding:** 18% of comments point at movies that do not exist in this copy (9,224 of
+  50,304). Seams flagged it as a high-severity `ORPHAN` and estimated 18.8% from a 500-document
+  sample.
+
 ## Security
 
 Seams only reads, but it can read whatever its credentials allow.

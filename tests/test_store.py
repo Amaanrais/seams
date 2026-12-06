@@ -241,3 +241,13 @@ def test_find_join_paths_via_and_meanings(store):
     assert first.meaning == "every batch_asset whose batch_id points at the batch_job"
     assert second.meaning == "each batch_asset's workflow_runs"
     assert find_join_paths(store, "batch_jobs", "workflow_runs", via="nope").paths == []
+
+
+def test_singular_for_meanings_handles_common_plurals() -> None:
+    from seams.store import _singular
+
+    words = ["movies", "courses", "categories", "statuses", "addresses", "boxes", "batches",
+             "checkins", "feedback", "people", "order_items"]
+    assert [_singular(w) for w in words] == ["movie", "course", "category", "status", "address",
+                                            "box", "batch", "checkin", "feedback", "person",
+                                            "order_item"]
