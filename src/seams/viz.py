@@ -53,7 +53,7 @@ def map_data(store: Path) -> dict[str, Any]:
         recipes[f"{a}|{b}"] = {"ambiguous": search.ambiguous, "paths": [{
             "refs": [s.reference_id for s in p.steps],
             "nodes": [p.start] + [s.to_collection for s in p.steps],
-            "cost": p.cost, "meaning": p.meaning,
+            "cost": p.cost, "meaning": p.meaning, "rows": p.est_rows_per_start,
             "hazards": sorted({t for s in p.steps for t in s.hazards}),
             "steps": [{"from": s.from_collection, "to": s.to_collection, "local": s.local_field,
                        "foreign": s.foreign_field, "meaning": s.meaning, "hazards": s.hazards}
@@ -369,7 +369,7 @@ function showJoin(pick) {
   const cards = rec.paths.map((p, i) => {
     const card = el("div", { class: "cand" },
       el("div", {}, el("b", {}, `${i + 1}. `), p.nodes.join(" → ")),
-      el("div", { class: "sub" }, `${p.nodes.length - 1} hops · cost ${p.cost.toFixed(2)}${!rec.ambiguous && i === 0 ? " · recommended" : ""}`),
+      el("div", { class: "sub" }, `${p.nodes.length - 1} hops · cost ${p.cost.toFixed(2)} · ~${p.rows.toFixed(1)} rows each${!rec.ambiguous && i === 0 ? " · recommended" : ""}`),
       el("div", {}, ...p.hazards.map(t => el("span", { class: "tag t-" + t }, t))),
       el("div", { class: "sub" }, p.meaning.split(" (")[0]));
     card.addEventListener("click", () => select(i));

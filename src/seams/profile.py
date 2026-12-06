@@ -169,6 +169,10 @@ class _Accumulator:
             stats = self.paths[path]
             pairs = list(stats.preferred.items())
             pairs += list(stats.other.items())[: MAX_VALUES - len(pairs)]
+            leaves = sum(
+                n for counts in (stats.types, stats.element_types)
+                for t, n in counts.items() if t not in ("array", "object", "null")
+            )
             fields.append(
                 FieldProfile(
                     collection=self.name,
@@ -180,6 +184,7 @@ class _Accumulator:
                     values=[k[0] for k, _ in pairs],
                     value_types=[k[1] for k, _ in pairs],
                     value_counts=[n for _, n in pairs],
+                    avg_array_length=leaves / stats.docs if stats.is_array else 0.0,
                 )
             )
         return CollectionProfile(

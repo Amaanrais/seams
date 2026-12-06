@@ -1,193 +1,104 @@
 [
   {
     "_id": {
-      "$oid": "ed9049217be7a79876161f23"
+      "$oid": "060a55de0f9d3f51b1e1b911"
     },
     "event_id": {
-      "$oid": "1eb980f4fcbe2e9fb7ecaf44"
+      "$oid": "9df54e260a6bf025b74c0c91"
     },
     "organizer": {
-      "$oid": "0b3341c2bd2b4acec46edf28"
+      "$oid": "a71f3d1a6d2d3cadb3669cbd"
     },
     "title": "Seating chart 0",
     "sections": [
       {
         "label": "section 0",
-        "seats": 91
+        "seats": 349
       },
       {
         "label": "section 1",
-        "seats": 391
+        "seats": 79
       },
       {
         "label": "section 2",
-        "seats": 226
-      },
-      {
-        "label": "section 3",
-        "seats": 230
-      },
-      {
-        "label": "section 4",
-        "seats": 363
-      }
-    ],
-    "section_index": 4
-  },
-  {
-    "_id": {
-      "$oid": "d18919a0852175d350326179"
-    },
-    "event_id": {
-      "$oid": "1bdf005d721b46b7ce2ad973"
-    },
-    "organizer": {
-      "$oid": "d40da8bacbedab3eefbed429"
-    },
-    "title": "Seating chart 1",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 271
-      },
-      {
-        "label": "section 1",
-        "seats": 391
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "4258c3efcaa52386c3b5b4ac"
-    },
-    "event_id": {
-      "$oid": "4d0246ae8d6bd2230204a6b8"
-    },
-    "organizer": {
-      "$oid": "971c3f6697ccab5cb8672538"
-    },
-    "title": "Seating chart 2",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 378
-      },
-      {
-        "label": "section 1",
-        "seats": 328
-      },
-      {
-        "label": "section 2",
-        "seats": 54
-      },
-      {
-        "label": "section 3",
-        "seats": 154
-      },
-      {
-        "label": "section 4",
-        "seats": 31
-      },
-      {
-        "label": "section 5",
-        "seats": 223
+        "seats": 186
       }
     ],
     "section_index": 1
   },
   {
     "_id": {
-      "$oid": "f7f2d4164612efef8860f621"
+      "$oid": "14ac27a2ea9f0ca2c88cf96c"
     },
     "event_id": {
-      "$oid": "9695422b328b871ffcefd85d"
+      "$oid": "803ff04eddabedc8936bc065"
     },
     "organizer": {
-      "$oid": "bad046772f2e706a5ca5f00f"
+      "$oid": "5dd59d05ca915afa7b577dd4"
+    },
+    "title": "Seating chart 1",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 266
+      },
+      {
+        "label": "section 1",
+        "seats": 37
+      },
+      {
+        "label": "section 2",
+        "seats": 287
+      },
+      {
+        "label": "section 3",
+        "seats": 124
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "53b8ed9d34b710622978c562"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "organizer": {
+      "$oid": "ac6724dd1ab7a4baa629de0d"
+    },
+    "title": "Seating chart 2",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 175
+      },
+      {
+        "label": "section 1",
+        "seats": 165
+      },
+      {
+        "label": "section 2",
+        "seats": 286
+      },
+      {
+        "label": "section 3",
+        "seats": 288
+      }
+    ],
+    "section_index": 3
+  },
+  {
+    "_id": {
+      "$oid": "d69bf0c9088fe970250728b8"
+    },
+    "event_id": {
+      "$oid": "1d90ddc2c4dd06c636bf292b"
+    },
+    "organizer": {
+      "$oid": "1de7193cb2c493a165cf34af"
     },
     "title": "Seating chart 3",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 123
-      },
-      {
-        "label": "section 1",
-        "seats": 252
-      },
-      {
-        "label": "section 2",
-        "seats": 138
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "4ea2d41b5bf29977c280708b"
-    },
-    "event_id": {
-      "$oid": "7b08e14de4138ed3bd8867b4"
-    },
-    "organizer": {
-      "$oid": "8df618b1433f493ebb84634e"
-    },
-    "title": "Seating chart 4",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 123
-      },
-      {
-        "label": "section 1",
-        "seats": 196
-      },
-      {
-        "label": "section 2",
-        "seats": 225
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "59c61e14636f599ad674d329"
-    },
-    "event_id": {
-      "$oid": "2ea4e47f1f5d59a31ec80b98"
-    },
-    "organizer": {
-      "$oid": "f848869736fe7b90275abaa9"
-    },
-    "title": "Seating chart 5",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 104
-      },
-      {
-        "label": "section 1",
-        "seats": 367
-      },
-      {
-        "label": "section 2",
-        "seats": 72
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "c168c3fa790f6dab17745851"
-    },
-    "event_id": {
-      "$oid": "863989b791026e2da03735eb"
-    },
-    "organizer": {
-      "$oid": "5dd1ed6c5f3d23ffe69ff5be"
-    },
-    "title": "Seating chart 6",
     "sections": [
       {
         "label": "section 0",
@@ -195,1602 +106,18 @@
       },
       {
         "label": "section 1",
-        "seats": 141
-      },
-      {
-        "label": "section 2",
-        "seats": 282
-      }
-    ],
-    "section_index": 1
-  },
-  {
-    "_id": {
-      "$oid": "94a98e72b6af07137dd332e4"
-    },
-    "event_id": {
-      "$oid": "9ecb4467969cd46da6b91ff7"
-    },
-    "organizer": {
-      "$oid": "9a22b5368e4cdc82c2ba2279"
-    },
-    "title": "Seating chart 7",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 313
-      },
-      {
-        "label": "section 1",
-        "seats": 196
-      },
-      {
-        "label": "section 2",
-        "seats": 212
-      },
-      {
-        "label": "section 3",
-        "seats": 82
-      },
-      {
-        "label": "section 4",
-        "seats": 117
-      },
-      {
-        "label": "section 5",
-        "seats": 131
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "dbd10e24432737dd724a4565"
-    },
-    "event_id": {
-      "$oid": "62db9dc7b8e08916babf2021"
-    },
-    "organizer": {
-      "$oid": "50b072fdc7cac76d45662d4e"
-    },
-    "title": "Seating chart 8",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 45
-      },
-      {
-        "label": "section 1",
-        "seats": 391
-      },
-      {
-        "label": "section 2",
-        "seats": 106
-      },
-      {
-        "label": "section 3",
-        "seats": 316
-      },
-      {
-        "label": "section 4",
-        "seats": 185
-      },
-      {
-        "label": "section 5",
-        "seats": 44
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "7312e64855a8b3fec6dc8a0d"
-    },
-    "event_id": {
-      "$oid": "ad20217da13d1398afd53372"
-    },
-    "organizer": {
-      "$oid": "6a439902fdae4184bf3ab4f2"
-    },
-    "title": "Seating chart 9",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 240
-      },
-      {
-        "label": "section 1",
-        "seats": 161
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "d568b81b0db27ced5a404b24"
-    },
-    "event_id": {
-      "$oid": "5a041072c33b9f7ccfdc390b"
-    },
-    "organizer": {
-      "$oid": "1a6d23e382a79c890ee1ba22"
-    },
-    "title": "Seating chart 10",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 72
-      },
-      {
-        "label": "section 1",
-        "seats": 223
-      },
-      {
-        "label": "section 2",
-        "seats": 260
-      },
-      {
-        "label": "section 3",
-        "seats": 293
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "3be99e177c80d0e070e1d77d"
-    },
-    "event_id": {
-      "$oid": "803ff04eddabedc8936bc065"
-    },
-    "organizer": {
-      "$oid": "1a2fd40ea9c2a93db83cc5e0"
-    },
-    "title": "Seating chart 11",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 107
-      },
-      {
-        "label": "section 1",
-        "seats": 115
-      },
-      {
-        "label": "section 2",
-        "seats": 58
-      },
-      {
-        "label": "section 3",
-        "seats": 27
-      },
-      {
-        "label": "section 4",
-        "seats": 102
-      },
-      {
-        "label": "section 5",
-        "seats": 347
-      }
-    ],
-    "section_index": 5
-  },
-  {
-    "_id": {
-      "$oid": "6343ef2b3aa8909258dace8b"
-    },
-    "event_id": {
-      "$oid": "a7920d5097050e6d7cf810bd"
-    },
-    "organizer": {
-      "$oid": "34d99b0b3d323ef2ebbb8609"
-    },
-    "title": "Seating chart 12",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 153
-      },
-      {
-        "label": "section 1",
-        "seats": 285
-      },
-      {
-        "label": "section 2",
-        "seats": 234
-      }
-    ],
-    "section_index": 1
-  },
-  {
-    "_id": {
-      "$oid": "1fae6be0fbaf6f1d78831bd9"
-    },
-    "event_id": {
-      "$oid": "61b400d749c9ae7d86ab5127"
-    },
-    "organizer": {
-      "$oid": "58d6971446ee1899fc50340a"
-    },
-    "title": "Seating chart 13",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 244
-      },
-      {
-        "label": "section 1",
-        "seats": 139
-      },
-      {
-        "label": "section 2",
-        "seats": 238
-      },
-      {
-        "label": "section 3",
-        "seats": 138
-      },
-      {
-        "label": "section 4",
-        "seats": 296
-      },
-      {
-        "label": "section 5",
-        "seats": 144
-      }
-    ],
-    "section_index": 5
-  },
-  {
-    "_id": {
-      "$oid": "e5778a9274c611c033d21b73"
-    },
-    "event_id": {
-      "$oid": "f54f2023987a95b389dfe702"
-    },
-    "organizer": {
-      "$oid": "3f90c2701d8138571e75322f"
-    },
-    "title": "Seating chart 14",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 229
-      },
-      {
-        "label": "section 1",
-        "seats": 34
-      },
-      {
-        "label": "section 2",
-        "seats": 193
-      },
-      {
-        "label": "section 3",
-        "seats": 137
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "6986a30fa1ae1467ef3464dc"
-    },
-    "event_id": {
-      "$oid": "7e8f8538832bec9da911b2d5"
-    },
-    "organizer": {
-      "$oid": "3bceab8bde233909eb04a8d5"
-    },
-    "title": "Seating chart 15",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 368
-      },
-      {
-        "label": "section 1",
-        "seats": 80
-      },
-      {
-        "label": "section 2",
-        "seats": 252
-      },
-      {
-        "label": "section 3",
-        "seats": 264
-      },
-      {
-        "label": "section 4",
-        "seats": 378
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "cae6c4243e209815675caea8"
-    },
-    "event_id": {
-      "$oid": "5c9dc254a9f49e34c12c72f9"
-    },
-    "organizer": {
-      "$oid": "299d8a118138549810e26511"
-    },
-    "title": "Seating chart 16",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 95
-      },
-      {
-        "label": "section 1",
-        "seats": 27
-      },
-      {
-        "label": "section 2",
-        "seats": 206
-      },
-      {
-        "label": "section 3",
-        "seats": 21
-      },
-      {
-        "label": "section 4",
-        "seats": 212
-      },
-      {
-        "label": "section 5",
-        "seats": 296
-      }
-    ],
-    "section_index": 1
-  },
-  {
-    "_id": {
-      "$oid": "4e98fdfd6807b364165fc2ad"
-    },
-    "event_id": {
-      "$oid": "54e06c8188f14dd9d9512378"
-    },
-    "organizer": {
-      "$oid": "8c088ab3f648818ba4a6656b"
-    },
-    "title": "Seating chart 17",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 187
-      },
-      {
-        "label": "section 1",
-        "seats": 365
-      },
-      {
-        "label": "section 2",
-        "seats": 101
-      },
-      {
-        "label": "section 3",
-        "seats": 64
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "54b77c261f7184bb6c18a712"
-    },
-    "event_id": {
-      "$oid": "f372224cebf6cf3c3bf28d18"
-    },
-    "organizer": {
-      "$oid": "95d10f0c963d71dc35f7111c"
-    },
-    "title": "Seating chart 18",
-    "sections": [
-      {
-        "label": "section 0",
         "seats": 249
       },
       {
-        "label": "section 1",
-        "seats": 73
-      },
-      {
         "label": "section 2",
-        "seats": 371
-      },
-      {
-        "label": "section 3",
-        "seats": 155
-      },
-      {
-        "label": "section 4",
-        "seats": 227
-      },
-      {
-        "label": "section 5",
-        "seats": 311
-      }
-    ],
-    "section_index": 4
-  },
-  {
-    "_id": {
-      "$oid": "02ea0af80dfaeb749c4145c1"
-    },
-    "event_id": {
-      "$oid": "e2f998cd7079f8e92711cab6"
-    },
-    "organizer": {
-      "$oid": "8b12762e9cd137ff8029d895"
-    },
-    "title": "Seating chart 19",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 187
-      },
-      {
-        "label": "section 1",
-        "seats": 310
-      },
-      {
-        "label": "section 2",
-        "seats": 223
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "b92eb78a8810ef49e79489c8"
-    },
-    "event_id": {
-      "$oid": "5d8ddeba19db13f47722b2d8"
-    },
-    "organizer": {
-      "$oid": "832310f8b711e017e96226ed"
-    },
-    "title": "Seating chart 20",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 369
-      },
-      {
-        "label": "section 1",
-        "seats": 157
-      },
-      {
-        "label": "section 2",
-        "seats": 140
-      },
-      {
-        "label": "section 3",
-        "seats": 240
-      },
-      {
-        "label": "section 4",
-        "seats": 339
-      },
-      {
-        "label": "section 5",
-        "seats": 331
-      }
-    ],
-    "section_index": 1
-  },
-  {
-    "_id": {
-      "$oid": "1ff38ef39f31ec9a165d19b1"
-    },
-    "event_id": {
-      "$oid": "c97deed9049f3786d4f01be1"
-    },
-    "organizer": {
-      "$oid": "9d29afe931c94995f25ca324"
-    },
-    "title": "Seating chart 21",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 189
-      },
-      {
-        "label": "section 1",
-        "seats": 37
-      }
-    ],
-    "section_index": 1
-  },
-  {
-    "_id": {
-      "$oid": "b4e746215cb9524cf2f0eae1"
-    },
-    "event_id": {
-      "$oid": "0ea6ed74cc3519fd74bd2ffa"
-    },
-    "organizer": {
-      "$oid": "34d99b0b3d323ef2ebbb8609"
-    },
-    "title": "Seating chart 22",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 386
-      },
-      {
-        "label": "section 1",
-        "seats": 374
-      },
-      {
-        "label": "section 2",
-        "seats": 148
-      },
-      {
-        "label": "section 3",
-        "seats": 279
-      },
-      {
-        "label": "section 4",
-        "seats": 169
-      },
-      {
-        "label": "section 5",
-        "seats": 351
-      }
-    ],
-    "section_index": 4
-  },
-  {
-    "_id": {
-      "$oid": "7788c6582d56ad73e6d945a0"
-    },
-    "event_id": {
-      "$oid": "df66617cf3885d73017d0e54"
-    },
-    "organizer": {
-      "$oid": "8577a67d2d91bb7213a6fdca"
-    },
-    "title": "Seating chart 23",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 303
-      },
-      {
-        "label": "section 1",
-        "seats": 342
-      },
-      {
-        "label": "section 2",
-        "seats": 53
-      },
-      {
-        "label": "section 3",
-        "seats": 351
-      },
-      {
-        "label": "section 4",
-        "seats": 63
-      },
-      {
-        "label": "section 5",
-        "seats": 165
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "a7c0d266648c9472df8ef763"
-    },
-    "event_id": {
-      "$oid": "8cbada6e64deff5079f75204"
-    },
-    "organizer": {
-      "$oid": "0afdf0503b25d4edf2307ac0"
-    },
-    "title": "Seating chart 24",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 66
-      },
-      {
-        "label": "section 1",
-        "seats": 202
-      },
-      {
-        "label": "section 2",
-        "seats": 111
-      },
-      {
-        "label": "section 3",
-        "seats": 140
-      },
-      {
-        "label": "section 4",
-        "seats": 298
-      }
-    ],
-    "section_index": 4
-  },
-  {
-    "_id": {
-      "$oid": "6bd95f46340f65610654bec7"
-    },
-    "event_id": {
-      "$oid": "e3e19d762b8fd743ca453cda"
-    },
-    "organizer": {
-      "$oid": "305c223d9d546192ac600a62"
-    },
-    "title": "Seating chart 25",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 33
-      },
-      {
-        "label": "section 1",
-        "seats": 335
-      },
-      {
-        "label": "section 2",
-        "seats": 251
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "88fdbe8a3ff76026d6e865db"
-    },
-    "event_id": {
-      "$oid": "5bc5a4b56e3ccba52448245e"
-    },
-    "organizer": {
-      "$oid": "a1fd6dca42aa509ecaa1c639"
-    },
-    "title": "Seating chart 26",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 273
-      },
-      {
-        "label": "section 1",
-        "seats": 332
-      },
-      {
-        "label": "section 2",
-        "seats": 292
-      },
-      {
-        "label": "section 3",
-        "seats": 272
-      },
-      {
-        "label": "section 4",
-        "seats": 216
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "f471a993141f373209b3707e"
-    },
-    "event_id": {
-      "$oid": "4f902d5d58f10a628cf793eb"
-    },
-    "organizer": {
-      "$oid": "1de7193cb2c493a165cf34af"
-    },
-    "title": "Seating chart 27",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 86
-      },
-      {
-        "label": "section 1",
-        "seats": 183
-      },
-      {
-        "label": "section 2",
-        "seats": 284
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "46a8bfa47e3dad2f3fc0adae"
-    },
-    "event_id": {
-      "$oid": "ad20217da13d1398afd53372"
-    },
-    "organizer": {
-      "$oid": "0329c4ccf5c26e9ae6f6d6e5"
-    },
-    "title": "Seating chart 28",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 368
-      },
-      {
-        "label": "section 1",
-        "seats": 288
-      },
-      {
-        "label": "section 2",
-        "seats": 20
-      },
-      {
-        "label": "section 3",
-        "seats": 224
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "1a3b8561d5cc49ba401e9a9e"
-    },
-    "event_id": {
-      "$oid": "361a117fcb210de9c86e2b35"
-    },
-    "organizer": {
-      "$oid": "1b6e3fc7fe9da2bed5083ef9"
-    },
-    "title": "Seating chart 29",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 35
-      },
-      {
-        "label": "section 1",
-        "seats": 359
-      },
-      {
-        "label": "section 2",
-        "seats": 204
-      },
-      {
-        "label": "section 3",
-        "seats": 219
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "381d57e6e071b18a3f41082d"
-    },
-    "event_id": {
-      "$oid": "abe27902ae961cda76d16d23"
-    },
-    "organizer": {
-      "$oid": "bf08537cba2b6e074c258c63"
-    },
-    "title": "Seating chart 30",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 39
-      },
-      {
-        "label": "section 1",
-        "seats": 35
-      },
-      {
-        "label": "section 2",
-        "seats": 364
-      },
-      {
-        "label": "section 3",
-        "seats": 83
-      },
-      {
-        "label": "section 4",
-        "seats": 105
-      },
-      {
-        "label": "section 5",
-        "seats": 163
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "28d6f5974093e164b1153432"
-    },
-    "event_id": {
-      "$oid": "9dad30a6067c3951ca8b982c"
-    },
-    "organizer": {
-      "$oid": "e23e1e278ee2d7b4ac9dc536"
-    },
-    "title": "Seating chart 31",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 113
-      },
-      {
-        "label": "section 1",
-        "seats": 288
-      },
-      {
-        "label": "section 2",
-        "seats": 221
-      },
-      {
-        "label": "section 3",
-        "seats": 255
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "73ab9ef346b412226b88fbae"
-    },
-    "event_id": {
-      "$oid": "4dcbec383d8bb2af80d8dd88"
-    },
-    "organizer": {
-      "$oid": "65076678864df604c80dc0bf"
-    },
-    "title": "Seating chart 32",
-    "sections": [
-      {
-        "label": "section 0",
         "seats": 346
-      },
-      {
-        "label": "section 1",
-        "seats": 146
-      },
-      {
-        "label": "section 2",
-        "seats": 344
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "356f16578698a7679a87172a"
-    },
-    "event_id": {
-      "$oid": "3621f6c3c96f843de1e351e6"
-    },
-    "organizer": {
-      "$oid": "b99798f85b36a08ded0e5cdc"
-    },
-    "title": "Seating chart 33",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 299
-      },
-      {
-        "label": "section 1",
-        "seats": 313
-      },
-      {
-        "label": "section 2",
-        "seats": 72
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "051548fd481ca2ee20bcb97b"
-    },
-    "event_id": {
-      "$oid": "e3cf6e16a197674b18efead2"
-    },
-    "organizer": {
-      "$oid": "9f605a428e7174c0701a4b3f"
-    },
-    "title": "Seating chart 34",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 115
-      },
-      {
-        "label": "section 1",
-        "seats": 292
-      },
-      {
-        "label": "section 2",
-        "seats": 192
-      },
-      {
-        "label": "section 3",
-        "seats": 389
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "7d4c31f29dd8d0968f31be38"
-    },
-    "event_id": {
-      "$oid": "5b49ec4ca57166f92aac64be"
-    },
-    "organizer": {
-      "$oid": "9f605a428e7174c0701a4b3f"
-    },
-    "title": "Seating chart 35",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 314
-      },
-      {
-        "label": "section 1",
-        "seats": 107
-      },
-      {
-        "label": "section 2",
-        "seats": 226
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "9ecd578f20e2eab5e5f22664"
-    },
-    "event_id": {
-      "$oid": "654b03390747ed8c8e71b0a4"
-    },
-    "organizer": {
-      "$oid": "fdbee3c0392ad66395907bda"
-    },
-    "title": "Seating chart 36",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 371
-      },
-      {
-        "label": "section 1",
-        "seats": 209
-      },
-      {
-        "label": "section 2",
-        "seats": 72
-      },
-      {
-        "label": "section 3",
-        "seats": 134
-      },
-      {
-        "label": "section 4",
-        "seats": 278
-      },
-      {
-        "label": "section 5",
-        "seats": 74
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "5d7c00042059219cd3720852"
-    },
-    "event_id": {
-      "$oid": "b7161864b525f9cb86f327cc"
-    },
-    "organizer": {
-      "$oid": "723d24d0195ca4de2fcda53b"
-    },
-    "title": "Seating chart 37",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 285
-      },
-      {
-        "label": "section 1",
-        "seats": 154
-      },
-      {
-        "label": "section 2",
-        "seats": 217
-      },
-      {
-        "label": "section 3",
-        "seats": 306
-      },
-      {
-        "label": "section 4",
-        "seats": 186
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "fffacca06ebe889f1cddb61e"
-    },
-    "event_id": {
-      "$oid": "e23411684c9ae81ef3593289"
-    },
-    "organizer": {
-      "$oid": "abc2452a43c0da4303a11587"
-    },
-    "title": "Seating chart 38",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 134
-      },
-      {
-        "label": "section 1",
-        "seats": 23
-      },
-      {
-        "label": "section 2",
-        "seats": 119
-      },
-      {
-        "label": "section 3",
-        "seats": 176
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "27cd67552b71fc9434ad6b3c"
-    },
-    "event_id": {
-      "$oid": "4dcbec383d8bb2af80d8dd88"
-    },
-    "organizer": {
-      "$oid": "9925bb0b998d48a98e8a573a"
-    },
-    "title": "Seating chart 39",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 267
-      },
-      {
-        "label": "section 1",
-        "seats": 104
-      },
-      {
-        "label": "section 2",
-        "seats": 44
-      },
-      {
-        "label": "section 3",
-        "seats": 121
-      },
-      {
-        "label": "section 4",
-        "seats": 287
-      },
-      {
-        "label": "section 5",
-        "seats": 380
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "385243534da52c4b92282474"
-    },
-    "event_id": {
-      "$oid": "3a0b7bcbb2eaff04208e49fd"
-    },
-    "organizer": {
-      "$oid": "e96af3a7cc0508b087626b01"
-    },
-    "title": "Seating chart 40",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 127
-      },
-      {
-        "label": "section 1",
-        "seats": 221
-      },
-      {
-        "label": "section 2",
-        "seats": 177
-      },
-      {
-        "label": "section 3",
-        "seats": 65
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "08216b2c9064b95d07a88f9e"
-    },
-    "event_id": {
-      "$oid": "888a81463c4d29675187d324"
-    },
-    "organizer": {
-      "$oid": "5093b499af1437cee976fd1e"
-    },
-    "title": "Seating chart 41",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 74
-      },
-      {
-        "label": "section 1",
-        "seats": 130
-      },
-      {
-        "label": "section 2",
-        "seats": 393
       }
     ],
     "section_index": 1
   },
   {
     "_id": {
-      "$oid": "a34b1c047f77b5f5ded5ea9e"
-    },
-    "event_id": {
-      "$oid": "3a2ea8fe6e5f7192e556e6d0"
-    },
-    "organizer": {
-      "$oid": "b4fce223616f006c7612f92e"
-    },
-    "title": "Seating chart 42",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 69
-      },
-      {
-        "label": "section 1",
-        "seats": 141
-      },
-      {
-        "label": "section 2",
-        "seats": 238
-      },
-      {
-        "label": "section 3",
-        "seats": 249
-      },
-      {
-        "label": "section 4",
-        "seats": 182
-      },
-      {
-        "label": "section 5",
-        "seats": 43
-      }
-    ],
-    "section_index": 5
-  },
-  {
-    "_id": {
-      "$oid": "fd5a020943cebdc66089965a"
-    },
-    "event_id": {
-      "$oid": "61b400d749c9ae7d86ab5127"
-    },
-    "organizer": {
-      "$oid": "1870137d2407208e291417c2"
-    },
-    "title": "Seating chart 43",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 165
-      },
-      {
-        "label": "section 1",
-        "seats": 64
-      }
-    ],
-    "section_index": 1
-  },
-  {
-    "_id": {
-      "$oid": "3a85bd8fc97c650fbcfbe59a"
-    },
-    "event_id": {
-      "$oid": "863989b791026e2da03735eb"
-    },
-    "organizer": {
-      "$oid": "fa4d6f193b141efbecbd88af"
-    },
-    "title": "Seating chart 44",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 290
-      },
-      {
-        "label": "section 1",
-        "seats": 82
-      },
-      {
-        "label": "section 2",
-        "seats": 376
-      },
-      {
-        "label": "section 3",
-        "seats": 322
-      },
-      {
-        "label": "section 4",
-        "seats": 288
-      },
-      {
-        "label": "section 5",
-        "seats": 262
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "3cfe3821689c293c04673ed8"
-    },
-    "event_id": {
-      "$oid": "d99cc5d9d0436e7aed2fc6cc"
-    },
-    "organizer": {
-      "$oid": "8dda0f9f8b8702270248113d"
-    },
-    "title": "Seating chart 45",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 159
-      },
-      {
-        "label": "section 1",
-        "seats": 204
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "2c6c846af747f10ea3aa9ef4"
-    },
-    "event_id": {
-      "$oid": "6138f782261001b81f74219e"
-    },
-    "organizer": {
-      "$oid": "723d24d0195ca4de2fcda53b"
-    },
-    "title": "Seating chart 46",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 189
-      },
-      {
-        "label": "section 1",
-        "seats": 305
-      },
-      {
-        "label": "section 2",
-        "seats": 239
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "d4dfd2dc5d2be72a03536223"
-    },
-    "event_id": {
-      "$oid": "d33d6df2afdfca15553d004e"
-    },
-    "organizer": {
-      "$oid": "b54967337139d5215ee758c9"
-    },
-    "title": "Seating chart 47",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 232
-      },
-      {
-        "label": "section 1",
-        "seats": 250
-      },
-      {
-        "label": "section 2",
-        "seats": 295
-      },
-      {
-        "label": "section 3",
-        "seats": 246
-      },
-      {
-        "label": "section 4",
-        "seats": 163
-      },
-      {
-        "label": "section 5",
-        "seats": 172
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "3ad8eb56f8889ebb2a389c96"
-    },
-    "event_id": {
-      "$oid": "0ace2c3306b058440c200cc0"
-    },
-    "organizer": {
-      "$oid": "fdbee3c0392ad66395907bda"
-    },
-    "title": "Seating chart 48",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 192
-      },
-      {
-        "label": "section 1",
-        "seats": 399
-      },
-      {
-        "label": "section 2",
-        "seats": 362
-      },
-      {
-        "label": "section 3",
-        "seats": 163
-      },
-      {
-        "label": "section 4",
-        "seats": 297
-      },
-      {
-        "label": "section 5",
-        "seats": 343
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "f9a815e9155b601e4be3b6f7"
-    },
-    "event_id": {
-      "$oid": "1407880cc8e35bad3ad3804c"
-    },
-    "organizer": {
-      "$oid": "ec132940bdf881aded836dc1"
-    },
-    "title": "Seating chart 49",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 167
-      },
-      {
-        "label": "section 1",
-        "seats": 111
-      },
-      {
-        "label": "section 2",
-        "seats": 277
-      },
-      {
-        "label": "section 3",
-        "seats": 85
-      },
-      {
-        "label": "section 4",
-        "seats": 175
-      },
-      {
-        "label": "section 5",
-        "seats": 334
-      }
-    ],
-    "section_index": 3
-  },
-  {
-    "_id": {
-      "$oid": "16daf90aa5e3eb27e61037cd"
-    },
-    "event_id": {
-      "$oid": "be47d7fe3b064022c956bd57"
-    },
-    "organizer": {
-      "$oid": "bf08537cba2b6e074c258c63"
-    },
-    "title": "Seating chart 50",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 33
-      },
-      {
-        "label": "section 1",
-        "seats": 89
-      },
-      {
-        "label": "section 2",
-        "seats": 23
-      },
-      {
-        "label": "section 3",
-        "seats": 40
-      }
-    ],
-    "section_index": 1
-  },
-  {
-    "_id": {
-      "$oid": "176f9be094c568d310cc11e2"
-    },
-    "event_id": {
-      "$oid": "9429e6ff744c963b95be56f9"
-    },
-    "organizer": {
-      "$oid": "e96af3a7cc0508b087626b01"
-    },
-    "title": "Seating chart 51",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 351
-      },
-      {
-        "label": "section 1",
-        "seats": 138
-      },
-      {
-        "label": "section 2",
-        "seats": 57
-      },
-      {
-        "label": "section 3",
-        "seats": 141
-      },
-      {
-        "label": "section 4",
-        "seats": 87
-      },
-      {
-        "label": "section 5",
-        "seats": 349
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "4821f0523ea305571bf6037b"
-    },
-    "event_id": {
-      "$oid": "94494f41f8e2f8c5e4f9571a"
-    },
-    "organizer": {
-      "$oid": "a2020498292f4c7810f88f4a"
-    },
-    "title": "Seating chart 52",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 126
-      },
-      {
-        "label": "section 1",
-        "seats": 22
-      }
-    ],
-    "section_index": 0
-  },
-  {
-    "_id": {
-      "$oid": "ba4aae485e9ba24de802cc48"
-    },
-    "event_id": {
-      "$oid": "1bdf005d721b46b7ce2ad973"
-    },
-    "organizer": {
-      "$oid": "63f8e9dd9dde317621cb852e"
-    },
-    "title": "Seating chart 53",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 304
-      },
-      {
-        "label": "section 1",
-        "seats": 397
-      },
-      {
-        "label": "section 2",
-        "seats": 113
-      },
-      {
-        "label": "section 3",
-        "seats": 369
-      },
-      {
-        "label": "section 4",
-        "seats": 71
-      }
-    ],
-    "section_index": 4
-  },
-  {
-    "_id": {
-      "$oid": "f7774e6c18f3f17268431ce6"
-    },
-    "event_id": {
-      "$oid": "ad778b83adf88d1e3c109060"
-    },
-    "organizer": {
-      "$oid": "99cd5c89e882a31f77db6c74"
-    },
-    "title": "Seating chart 54",
-    "sections": [
-      {
-        "label": "section 0",
-        "seats": 386
-      },
-      {
-        "label": "section 1",
-        "seats": 271
-      },
-      {
-        "label": "section 2",
-        "seats": 93
-      },
-      {
-        "label": "section 3",
-        "seats": 275
-      },
-      {
-        "label": "section 4",
-        "seats": 373
-      },
-      {
-        "label": "section 5",
-        "seats": 133
-      }
-    ],
-    "section_index": 2
-  },
-  {
-    "_id": {
-      "$oid": "17321bfc729e1ebda0a724b4"
+      "$oid": "360c91d8959eeb8317321bfc"
     },
     "event_id": {
       "$oid": "e50d3bfc18d2179d6d78aae4"
@@ -1798,30 +125,22 @@
     "organizer": {
       "$oid": "0329c4ccf5c26e9ae6f6d6e5"
     },
-    "title": "Seating chart 55",
+    "title": "Seating chart 4",
     "sections": [
       {
         "label": "section 0",
-        "seats": 96
-      },
-      {
-        "label": "section 1",
         "seats": 23
       },
       {
-        "label": "section 2",
+        "label": "section 1",
         "seats": 86
       },
       {
-        "label": "section 3",
+        "label": "section 2",
         "seats": 207
-      },
-      {
-        "label": "section 4",
-        "seats": 283
       }
     ],
-    "section_index": 2
+    "section_index": 1
   },
   {
     "_id": {
@@ -1833,7 +152,7 @@
     "organizer": {
       "$oid": "34d99b0b3d323ef2ebbb8609"
     },
-    "title": "Seating chart 56",
+    "title": "Seating chart 5",
     "sections": [
       {
         "label": "section 0",
@@ -1860,7 +179,7 @@
     "organizer": {
       "$oid": "b7f0cadff08054d868e8b770"
     },
-    "title": "Seating chart 57",
+    "title": "Seating chart 6",
     "sections": [
       {
         "label": "section 0",
@@ -1887,7 +206,7 @@
     "organizer": {
       "$oid": "f039aa7d0a2f431a938f6adf"
     },
-    "title": "Seating chart 58",
+    "title": "Seating chart 7",
     "sections": [
       {
         "label": "section 0",
@@ -1926,7 +245,7 @@
     "organizer": {
       "$oid": "986577c9af2e8890465a8834"
     },
-    "title": "Seating chart 59",
+    "title": "Seating chart 8",
     "sections": [
       {
         "label": "section 0",
@@ -1953,7 +272,7 @@
     "organizer": {
       "$oid": "feadc84603677eb9d62aef96"
     },
-    "title": "Seating chart 60",
+    "title": "Seating chart 9",
     "sections": [
       {
         "label": "section 0",
@@ -1988,7 +307,7 @@
     "organizer": {
       "$oid": "bb8bdacee75f81dc6ea520db"
     },
-    "title": "Seating chart 61",
+    "title": "Seating chart 10",
     "sections": [
       {
         "label": "section 0",
@@ -2019,7 +338,7 @@
     "organizer": {
       "$oid": "f848869736fe7b90275abaa9"
     },
-    "title": "Seating chart 62",
+    "title": "Seating chart 11",
     "sections": [
       {
         "label": "section 0",
@@ -2050,7 +369,7 @@
     "organizer": {
       "$oid": "cb1b4de6b4d97f848f989473"
     },
-    "title": "Seating chart 63",
+    "title": "Seating chart 12",
     "sections": [
       {
         "label": "section 0",
@@ -2073,7 +392,7 @@
     "organizer": {
       "$oid": "9e9261690b9994b1d70ed77e"
     },
-    "title": "Seating chart 64",
+    "title": "Seating chart 13",
     "sections": [
       {
         "label": "section 0",
@@ -2100,7 +419,7 @@
     "organizer": {
       "$oid": "1a6d23e382a79c890ee1ba22"
     },
-    "title": "Seating chart 65",
+    "title": "Seating chart 14",
     "sections": [
       {
         "label": "section 0",
@@ -2139,7 +458,7 @@
     "organizer": {
       "$oid": "0b7e42f492b4105127e975a0"
     },
-    "title": "Seating chart 66",
+    "title": "Seating chart 15",
     "sections": [
       {
         "label": "section 0",
@@ -2166,7 +485,7 @@
     "organizer": {
       "$oid": "477d416ee00f44251fb9833e"
     },
-    "title": "Seating chart 67",
+    "title": "Seating chart 16",
     "sections": [
       {
         "label": "section 0",
@@ -2193,7 +512,7 @@
     "organizer": {
       "$oid": "71b6e459b52538a40b696882"
     },
-    "title": "Seating chart 68",
+    "title": "Seating chart 17",
     "sections": [
       {
         "label": "section 0",
@@ -2220,7 +539,7 @@
     "organizer": {
       "$oid": "a76eb5b7aa00c7570bf41e34"
     },
-    "title": "Seating chart 69",
+    "title": "Seating chart 18",
     "sections": [
       {
         "label": "section 0",
@@ -2243,7 +562,7 @@
     "organizer": {
       "$oid": "fa0a5a58eac81a55b8754a8d"
     },
-    "title": "Seating chart 70",
+    "title": "Seating chart 19",
     "sections": [
       {
         "label": "section 0",
@@ -2278,7 +597,7 @@
     "organizer": {
       "$oid": "de94b2e18dc267738bd56d3e"
     },
-    "title": "Seating chart 71",
+    "title": "Seating chart 20",
     "sections": [
       {
         "label": "section 0",
@@ -2305,7 +624,7 @@
     "organizer": {
       "$oid": "cd7aec659b2aa0462b4b9730"
     },
-    "title": "Seating chart 72",
+    "title": "Seating chart 21",
     "sections": [
       {
         "label": "section 0",
@@ -2332,7 +651,7 @@
     "organizer": {
       "$oid": "38cc5d4494a8998c36158a21"
     },
-    "title": "Seating chart 73",
+    "title": "Seating chart 22",
     "sections": [
       {
         "label": "section 0",
@@ -2367,7 +686,7 @@
     "organizer": {
       "$oid": "ee036806839f9a9eeb365de2"
     },
-    "title": "Seating chart 74",
+    "title": "Seating chart 23",
     "sections": [
       {
         "label": "section 0",
@@ -2406,7 +725,7 @@
     "organizer": {
       "$oid": "5bdf0e065aeff7a837f47031"
     },
-    "title": "Seating chart 75",
+    "title": "Seating chart 24",
     "sections": [
       {
         "label": "section 0",
@@ -2429,7 +748,7 @@
     "organizer": {
       "$oid": "ec132940bdf881aded836dc1"
     },
-    "title": "Seating chart 76",
+    "title": "Seating chart 25",
     "sections": [
       {
         "label": "section 0",
@@ -2468,7 +787,7 @@
     "organizer": {
       "$oid": "15d4caa7b19ecd7fd0214865"
     },
-    "title": "Seating chart 77",
+    "title": "Seating chart 26",
     "sections": [
       {
         "label": "section 0",
@@ -2499,7 +818,7 @@
     "organizer": {
       "$oid": "cd6d2ed38861f5fcab6f4b00"
     },
-    "title": "Seating chart 78",
+    "title": "Seating chart 27",
     "sections": [
       {
         "label": "section 0",
@@ -2526,7 +845,7 @@
     "organizer": {
       "$oid": "ee036806839f9a9eeb365de2"
     },
-    "title": "Seating chart 79",
+    "title": "Seating chart 28",
     "sections": [
       {
         "label": "section 0",
@@ -2557,7 +876,7 @@
     "organizer": {
       "$oid": "9d29afe931c94995f25ca324"
     },
-    "title": "Seating chart 80",
+    "title": "Seating chart 29",
     "sections": [
       {
         "label": "section 0",
@@ -2580,7 +899,7 @@
     "organizer": {
       "$oid": "5bbcb2669eaa8a4481bcf110"
     },
-    "title": "Seating chart 81",
+    "title": "Seating chart 30",
     "sections": [
       {
         "label": "section 0",
@@ -2603,7 +922,7 @@
     "organizer": {
       "$oid": "1b6e3fc7fe9da2bed5083ef9"
     },
-    "title": "Seating chart 82",
+    "title": "Seating chart 31",
     "sections": [
       {
         "label": "section 0",
@@ -2626,7 +945,7 @@
     "organizer": {
       "$oid": "d8d4a9a2382fe8d2a03cda76"
     },
-    "title": "Seating chart 83",
+    "title": "Seating chart 32",
     "sections": [
       {
         "label": "section 0",
@@ -2649,7 +968,7 @@
     "organizer": {
       "$oid": "f751b7f63f0e78bf7c42e6b7"
     },
-    "title": "Seating chart 84",
+    "title": "Seating chart 33",
     "sections": [
       {
         "label": "section 0",
@@ -2672,7 +991,7 @@
     "organizer": {
       "$oid": "dfa27e33e6d283b69aa3cc4f"
     },
-    "title": "Seating chart 85",
+    "title": "Seating chart 34",
     "sections": [
       {
         "label": "section 0",
@@ -2699,7 +1018,7 @@
     "organizer": {
       "$oid": "debd3ecc3b62234246722057"
     },
-    "title": "Seating chart 86",
+    "title": "Seating chart 35",
     "sections": [
       {
         "label": "section 0",
@@ -2734,7 +1053,7 @@
     "organizer": {
       "$oid": "9925bb0b998d48a98e8a573a"
     },
-    "title": "Seating chart 87",
+    "title": "Seating chart 36",
     "sections": [
       {
         "label": "section 0",
@@ -2765,7 +1084,7 @@
     "organizer": {
       "$oid": "b9cc46e75f1669076610c60b"
     },
-    "title": "Seating chart 88",
+    "title": "Seating chart 37",
     "sections": [
       {
         "label": "section 0",
@@ -2804,7 +1123,7 @@
     "organizer": {
       "$oid": "63ea0bf5ee5974c3790f2b56"
     },
-    "title": "Seating chart 89",
+    "title": "Seating chart 38",
     "sections": [
       {
         "label": "section 0",
@@ -2835,7 +1154,7 @@
     "organizer": {
       "$oid": "125f402a08612bd77ce1a677"
     },
-    "title": "Seating chart 90",
+    "title": "Seating chart 39",
     "sections": [
       {
         "label": "section 0",
@@ -2874,7 +1193,7 @@
     "organizer": {
       "$oid": "99cd5c89e882a31f77db6c74"
     },
-    "title": "Seating chart 91",
+    "title": "Seating chart 40",
     "sections": [
       {
         "label": "section 0",
@@ -2897,7 +1216,7 @@
     "organizer": {
       "$oid": "a37eddfa72c2bc6570fd9ef7"
     },
-    "title": "Seating chart 92",
+    "title": "Seating chart 41",
     "sections": [
       {
         "label": "section 0",
@@ -2920,7 +1239,7 @@
     "organizer": {
       "$oid": "a0657d21b4dc19a3e209d4fa"
     },
-    "title": "Seating chart 93",
+    "title": "Seating chart 42",
     "sections": [
       {
         "label": "section 0",
@@ -2947,7 +1266,7 @@
     "organizer": {
       "$oid": "f1149f06ed3261175eca9a3a"
     },
-    "title": "Seating chart 94",
+    "title": "Seating chart 43",
     "sections": [
       {
         "label": "section 0",
@@ -2970,7 +1289,7 @@
     "organizer": {
       "$oid": "1364f5d8717b0d5803ca8d9a"
     },
-    "title": "Seating chart 95",
+    "title": "Seating chart 44",
     "sections": [
       {
         "label": "section 0",
@@ -3009,7 +1328,7 @@
     "organizer": {
       "$oid": "6fe1f6fb2d9fec8259f69a1d"
     },
-    "title": "Seating chart 96",
+    "title": "Seating chart 45",
     "sections": [
       {
         "label": "section 0",
@@ -3044,7 +1363,7 @@
     "organizer": {
       "$oid": "4202dabbd2319185514929f7"
     },
-    "title": "Seating chart 97",
+    "title": "Seating chart 46",
     "sections": [
       {
         "label": "section 0",
@@ -3071,7 +1390,7 @@
     "organizer": {
       "$oid": "9f605a428e7174c0701a4b3f"
     },
-    "title": "Seating chart 98",
+    "title": "Seating chart 47",
     "sections": [
       {
         "label": "section 0",
@@ -3110,7 +1429,7 @@
     "organizer": {
       "$oid": "7a4f579e2ff7ace2c1d298dc"
     },
-    "title": "Seating chart 99",
+    "title": "Seating chart 48",
     "sections": [
       {
         "label": "section 0",
@@ -3141,7 +1460,7 @@
     "organizer": {
       "$oid": "43c39466511ae37d970cf712"
     },
-    "title": "Seating chart 100",
+    "title": "Seating chart 49",
     "sections": [
       {
         "label": "section 0",
@@ -3164,7 +1483,7 @@
     "organizer": {
       "$oid": "bf08537cba2b6e074c258c63"
     },
-    "title": "Seating chart 101",
+    "title": "Seating chart 50",
     "sections": [
       {
         "label": "section 0",
@@ -3195,7 +1514,7 @@
     "organizer": {
       "$oid": "8df618b1433f493ebb84634e"
     },
-    "title": "Seating chart 102",
+    "title": "Seating chart 51",
     "sections": [
       {
         "label": "section 0",
@@ -3230,7 +1549,7 @@
     "organizer": {
       "$oid": "8d963135cac021a054bf0536"
     },
-    "title": "Seating chart 103",
+    "title": "Seating chart 52",
     "sections": [
       {
         "label": "section 0",
@@ -3253,7 +1572,7 @@
     "organizer": {
       "$oid": "8c1c5bc38cd59ac1bb4cd92c"
     },
-    "title": "Seating chart 104",
+    "title": "Seating chart 53",
     "sections": [
       {
         "label": "section 0",
@@ -3276,7 +1595,7 @@
     "organizer": {
       "$oid": "f039aa7d0a2f431a938f6adf"
     },
-    "title": "Seating chart 105",
+    "title": "Seating chart 54",
     "sections": [
       {
         "label": "section 0",
@@ -3299,7 +1618,7 @@
     "organizer": {
       "$oid": "debd3ecc3b62234246722057"
     },
-    "title": "Seating chart 106",
+    "title": "Seating chart 55",
     "sections": [
       {
         "label": "section 0",
@@ -3334,7 +1653,7 @@
     "organizer": {
       "$oid": "8df618b1433f493ebb84634e"
     },
-    "title": "Seating chart 107",
+    "title": "Seating chart 56",
     "sections": [
       {
         "label": "section 0",
@@ -3361,7 +1680,7 @@
     "organizer": {
       "$oid": "8df618b1433f493ebb84634e"
     },
-    "title": "Seating chart 108",
+    "title": "Seating chart 57",
     "sections": [
       {
         "label": "section 0",
@@ -3388,7 +1707,7 @@
     "organizer": {
       "$oid": "4d73fc96a04a43a93ac3cccd"
     },
-    "title": "Seating chart 109",
+    "title": "Seating chart 58",
     "sections": [
       {
         "label": "section 0",
@@ -3415,7 +1734,7 @@
     "organizer": {
       "$oid": "9e9261690b9994b1d70ed77e"
     },
-    "title": "Seating chart 110",
+    "title": "Seating chart 59",
     "sections": [
       {
         "label": "section 0",
@@ -3450,7 +1769,7 @@
     "organizer": {
       "$oid": "b54967337139d5215ee758c9"
     },
-    "title": "Seating chart 111",
+    "title": "Seating chart 60",
     "sections": [
       {
         "label": "section 0",
@@ -3477,7 +1796,7 @@
     "organizer": {
       "$oid": "64d264d6ed8c4196c9db7594"
     },
-    "title": "Seating chart 112",
+    "title": "Seating chart 61",
     "sections": [
       {
         "label": "section 0",
@@ -3516,7 +1835,7 @@
     "organizer": {
       "$oid": "b99798f85b36a08ded0e5cdc"
     },
-    "title": "Seating chart 113",
+    "title": "Seating chart 62",
     "sections": [
       {
         "label": "section 0",
@@ -3543,7 +1862,7 @@
     "organizer": {
       "$oid": "5934a0f23b86cc3798770c77"
     },
-    "title": "Seating chart 114",
+    "title": "Seating chart 63",
     "sections": [
       {
         "label": "section 0",
@@ -3582,7 +1901,7 @@
     "organizer": {
       "$oid": "d40da8bacbedab3eefbed429"
     },
-    "title": "Seating chart 115",
+    "title": "Seating chart 64",
     "sections": [
       {
         "label": "section 0",
@@ -3617,7 +1936,7 @@
     "organizer": {
       "$oid": "d0fc63074c2620f9c22349a1"
     },
-    "title": "Seating chart 116",
+    "title": "Seating chart 65",
     "sections": [
       {
         "label": "section 0",
@@ -3656,7 +1975,7 @@
     "organizer": {
       "$oid": "ff0c8239f6e77acee82dfa32"
     },
-    "title": "Seating chart 117",
+    "title": "Seating chart 66",
     "sections": [
       {
         "label": "section 0",
@@ -3695,7 +2014,7 @@
     "organizer": {
       "$oid": "9925bb0b998d48a98e8a573a"
     },
-    "title": "Seating chart 118",
+    "title": "Seating chart 67",
     "sections": [
       {
         "label": "section 0",
@@ -3718,7 +2037,7 @@
     "organizer": {
       "$oid": "8df618b1433f493ebb84634e"
     },
-    "title": "Seating chart 119",
+    "title": "Seating chart 68",
     "sections": [
       {
         "label": "section 0",
@@ -3757,7 +2076,7 @@
     "organizer": {
       "$oid": "63dc9206b68ccbed1b6edc4f"
     },
-    "title": "Seating chart 120",
+    "title": "Seating chart 69",
     "sections": [
       {
         "label": "section 0",
@@ -3792,7 +2111,7 @@
     "organizer": {
       "$oid": "b9eaa60b8a646bf9c66af50d"
     },
-    "title": "Seating chart 121",
+    "title": "Seating chart 70",
     "sections": [
       {
         "label": "section 0",
@@ -3815,7 +2134,7 @@
     "organizer": {
       "$oid": "d0fc63074c2620f9c22349a1"
     },
-    "title": "Seating chart 122",
+    "title": "Seating chart 71",
     "sections": [
       {
         "label": "section 0",
@@ -3854,7 +2173,7 @@
     "organizer": {
       "$oid": "fc58e443cf4930edc6d9b8c8"
     },
-    "title": "Seating chart 123",
+    "title": "Seating chart 72",
     "sections": [
       {
         "label": "section 0",
@@ -3877,7 +2196,7 @@
     "organizer": {
       "$oid": "00315dfac5d2b6c2666e5f88"
     },
-    "title": "Seating chart 124",
+    "title": "Seating chart 73",
     "sections": [
       {
         "label": "section 0",
@@ -3904,7 +2223,7 @@
     "organizer": {
       "$oid": "c778e59b89d6eb327d792027"
     },
-    "title": "Seating chart 125",
+    "title": "Seating chart 74",
     "sections": [
       {
         "label": "section 0",
@@ -3939,7 +2258,7 @@
     "organizer": {
       "$oid": "cd123ba96687cfdd31879906"
     },
-    "title": "Seating chart 126",
+    "title": "Seating chart 75",
     "sections": [
       {
         "label": "section 0",
@@ -3962,7 +2281,7 @@
     "organizer": {
       "$oid": "b7f0cadff08054d868e8b770"
     },
-    "title": "Seating chart 127",
+    "title": "Seating chart 76",
     "sections": [
       {
         "label": "section 0",
@@ -3989,7 +2308,7 @@
     "organizer": {
       "$oid": "70341733d0d10bd1f2a91feb"
     },
-    "title": "Seating chart 128",
+    "title": "Seating chart 77",
     "sections": [
       {
         "label": "section 0",
@@ -4020,7 +2339,7 @@
     "organizer": {
       "$oid": "cd6d2ed38861f5fcab6f4b00"
     },
-    "title": "Seating chart 129",
+    "title": "Seating chart 78",
     "sections": [
       {
         "label": "section 0",
@@ -4059,7 +2378,7 @@
     "organizer": {
       "$oid": "5093b499af1437cee976fd1e"
     },
-    "title": "Seating chart 130",
+    "title": "Seating chart 79",
     "sections": [
       {
         "label": "section 0",
@@ -4098,7 +2417,7 @@
     "organizer": {
       "$oid": "a6431ee7440e8d2caf62929d"
     },
-    "title": "Seating chart 131",
+    "title": "Seating chart 80",
     "sections": [
       {
         "label": "section 0",
@@ -4129,7 +2448,7 @@
     "organizer": {
       "$oid": "ef62b8b0f26f06400331f374"
     },
-    "title": "Seating chart 132",
+    "title": "Seating chart 81",
     "sections": [
       {
         "label": "section 0",
@@ -4152,7 +2471,7 @@
     "organizer": {
       "$oid": "8df618b1433f493ebb84634e"
     },
-    "title": "Seating chart 133",
+    "title": "Seating chart 82",
     "sections": [
       {
         "label": "section 0",
@@ -4179,7 +2498,7 @@
     "organizer": {
       "$oid": "a0657d21b4dc19a3e209d4fa"
     },
-    "title": "Seating chart 134",
+    "title": "Seating chart 83",
     "sections": [
       {
         "label": "section 0",
@@ -4214,7 +2533,7 @@
     "organizer": {
       "$oid": "8c1c5bc38cd59ac1bb4cd92c"
     },
-    "title": "Seating chart 135",
+    "title": "Seating chart 84",
     "sections": [
       {
         "label": "section 0",
@@ -4245,7 +2564,7 @@
     "organizer": {
       "$oid": "c15fe6aa4d42f8870485e6fc"
     },
-    "title": "Seating chart 136",
+    "title": "Seating chart 85",
     "sections": [
       {
         "label": "section 0",
@@ -4272,7 +2591,7 @@
     "organizer": {
       "$oid": "dec7d28196472d4f497eb9aa"
     },
-    "title": "Seating chart 137",
+    "title": "Seating chart 86",
     "sections": [
       {
         "label": "section 0",
@@ -4307,7 +2626,7 @@
     "organizer": {
       "$oid": "fa0a5a58eac81a55b8754a8d"
     },
-    "title": "Seating chart 138",
+    "title": "Seating chart 87",
     "sections": [
       {
         "label": "section 0",
@@ -4346,7 +2665,7 @@
     "organizer": {
       "$oid": "d1161e5601e25807e7de8a7e"
     },
-    "title": "Seating chart 139",
+    "title": "Seating chart 88",
     "sections": [
       {
         "label": "section 0",
@@ -4369,7 +2688,7 @@
     "organizer": {
       "$oid": "38cc5d4494a8998c36158a21"
     },
-    "title": "Seating chart 140",
+    "title": "Seating chart 89",
     "sections": [
       {
         "label": "section 0",
@@ -4396,7 +2715,7 @@
     "organizer": {
       "$oid": "71b6e459b52538a40b696882"
     },
-    "title": "Seating chart 141",
+    "title": "Seating chart 90",
     "sections": [
       {
         "label": "section 0",
@@ -4431,7 +2750,7 @@
     "organizer": {
       "$oid": "70341733d0d10bd1f2a91feb"
     },
-    "title": "Seating chart 142",
+    "title": "Seating chart 91",
     "sections": [
       {
         "label": "section 0",
@@ -4466,7 +2785,7 @@
     "organizer": {
       "$oid": "9ac64c6fca067d28a33c2774"
     },
-    "title": "Seating chart 143",
+    "title": "Seating chart 92",
     "sections": [
       {
         "label": "section 0",
@@ -4501,7 +2820,7 @@
     "organizer": {
       "$oid": "bad046772f2e706a5ca5f00f"
     },
-    "title": "Seating chart 144",
+    "title": "Seating chart 93",
     "sections": [
       {
         "label": "section 0",
@@ -4524,7 +2843,7 @@
     "organizer": {
       "$oid": "9d79b1a37f31801cd11a6706"
     },
-    "title": "Seating chart 145",
+    "title": "Seating chart 94",
     "sections": [
       {
         "label": "section 0",
@@ -4551,7 +2870,7 @@
     "organizer": {
       "$oid": "8dda0f9f8b8702270248113d"
     },
-    "title": "Seating chart 146",
+    "title": "Seating chart 95",
     "sections": [
       {
         "label": "section 0",
@@ -4578,7 +2897,7 @@
     "organizer": {
       "$oid": "3f90c2701d8138571e75322f"
     },
-    "title": "Seating chart 147",
+    "title": "Seating chart 96",
     "sections": [
       {
         "label": "section 0",
@@ -4601,7 +2920,7 @@
     "organizer": {
       "$oid": "1e99170aa039164f7460e2c9"
     },
-    "title": "Seating chart 148",
+    "title": "Seating chart 97",
     "sections": [
       {
         "label": "section 0",
@@ -4632,7 +2951,7 @@
     "organizer": {
       "$oid": "5d7aaae259df356a36f6a8a7"
     },
-    "title": "Seating chart 149",
+    "title": "Seating chart 98",
     "sections": [
       {
         "label": "section 0",
@@ -4663,7 +2982,7 @@
     "organizer": {
       "$oid": "58d6971446ee1899fc50340a"
     },
-    "title": "Seating chart 150",
+    "title": "Seating chart 99",
     "sections": [
       {
         "label": "section 0",
@@ -4702,7 +3021,7 @@
     "organizer": {
       "$oid": "6609871ddb9685e0a22c6cf8"
     },
-    "title": "Seating chart 151",
+    "title": "Seating chart 100",
     "sections": [
       {
         "label": "section 0",
@@ -4725,7 +3044,7 @@
     "organizer": {
       "$oid": "65076678864df604c80dc0bf"
     },
-    "title": "Seating chart 152",
+    "title": "Seating chart 101",
     "sections": [
       {
         "label": "section 0",
@@ -4760,7 +3079,7 @@
     "organizer": {
       "$oid": "1e99170aa039164f7460e2c9"
     },
-    "title": "Seating chart 153",
+    "title": "Seating chart 102",
     "sections": [
       {
         "label": "section 0",
@@ -4791,7 +3110,7 @@
     "organizer": {
       "$oid": "e96af3a7cc0508b087626b01"
     },
-    "title": "Seating chart 154",
+    "title": "Seating chart 103",
     "sections": [
       {
         "label": "section 0",
@@ -4830,7 +3149,7 @@
     "organizer": {
       "$oid": "5bbcb2669eaa8a4481bcf110"
     },
-    "title": "Seating chart 155",
+    "title": "Seating chart 104",
     "sections": [
       {
         "label": "section 0",
@@ -4869,7 +3188,7 @@
     "organizer": {
       "$oid": "0a742dbe61612e892bb66cf3"
     },
-    "title": "Seating chart 156",
+    "title": "Seating chart 105",
     "sections": [
       {
         "label": "section 0",
@@ -4904,7 +3223,7 @@
     "organizer": {
       "$oid": "324f70d50c55108b43311bb4"
     },
-    "title": "Seating chart 157",
+    "title": "Seating chart 106",
     "sections": [
       {
         "label": "section 0",
@@ -4939,7 +3258,7 @@
     "organizer": {
       "$oid": "e96af3a7cc0508b087626b01"
     },
-    "title": "Seating chart 158",
+    "title": "Seating chart 107",
     "sections": [
       {
         "label": "section 0",
@@ -4970,7 +3289,7 @@
     "organizer": {
       "$oid": "76dc7def63dbe3e15ae12f92"
     },
-    "title": "Seating chart 159",
+    "title": "Seating chart 108",
     "sections": [
       {
         "label": "section 0",
@@ -5009,7 +3328,7 @@
     "organizer": {
       "$oid": "1a6d23e382a79c890ee1ba22"
     },
-    "title": "Seating chart 160",
+    "title": "Seating chart 109",
     "sections": [
       {
         "label": "section 0",
@@ -5048,7 +3367,7 @@
     "organizer": {
       "$oid": "8c088ab3f648818ba4a6656b"
     },
-    "title": "Seating chart 161",
+    "title": "Seating chart 110",
     "sections": [
       {
         "label": "section 0",
@@ -5087,7 +3406,7 @@
     "organizer": {
       "$oid": "cd6d2ed38861f5fcab6f4b00"
     },
-    "title": "Seating chart 162",
+    "title": "Seating chart 111",
     "sections": [
       {
         "label": "section 0",
@@ -5118,7 +3437,7 @@
     "organizer": {
       "$oid": "50bc9f832ddfed3c3b494a47"
     },
-    "title": "Seating chart 163",
+    "title": "Seating chart 112",
     "sections": [
       {
         "label": "section 0",
@@ -5149,7 +3468,7 @@
     "organizer": {
       "$oid": "dce13e6d532ea0d4b9a127e8"
     },
-    "title": "Seating chart 164",
+    "title": "Seating chart 113",
     "sections": [
       {
         "label": "section 0",
@@ -5180,7 +3499,7 @@
     "organizer": {
       "$oid": "a0657d21b4dc19a3e209d4fa"
     },
-    "title": "Seating chart 165",
+    "title": "Seating chart 114",
     "sections": [
       {
         "label": "section 0",
@@ -5203,7 +3522,7 @@
     "organizer": {
       "$oid": "cb1b4de6b4d97f848f989473"
     },
-    "title": "Seating chart 166",
+    "title": "Seating chart 115",
     "sections": [
       {
         "label": "section 0",
@@ -5226,7 +3545,7 @@
     "organizer": {
       "$oid": "ec132940bdf881aded836dc1"
     },
-    "title": "Seating chart 167",
+    "title": "Seating chart 116",
     "sections": [
       {
         "label": "section 0",
@@ -5253,7 +3572,7 @@
     "organizer": {
       "$oid": "b99798f85b36a08ded0e5cdc"
     },
-    "title": "Seating chart 168",
+    "title": "Seating chart 117",
     "sections": [
       {
         "label": "section 0",
@@ -5288,7 +3607,7 @@
     "organizer": {
       "$oid": "9394ea2d297d8fbc0133abec"
     },
-    "title": "Seating chart 169",
+    "title": "Seating chart 118",
     "sections": [
       {
         "label": "section 0",
@@ -5319,7 +3638,7 @@
     "organizer": {
       "$oid": "a2b3625c93e1ef2dbd68614d"
     },
-    "title": "Seating chart 170",
+    "title": "Seating chart 119",
     "sections": [
       {
         "label": "section 0",
@@ -5342,7 +3661,7 @@
     "organizer": {
       "$oid": "8c088ab3f648818ba4a6656b"
     },
-    "title": "Seating chart 171",
+    "title": "Seating chart 120",
     "sections": [
       {
         "label": "section 0",
@@ -5381,7 +3700,7 @@
     "organizer": {
       "$oid": "71a1f3cc5e9296dc270ef91b"
     },
-    "title": "Seating chart 172",
+    "title": "Seating chart 121",
     "sections": [
       {
         "label": "section 0",
@@ -5416,7 +3735,7 @@
     "organizer": {
       "$oid": "9f605a428e7174c0701a4b3f"
     },
-    "title": "Seating chart 173",
+    "title": "Seating chart 122",
     "sections": [
       {
         "label": "section 0",
@@ -5443,7 +3762,7 @@
     "organizer": {
       "$oid": "8df618b1433f493ebb84634e"
     },
-    "title": "Seating chart 174",
+    "title": "Seating chart 123",
     "sections": [
       {
         "label": "section 0",
@@ -5478,7 +3797,7 @@
     "organizer": {
       "$oid": "6e1035b5b6f68fa1e059120f"
     },
-    "title": "Seating chart 175",
+    "title": "Seating chart 124",
     "sections": [
       {
         "label": "section 0",
@@ -5509,7 +3828,7 @@
     "organizer": {
       "$oid": "d40da8bacbedab3eefbed429"
     },
-    "title": "Seating chart 176",
+    "title": "Seating chart 125",
     "sections": [
       {
         "label": "section 0",
@@ -5548,7 +3867,7 @@
     "organizer": {
       "$oid": "0afdf0503b25d4edf2307ac0"
     },
-    "title": "Seating chart 177",
+    "title": "Seating chart 126",
     "sections": [
       {
         "label": "section 0",
@@ -5583,7 +3902,7 @@
     "organizer": {
       "$oid": "85a3b7eb4ffd8754e71c879f"
     },
-    "title": "Seating chart 178",
+    "title": "Seating chart 127",
     "sections": [
       {
         "label": "section 0",
@@ -5606,7 +3925,7 @@
     "organizer": {
       "$oid": "f039aa7d0a2f431a938f6adf"
     },
-    "title": "Seating chart 179",
+    "title": "Seating chart 128",
     "sections": [
       {
         "label": "section 0",
@@ -5645,7 +3964,7 @@
     "organizer": {
       "$oid": "95d10f0c963d71dc35f7111c"
     },
-    "title": "Seating chart 180",
+    "title": "Seating chart 129",
     "sections": [
       {
         "label": "section 0",
@@ -5668,7 +3987,7 @@
     "organizer": {
       "$oid": "64d264d6ed8c4196c9db7594"
     },
-    "title": "Seating chart 181",
+    "title": "Seating chart 130",
     "sections": [
       {
         "label": "section 0",
@@ -5699,7 +4018,7 @@
     "organizer": {
       "$oid": "63f8e9dd9dde317621cb852e"
     },
-    "title": "Seating chart 182",
+    "title": "Seating chart 131",
     "sections": [
       {
         "label": "section 0",
@@ -5726,7 +4045,7 @@
     "organizer": {
       "$oid": "afdbcd7e0ebcfef6101e7a09"
     },
-    "title": "Seating chart 183",
+    "title": "Seating chart 132",
     "sections": [
       {
         "label": "section 0",
@@ -5753,7 +4072,7 @@
     "organizer": {
       "$oid": "8d963135cac021a054bf0536"
     },
-    "title": "Seating chart 184",
+    "title": "Seating chart 133",
     "sections": [
       {
         "label": "section 0",
@@ -5784,7 +4103,7 @@
     "organizer": {
       "$oid": "af044c46977d9b70f7f2d513"
     },
-    "title": "Seating chart 185",
+    "title": "Seating chart 134",
     "sections": [
       {
         "label": "section 0",
@@ -5819,7 +4138,7 @@
     "organizer": {
       "$oid": "a263cba5402b242619a78de8"
     },
-    "title": "Seating chart 186",
+    "title": "Seating chart 135",
     "sections": [
       {
         "label": "section 0",
@@ -5850,7 +4169,7 @@
     "organizer": {
       "$oid": "8c088ab3f648818ba4a6656b"
     },
-    "title": "Seating chart 187",
+    "title": "Seating chart 136",
     "sections": [
       {
         "label": "section 0",
@@ -5889,7 +4208,7 @@
     "organizer": {
       "$oid": "8d963135cac021a054bf0536"
     },
-    "title": "Seating chart 188",
+    "title": "Seating chart 137",
     "sections": [
       {
         "label": "section 0",
@@ -5920,7 +4239,7 @@
     "organizer": {
       "$oid": "72be46a4ceceb5a3bb8ede98"
     },
-    "title": "Seating chart 189",
+    "title": "Seating chart 138",
     "sections": [
       {
         "label": "section 0",
@@ -5959,7 +4278,7 @@
     "organizer": {
       "$oid": "fc44c01bcce4b8980c923f6f"
     },
-    "title": "Seating chart 190",
+    "title": "Seating chart 139",
     "sections": [
       {
         "label": "section 0",
@@ -5998,7 +4317,7 @@
     "organizer": {
       "$oid": "8ccac841ae1cffe91adf1ed3"
     },
-    "title": "Seating chart 191",
+    "title": "Seating chart 140",
     "sections": [
       {
         "label": "section 0",
@@ -6025,7 +4344,7 @@
     "organizer": {
       "$oid": "534dd0a5d95507d5cea66a27"
     },
-    "title": "Seating chart 192",
+    "title": "Seating chart 141",
     "sections": [
       {
         "label": "section 0",
@@ -6052,7 +4371,7 @@
     "organizer": {
       "$oid": "abc2452a43c0da4303a11587"
     },
-    "title": "Seating chart 193",
+    "title": "Seating chart 142",
     "sections": [
       {
         "label": "section 0",
@@ -6079,7 +4398,7 @@
     "organizer": {
       "$oid": "c790e477db2c80f6a9d14613"
     },
-    "title": "Seating chart 194",
+    "title": "Seating chart 143",
     "sections": [
       {
         "label": "section 0",
@@ -6118,7 +4437,7 @@
     "organizer": {
       "$oid": "9d79b1a37f31801cd11a6706"
     },
-    "title": "Seating chart 195",
+    "title": "Seating chart 144",
     "sections": [
       {
         "label": "section 0",
@@ -6157,7 +4476,7 @@
     "organizer": {
       "$oid": "dfa27e33e6d283b69aa3cc4f"
     },
-    "title": "Seating chart 196",
+    "title": "Seating chart 145",
     "sections": [
       {
         "label": "section 0",
@@ -6180,7 +4499,7 @@
     "organizer": {
       "$oid": "a37eddfa72c2bc6570fd9ef7"
     },
-    "title": "Seating chart 197",
+    "title": "Seating chart 146",
     "sections": [
       {
         "label": "section 0",
@@ -6203,7 +4522,7 @@
     "organizer": {
       "$oid": "bf08537cba2b6e074c258c63"
     },
-    "title": "Seating chart 198",
+    "title": "Seating chart 147",
     "sections": [
       {
         "label": "section 0",
@@ -6226,7 +4545,7 @@
     "organizer": {
       "$oid": "77737c9cdd6888d9a9b7bbc4"
     },
-    "title": "Seating chart 199",
+    "title": "Seating chart 148",
     "sections": [
       {
         "label": "section 0",
@@ -6249,7 +4568,7 @@
     "organizer": {
       "$oid": "fc44c01bcce4b8980c923f6f"
     },
-    "title": "Seating chart 200",
+    "title": "Seating chart 149",
     "sections": [
       {
         "label": "section 0",
@@ -6272,7 +4591,7 @@
     "organizer": {
       "$oid": "5083b93c2917a16198866992"
     },
-    "title": "Seating chart 201",
+    "title": "Seating chart 150",
     "sections": [
       {
         "label": "section 0",
@@ -6311,7 +4630,7 @@
     "organizer": {
       "$oid": "8577a67d2d91bb7213a6fdca"
     },
-    "title": "Seating chart 202",
+    "title": "Seating chart 151",
     "sections": [
       {
         "label": "section 0",
@@ -6334,7 +4653,7 @@
     "organizer": {
       "$oid": "de94b2e18dc267738bd56d3e"
     },
-    "title": "Seating chart 203",
+    "title": "Seating chart 152",
     "sections": [
       {
         "label": "section 0",
@@ -6361,7 +4680,7 @@
     "organizer": {
       "$oid": "bfbbdd5e0926a71176a58681"
     },
-    "title": "Seating chart 204",
+    "title": "Seating chart 153",
     "sections": [
       {
         "label": "section 0",
@@ -6392,7 +4711,7 @@
     "organizer": {
       "$oid": "a6431ee7440e8d2caf62929d"
     },
-    "title": "Seating chart 205",
+    "title": "Seating chart 154",
     "sections": [
       {
         "label": "section 0",
@@ -6415,7 +4734,7 @@
     "organizer": {
       "$oid": "85ebd84d21bf21b35ccc0a67"
     },
-    "title": "Seating chart 206",
+    "title": "Seating chart 155",
     "sections": [
       {
         "label": "section 0",
@@ -6438,7 +4757,7 @@
     "organizer": {
       "$oid": "723d24d0195ca4de2fcda53b"
     },
-    "title": "Seating chart 207",
+    "title": "Seating chart 156",
     "sections": [
       {
         "label": "section 0",
@@ -6461,7 +4780,7 @@
     "organizer": {
       "$oid": "4202dabbd2319185514929f7"
     },
-    "title": "Seating chart 208",
+    "title": "Seating chart 157",
     "sections": [
       {
         "label": "section 0",
@@ -6484,7 +4803,7 @@
     "organizer": {
       "$oid": "832310f8b711e017e96226ed"
     },
-    "title": "Seating chart 209",
+    "title": "Seating chart 158",
     "sections": [
       {
         "label": "section 0",
@@ -6523,7 +4842,7 @@
     "organizer": {
       "$oid": "27d87e4ec9fd5b408b8a043b"
     },
-    "title": "Seating chart 210",
+    "title": "Seating chart 159",
     "sections": [
       {
         "label": "section 0",
@@ -6562,7 +4881,7 @@
     "organizer": {
       "$oid": "c60b000558ca52db25b772e1"
     },
-    "title": "Seating chart 211",
+    "title": "Seating chart 160",
     "sections": [
       {
         "label": "section 0",
@@ -6597,7 +4916,7 @@
     "organizer": {
       "$oid": "6e1035b5b6f68fa1e059120f"
     },
-    "title": "Seating chart 212",
+    "title": "Seating chart 161",
     "sections": [
       {
         "label": "section 0",
@@ -6620,7 +4939,7 @@
     "organizer": {
       "$oid": "1870137d2407208e291417c2"
     },
-    "title": "Seating chart 213",
+    "title": "Seating chart 162",
     "sections": [
       {
         "label": "section 0",
@@ -6643,7 +4962,7 @@
     "organizer": {
       "$oid": "54bc25182b75d018fa17b3a8"
     },
-    "title": "Seating chart 214",
+    "title": "Seating chart 163",
     "sections": [
       {
         "label": "section 0",
@@ -6678,7 +4997,7 @@
     "organizer": {
       "$oid": "b54967337139d5215ee758c9"
     },
-    "title": "Seating chart 215",
+    "title": "Seating chart 164",
     "sections": [
       {
         "label": "section 0",
@@ -6713,7 +5032,7 @@
     "organizer": {
       "$oid": "c778e59b89d6eb327d792027"
     },
-    "title": "Seating chart 216",
+    "title": "Seating chart 165",
     "sections": [
       {
         "label": "section 0",
@@ -6740,7 +5059,7 @@
     "organizer": {
       "$oid": "71b6e459b52538a40b696882"
     },
-    "title": "Seating chart 217",
+    "title": "Seating chart 166",
     "sections": [
       {
         "label": "section 0",
@@ -6779,7 +5098,7 @@
     "organizer": {
       "$oid": "6a439902fdae4184bf3ab4f2"
     },
-    "title": "Seating chart 218",
+    "title": "Seating chart 167",
     "sections": [
       {
         "label": "section 0",
@@ -6806,7 +5125,7 @@
     "organizer": {
       "$oid": "5dd59d05ca915afa7b577dd4"
     },
-    "title": "Seating chart 219",
+    "title": "Seating chart 168",
     "sections": [
       {
         "label": "section 0",
@@ -6826,5 +5145,1642 @@
       }
     ],
     "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "42768dc7cef37b81b1ff5c20"
+    },
+    "event_id": {
+      "$oid": "5da1c921d1d40763784e5edc"
+    },
+    "organizer": {
+      "$oid": "7d929d5cedee649f3b42a6c1"
+    },
+    "title": "Seating chart 169",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 268
+      },
+      {
+        "label": "section 1",
+        "seats": 43
+      },
+      {
+        "label": "section 2",
+        "seats": 183
+      },
+      {
+        "label": "section 3",
+        "seats": 242
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "93a7d6b50fea1393fdb29f04"
+    },
+    "event_id": {
+      "$oid": "97440a02ca7f715e592f5f33"
+    },
+    "organizer": {
+      "$oid": "1999b7be7bd2b58f686afa89"
+    },
+    "title": "Seating chart 170",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 207
+      },
+      {
+        "label": "section 1",
+        "seats": 274
+      },
+      {
+        "label": "section 2",
+        "seats": 20
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "4d165df336ff860d107f9875"
+    },
+    "event_id": {
+      "$oid": "5c9dc254a9f49e34c12c72f9"
+    },
+    "organizer": {
+      "$oid": "3115f9aa9abc2dd1566afa8d"
+    },
+    "title": "Seating chart 171",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 132
+      },
+      {
+        "label": "section 1",
+        "seats": 380
+      },
+      {
+        "label": "section 2",
+        "seats": 195
+      },
+      {
+        "label": "section 3",
+        "seats": 229
+      },
+      {
+        "label": "section 4",
+        "seats": 160
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "2a2167eb49815b8f4e3c6c9c"
+    },
+    "event_id": {
+      "$oid": "c6d36b7ff081da32ec8ae79b"
+    },
+    "organizer": {
+      "$oid": "99cd5c89e882a31f77db6c74"
+    },
+    "title": "Seating chart 172",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 260
+      },
+      {
+        "label": "section 1",
+        "seats": 110
+      },
+      {
+        "label": "section 2",
+        "seats": 277
+      },
+      {
+        "label": "section 3",
+        "seats": 103
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "d913487c4fe72985012ce6a6"
+    },
+    "event_id": {
+      "$oid": "803ff04eddabedc8936bc065"
+    },
+    "organizer": {
+      "$oid": "8124b83671ba59dd8593aa66"
+    },
+    "title": "Seating chart 173",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 49
+      },
+      {
+        "label": "section 1",
+        "seats": 65
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "fb5bb563c0880cf1250718ef"
+    },
+    "event_id": {
+      "$oid": "7b0e73728868e9506192631e"
+    },
+    "organizer": {
+      "$oid": "a71f3d1a6d2d3cadb3669cbd"
+    },
+    "title": "Seating chart 174",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 143
+      },
+      {
+        "label": "section 1",
+        "seats": 66
+      },
+      {
+        "label": "section 2",
+        "seats": 89
+      },
+      {
+        "label": "section 3",
+        "seats": 234
+      },
+      {
+        "label": "section 4",
+        "seats": 57
+      }
+    ],
+    "section_index": 3
+  },
+  {
+    "_id": {
+      "$oid": "898e66f1cf43fd8f8a0f38a4"
+    },
+    "event_id": {
+      "$oid": "3f79adfb208df83c010d796b"
+    },
+    "organizer": {
+      "$oid": "6ef40fc33421bc2d1c6df781"
+    },
+    "title": "Seating chart 175",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 50
+      },
+      {
+        "label": "section 1",
+        "seats": 199
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "9f6926fbe7d4f7d0460a2da8"
+    },
+    "event_id": {
+      "$oid": "8c99161a6a2dcccd971d37cb"
+    },
+    "organizer": {
+      "$oid": "ff0c8239f6e77acee82dfa32"
+    },
+    "title": "Seating chart 176",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 210
+      },
+      {
+        "label": "section 1",
+        "seats": 20
+      },
+      {
+        "label": "section 2",
+        "seats": 332
+      },
+      {
+        "label": "section 3",
+        "seats": 111
+      },
+      {
+        "label": "section 4",
+        "seats": 257
+      },
+      {
+        "label": "section 5",
+        "seats": 75
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "2edf6ef2800223d1a0c9b8dc"
+    },
+    "event_id": {
+      "$oid": "ad778b83adf88d1e3c109060"
+    },
+    "organizer": {
+      "$oid": "3942948e26b338382fe142af"
+    },
+    "title": "Seating chart 177",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 61
+      },
+      {
+        "label": "section 1",
+        "seats": 42
+      },
+      {
+        "label": "section 2",
+        "seats": 400
+      },
+      {
+        "label": "section 3",
+        "seats": 205
+      },
+      {
+        "label": "section 4",
+        "seats": 136
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "e83c5e76fd332512150246cf"
+    },
+    "event_id": {
+      "$oid": "d65ac8c8314afdcb17957fcc"
+    },
+    "organizer": {
+      "$oid": "534dd0a5d95507d5cea66a27"
+    },
+    "title": "Seating chart 178",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 122
+      },
+      {
+        "label": "section 1",
+        "seats": 42
+      },
+      {
+        "label": "section 2",
+        "seats": 36
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "1f1da5419df4f2e7f5855eb3"
+    },
+    "event_id": {
+      "$oid": "8c99161a6a2dcccd971d37cb"
+    },
+    "organizer": {
+      "$oid": "a1fd6dca42aa509ecaa1c639"
+    },
+    "title": "Seating chart 179",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 22
+      },
+      {
+        "label": "section 1",
+        "seats": 267
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "22b20e241b9a25cc91d34691"
+    },
+    "event_id": {
+      "$oid": "54c6f5353d159bab6bdc27a1"
+    },
+    "organizer": {
+      "$oid": "63dc9206b68ccbed1b6edc4f"
+    },
+    "title": "Seating chart 180",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 384
+      },
+      {
+        "label": "section 1",
+        "seats": 187
+      },
+      {
+        "label": "section 2",
+        "seats": 377
+      },
+      {
+        "label": "section 3",
+        "seats": 170
+      },
+      {
+        "label": "section 4",
+        "seats": 136
+      },
+      {
+        "label": "section 5",
+        "seats": 350
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "88b4d041066a6e470f74e0f4"
+    },
+    "event_id": {
+      "$oid": "dc755c2741ac1406fac88f75"
+    },
+    "organizer": {
+      "$oid": "986577c9af2e8890465a8834"
+    },
+    "title": "Seating chart 181",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 313
+      },
+      {
+        "label": "section 1",
+        "seats": 129
+      },
+      {
+        "label": "section 2",
+        "seats": 231
+      },
+      {
+        "label": "section 3",
+        "seats": 196
+      },
+      {
+        "label": "section 4",
+        "seats": 87
+      },
+      {
+        "label": "section 5",
+        "seats": 324
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "c960faec12012924892937fa"
+    },
+    "event_id": {
+      "$oid": "3e83e40deee4902d11a951cb"
+    },
+    "organizer": {
+      "$oid": "4d2d00ff155f9819e036c112"
+    },
+    "title": "Seating chart 182",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 395
+      },
+      {
+        "label": "section 1",
+        "seats": 65
+      },
+      {
+        "label": "section 2",
+        "seats": 339
+      },
+      {
+        "label": "section 3",
+        "seats": 389
+      },
+      {
+        "label": "section 4",
+        "seats": 283
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "86f71055a5979f0bd6c95a27"
+    },
+    "event_id": {
+      "$oid": "2f94907b883961cdda46a691"
+    },
+    "organizer": {
+      "$oid": "fd80c0db9944e9fb78450a25"
+    },
+    "title": "Seating chart 183",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 62
+      },
+      {
+        "label": "section 1",
+        "seats": 129
+      },
+      {
+        "label": "section 2",
+        "seats": 391
+      },
+      {
+        "label": "section 3",
+        "seats": 56
+      },
+      {
+        "label": "section 4",
+        "seats": 38
+      },
+      {
+        "label": "section 5",
+        "seats": 152
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "d07274e4081df94be12b9d36"
+    },
+    "event_id": {
+      "$oid": "74b7e384e016ea85af9a30b0"
+    },
+    "organizer": {
+      "$oid": "de94b2e18dc267738bd56d3e"
+    },
+    "title": "Seating chart 184",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 226
+      },
+      {
+        "label": "section 1",
+        "seats": 133
+      },
+      {
+        "label": "section 2",
+        "seats": 370
+      },
+      {
+        "label": "section 3",
+        "seats": 113
+      },
+      {
+        "label": "section 4",
+        "seats": 55
+      },
+      {
+        "label": "section 5",
+        "seats": 259
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "7378d767cdedaedc68e2e345"
+    },
+    "event_id": {
+      "$oid": "70e457402d86fd338221dd9e"
+    },
+    "organizer": {
+      "$oid": "9925bb0b998d48a98e8a573a"
+    },
+    "title": "Seating chart 185",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 143
+      },
+      {
+        "label": "section 1",
+        "seats": 192
+      },
+      {
+        "label": "section 2",
+        "seats": 97
+      },
+      {
+        "label": "section 3",
+        "seats": 235
+      },
+      {
+        "label": "section 4",
+        "seats": 291
+      },
+      {
+        "label": "section 5",
+        "seats": 50
+      }
+    ],
+    "section_index": 5
+  },
+  {
+    "_id": {
+      "$oid": "36b65efddf51beb776bb17ff"
+    },
+    "event_id": {
+      "$oid": "e9e48075dafc8240788cdc37"
+    },
+    "organizer": {
+      "$oid": "a6431ee7440e8d2caf62929d"
+    },
+    "title": "Seating chart 186",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 249
+      },
+      {
+        "label": "section 1",
+        "seats": 119
+      },
+      {
+        "label": "section 2",
+        "seats": 321
+      },
+      {
+        "label": "section 3",
+        "seats": 300
+      },
+      {
+        "label": "section 4",
+        "seats": 132
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "80b7f3611aa8cfebc8d93cfb"
+    },
+    "event_id": {
+      "$oid": "0dfaa588f5cf0c3319790cbb"
+    },
+    "organizer": {
+      "$oid": "5934a0f23b86cc3798770c77"
+    },
+    "title": "Seating chart 187",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 119
+      },
+      {
+        "label": "section 1",
+        "seats": 300
+      },
+      {
+        "label": "section 2",
+        "seats": 175
+      },
+      {
+        "label": "section 3",
+        "seats": 110
+      },
+      {
+        "label": "section 4",
+        "seats": 182
+      },
+      {
+        "label": "section 5",
+        "seats": 136
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "4ea850ed41d3d546996d66b4"
+    },
+    "event_id": {
+      "$oid": "97440a02ca7f715e592f5f33"
+    },
+    "organizer": {
+      "$oid": "65076678864df604c80dc0bf"
+    },
+    "title": "Seating chart 188",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 44
+      },
+      {
+        "label": "section 1",
+        "seats": 189
+      },
+      {
+        "label": "section 2",
+        "seats": 191
+      },
+      {
+        "label": "section 3",
+        "seats": 47
+      },
+      {
+        "label": "section 4",
+        "seats": 248
+      },
+      {
+        "label": "section 5",
+        "seats": 247
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "0aeafef5401ca665d617d228"
+    },
+    "event_id": {
+      "$oid": "6d1fcbea1f7c9bdf1a462a03"
+    },
+    "organizer": {
+      "$oid": "9e9261690b9994b1d70ed77e"
+    },
+    "title": "Seating chart 189",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 337
+      },
+      {
+        "label": "section 1",
+        "seats": 191
+      },
+      {
+        "label": "section 2",
+        "seats": 200
+      },
+      {
+        "label": "section 3",
+        "seats": 60
+      },
+      {
+        "label": "section 4",
+        "seats": 206
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "9aa1748a9ad0d9ef1a935355"
+    },
+    "event_id": {
+      "$oid": "6138f782261001b81f74219e"
+    },
+    "organizer": {
+      "$oid": "00315dfac5d2b6c2666e5f88"
+    },
+    "title": "Seating chart 190",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 324
+      },
+      {
+        "label": "section 1",
+        "seats": 37
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "606084aa160978fde9649f99"
+    },
+    "event_id": {
+      "$oid": "2e37f29d4ac0eb3e8309b4a5"
+    },
+    "organizer": {
+      "$oid": "3c9fa6b4c9e37c6db097978f"
+    },
+    "title": "Seating chart 191",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 342
+      },
+      {
+        "label": "section 1",
+        "seats": 378
+      },
+      {
+        "label": "section 2",
+        "seats": 178
+      },
+      {
+        "label": "section 3",
+        "seats": 394
+      },
+      {
+        "label": "section 4",
+        "seats": 34
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "8e9766c74f33ec81b0d6fff0"
+    },
+    "event_id": {
+      "$oid": "4e47b75f2f91bcb319ef371b"
+    },
+    "organizer": {
+      "$oid": "c778e59b89d6eb327d792027"
+    },
+    "title": "Seating chart 192",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 71
+      },
+      {
+        "label": "section 1",
+        "seats": 256
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "ea0e43f17ca8f7713e0e96ae"
+    },
+    "event_id": {
+      "$oid": "b90464d2d5e183b7873115be"
+    },
+    "organizer": {
+      "$oid": "3942948e26b338382fe142af"
+    },
+    "title": "Seating chart 193",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 188
+      },
+      {
+        "label": "section 1",
+        "seats": 171
+      },
+      {
+        "label": "section 2",
+        "seats": 380
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "a4abf76765ff92b7a9b5f89e"
+    },
+    "event_id": {
+      "$oid": "654b03390747ed8c8e71b0a4"
+    },
+    "organizer": {
+      "$oid": "3c9fa6b4c9e37c6db097978f"
+    },
+    "title": "Seating chart 194",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 106
+      },
+      {
+        "label": "section 1",
+        "seats": 344
+      },
+      {
+        "label": "section 2",
+        "seats": 32
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "c0bf8affb2992a00b59a99e4"
+    },
+    "event_id": {
+      "$oid": "1407880cc8e35bad3ad3804c"
+    },
+    "organizer": {
+      "$oid": "4a175d41c912b6aab3de6702"
+    },
+    "title": "Seating chart 195",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 377
+      },
+      {
+        "label": "section 1",
+        "seats": 62
+      },
+      {
+        "label": "section 2",
+        "seats": 369
+      },
+      {
+        "label": "section 3",
+        "seats": 110
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "04ec7a5b645736df4d4044f6"
+    },
+    "event_id": {
+      "$oid": "3f79adfb208df83c010d796b"
+    },
+    "organizer": {
+      "$oid": "5a69fc178ba8f83718aa8f3b"
+    },
+    "title": "Seating chart 196",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 244
+      },
+      {
+        "label": "section 1",
+        "seats": 180
+      },
+      {
+        "label": "section 2",
+        "seats": 309
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "f9b5565601f2ef36f502e2dc"
+    },
+    "event_id": {
+      "$oid": "803ff04eddabedc8936bc065"
+    },
+    "organizer": {
+      "$oid": "af044c46977d9b70f7f2d513"
+    },
+    "title": "Seating chart 197",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 378
+      },
+      {
+        "label": "section 1",
+        "seats": 45
+      },
+      {
+        "label": "section 2",
+        "seats": 60
+      },
+      {
+        "label": "section 3",
+        "seats": 183
+      },
+      {
+        "label": "section 4",
+        "seats": 76
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "8289300894cf24708d335348"
+    },
+    "event_id": {
+      "$oid": "255b705f360f911e47c18580"
+    },
+    "organizer": {
+      "$oid": "3f90c2701d8138571e75322f"
+    },
+    "title": "Seating chart 198",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 245
+      },
+      {
+        "label": "section 1",
+        "seats": 344
+      },
+      {
+        "label": "section 2",
+        "seats": 336
+      },
+      {
+        "label": "section 3",
+        "seats": 193
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "0c98fd8c632dad0c44a745ee"
+    },
+    "event_id": {
+      "$oid": "ae4f77c76c23cd5b46fc819c"
+    },
+    "organizer": {
+      "$oid": "8ccac841ae1cffe91adf1ed3"
+    },
+    "title": "Seating chart 199",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 380
+      },
+      {
+        "label": "section 1",
+        "seats": 117
+      },
+      {
+        "label": "section 2",
+        "seats": 86
+      },
+      {
+        "label": "section 3",
+        "seats": 257
+      },
+      {
+        "label": "section 4",
+        "seats": 324
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "f54741c00da748d4b8d5d510"
+    },
+    "event_id": {
+      "$oid": "8ae505c653dc47d8b2e3894f"
+    },
+    "organizer": {
+      "$oid": "5a69fc178ba8f83718aa8f3b"
+    },
+    "title": "Seating chart 200",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 349
+      },
+      {
+        "label": "section 1",
+        "seats": 34
+      },
+      {
+        "label": "section 2",
+        "seats": 138
+      },
+      {
+        "label": "section 3",
+        "seats": 361
+      }
+    ],
+    "section_index": 3
+  },
+  {
+    "_id": {
+      "$oid": "cc3ddac5098eabb8e1da1f03"
+    },
+    "event_id": {
+      "$oid": "63e26d8e940eb965756c538d"
+    },
+    "organizer": {
+      "$oid": "e6f596c6da1882ccfe09e93a"
+    },
+    "title": "Seating chart 201",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 366
+      },
+      {
+        "label": "section 1",
+        "seats": 338
+      },
+      {
+        "label": "section 2",
+        "seats": 130
+      },
+      {
+        "label": "section 3",
+        "seats": 175
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "2d3d4520c54c0cf09ff90b08"
+    },
+    "event_id": {
+      "$oid": "888a81463c4d29675187d324"
+    },
+    "organizer": {
+      "$oid": "b163fb6e972cf6f5ed5ab85c"
+    },
+    "title": "Seating chart 202",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 162
+      },
+      {
+        "label": "section 1",
+        "seats": 198
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "05b7c54c5af679a019cf099d"
+    },
+    "event_id": {
+      "$oid": "12f95d1f5725ee0a3c4e39f1"
+    },
+    "organizer": {
+      "$oid": "a76eb5b7aa00c7570bf41e34"
+    },
+    "title": "Seating chart 203",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 333
+      },
+      {
+        "label": "section 1",
+        "seats": 377
+      },
+      {
+        "label": "section 2",
+        "seats": 165
+      },
+      {
+        "label": "section 3",
+        "seats": 52
+      },
+      {
+        "label": "section 4",
+        "seats": 56
+      },
+      {
+        "label": "section 5",
+        "seats": 297
+      }
+    ],
+    "section_index": 5
+  },
+  {
+    "_id": {
+      "$oid": "afd6f25b9d8b9a5833148dc2"
+    },
+    "event_id": {
+      "$oid": "45f1a039816f7dad6452ec34"
+    },
+    "organizer": {
+      "$oid": "bf08537cba2b6e074c258c63"
+    },
+    "title": "Seating chart 204",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 335
+      },
+      {
+        "label": "section 1",
+        "seats": 335
+      },
+      {
+        "label": "section 2",
+        "seats": 109
+      },
+      {
+        "label": "section 3",
+        "seats": 299
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "43e216121193830857ea2f0f"
+    },
+    "event_id": {
+      "$oid": "132472f803f54e4b23b2ed73"
+    },
+    "organizer": {
+      "$oid": "b9eaa60b8a646bf9c66af50d"
+    },
+    "title": "Seating chart 205",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 43
+      },
+      {
+        "label": "section 1",
+        "seats": 205
+      },
+      {
+        "label": "section 2",
+        "seats": 218
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "e03162f1b35ffce9684ba9e8"
+    },
+    "event_id": {
+      "$oid": "3f79adfb208df83c010d796b"
+    },
+    "organizer": {
+      "$oid": "95d10f0c963d71dc35f7111c"
+    },
+    "title": "Seating chart 206",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 26
+      },
+      {
+        "label": "section 1",
+        "seats": 349
+      },
+      {
+        "label": "section 2",
+        "seats": 29
+      },
+      {
+        "label": "section 3",
+        "seats": 223
+      },
+      {
+        "label": "section 4",
+        "seats": 312
+      },
+      {
+        "label": "section 5",
+        "seats": 239
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "17453ec7cd2109b227773be5"
+    },
+    "event_id": {
+      "$oid": "c2f7f5625ceeb50cb14cb429"
+    },
+    "organizer": {
+      "$oid": "feadc84603677eb9d62aef96"
+    },
+    "title": "Seating chart 207",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 387
+      },
+      {
+        "label": "section 1",
+        "seats": 244
+      },
+      {
+        "label": "section 2",
+        "seats": 264
+      },
+      {
+        "label": "section 3",
+        "seats": 154
+      },
+      {
+        "label": "section 4",
+        "seats": 42
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "6489c7e3cdb8d7f40000c237"
+    },
+    "event_id": {
+      "$oid": "b9782b6b946033f7e8781789"
+    },
+    "organizer": {
+      "$oid": "91786f7425168b1642328450"
+    },
+    "title": "Seating chart 208",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 375
+      },
+      {
+        "label": "section 1",
+        "seats": 368
+      },
+      {
+        "label": "section 2",
+        "seats": 84
+      },
+      {
+        "label": "section 3",
+        "seats": 386
+      }
+    ],
+    "section_index": 2
+  },
+  {
+    "_id": {
+      "$oid": "d73840055821b600c26e8364"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "organizer": {
+      "$oid": "8577a67d2d91bb7213a6fdca"
+    },
+    "title": "Seating chart 209",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 317
+      },
+      {
+        "label": "section 1",
+        "seats": 377
+      },
+      {
+        "label": "section 2",
+        "seats": 211
+      },
+      {
+        "label": "section 3",
+        "seats": 135
+      }
+    ],
+    "section_index": 3
+  },
+  {
+    "_id": {
+      "$oid": "28a2cc37f954222993a004a2"
+    },
+    "event_id": {
+      "$oid": "d99cc5d9d0436e7aed2fc6cc"
+    },
+    "organizer": {
+      "$oid": "5a69fc178ba8f83718aa8f3b"
+    },
+    "title": "Seating chart 210",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 191
+      },
+      {
+        "label": "section 1",
+        "seats": 187
+      },
+      {
+        "label": "section 2",
+        "seats": 24
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "16a31ae61b4223640c5a032f"
+    },
+    "event_id": {
+      "$oid": "bb96b8fcfc6ec4917d7f91e4"
+    },
+    "organizer": {
+      "$oid": "00315dfac5d2b6c2666e5f88"
+    },
+    "title": "Seating chart 211",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 128
+      },
+      {
+        "label": "section 1",
+        "seats": 214
+      },
+      {
+        "label": "section 2",
+        "seats": 180
+      },
+      {
+        "label": "section 3",
+        "seats": 150
+      },
+      {
+        "label": "section 4",
+        "seats": 86
+      }
+    ],
+    "section_index": 3
+  },
+  {
+    "_id": {
+      "$oid": "1d8157a9233a70f27b4c9b92"
+    },
+    "event_id": {
+      "$oid": "1f4ded3c488cc858a13b7dfb"
+    },
+    "organizer": {
+      "$oid": "a76eb5b7aa00c7570bf41e34"
+    },
+    "title": "Seating chart 212",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 150
+      },
+      {
+        "label": "section 1",
+        "seats": 114
+      },
+      {
+        "label": "section 2",
+        "seats": 318
+      },
+      {
+        "label": "section 3",
+        "seats": 51
+      },
+      {
+        "label": "section 4",
+        "seats": 341
+      },
+      {
+        "label": "section 5",
+        "seats": 115
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "5806bbbc4ba596c972c32d08"
+    },
+    "event_id": {
+      "$oid": "e2f998cd7079f8e92711cab6"
+    },
+    "organizer": {
+      "$oid": "1de7193cb2c493a165cf34af"
+    },
+    "title": "Seating chart 213",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 189
+      },
+      {
+        "label": "section 1",
+        "seats": 68
+      },
+      {
+        "label": "section 2",
+        "seats": 55
+      },
+      {
+        "label": "section 3",
+        "seats": 27
+      }
+    ],
+    "section_index": 3
+  },
+  {
+    "_id": {
+      "$oid": "74387001ddfa1fa33285a9c3"
+    },
+    "event_id": {
+      "$oid": "6472c99face7e1b6f56a634a"
+    },
+    "organizer": {
+      "$oid": "50b072fdc7cac76d45662d4e"
+    },
+    "title": "Seating chart 214",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 202
+      },
+      {
+        "label": "section 1",
+        "seats": 145
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "2c7ba016a5884f6241428064"
+    },
+    "event_id": {
+      "$oid": "807d61779d32aeb5f4a2ffef"
+    },
+    "organizer": {
+      "$oid": "a76eb5b7aa00c7570bf41e34"
+    },
+    "title": "Seating chart 215",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 27
+      },
+      {
+        "label": "section 1",
+        "seats": 97
+      },
+      {
+        "label": "section 2",
+        "seats": 79
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "8eae15c184815fe08054fbfe"
+    },
+    "event_id": {
+      "$oid": "570374114b3848c9c9e05081"
+    },
+    "organizer": {
+      "$oid": "ec81c6318184e5b7a74544b2"
+    },
+    "title": "Seating chart 216",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 23
+      },
+      {
+        "label": "section 1",
+        "seats": 164
+      },
+      {
+        "label": "section 2",
+        "seats": 367
+      },
+      {
+        "label": "section 3",
+        "seats": 191
+      },
+      {
+        "label": "section 4",
+        "seats": 253
+      },
+      {
+        "label": "section 5",
+        "seats": 191
+      }
+    ],
+    "section_index": 4
+  },
+  {
+    "_id": {
+      "$oid": "1189a8bce4f3f5976a9564c5"
+    },
+    "event_id": {
+      "$oid": "0ace2c3306b058440c200cc0"
+    },
+    "organizer": {
+      "$oid": "3653f2a9776908a24ce0879e"
+    },
+    "title": "Seating chart 217",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 64
+      },
+      {
+        "label": "section 1",
+        "seats": 107
+      },
+      {
+        "label": "section 2",
+        "seats": 323
+      }
+    ],
+    "section_index": 0
+  },
+  {
+    "_id": {
+      "$oid": "51f2d9cd1ac3dee140cdde2d"
+    },
+    "event_id": {
+      "$oid": "803bb181a24357495102eaa0"
+    },
+    "organizer": {
+      "$oid": "ec132940bdf881aded836dc1"
+    },
+    "title": "Seating chart 218",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 43
+      },
+      {
+        "label": "section 1",
+        "seats": 138
+      },
+      {
+        "label": "section 2",
+        "seats": 143
+      },
+      {
+        "label": "section 3",
+        "seats": 234
+      },
+      {
+        "label": "section 4",
+        "seats": 363
+      }
+    ],
+    "section_index": 1
+  },
+  {
+    "_id": {
+      "$oid": "dc5e7e41fbf14176eec4b9fb"
+    },
+    "event_id": {
+      "$oid": "5a041072c33b9f7ccfdc390b"
+    },
+    "organizer": {
+      "$oid": "1364f5d8717b0d5803ca8d9a"
+    },
+    "title": "Seating chart 219",
+    "sections": [
+      {
+        "label": "section 0",
+        "seats": 209
+      },
+      {
+        "label": "section 1",
+        "seats": 201
+      },
+      {
+        "label": "section 2",
+        "seats": 286
+      },
+      {
+        "label": "section 3",
+        "seats": 115
+      },
+      {
+        "label": "section 4",
+        "seats": 59
+      }
+    ],
+    "section_index": 4
   }
 ]

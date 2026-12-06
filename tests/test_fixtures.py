@@ -47,7 +47,7 @@ def test_collections_and_sizes(fx: tuple[Path, Any]) -> None:
 
 def test_hazard_and_reference_inventory(fx: tuple[Path, Any]) -> None:
     _, truth = fx
-    assert len(truth.references) >= 12
+    assert len(truth.references) == 14
     assert all(r.cls == "confirmed" for r in truth.references)
     assert Counter(h.type for h in truth.hazards) == {
         "MIXED_TYPE": 2, "ORPHAN": 2, "NAMING_DRIFT": 1, "ARRAY_INDEX": 1,
@@ -128,3 +128,11 @@ def test_committed_fixtures_match_generator(tmp_path: Path) -> None:
     for p in files:
         rel = p.relative_to(tmp_path)
         assert (committed / rel).read_bytes() == p.read_bytes(), str(rel)
+
+
+def test_checkins_scan_a_ticket_at_one_of_its_sessions(fx: tuple[Path, Any]) -> None:
+    d, _ = fx
+    tickets = {t["_id"]: {str(s) for s in t["session_ids"]} for t in _load(d, "tickets")}
+    for c in _load(d, "checkins"):
+        assert isinstance(c["ticket_id"], ObjectId)
+        assert str(c["session_id"]) in tickets[c["ticket_id"]]

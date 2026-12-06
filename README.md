@@ -27,7 +27,8 @@ a graph in one Relate file that agents query to get a join route plus an aggrega
 with the type fixes already in it.
 
 **Does it matter?** On a real MongoDB loaded with the fixtures, the join
-`orders → tickets → sessions → checkins → feedback` returns
+`orders → tickets → sessions → checkins → feedback` (feedback from every
+check-in at the sessions on an order's tickets) returns
 **1,298 rows** with Seams' pipeline and **1,161** with a plain `$lookup` chain. The plain join
 silently drops 137 rows because 12% of `tickets.session_ids` are strings.
 
@@ -39,7 +40,7 @@ silently drops 137 rows because 12% of `tickets.session_ids` are strings.
   document bodies or raw id values, so the file is small and safe to commit.
 - **What the graph models:**
   - Nodes: `Scan`, `Collection`, `Field`, `Reference` (confidence, overlap, cardinality,
-    class), `Hazard` (type, severity, count, guidance), `JoinRecipe` (precomputed routes and
+    class, fan-out), `Hazard` (type, severity, count, guidance), `JoinRecipe` (precomputed routes and
     pipelines).
   - Relationships: `(Collection)-[:HAS_FIELD]->(Field)`, `(Reference)-[:FROM]->(Field)`,
     `(Reference)-[:TO]->(Collection)`, `(Hazard)-[:ON_FIELD|ON_REFERENCE]->`, and
@@ -52,13 +53,14 @@ silently drops 137 rows because 12% of `tickets.session_ids` are strings.
 labelled with field and confidence; red marks mixed id types, orange marks orphans. Pick two
 collections to light up the join route and see its pipeline:
 
-![Seams join map: the orders to feedback route highlighted, with the mixed-type session_ids hop in red](docs/graph.png)
+![Seams join map: the own-records route from orders to feedback highlighted, with its orphan hop in orange](docs/graph.png)
 
 The same graph in Mermaid (edge labels are field and confidence):
 
 ```mermaid
 flowchart LR
     checkins -->|"session_id 1.00"| sessions
+    checkins -->|"ticket_id 1.00"| tickets
     events -->|"host_id 1.00"| hosts
     events -->|"organizer_id 0.99"| organizers
     feedback -->|"checkin_id 0.97"| checkins
@@ -91,7 +93,7 @@ uv sync
 uv run seams demo
 ```
 
-It scans the 10 bundled collections (a synthetic event-ticketing platform), finds 13 confirmed references and all planted hazards,
+It scans the 10 bundled collections (a synthetic event-ticketing platform), finds 14 confirmed references and all planted hazards,
 shows a join path, and writes `DATABASE.md` and the join map (`docs/graph.html`; open it in a browser).
 
 **Commands**

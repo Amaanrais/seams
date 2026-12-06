@@ -75,6 +75,7 @@ def _ref(
     cardinality: str,
     overlap: float,
     type_consistency: float,
+    array_length: float = 0.0,
 ) -> Reference:
     """Build a ground-truth Reference using the documented confidence formula."""
     confidence = round(0.6 * overlap + 0.25 + 0.15 * type_consistency, 4)
@@ -91,6 +92,8 @@ def _ref(
         type_match=type_consistency >= 0.8,
         cardinality=cardinality,  # type: ignore[arg-type]
         cls=cls,  # type: ignore[arg-type]
+        fanout=SIZES[source] * (array_length or 1.0) / SIZES[target],
+        avg_array_length=array_length,
         evidence=[Evidence(id=f"data:{source}.{path}", kind="data", hit_ratio=round(overlap, 4))],
     )
 
@@ -244,7 +247,8 @@ def _build_collections(g: _Gen) -> tuple[dict[str, list[dict[str, Any]]], Ground
     cols["tickets"] = tickets
     refs.append(_ref("tickets", "order_id", "orders", "one-to-many", 1.0, 1.0))
     refs.append(
-        _ref("tickets", "session_ids", "sessions", "many-to-many", 1.0, 1 - n_str / total)
+        _ref("tickets", "session_ids", "sessions", "many-to-many", 1.0, 1 - n_str / total,
+             total / n)
     )
     hazards.append(
         Hazard(
@@ -260,18 +264,23 @@ def _build_collections(g: _Gen) -> tuple[dict[str, list[dict[str, Any]]], Ground
         )
     )
 
-    # checkins -> sessions
-    cols["checkins"] = [
-        {
-            "_id": g.oid(),
-            "session_id": g.pick(session_ids),
-            "gate": g.pick(_GATES),
-            "scanned_at": g.date(),
-            "seq": g.rng.randint(0, 12),
-        }
-        for _ in range(SIZES["checkins"])
-    ]
+    # checkins -> tickets, sessions: a check-in scans a ticket at one of that ticket's sessions
+    checkins = []
+    for _ in range(SIZES["checkins"]):
+        scanned = g.rng.randrange(len(tickets))
+        checkins.append(
+            {
+                "_id": g.oid(),
+                "ticket_id": tickets[scanned]["_id"],
+                "session_id": g.pick(session_lists[scanned]),
+                "gate": g.pick(_GATES),
+                "scanned_at": g.date(),
+                "seq": g.rng.randint(0, 12),
+            }
+        )
+    cols["checkins"] = checkins
     checkin_ids = ids("checkins")
+    refs.append(_ref("checkins", "ticket_id", "tickets", "one-to-many", 1.0, 1.0))
     refs.append(_ref("checkins", "session_id", "sessions", "one-to-many", 1.0, 1.0))
 
     # feedback -> checkins (ORPHAN ~3%)
@@ -371,7 +380,7 @@ def _dump(obj: Any) -> str:
 def generate(out_dir: Path, seed: int = 42) -> GroundTruth:
     """Write 10 collections to out_dir/collections/ and ground_truth.json to out_dir; return the ground truth.
 
-    Plants 13 confirmed references and exactly these 6 hazards:
+    Plants 14 confirmed references and exactly these 6 hazards:
     2 MIXED_TYPE, 2 ORPHAN, 1 NAMING_DRIFT, 1 ARRAY_INDEX. Same seed -> identical files.
     """
     out_dir = Path(out_dir)

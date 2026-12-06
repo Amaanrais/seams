@@ -10,6 +10,7 @@ flowchart LR
     sessions
     tickets
     checkins -->|"session_id 1.00"| sessions
+    checkins -->|"ticket_id 1.00"| tickets
     events -->|"host_id 1.00"| hosts
     events -->|"organizer_id 0.99"| organizers
     feedback -->|"checkin_id 0.97"| checkins

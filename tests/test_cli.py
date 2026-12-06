@@ -34,7 +34,7 @@ def test_scan_json_summary(tmp_path: Path) -> None:
     assert r.exit_code == 0
     data = json.loads(r.output)
     assert len(data["collections"]) == 10
-    assert data["references"]["confirmed"] >= 12
+    assert data["references"]["confirmed"] == 14
     assert data["scanned_at"] == "2026-12-05T00:00:00Z"
 
 
@@ -82,7 +82,7 @@ def test_scan_reads_default_mongoexport_lines(tmp_path: Path) -> None:
         (lines / f.name).write_text("\n".join(json_util.dumps(d) for d in docs) + "\n")
     r = invoke("scan", "--from-json", str(lines), "--store", str(tmp_path / "s.rl"), "--json")
     assert r.exit_code == 0, r.output
-    assert json.loads(r.output)["references"]["confirmed"] == 13
+    assert json.loads(r.output)["references"]["confirmed"] == 14
 
 
 def test_scan_bad_export_gives_a_clear_error(tmp_path: Path) -> None:

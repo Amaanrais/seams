@@ -21,7 +21,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.6,
+      "avg_array_length": 0.0
     },
     {
       "id": "events.organizer_id->organizers",
@@ -44,7 +46,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.3,
+      "avg_array_length": 0.0
     },
     {
       "id": "events.host_id->hosts",
@@ -67,7 +71,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 0.8125,
+      "avg_array_length": 0.0
     },
     {
       "id": "orders.event_id->events",
@@ -90,7 +96,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.1538461538461537,
+      "avg_array_length": 0.0
     },
     {
       "id": "orders.organizer_id->organizers",
@@ -113,7 +121,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.5,
+      "avg_array_length": 0.0
     },
     {
       "id": "sessions.event_id->events",
@@ -136,7 +146,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.7307692307692308,
+      "avg_array_length": 0.0
     },
     {
       "id": "sessions.host_id->hosts",
@@ -159,7 +171,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.40625,
+      "avg_array_length": 0.0
     },
     {
       "id": "tickets.order_id->orders",
@@ -182,7 +196,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.6666666666666667,
+      "avg_array_length": 0.0
     },
     {
       "id": "tickets.session_ids->sessions",
@@ -205,7 +221,34 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 2.6755555555555555,
+      "avg_array_length": 2.408
+    },
+    {
+      "id": "checkins.ticket_id->tickets",
+      "source_collection": "checkins",
+      "source_path": "ticket_id",
+      "target_collection": "tickets",
+      "target_key": "_id",
+      "confidence": 1.0,
+      "overlap": 1.0,
+      "name_match": true,
+      "type_match": true,
+      "cardinality": "one-to-many",
+      "cls": "confirmed",
+      "evidence": [
+        {
+          "id": "data:checkins.ticket_id",
+          "kind": "data",
+          "hit_ratio": 1.0,
+          "file": null,
+          "line": null,
+          "snippet": null
+        }
+      ],
+      "fanout": 1.0,
+      "avg_array_length": 0.0
     },
     {
       "id": "checkins.session_id->sessions",
@@ -228,7 +271,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.1111111111111112,
+      "avg_array_length": 0.0
     },
     {
       "id": "feedback.checkin_id->checkins",
@@ -251,7 +296,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.0,
+      "avg_array_length": 0.0
     },
     {
       "id": "seating_charts.event_id->events",
@@ -274,7 +321,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 0.8461538461538461,
+      "avg_array_length": 0.0
     },
     {
       "id": "seating_charts.organizer->organizers",
@@ -297,7 +346,9 @@
           "line": null,
           "snippet": null
         }
-      ]
+      ],
+      "fanout": 1.1,
+      "avg_array_length": 0.0
     }
   ],
   "hazards": [

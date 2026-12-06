@@ -33,7 +33,7 @@ def store(tmp_path_factory) -> Path:
 def test_map_data_has_graph_and_hazards(store: Path) -> None:
     d = map_data(store)
     assert len(d["collections"]) == 10
-    assert len(d["references"]) == 13
+    assert len(d["references"]) == 14
     session_ids = next(r for r in d["references"] if r["field"] == "session_ids")
     assert "MIXED_TYPE" in {d["hazards"][h]["type"] for h in session_ids["hazards"]}
     audit = next(c for c in d["collections"] if c["name"] == "email_logs")
@@ -43,9 +43,10 @@ def test_map_data_has_graph_and_hazards(store: Path) -> None:
 def test_map_data_recipes_carry_pipelines(store: Path) -> None:
     rec = map_data(store)["recipes"]["orders|feedback"]
     assert rec["ambiguous"] is True
-    narrow = next(p for p in rec["paths"] if "tickets" in p["nodes"])
-    assert "MIXED_TYPE" in narrow["hazards"]
-    assert any("$lookup" in stage for stage in narrow["pipeline"])
+    own = rec["paths"][0]
+    assert own["nodes"] == ["orders", "tickets", "checkins", "feedback"]
+    assert own["rows"] == pytest.approx(500 / 300, abs=1e-3)
+    assert any("$lookup" in stage for stage in own["pipeline"])
 
 
 def test_render_html_embeds_valid_json(store: Path) -> None:

@@ -239,7 +239,8 @@ def scan(
 
 def _path_text(p: JoinPath) -> list[str]:
     chain = " -> ".join([p.start] + [s.to_collection for s in p.steps])
-    lines = [f"{chain}  ({len(p.steps)} hops, cost {p.cost:.2f})"]
+    lines = [f"{chain}  ({len(p.steps)} hops, cost {p.cost:.2f}, "
+             f"~{p.est_rows_per_start:.1f} rows per start document)"]
     if p.meaning:
         lines.append(f"  {p.meaning}")
     for s in p.steps:
@@ -260,24 +261,24 @@ def _distinguishing(p: JoinPath, shown: JoinPath) -> list[str]:
 
 def _ambiguity_lines(search: PathSearch) -> list[str]:
     """The warning printed when several paths cost within AMBIGUITY_MARGIN of the best."""
-    from seams.store import is_broad_path
-
     shown = search.paths[0]
     lines = [f"WARNING: {search.start} -> {search.end} is ambiguous: {len(search.paths)} "
-             f"candidate paths, the runner-up within {AMBIGUITY_MARGIN} cost of the best. "
-             "A path that climbs to a shared parent and back down returns every sibling "
-             "row, not just this record's. Choose by meaning or use --via."]
+             f"candidate paths, the runner-up within {AMBIGUITY_MARGIN} cost of the cheapest. "
+             "A path that goes up a reference and back down also returns other records' "
+             "rows. Choose by meaning or use --via."]
     for i, p in enumerate(search.paths, 1):
         lines.append(f"  {i}. " + _path_text(p)[0])
-        lines.append("     " + ("cheapest, not a recommendation" if i == 1 else "via " + ", ".join(_distinguishing(p, shown))))
+        lines.append("     " + ("listed first, not a recommendation" if i == 1
+                                else "via " + ", ".join(_distinguishing(p, shown))))
         if p.meaning:
             lines.append(f"     {p.meaning}")
         lines += [f"     - {s.meaning}" for s in p.steps]
-    narrow = next((p for p in search.paths if not is_broad_path(p)), None)
-    alt = (_distinguishing(narrow, shown)[0] if narrow is not None and narrow.steps[:-1]
-           else next((_distinguishing(p, shown)[0] for p in search.paths[1:]), "COLLECTION"))
-    lines.append(f"Shown below: candidate 1 only because it is listed first (rank is cost order, not a recommendation). To pick another, force a collection "
-                 f"onto the path, e.g. `seams path {search.start} {search.end} --via {alt}`.")
+    seen = {s.to_collection for s in shown.steps}
+    alt = next((s.to_collection for p in search.paths[1:] for s in p.steps[:-1]
+                if s.to_collection not in seen), "COLLECTION")
+    lines.append("Shown below: candidate 1 only because it is listed first (narrow routes first, then "
+                 "fewest estimated rows; not a recommendation). To pick another, force a collection onto the "
+                 f"path, e.g. `seams path {search.start} {search.end} --via {alt}`.")
     return lines
 
 

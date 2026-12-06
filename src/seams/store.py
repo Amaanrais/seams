@@ -90,6 +90,16 @@ def _write_scan(path: Path, scan: ScanResult) -> None:
                 "presence": f.presence,
                 "is_array": f.is_array,
             })
+    doc_counts = {c.name: c.doc_count for c in scan.collections}
+    lengths = {f.key: f.avg_array_length
+               for c in scan.collections for f in c.fields if f.is_array}
+
+    def fanout(r: Reference) -> float:
+        """Average source (child) documents per target (parent) document."""
+        parents = doc_counts.get(r.target_collection, 0)
+        per_child = lengths.get(f"{r.source_collection}.{r.source_path}", 1.0)
+        return doc_counts.get(r.source_collection, 0) * per_child / parents if parents else 0.0
+
     refs = [
         {
             "id": r.id,
@@ -104,6 +114,8 @@ def _write_scan(path: Path, scan: ScanResult) -> None:
             "type_match": r.type_match,
             "cardinality": r.cardinality,
             "cls": r.cls,
+            "fanout": fanout(r),
+            "avg_array_length": lengths.get(f"{r.source_collection}.{r.source_path}", 0.0),
         }
         for r in scan.references
     ]
@@ -174,7 +186,8 @@ def _write_scan(path: Path, scan: ScanResult) -> None:
                 r.target_key = row.target_key,
                 r.confidence = row.confidence, r.overlap = row.overlap,
                 r.name_match = row.name_match, r.type_match = row.type_match,
-                r.cardinality = row.cardinality, r.class = row.cls
+                r.cardinality = row.cardinality, r.class = row.cls,
+                r.fanout = row.fanout, r.avg_array_length = row.avg_array_length
             """, {"rows": refs})
         _rows(con, """
             UNWIND $rows AS row
@@ -228,14 +241,19 @@ GUIDE_TEXT = (
     "This server is a MongoDB join map built by Seams. To join two collections, do NOT compute "
     "paths from JOINS or Reference yourself. Run: "
     "MATCH (r:JoinRecipe {from: $a, to: $b}) RETURN r ORDER BY r.rank. "
-    "Each recipe has hops, cost, broad, hazard_types, meaning and a ready aggregation pipeline "
-    "in pipeline_json (a JSON string; parse it and use it as given, because it already contains "
-    "the type fixes). r.broad is true when the path climbs to a shared parent and back down, so "
-    "it returns every sibling row, not just this record's. Rank is cost order, not a "
-    "recommendation: r.recommended is true only when the pair is unambiguous. When r.ambiguous "
-    "is true, recommended is false on every candidate: choose by meaning. Read every meaning and "
+    "Each recipe has hops, cost, broad, shared_parents, est_rows_per_start, hazard_types, "
+    "meaning and a ready aggregation pipeline in pipeline_json (a JSON string; parse it and use "
+    "it as given, because it already contains the type fixes). r.broad is true when the path "
+    "goes up a reference (single id or array of ids) and later comes back down from that "
+    "collection, so it also returns other records' rows under the collections listed in "
+    "r.shared_parents. r.est_rows_per_start estimates the result rows for one start document. "
+    "Rank is not a recommendation: r.recommended is true only when the pair is unambiguous. "
+    "When r.ambiguous is true, recommended is false on every candidate and rank lists narrow "
+    "ones first, then by est_rows_per_start (fewest first), then cost: choose by meaning. Read "
+    "every meaning and "
     "pick the one that matches the user's question, preferring narrow recipes (broad = false) "
-    "over broad ones. Per-hop references: (r)-[u:USES]->(ref:Reference), ordered by u.step. "
+    "over broad ones. Per-hop references: (r)-[u:USES]->(ref:Reference), ordered by u.step; "
+    "ref.fanout is the average number of referencing documents per referenced document. "
     "Hazards hang off references: (:Hazard)-[:ON_REFERENCE]->(ref:Reference); read their "
     "guidance before running a pipeline."
 )
@@ -243,32 +261,65 @@ MAX_RECIPES_PER_PAIR = 3
 
 
 def _climbs(steps: list[PathStep], i: int) -> bool:
-    """True when hop i goes back down from a shared parent reached by a scalar reference."""
+    """True when hop i comes back down from a collection the previous hop went up to."""
     prev = steps[i - 1] if i else None
-    return (not steps[i].forward and prev is not None and prev.forward and not prev.is_array
+    return (not steps[i].forward and prev is not None and prev.forward
             and prev.to_collection == steps[i].from_collection)
 
 
+def shared_parents(path: JoinPath) -> list[str]:
+    """Collections the path goes up to (scalar or array reference) and comes back down from."""
+    return [s.from_collection for i, s in enumerate(path.steps) if _climbs(path.steps, i)]
+
+
 def is_broad_path(path: JoinPath) -> bool:
-    """True when the path climbs to a shared parent and back down (returns sibling rows)."""
-    return any(_climbs(path.steps, i) for i in range(len(path.steps)))
+    """True when the path returns rows under a shared parent, not only the start's own."""
+    return bool(shared_parents(path))
+
+
+def _estimate_rows(steps: list[PathStep], refs: dict[str, Row]) -> float:
+    """Average result rows per start document: fan-out going down, array length going up."""
+    rows = 1.0
+    for s in steps:
+        ref = refs.get(s.reference_id, {})
+        if not s.forward:
+            rows *= ref.get("fanout") or 0.0
+        elif s.is_array:
+            rows *= ref.get("avg_array_length") or 0.0
+    return round(rows, 4)
+
+
+def _records(start: str, steps: list[PathStep]) -> str:
+    """Noun phrase for what the hops reach, e.g. "the sessions on this order's tickets"."""
+    own = f"this {_singular(start)}"
+    phrase = own
+    for i, s in enumerate(steps):
+        many, one = s.to_collection, _singular(s.to_collection)
+        if _climbs(steps, i):
+            phrase = f"every {one} at {phrase}"
+        elif s.forward and s.is_array:
+            phrase = f"the {many} on {phrase}"
+        else:
+            noun = one if s.forward else many
+            phrase = f"{own}'s {noun}" if phrase == own else f"the {noun} of {phrase}"
+    return phrase
 
 
 def _path_meaning(path: JoinPath) -> str:
     """One sentence that tells candidate paths apart: scope first, then the route."""
     steps = path.steps
-    start_one = _singular(path.start)
-    via = [s.to_collection for s in steps[:-1]]
     route = f" Route: {' -> '.join([path.start] + [s.to_collection for s in steps])}."
-    for i, s in enumerate(steps):
-        if _climbs(steps, i):
-            return (f"{path.end} for every {_singular(s.to_collection)} of the same "
-                    f"{_singular(s.from_collection)}, not only this {start_one}'s own "
-                    f"(broad: climbs to the shared {_singular(s.from_collection)} and back "
-                    f"down).{route}")
+    climbs = [i for i in range(len(steps)) if _climbs(steps, i)]
+    if climbs:
+        last = climbs[-1]
+        scope = _records(path.start, steps[:last + 1])
+        if last < len(steps) - 1:
+            scope = f"{path.end} for {scope}"
+        return f"{scope} (shared at: {', '.join(shared_parents(path))}).{route}"
+    via = [s.to_collection for s in steps[:-1]]
     through = f", through {', '.join(via)}" if via else ""
-    return (f"{path.end} for this {start_one}'s own records only{through} "
-            f"(narrow: follows direct references, no shared parent).{route}")
+    return (f"{path.end} for this {_singular(path.start)}'s own records only{through} "
+            f"(narrow: never goes up a reference and back down).{route}")
 
 
 def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) -> int:
@@ -290,11 +341,12 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
                 search = _search(con, a, b, MAX_RECIPES_PER_PAIR, False, max_hops, None)
                 for rank, p in enumerate(search.paths, 1):
                     rid = f"{a}->{b}#{rank}"
-                    p.meaning = _path_meaning(p)
                     recipes.append({
                         "id": rid, "from": a, "to": b, "rank": rank, "hops": len(p.steps),
                         "cost": round(p.cost, 6), "ambiguous": search.ambiguous,
                         "recommended": not search.ambiguous, "broad": is_broad_path(p),
+                        "shared_parents": p.shared_parents,
+                        "est_rows_per_start": p.est_rows_per_start,
                         "meaning": p.meaning,
                         "pipeline_json": json.dumps(render_pipeline(p, hazards)),
                         "hazard_types": sorted({t for s in p.steps for t in s.hazards}),
@@ -315,6 +367,8 @@ def write_recipes(store_path: Path, hazards: list[Hazard], max_hops: int = 5) ->
             SET r.`from` = row.from, r.`to` = row.to, r.rank = row.rank, r.hops = row.hops,
                 r.cost = row.cost, r.ambiguous = row.ambiguous,
                 r.recommended = row.recommended, r.broad = row.broad, r.meaning = row.meaning,
+                r.shared_parents = row.shared_parents,
+                r.est_rows_per_start = row.est_rows_per_start,
                 r.pipeline_json = row.pipeline_json, r.hazard_types = row.hazard_types
             """, {"rows": recipes})
         _rows(con, """
@@ -353,7 +407,8 @@ def read_recipes(store_path: Path, start: str, end: str) -> PathSearch:
     with _connect(store_path, read_only=True) as con:
         heads = _rows(con, """
             MATCH (r:JoinRecipe {`from`: $a, `to`: $b})
-            RETURN r.id AS id, r.cost AS cost, r.ambiguous AS ambiguous, r.meaning AS meaning
+            RETURN r.id AS id, r.cost AS cost, r.ambiguous AS ambiguous, r.meaning AS meaning,
+                   r.est_rows_per_start AS rows, r.shared_parents AS shared
             ORDER BY r.rank
             """, {"a": start, "b": end})
         if not heads:
@@ -384,7 +439,9 @@ def read_recipes(store_path: Path, start: str, end: str) -> PathSearch:
         ))
     for h in heads:
         result.paths.append(JoinPath(start=start, end=end, steps=by_recipe.get(h["id"], []),
-                                     cost=h["cost"], meaning=h["meaning"] or ""))
+                                     cost=h["cost"], meaning=h["meaning"] or "",
+                                     est_rows_per_start=h["rows"] or 0.0,
+                                     shared_parents=list(h["shared"] or [])))
     result.ambiguous = bool(heads[0]["ambiguous"])
     return result
 
@@ -404,7 +461,7 @@ def _describe_steps(steps: list[PathStep]) -> None:
             continue
         field_name = s.foreign_field
         if _climbs(steps, i):
-            # up a scalar reference to a shared parent, then back down to all its children
+            # up a reference to a shared parent, then back down to all its children
             s.meaning = (f"every {_singular(s.to_collection)} of the same "
                          f"{_singular(s.from_collection)}")
         else:
@@ -417,7 +474,9 @@ def find_join_paths(store_path: Path, start: str, end: str, k: int = 3,
                     via: str | None = None) -> PathSearch:
     """Up to k cheapest simple paths (sum of 1 - confidence) over JOINS edges, in Cypher.
 
-    `ambiguous` is set when the runner-up costs within AMBIGUITY_MARGIN of the best.
+    `ambiguous` is set when the runner-up costs within AMBIGUITY_MARGIN of the best; the
+    candidates are then ordered narrow before broad, then by estimated rows per start
+    document, then cost.
     `via` keeps only paths that pass through that collection.
     This computes live; `read_recipes` returns the same answer precomputed at scan time.
     """
@@ -461,7 +520,8 @@ def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops
             MATCH (r:Reference) WHERE r.id IN $ids
             OPTIONAL MATCH (h:Hazard)-[:ON_REFERENCE]->(r)
             OPTIONAL MATCH (h2:Hazard)-[:ON_FIELD]->(:Field)<-[:FROM]-(r)
-            RETURN r.id AS id, r.target_key AS target_key,
+            RETURN r.id AS id, r.target_key AS target_key, r.fanout AS fanout,
+                   r.avg_array_length AS avg_array_length,
                    collect(DISTINCT h.type) AS ref_hazards,
                    collect(DISTINCT h2.type) AS field_hazards
             """, {"ids": ref_ids})
@@ -496,9 +556,16 @@ def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops
                 forward=forward,
             ))
         _describe_steps(steps)
-        result.paths.append(JoinPath(start=start, end=end, steps=steps, cost=row["cost"]))
+        found = JoinPath(start=start, end=end, steps=steps, cost=row["cost"],
+                         est_rows_per_start=_estimate_rows(steps, details))
+        found.shared_parents = shared_parents(found)
+        found.meaning = _path_meaning(found)
+        result.paths.append(found)
     result.ambiguous = any(
         p.cost - result.paths[0].cost <= AMBIGUITY_MARGIN + 1e-9 for p in result.paths[1:])
+    if result.ambiguous:  # stable: equal rows and cost keep the Cypher order
+        result.paths.sort(key=lambda p: (
+            is_broad_path(p), p.est_rows_per_start, round(p.cost, 6)))
     return result
 
 
@@ -555,7 +622,7 @@ def explain_collection(store_path: Path, name: str) -> dict:
         ref_columns = """r.id AS id, r.source_collection AS source_collection,
             r.source_path AS source_path, r.target_collection AS target_collection,
             r.target_key AS target_key, r.confidence AS confidence, r.overlap AS overlap,
-            r.cardinality AS cardinality, r.class AS class"""
+            r.cardinality AS cardinality, r.class AS class, r.fanout AS fanout"""
         outbound = _rows(con, f"MATCH (r:Reference {{source_collection: $n}}) "
                               f"RETURN {ref_columns} ORDER BY r.confidence DESC, r.id", {"n": name})
         inbound = _rows(con, f"MATCH (r:Reference {{target_collection: $n}}) "
@@ -596,7 +663,8 @@ def list_references(store_path: Path, include_weak: bool = True) -> list[Referen
                    r.target_key AS target_key, r.confidence AS confidence,
                    r.overlap AS overlap, r.name_match AS name_match,
                    r.type_match AS type_match, r.cardinality AS cardinality,
-                   r.class AS cls
+                   r.class AS cls, r.fanout AS fanout,
+                   r.avg_array_length AS avg_array_length
             ORDER BY r.confidence DESC, r.id
             """, {"include_weak": include_weak})
     return [
@@ -606,7 +674,8 @@ def list_references(store_path: Path, include_weak: bool = True) -> list[Referen
             target_key=r["target_key"] or "_id", confidence=r["confidence"] or 0.0,
             overlap=r["overlap"] or 0.0, name_match=bool(r["name_match"]),
             type_match=bool(r["type_match"]), cardinality=r["cardinality"] or "unknown",
-            cls=r["cls"] or "weak",
+            cls=r["cls"] or "weak", fanout=r["fanout"] or 0.0,
+            avg_array_length=r["avg_array_length"] or 0.0,
         )
         for r in got
     ]

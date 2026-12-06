@@ -9,7 +9,7 @@ from pathlib import Path
 from seams.models import AMBIGUITY_MARGIN, Hazard, JoinPath
 from seams.pipeline import pipeline_notes, render_pipeline
 from seams.store import (
-    explain_collection, is_broad_path, list_hazards, list_references, read_recipes, read_scan_header,
+    explain_collection, list_hazards, list_references, read_recipes, read_scan_header,
 )
 
 _HAZARD_ORDER = ["MIXED_TYPE", "ORPHAN", "NAMING_DRIFT", "ARRAY_INDEX", "LOW_CONFIDENCE",
@@ -48,20 +48,19 @@ def _ambiguity_note(store_path: Path, shown: JoinPath) -> list[str]:
     if not search.ambiguous:
         return []
     out = [f"> **Warning: ambiguous path.** {len(search.paths)} candidate paths between "
-           f"`{shown.start}` and `{shown.end}` cost within {AMBIGUITY_MARGIN} of each other. "
-           "A path that climbs to a shared parent and back down returns every sibling row, "
-           "not only this record's. Pick the one that matches the question:", ">"]
+           f"`{shown.start}` and `{shown.end}`, the runner-up within {AMBIGUITY_MARGIN} cost of "
+           "the cheapest. Narrow routes are listed first, then fewest estimated rows; that "
+           "order is not a recommendation. A path that goes up a reference and back down also returns other "
+           "records' rows. Pick the one that matches the question:", ">"]
     for n, c in enumerate(search.paths, 1):
         chain = " → ".join([c.start] + [s.to_collection for s in c.steps])
-        out.append(f"> {n}. {chain} (cost {c.cost:.2f})")
+        out.append(f"> {n}. {chain} (cost {c.cost:.2f}, about "
+                   f"{c.est_rows_per_start:.1f} rows per start document)")
         out += [f">    {c.meaning}"] if c.meaning else []
         out += [f">    - {s.meaning}" for s in c.steps]
-    first = {s.to_collection for s in search.paths[0].steps}
-    narrow = [c for c in search.paths if not is_broad_path(c)]
-    alt = next((x.to_collection for c in narrow for x in c.steps[:-1]
-                if x.to_collection not in first), None) or next(
-        (x.to_collection for c in search.paths[1:] for x in c.steps[:-1]
-         if x.to_collection not in first), None)
+    first = {s.to_collection for s in shown.steps}
+    alt = next((x.to_collection for c in search.paths for x in c.steps[:-1]
+                if x.to_collection not in first), None)
     if alt:
         out += [">", f"> Force another with `seams path {shown.start} {shown.end} "
                      f"--via {alt} --pipeline`."]
@@ -130,7 +129,8 @@ def write_database_md(store_path: Path, out_path: Path, recipes: int = 5) -> Non
     for i, p in enumerate(picked, 1):
         chain = " → ".join([p.start] + [s.to_collection for s in p.steps])
         notes = sorted({t for s in p.steps for t in s.hazards})
-        line = f"{len(p.steps)} hops, path cost {p.cost:.2f}."
+        line = (f"{len(p.steps)} hops, path cost {p.cost:.2f}, about "
+                f"{p.est_rows_per_start:.1f} rows per start document.")
         if notes:
             line += f" Hazards on this path: {', '.join(notes)}."
         out += [f"### Recipe {i}: {chain}", "", line, ""]

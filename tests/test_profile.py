@@ -60,6 +60,8 @@ def test_json_dir_arrays(tmp_path: Path) -> None:
     shot_id = _field(cp, "shots.id")
     assert shot_id.is_array and shot_id.presence == 0.5
     assert not _field(cp, "n").is_array
+    assert run_ids.avg_array_length == 2.0 and shot_id.avg_array_length == 2.0
+    assert _field(cp, "n").avg_array_length == 0.0
 
 
 def test_values_and_id_values(tmp_path: Path) -> None:

@@ -40,6 +40,8 @@ class FieldProfile:
     value_types: list[str] = field(default_factory=list)
     # Occurrences of each kept value in the sample (parallel to `values`).
     value_counts: list[int] = field(default_factory=list)
+    # For arrays (is_array): average values per sampled document that has the path.
+    avg_array_length: float = 0.0
 
     @property
     def key(self) -> str:
@@ -82,6 +84,8 @@ class Reference:
     cardinality: Cardinality = "unknown"
     cls: RefClass = "weak"                      # stored in Relate as property `class`
     evidence: list[Evidence] = field(default_factory=list)
+    fanout: float = 0.0                         # average source documents per target document
+    avg_array_length: float = 0.0               # ids per document for array fields, else 0
 
 
 @dataclass
@@ -121,11 +125,13 @@ class JoinPath:
     steps: list[PathStep] = field(default_factory=list)
     cost: float = 0.0                           # sum of (1 - confidence)
     meaning: str = ""                           # plain-English description of the whole path
+    est_rows_per_start: float = 0.0             # estimated result rows per start document
+    shared_parents: list[str] = field(default_factory=list)  # climbed to, then back down from
 
 
 @dataclass
 class PathSearch:
-    """Up to k candidate paths between two collections, cheapest first."""
+    """Up to k cheapest paths; if ambiguous: narrow first, then fewest rows, then cost."""
 
     start: str
     end: str
