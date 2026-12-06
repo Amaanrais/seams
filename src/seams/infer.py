@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 from typing import Any, Iterable, Protocol
 
-from bson import ObjectId, json_util
+from bson import ObjectId
 
 from seams.models import (
     CollectionProfile,
@@ -19,6 +19,7 @@ from seams.models import (
     FieldProfile,
     Reference,
 )
+from seams.profile import load_json_docs
 
 HEX_RATIO_MIN = 0.8
 MIN_OVERLAP = 0.2          # below this a named candidate is forced weak; unnamed is dropped
@@ -50,9 +51,7 @@ class JsonIdResolver:
     def __init__(self, directory: Path) -> None:
         self._ids: dict[str, set[str]] = {}
         for file in sorted(Path(directory).glob("*.json")):
-            docs = json_util.loads(file.read_text(encoding="utf-8"))
-            if isinstance(docs, dict):
-                docs = [docs]
+            docs = load_json_docs(file)
             self._ids[file.stem] = {
                 _norm(d["_id"]) for d in docs if isinstance(d, dict) and "_id" in d
             }

@@ -72,6 +72,26 @@ def test_scan_succeeds_while_store_is_open(tmp_path: Path) -> None:
     assert [p.name for p in tmp_path.iterdir()] == ["s.rl"]
 
 
+def test_scan_reads_default_mongoexport_lines(tmp_path: Path) -> None:
+    from bson import json_util
+
+    lines = tmp_path / "lines"
+    lines.mkdir()
+    for f in FIXTURES.glob("*.json"):
+        docs = json_util.loads(f.read_text())
+        (lines / f.name).write_text("\n".join(json_util.dumps(d) for d in docs) + "\n")
+    r = invoke("scan", "--from-json", str(lines), "--store", str(tmp_path / "s.rl"), "--json")
+    assert r.exit_code == 0, r.output
+    assert json.loads(r.output)["references"]["confirmed"] == 13
+
+
+def test_scan_bad_export_gives_a_clear_error(tmp_path: Path) -> None:
+    (tmp_path / "orders.json").write_text('{"_id": 1}\nnot json\n')
+    r = invoke("scan", "--from-json", str(tmp_path), "--store", str(tmp_path / "s.rl"))
+    assert r.exit_code == 1
+    assert "line 2 is not valid JSON" in r.output and "mongoexport" in r.output
+
+
 def test_missing_store_says_to_scan(tmp_path: Path) -> None:
     r = invoke("hazards", "--store", str(tmp_path / "none.rl"))
     assert r.exit_code == 1 and "seams scan" in r.output

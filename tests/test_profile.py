@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
+import pytest
 from bson import ObjectId
 
 from seams import profile
@@ -119,3 +120,26 @@ def test_profile_mongo_mocked() -> None:
     assert coll.aggregate.call_args.kwargs["batchSize"] == profile.BATCH_SIZE
     coll.insert_one.assert_not_called()
     client.close.assert_called_once()
+
+
+def test_load_json_docs_reads_every_mongoexport_layout(tmp_path: Path) -> None:
+    from seams.profile import load_json_docs
+
+    oid = '{"$oid": "65a1b2c3d4e5f60718293a4b"}'
+    (tmp_path / "array.json").write_text(f'[{{"_id": {oid}}}, {{"_id": 2}}]')
+    (tmp_path / "lines.json").write_text(f'{{"_id": {oid}}}\n\n{{"_id": 2}}\n')
+    (tmp_path / "one.json").write_text(f'{{"_id": {oid}}}')
+    (tmp_path / "empty.json").write_text("")
+    array = load_json_docs(tmp_path / "array.json")
+    assert load_json_docs(tmp_path / "lines.json") == array
+    assert str(array[0]["_id"]) == "65a1b2c3d4e5f60718293a4b"
+    assert load_json_docs(tmp_path / "one.json") == array[:1]
+    assert load_json_docs(tmp_path / "empty.json") == []
+
+
+def test_load_json_docs_names_the_bad_line(tmp_path: Path) -> None:
+    from seams.profile import ExportFormatError, load_json_docs
+
+    (tmp_path / "bad.json").write_text('{"_id": 1}\n{"_id": \n')
+    with pytest.raises(ExportFormatError, match="line 2"):
+        load_json_docs(tmp_path / "bad.json")

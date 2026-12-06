@@ -139,7 +139,7 @@ def _run_scan(
     """Profile, infer, detect hazards and write the store."""
     from seams.hazards import detect_hazards
     from seams.infer import JsonIdResolver, MongoIdResolver, infer_references
-    from seams.profile import profile_json_dir, profile_mongo
+    from seams.profile import ExportFormatError, profile_json_dir, profile_mongo
     from seams.store import write_scan
 
     if (from_json is None) == (uri is None):
@@ -151,8 +151,11 @@ def _run_scan(
         if not from_json.is_dir() or not any(from_json.glob("*.json")):
             raise CliError(f"no <collection>.json files in {from_json}",
                            "point --from-json at a folder of Extended JSON exports")
-        profiles = profile_json_dir(from_json, sample=sample)
-        refs = infer_references(profiles, JsonIdResolver(from_json))
+        try:
+            profiles = profile_json_dir(from_json, sample=sample)
+            refs = infer_references(profiles, JsonIdResolver(from_json))
+        except ExportFormatError as e:
+            raise CliError(str(e), "export with `mongoexport`, either as is or with --jsonArray") from None
         fixed = from_json.resolve() == FIXTURES_DIR.resolve()
         source = FIXTURES_LABEL if fixed else str(from_json)
     else:

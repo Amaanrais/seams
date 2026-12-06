@@ -98,7 +98,7 @@ shows a join path, and writes `DATABASE.md` and the join map (`docs/graph.html`;
 
 | Command | What it does |
 |---|---|
-| `seams scan --from-json DIR` or `--uri URI --db NAME` | Scan a folder of JSON exports or a live MongoDB (read-only) and write the store |
+| `seams scan --from-json DIR` or `--uri URI --db NAME` | Scan a folder of `mongoexport` files (one per collection, any layout) or a live MongoDB (read-only) and write the store |
 | `seams path A B [--via C]` | Join route from A to B and its aggregation pipeline |
 | `seams hazards [--type T]` | Hazards, high severity first |
 | `seams explain C` | A collection's fields, references in and out, and hazards |
