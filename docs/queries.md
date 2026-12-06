@@ -17,7 +17,7 @@ choose by meaning (read every `meaning` and pick the one that matches the questi
 pipeline as a JSON string (parse it). Hazards for each hop hang off its reference:
 `(:Hazard)-[:ON_REFERENCE]->(:Reference)`; the `USES` edges lead to those references.
 
-<!-- params: {"from": "batch_jobs", "to": "workflow_qc_results"} -->
+<!-- params: {"from": "orders", "to": "feedback"} -->
 ```cypher
 MATCH (r:JoinRecipe {from: $from, to: $to})
 RETURN r.rank AS rank, r.hops AS hops, r.cost AS cost, r.ambiguous AS ambiguous,
@@ -27,7 +27,7 @@ ORDER BY r.rank
 
 ## 2. All hazards for a collection
 
-<!-- params: {"collection": "batch_jobs"} -->
+<!-- params: {"collection": "orders"} -->
 ```cypher
 MATCH (h:Hazard {collection: $collection})
 RETURN h.type AS type, h.severity AS severity, h.path AS path, h.guidance AS guidance
@@ -36,7 +36,7 @@ ORDER BY CASE h.severity WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END, h.i
 
 ## 3. Collections reachable within two hops
 
-<!-- params: {"name": "batch_jobs"} -->
+<!-- params: {"name": "orders"} -->
 ```cypher
 MATCH p = (a:Collection {name: $name})-[:JOINS*1..2]-(b:Collection)
 WHERE b.name <> a.name AND all(r IN relationships(p) WHERE r.class <> 'weak')

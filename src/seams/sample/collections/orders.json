@@ -1,0 +1,4802 @@
+[
+  {
+    "_id": {
+      "$oid": "2a073eea1f0f3b9524c51c59"
+    },
+    "event_id": {
+      "$oid": "1c18241df55a996675cc7666"
+    },
+    "organizer_id": {
+      "$oid": "d0fc63074c2620f9c22349a1"
+    },
+    "status": "refunded",
+    "total_cents": 16330,
+    "placed_at": {
+      "$date": "2026-08-24T11:42:59Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b7e98af63867cc311a166b74"
+    },
+    "event_id": {
+      "$oid": "3c83821a02032d63615953a8"
+    },
+    "organizer_id": {
+      "$oid": "bb8bdacee75f81dc6ea520db"
+    },
+    "status": "pending",
+    "total_cents": 18611,
+    "placed_at": {
+      "$date": "2026-03-09T23:26:32Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8ff93968f5d198819949411b"
+    },
+    "event_id": {
+      "$oid": "c3a4e51b6cfcc827eb620c1b"
+    },
+    "organizer_id": {
+      "$oid": "b70a547232d979c8001306b3"
+    },
+    "status": "refunded",
+    "total_cents": 23780,
+    "placed_at": {
+      "$date": "2026-02-15T10:36:10Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "759f8dcd89c1668369e7eaf4"
+    },
+    "event_id": {
+      "$oid": "0dbdac1b9e35537b02a05710"
+    },
+    "organizer_id": {
+      "$oid": "6cbb01f3bf676b2915dcab19"
+    },
+    "status": "refunded",
+    "total_cents": 46994,
+    "placed_at": {
+      "$date": "2026-06-21T22:54:10Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00694ff75055886054d12b90"
+    },
+    "event_id": {
+      "$oid": "39e6479bca342516e9861148"
+    },
+    "organizer_id": {
+      "$oid": "fdbee3c0392ad66395907bda"
+    },
+    "status": "paid",
+    "total_cents": 51141,
+    "placed_at": {
+      "$date": "2026-05-12T21:52:03Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a0bd13f6b2a48dc630177775"
+    },
+    "event_id": {
+      "$oid": "ce9fbae28ded28529ca2a161"
+    },
+    "organizer_id": {
+      "$oid": "ff0c8239f6e77acee82dfa32"
+    },
+    "status": "pending",
+    "total_cents": 33086,
+    "placed_at": {
+      "$date": "2026-02-15T03:41:56Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f5790042793c4b11bedff661"
+    },
+    "event_id": {
+      "$oid": "985f9a4f51ccc447edcac4d7"
+    },
+    "organizer_id": {
+      "$oid": "b163fb6e972cf6f5ed5ab85c"
+    },
+    "status": "paid",
+    "total_cents": 53939,
+    "placed_at": {
+      "$date": "2026-05-03T14:49:24Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "84bf9469ad1698f45e84645a"
+    },
+    "event_id": {
+      "$oid": "803bb181a24357495102eaa0"
+    },
+    "organizer_id": {
+      "$oid": "7d05d4fe8e618ac834d5468e"
+    },
+    "status": "refunded",
+    "total_cents": 17769,
+    "placed_at": {
+      "$date": "2026-04-22T13:43:58Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5f77cf1767512066627777ac"
+    },
+    "event_id": {
+      "$oid": "abe27902ae961cda76d16d23"
+    },
+    "organizer_id": {
+      "$oid": "a71f3d1a6d2d3cadb3669cbd"
+    },
+    "status": "pending",
+    "total_cents": 37843,
+    "placed_at": {
+      "$date": "2026-03-11T07:36:27Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d989ff797bf759502a76815a"
+    },
+    "event_id": {
+      "$oid": "63d7bbebb5f1c144e9d8a3e5"
+    },
+    "organizer_id": {
+      "$oid": "ff0c8239f6e77acee82dfa32"
+    },
+    "status": "refunded",
+    "total_cents": 13478,
+    "placed_at": {
+      "$date": "2026-10-17T18:40:49Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c91ee0ae6a3525ee9401f1e8"
+    },
+    "event_id": {
+      "$oid": "96eb4bb29236dfaad280c118"
+    },
+    "organizer_id": {
+      "$oid": "bdce902799dbfeecb5ae0cee"
+    },
+    "status": "cancelled",
+    "total_cents": 49807,
+    "placed_at": {
+      "$date": "2026-03-19T13:01:37Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f0df1f3c4a1445bc696af73d"
+    },
+    "event_id": {
+      "$oid": "365b2be8ff1e276b09cb9367"
+    },
+    "organizer_id": {
+      "$oid": "a76eb5b7aa00c7570bf41e34"
+    },
+    "status": "paid",
+    "total_cents": 16521,
+    "placed_at": {
+      "$date": "2026-03-20T17:55:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dca8bed5370aec3f0a081ad6"
+    },
+    "event_id": {
+      "$oid": "7178e91c1a5b39e3e5ec4969"
+    },
+    "organizer_id": {
+      "$oid": "c790e477db2c80f6a9d14613"
+    },
+    "status": "paid",
+    "total_cents": 52548,
+    "placed_at": {
+      "$date": "2026-02-11T10:24:58Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4a5bb01e1a7391ebf9c21714"
+    },
+    "event_id": {
+      "$oid": "d33d6df2afdfca15553d004e"
+    },
+    "organizer_id": {
+      "$oid": "1a6d23e382a79c890ee1ba22"
+    },
+    "status": "pending",
+    "total_cents": 51585,
+    "placed_at": {
+      "$date": "2026-07-30T06:54:10Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1e093ff58cc1d10af83817d9"
+    },
+    "event_id": {
+      "$oid": "673c925b8b8994ed30ecb980"
+    },
+    "organizer_id": {
+      "$oid": "1de7193cb2c493a165cf34af"
+    },
+    "status": "refunded",
+    "total_cents": 42176,
+    "placed_at": {
+      "$date": "2026-05-03T11:53:55Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c2040a7e4945ebe5d4a340fc"
+    },
+    "event_id": {
+      "$oid": "700789a76e5adc16279be538"
+    },
+    "organizer_id": {
+      "$oid": "4fcf816fb65763d3a38824bb"
+    },
+    "status": "cancelled",
+    "total_cents": 13484,
+    "placed_at": {
+      "$date": "2026-10-24T19:26:28Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7d6c7fea74a7d982b78dbf47"
+    },
+    "event_id": {
+      "$oid": "93e3c8f4a817138161817722"
+    },
+    "organizer_id": {
+      "$oid": "fc44c01bcce4b8980c923f6f"
+    },
+    "status": "paid",
+    "total_cents": 50663,
+    "placed_at": {
+      "$date": "2026-08-12T22:54:32Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "18bad42088a7dc0d01999686"
+    },
+    "event_id": {
+      "$oid": "0ace2c3306b058440c200cc0"
+    },
+    "organizer_id": {
+      "$oid": "c60b000558ca52db25b772e1"
+    },
+    "status": "cancelled",
+    "total_cents": 36939,
+    "placed_at": {
+      "$date": "2026-01-13T15:30:21Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2137a280f8ede758c7a1ca64"
+    },
+    "event_id": {
+      "$oid": "f372224cebf6cf3c3bf28d18"
+    },
+    "organizer_id": {
+      "$oid": "76dc7def63dbe3e15ae12f92"
+    },
+    "status": "cancelled",
+    "total_cents": 9388,
+    "placed_at": {
+      "$date": "2026-09-29T04:06:39Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8917a984b62fc7757f85ce50"
+    },
+    "event_id": {
+      "$oid": "803bb181a24357495102eaa0"
+    },
+    "organizer_id": {
+      "$oid": "5083b93c2917a16198866992"
+    },
+    "status": "pending",
+    "total_cents": 45678,
+    "placed_at": {
+      "$date": "2026-03-23T20:21:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "893122617af4bc941b9cca19"
+    },
+    "event_id": {
+      "$oid": "6138f782261001b81f74219e"
+    },
+    "organizer_id": {
+      "$oid": "d8d4a9a2382fe8d2a03cda76"
+    },
+    "status": "refunded",
+    "total_cents": 41659,
+    "placed_at": {
+      "$date": "2026-04-11T20:35:11Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e438e92fada66e8c0e134a43"
+    },
+    "event_id": {
+      "$oid": "ad20217da13d1398afd53372"
+    },
+    "organizer_id": {
+      "$oid": "13e19884d6bdec76a41cdb0c"
+    },
+    "status": "refunded",
+    "total_cents": 32390,
+    "placed_at": {
+      "$date": "2026-08-27T02:21:26Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "782bd5578e34ad5d77f7142f"
+    },
+    "event_id": {
+      "$oid": "4535c5ab7185b6cc34173a91"
+    },
+    "organizer_id": {
+      "$oid": "feadc84603677eb9d62aef96"
+    },
+    "status": "cancelled",
+    "total_cents": 15297,
+    "placed_at": {
+      "$date": "2026-06-12T18:13:45Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0ae761b3d7e68fc010af4f5f"
+    },
+    "event_id": {
+      "$oid": "d02a5ee461e9dffcd1eee79c"
+    },
+    "organizer_id": {
+      "$oid": "8df618b1433f493ebb84634e"
+    },
+    "status": "cancelled",
+    "total_cents": 19825,
+    "placed_at": {
+      "$date": "2026-06-25T01:05:55Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "60380d2e51e8479213569221"
+    },
+    "event_id": {
+      "$oid": "c97deed9049f3786d4f01be1"
+    },
+    "organizer_id": {
+      "$oid": "debd3ecc3b62234246722057"
+    },
+    "status": "pending",
+    "total_cents": 48739,
+    "placed_at": {
+      "$date": "2026-04-15T20:06:28Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "09afd8cd42ba5d3cffc32a8e"
+    },
+    "event_id": {
+      "$oid": "b515a46a976beaf445adc1c9"
+    },
+    "organizer_id": {
+      "$oid": "bad046772f2e706a5ca5f00f"
+    },
+    "status": "cancelled",
+    "total_cents": 14349,
+    "placed_at": {
+      "$date": "2026-02-26T15:21:43Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3041cfccc7b78af5ee1611bd"
+    },
+    "event_id": {
+      "$oid": "1f4ded3c488cc858a13b7dfb"
+    },
+    "organizer_id": {
+      "$oid": "fd80c0db9944e9fb78450a25"
+    },
+    "status": "cancelled",
+    "total_cents": 54300,
+    "placed_at": {
+      "$date": "2026-01-04T18:48:17Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6c22362d56c7e86bb6a4e57f"
+    },
+    "event_id": {
+      "$oid": "dd042c96b6fa66b4a933cfea"
+    },
+    "organizer_id": {
+      "$oid": "9a22b5368e4cdc82c2ba2279"
+    },
+    "status": "refunded",
+    "total_cents": 52967,
+    "placed_at": {
+      "$date": "2026-07-08T23:37:44Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4b0acf4c82d53f40204ee88f"
+    },
+    "event_id": {
+      "$oid": "8ae505c653dc47d8b2e3894f"
+    },
+    "organizer_id": {
+      "$oid": "b9eaa60b8a646bf9c66af50d"
+    },
+    "status": "cancelled",
+    "total_cents": 7986,
+    "placed_at": {
+      "$date": "2026-09-26T04:19:44Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "13c6d029478b5e0fc2dd2837"
+    },
+    "event_id": {
+      "$oid": "939adaff712090a923976bf7"
+    },
+    "organizer_id": {
+      "$oid": "8c1c5bc38cd59ac1bb4cd92c"
+    },
+    "status": "cancelled",
+    "total_cents": 56482,
+    "placed_at": {
+      "$date": "2026-09-02T14:44:28Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "943da7186eaf297351a99dbe"
+    },
+    "event_id": {
+      "$oid": "cf078fc72e1fff820c5c3613"
+    },
+    "organizer_id": {
+      "$oid": "00315dfac5d2b6c2666e5f88"
+    },
+    "status": "refunded",
+    "total_cents": 25156,
+    "placed_at": {
+      "$date": "2026-05-20T22:18:02Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8e19738f06c3b78eaa5d8dee"
+    },
+    "event_id": {
+      "$oid": "0dbdac1b9e35537b02a05710"
+    },
+    "organizer_id": {
+      "$oid": "4656fdf7d6c2f80ec0284594"
+    },
+    "status": "refunded",
+    "total_cents": 2799,
+    "placed_at": {
+      "$date": "2026-06-09T21:53:23Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9d6b091feb10e15918de0bde"
+    },
+    "event_id": {
+      "$oid": "ab44f472d3cb412c76b1f5f2"
+    },
+    "organizer_id": {
+      "$oid": "615774fa8c9133198996a7c2"
+    },
+    "status": "paid",
+    "total_cents": 52638,
+    "placed_at": {
+      "$date": "2026-04-21T12:44:44Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "186de85af41d3953a65d56ac"
+    },
+    "event_id": {
+      "$oid": "b7161864b525f9cb86f327cc"
+    },
+    "organizer_id": {
+      "$oid": "64d264d6ed8c4196c9db7594"
+    },
+    "status": "cancelled",
+    "total_cents": 59802,
+    "placed_at": {
+      "$date": "2026-01-31T10:48:39Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "71de8d61a511199ded9b5949"
+    },
+    "event_id": {
+      "$oid": "5a041072c33b9f7ccfdc390b"
+    },
+    "organizer_id": {
+      "$oid": "b99798f85b36a08ded0e5cdc"
+    },
+    "status": "paid",
+    "total_cents": 58402,
+    "placed_at": {
+      "$date": "2026-03-07T01:55:01Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f017fda3fe8cc6ce818bb6ed"
+    },
+    "event_id": {
+      "$oid": "0ea6ed74cc3519fd74bd2ffa"
+    },
+    "organizer_id": {
+      "$oid": "6fe1f6fb2d9fec8259f69a1d"
+    },
+    "status": "cancelled",
+    "total_cents": 42871,
+    "placed_at": {
+      "$date": "2026-08-26T19:08:38Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "07d75692422f9f67988f51d9"
+    },
+    "event_id": {
+      "$oid": "03f2cd3b23b71e13dccc8cf1"
+    },
+    "organizer_id": {
+      "$oid": "54bc25182b75d018fa17b3a8"
+    },
+    "status": "pending",
+    "total_cents": 12116,
+    "placed_at": {
+      "$date": "2026-05-14T10:49:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a67d6c3a435c4050b8ee1e51"
+    },
+    "event_id": {
+      "$oid": "1d90ddc2c4dd06c636bf292b"
+    },
+    "organizer_id": {
+      "$oid": "a7b4e9cac3a5bf4e4ece5498"
+    },
+    "status": "refunded",
+    "total_cents": 41174,
+    "placed_at": {
+      "$date": "2026-09-08T08:31:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "748f3c65e48370452cc53fe3"
+    },
+    "event_id": {
+      "$oid": "807d61779d32aeb5f4a2ffef"
+    },
+    "organizer_id": {
+      "$oid": "0afdf0503b25d4edf2307ac0"
+    },
+    "status": "refunded",
+    "total_cents": 50514,
+    "placed_at": {
+      "$date": "2026-08-16T22:29:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "970a5c85c8b62cf7071e4673"
+    },
+    "event_id": {
+      "$oid": "6472c99face7e1b6f56a634a"
+    },
+    "organizer_id": {
+      "$oid": "5bdf0e065aeff7a837f47031"
+    },
+    "status": "paid",
+    "total_cents": 13551,
+    "placed_at": {
+      "$date": "2026-01-09T23:19:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9f9d0220034b4fba1b87103c"
+    },
+    "event_id": {
+      "$oid": "e9e48075dafc8240788cdc37"
+    },
+    "organizer_id": {
+      "$oid": "d8d4a9a2382fe8d2a03cda76"
+    },
+    "status": "pending",
+    "total_cents": 15300,
+    "placed_at": {
+      "$date": "2026-03-06T19:43:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9bc7a46596d15e1a76357618"
+    },
+    "event_id": {
+      "$oid": "4b815d753c6c7cf9d75576bf"
+    },
+    "organizer_id": {
+      "$oid": "b7f0cadff08054d868e8b770"
+    },
+    "status": "cancelled",
+    "total_cents": 37442,
+    "placed_at": {
+      "$date": "2026-01-21T21:41:22Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c4d9bf065de95bc5c89ca265"
+    },
+    "event_id": {
+      "$oid": "1407880cc8e35bad3ad3804c"
+    },
+    "organizer_id": {
+      "$oid": "3443ae98105a4310451c8062"
+    },
+    "status": "pending",
+    "total_cents": 18700,
+    "placed_at": {
+      "$date": "2026-08-29T01:07:47Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "890fc027426c9515251da3a7"
+    },
+    "event_id": {
+      "$oid": "b90464d2d5e183b7873115be"
+    },
+    "organizer_id": {
+      "$oid": "ee036806839f9a9eeb365de2"
+    },
+    "status": "refunded",
+    "total_cents": 16531,
+    "placed_at": {
+      "$date": "2026-04-07T01:54:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ebe8d2bc02b6bf4836f67271"
+    },
+    "event_id": {
+      "$oid": "83c331d694f9edfc437376cf"
+    },
+    "organizer_id": {
+      "$oid": "3443ae98105a4310451c8062"
+    },
+    "status": "paid",
+    "total_cents": 36020,
+    "placed_at": {
+      "$date": "2026-03-08T06:10:54Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d6725007b0eaff08265bdea9"
+    },
+    "event_id": {
+      "$oid": "7178e91c1a5b39e3e5ec4969"
+    },
+    "organizer_id": {
+      "$oid": "0b3341c2bd2b4acec46edf28"
+    },
+    "status": "refunded",
+    "total_cents": 58138,
+    "placed_at": {
+      "$date": "2026-07-04T22:05:01Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dbfd9977f26398f96a30f3de"
+    },
+    "event_id": {
+      "$oid": "7d18857875f2c0205edcacbd"
+    },
+    "organizer_id": {
+      "$oid": "a1fd6dca42aa509ecaa1c639"
+    },
+    "status": "cancelled",
+    "total_cents": 10354,
+    "placed_at": {
+      "$date": "2026-09-28T22:18:59Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "18c00e8af445522d12b24097"
+    },
+    "event_id": {
+      "$oid": "808b2bfb548838a69af54002"
+    },
+    "organizer_id": {
+      "$oid": "8e5ee724ce5bf4688976f5de"
+    },
+    "status": "cancelled",
+    "total_cents": 35805,
+    "placed_at": {
+      "$date": "2026-09-06T11:14:32Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "921fb8a3b413a688f7f6454f"
+    },
+    "event_id": {
+      "$oid": "1c18241df55a996675cc7666"
+    },
+    "organizer_id": {
+      "$oid": "789bf41f4c1d1ef9a18c1bec"
+    },
+    "status": "cancelled",
+    "total_cents": 36867,
+    "placed_at": {
+      "$date": "2026-03-30T04:59:25Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "135401ce3003ed16ddc11d71"
+    },
+    "event_id": {
+      "$oid": "be47d7fe3b064022c956bd57"
+    },
+    "organizer_id": {
+      "$oid": "38cc5d4494a8998c36158a21"
+    },
+    "status": "refunded",
+    "total_cents": 28514,
+    "placed_at": {
+      "$date": "2026-04-11T21:34:37Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c41add2775f4b64d48c9b302"
+    },
+    "event_id": {
+      "$oid": "2ea4e47f1f5d59a31ec80b98"
+    },
+    "organizer_id": {
+      "$oid": "38cc5d4494a8998c36158a21"
+    },
+    "status": "paid",
+    "total_cents": 24036,
+    "placed_at": {
+      "$date": "2026-04-22T08:49:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6c5b1d78a13dfc88e5112102"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "organizer_id": {
+      "$oid": "5934a0f23b86cc3798770c77"
+    },
+    "status": "cancelled",
+    "total_cents": 21135,
+    "placed_at": {
+      "$date": "2026-01-04T13:07:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "080110c43402316e726b47cc"
+    },
+    "event_id": {
+      "$oid": "1d90ddc2c4dd06c636bf292b"
+    },
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
+    },
+    "status": "paid",
+    "total_cents": 53716,
+    "placed_at": {
+      "$date": "2026-01-03T19:16:35Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "77a2578c1220a75f08304630"
+    },
+    "event_id": {
+      "$oid": "6d5457dc27755c50d5653db6"
+    },
+    "organizer_id": {
+      "$oid": "534dd0a5d95507d5cea66a27"
+    },
+    "status": "cancelled",
+    "total_cents": 27370,
+    "placed_at": {
+      "$date": "2026-04-08T01:12:02Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8907cc29fa2c06b768c1b3bc"
+    },
+    "event_id": {
+      "$oid": "b90464d2d5e183b7873115be"
+    },
+    "organizer_id": {
+      "$oid": "85bae6367fcd2282da288b66"
+    },
+    "status": "cancelled",
+    "total_cents": 15956,
+    "placed_at": {
+      "$date": "2026-04-13T03:09:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cc16471450e1176c5b2b15a0"
+    },
+    "event_id": {
+      "$oid": "6cdd8959f2b320583e07dc29"
+    },
+    "organizer_id": {
+      "$oid": "9925bb0b998d48a98e8a573a"
+    },
+    "status": "refunded",
+    "total_cents": 20156,
+    "placed_at": {
+      "$date": "2026-09-09T20:03:27Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f87430bec17f2d8867150ecf"
+    },
+    "event_id": {
+      "$oid": "4dcbec383d8bb2af80d8dd88"
+    },
+    "organizer_id": {
+      "$oid": "8c1c5bc38cd59ac1bb4cd92c"
+    },
+    "status": "cancelled",
+    "total_cents": 13820,
+    "placed_at": {
+      "$date": "2026-01-27T14:07:49Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a33cb22efecaf922e9ea224a"
+    },
+    "event_id": {
+      "$oid": "95210cc87af4137cb29e1258"
+    },
+    "organizer_id": {
+      "$oid": "70341733d0d10bd1f2a91feb"
+    },
+    "status": "cancelled",
+    "total_cents": 41983,
+    "placed_at": {
+      "$date": "2026-06-25T20:05:47Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0395aa45182c52b3b4ca6c9f"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "organizer_id": {
+      "$oid": "58d6971446ee1899fc50340a"
+    },
+    "status": "paid",
+    "total_cents": 22513,
+    "placed_at": {
+      "$date": "2026-01-08T12:46:41Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c841f326e1afb40c74523ff8"
+    },
+    "event_id": {
+      "$oid": "f54f2023987a95b389dfe702"
+    },
+    "organizer_id": {
+      "$oid": "85ebd84d21bf21b35ccc0a67"
+    },
+    "status": "paid",
+    "total_cents": 8202,
+    "placed_at": {
+      "$date": "2026-04-20T13:29:53Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fbf8e944bb910220cd1417b7"
+    },
+    "event_id": {
+      "$oid": "2e3b4f4be988e57282c86b2d"
+    },
+    "organizer_id": {
+      "$oid": "c69c3cc9ccdca35601c004cd"
+    },
+    "status": "pending",
+    "total_cents": 16757,
+    "placed_at": {
+      "$date": "2026-02-05T00:41:48Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ef349326fe01c503c93a5b7e"
+    },
+    "event_id": {
+      "$oid": "63d7bbebb5f1c144e9d8a3e5"
+    },
+    "organizer_id": {
+      "$oid": "477d416ee00f44251fb9833e"
+    },
+    "status": "refunded",
+    "total_cents": 29041,
+    "placed_at": {
+      "$date": "2026-05-02T00:06:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b54b25c98990a9cc35dd967f"
+    },
+    "event_id": {
+      "$oid": "20398775a15cb671a3751fcd"
+    },
+    "organizer_id": {
+      "$oid": "fd80c0db9944e9fb78450a25"
+    },
+    "status": "cancelled",
+    "total_cents": 47174,
+    "placed_at": {
+      "$date": "2026-01-13T07:48:41Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e32c8b542580891478a6f2d7"
+    },
+    "event_id": {
+      "$oid": "4b3c4a08ffe89c2ed624369a"
+    },
+    "organizer_id": {
+      "$oid": "b4fce223616f006c7612f92e"
+    },
+    "status": "pending",
+    "total_cents": 18965,
+    "placed_at": {
+      "$date": "2026-06-02T09:38:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "event_id": {
+      "$oid": "489d9606e1defa349da8bb2b"
+    },
+    "organizer_id": {
+      "$oid": "fdbee3c0392ad66395907bda"
+    },
+    "status": "paid",
+    "total_cents": 56651,
+    "placed_at": {
+      "$date": "2026-04-08T02:54:34Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e15737d18e0eaf61915308d4"
+    },
+    "event_id": {
+      "$oid": "d50e564fc5c13a144adde482"
+    },
+    "organizer_id": {
+      "$oid": "65076678864df604c80dc0bf"
+    },
+    "status": "pending",
+    "total_cents": 51841,
+    "placed_at": {
+      "$date": "2026-10-05T13:19:26Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "57ffbb3f611d8262e6056fc5"
+    },
+    "event_id": {
+      "$oid": "d234a5434d0a4c2111a23229"
+    },
+    "organizer_id": {
+      "$oid": "49dfa017237760a233766f6c"
+    },
+    "status": "paid",
+    "total_cents": 49840,
+    "placed_at": {
+      "$date": "2026-01-14T00:20:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c573fd323042f975191d3ebc"
+    },
+    "event_id": {
+      "$oid": "12f95d1f5725ee0a3c4e39f1"
+    },
+    "organizer_id": {
+      "$oid": "723d24d0195ca4de2fcda53b"
+    },
+    "status": "paid",
+    "total_cents": 32487,
+    "placed_at": {
+      "$date": "2026-06-01T02:53:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eb0073ae2c1d12f63666e64f"
+    },
+    "event_id": {
+      "$oid": "b5d0d919df7b98a974fc3285"
+    },
+    "organizer_id": {
+      "$oid": "702b80033659608df9137268"
+    },
+    "status": "paid",
+    "total_cents": 42732,
+    "placed_at": {
+      "$date": "2026-10-10T19:39:41Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3cb2cc0a0f45a6be5bd1faef"
+    },
+    "event_id": {
+      "$oid": "f2bb68511acb63ceaa74f4bc"
+    },
+    "organizer_id": {
+      "$oid": "d8d4a9a2382fe8d2a03cda76"
+    },
+    "status": "refunded",
+    "total_cents": 33037,
+    "placed_at": {
+      "$date": "2026-09-05T23:26:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bb037f4c458ddf32d1eb445c"
+    },
+    "event_id": {
+      "$oid": "1dfc193e42e6c376222e475e"
+    },
+    "organizer_id": {
+      "$oid": "0090f28c2ec4309da75a72b2"
+    },
+    "status": "paid",
+    "total_cents": 8900,
+    "placed_at": {
+      "$date": "2026-04-02T15:21:39Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7c5206a2ce37256fe0501353"
+    },
+    "event_id": {
+      "$oid": "cefa0664e6be20968d1b61a2"
+    },
+    "organizer_id": {
+      "$oid": "76dc7def63dbe3e15ae12f92"
+    },
+    "status": "paid",
+    "total_cents": 53561,
+    "placed_at": {
+      "$date": "2026-04-18T05:26:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8bb1ae950f5ba11e5fb15365"
+    },
+    "event_id": {
+      "$oid": "45f1a039816f7dad6452ec34"
+    },
+    "organizer_id": {
+      "$oid": "8df618b1433f493ebb84634e"
+    },
+    "status": "pending",
+    "total_cents": 4252,
+    "placed_at": {
+      "$date": "2026-08-14T16:01:49Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5dd591c8ab15d5b0d156ab79"
+    },
+    "event_id": {
+      "$oid": "6b066db849f653004b64530c"
+    },
+    "organizer_id": {
+      "$oid": "666ace15146b71fe4271893f"
+    },
+    "status": "refunded",
+    "total_cents": 52014,
+    "placed_at": {
+      "$date": "2026-02-04T18:00:47Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1743ac3f0aed5e2893b4fa7f"
+    },
+    "event_id": {
+      "$oid": "971a4b5f0664b0af182e5ba1"
+    },
+    "organizer_id": {
+      "$oid": "50b072fdc7cac76d45662d4e"
+    },
+    "status": "refunded",
+    "total_cents": 51278,
+    "placed_at": {
+      "$date": "2026-08-31T18:39:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "event_id": {
+      "$oid": "88dead35f3e8e13fdffc73b1"
+    },
+    "organizer_id": {
+      "$oid": "6ef40fc33421bc2d1c6df781"
+    },
+    "status": "pending",
+    "total_cents": 9746,
+    "placed_at": {
+      "$date": "2026-07-09T11:01:30Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8e90903beed7155172194ffb"
+    },
+    "event_id": {
+      "$oid": "1c18241df55a996675cc7666"
+    },
+    "organizer_id": {
+      "$oid": "9fe3fec753ab10f5a364d9a6"
+    },
+    "status": "cancelled",
+    "total_cents": 49550,
+    "placed_at": {
+      "$date": "2026-03-16T22:34:01Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "08617705c8af72b01777b560"
+    },
+    "event_id": {
+      "$oid": "0c59aca7f0e57150e0092a03"
+    },
+    "organizer_id": {
+      "$oid": "fdbee3c0392ad66395907bda"
+    },
+    "status": "paid",
+    "total_cents": 17929,
+    "placed_at": {
+      "$date": "2026-01-16T08:03:35Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bcc23c7cba70e5b409000070"
+    },
+    "event_id": {
+      "$oid": "62db9dc7b8e08916babf2021"
+    },
+    "organizer_id": {
+      "$oid": "666ace15146b71fe4271893f"
+    },
+    "status": "cancelled",
+    "total_cents": 13937,
+    "placed_at": {
+      "$date": "2026-08-09T02:02:34Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e6c4c62f59b72a8b658d0059"
+    },
+    "event_id": {
+      "$oid": "b5d0d919df7b98a974fc3285"
+    },
+    "organizer_id": {
+      "$oid": "9a9d3faf6f2ff0b41a55530d"
+    },
+    "status": "cancelled",
+    "total_cents": 19543,
+    "placed_at": {
+      "$date": "2026-08-21T12:06:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d2f71aea62b74ddc010bf58d"
+    },
+    "event_id": {
+      "$oid": "5a9ede12de0398ccf8e383d8"
+    },
+    "organizer_id": {
+      "$oid": "9d29afe931c94995f25ca324"
+    },
+    "status": "pending",
+    "total_cents": 36308,
+    "placed_at": {
+      "$date": "2026-03-02T04:56:31Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ded70a730734b14b006ac5d1"
+    },
+    "event_id": {
+      "$oid": "4d0246ae8d6bd2230204a6b8"
+    },
+    "organizer_id": {
+      "$oid": "0245a020de4bb50ae704ea4e"
+    },
+    "status": "refunded",
+    "total_cents": 31258,
+    "placed_at": {
+      "$date": "2026-01-01T06:42:33Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4e8ea2c605ad55a32b728681"
+    },
+    "event_id": {
+      "$oid": "d70aca7449794af382384257"
+    },
+    "organizer_id": {
+      "$oid": "305c223d9d546192ac600a62"
+    },
+    "status": "paid",
+    "total_cents": 59363,
+    "placed_at": {
+      "$date": "2026-01-08T06:28:54Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4aeda69e192a59db3308345d"
+    },
+    "event_id": {
+      "$oid": "6cdd8959f2b320583e07dc29"
+    },
+    "organizer_id": {
+      "$oid": "1b6e3fc7fe9da2bed5083ef9"
+    },
+    "status": "refunded",
+    "total_cents": 48751,
+    "placed_at": {
+      "$date": "2026-01-25T14:23:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b4a785a8310198f7e90df989"
+    },
+    "event_id": {
+      "$oid": "4e47b75f2f91bcb319ef371b"
+    },
+    "organizer_id": {
+      "$oid": "fc58e443cf4930edc6d9b8c8"
+    },
+    "status": "paid",
+    "total_cents": 35845,
+    "placed_at": {
+      "$date": "2026-09-23T08:06:39Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aa615f7f542607c483fe2c8d"
+    },
+    "event_id": {
+      "$oid": "88dead35f3e8e13fdffc73b1"
+    },
+    "organizer_id": {
+      "$oid": "fa4d6f193b141efbecbd88af"
+    },
+    "status": "refunded",
+    "total_cents": 22641,
+    "placed_at": {
+      "$date": "2026-06-09T03:39:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a24712a4292b7052a560471c"
+    },
+    "event_id": {
+      "$oid": "0756e36e60f959d2de4c74b9"
+    },
+    "organizer_id": {
+      "$oid": "8d963135cac021a054bf0536"
+    },
+    "status": "pending",
+    "total_cents": 4368,
+    "placed_at": {
+      "$date": "2026-02-20T09:35:01Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bd45bb2d10399ddf838e0108"
+    },
+    "event_id": {
+      "$oid": "1c1c88d51e0b559833d70442"
+    },
+    "organizer_id": {
+      "$oid": "54bc25182b75d018fa17b3a8"
+    },
+    "status": "pending",
+    "total_cents": 33309,
+    "placed_at": {
+      "$date": "2026-03-16T09:59:47Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "42ea4719392b2508b6da2d92"
+    },
+    "event_id": {
+      "$oid": "4e47b75f2f91bcb319ef371b"
+    },
+    "organizer_id": {
+      "$oid": "debd3ecc3b62234246722057"
+    },
+    "status": "cancelled",
+    "total_cents": 35960,
+    "placed_at": {
+      "$date": "2026-08-31T07:49:35Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ce5089b3fdf51d970d308541"
+    },
+    "event_id": {
+      "$oid": "97440a02ca7f715e592f5f33"
+    },
+    "organizer_id": {
+      "$oid": "832310f8b711e017e96226ed"
+    },
+    "status": "refunded",
+    "total_cents": 15965,
+    "placed_at": {
+      "$date": "2026-08-24T07:53:49Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eeb3c4b7d2cb24126d9c5903"
+    },
+    "event_id": {
+      "$oid": "9df54e260a6bf025b74c0c91"
+    },
+    "organizer_id": {
+      "$oid": "baa98c95eacf0e7a64cdba80"
+    },
+    "status": "cancelled",
+    "total_cents": 59811,
+    "placed_at": {
+      "$date": "2026-02-01T01:15:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4fb9d277a6a40fcdc00b90a3"
+    },
+    "event_id": {
+      "$oid": "0ba1a2471098d017360c3d0b"
+    },
+    "organizer_id": {
+      "$oid": "5d2026296c4c9c637d13eef6"
+    },
+    "status": "refunded",
+    "total_cents": 38070,
+    "placed_at": {
+      "$date": "2026-10-16T17:42:43Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d4bf30f0a842f3e3b1e87b6a"
+    },
+    "event_id": {
+      "$oid": "13a4dc7dd80e15521416ab3d"
+    },
+    "organizer_id": {
+      "$oid": "9e9261690b9994b1d70ed77e"
+    },
+    "status": "pending",
+    "total_cents": 55478,
+    "placed_at": {
+      "$date": "2026-08-28T14:14:07Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5b7e0c44c5e86d87b83e680a"
+    },
+    "event_id": {
+      "$oid": "03f2cd3b23b71e13dccc8cf1"
+    },
+    "organizer_id": {
+      "$oid": "6a58d12c0945371451a7079c"
+    },
+    "status": "refunded",
+    "total_cents": 6607,
+    "placed_at": {
+      "$date": "2026-03-25T20:20:03Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5203e9f5b0fcfc84b6cedc18"
+    },
+    "event_id": {
+      "$oid": "428ca44713ce2d72e30f28e2"
+    },
+    "organizer_id": {
+      "$oid": "71a1f3cc5e9296dc270ef91b"
+    },
+    "status": "paid",
+    "total_cents": 36342,
+    "placed_at": {
+      "$date": "2026-05-30T15:32:45Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5d7a8030b94670312c85b486"
+    },
+    "event_id": {
+      "$oid": "69161ace05c668f14b9b324e"
+    },
+    "organizer_id": {
+      "$oid": "34d99b0b3d323ef2ebbb8609"
+    },
+    "status": "paid",
+    "total_cents": 38096,
+    "placed_at": {
+      "$date": "2026-10-18T22:59:51Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "545ee28ea689496a6cf500bf"
+    },
+    "event_id": {
+      "$oid": "a3aa0f3335e084a4429678e2"
+    },
+    "organizer_id": {
+      "$oid": "d8d4a9a2382fe8d2a03cda76"
+    },
+    "status": "refunded",
+    "total_cents": 45703,
+    "placed_at": {
+      "$date": "2026-06-28T03:35:08Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0858dab3a8524daa5ac9546d"
+    },
+    "event_id": {
+      "$oid": "67c5a17a00539c0f65eb7416"
+    },
+    "organizer_id": {
+      "$oid": "a2b3625c93e1ef2dbd68614d"
+    },
+    "status": "paid",
+    "total_cents": 53434,
+    "placed_at": {
+      "$date": "2026-03-12T01:25:03Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6389ca8c7673cc66dc8b3381"
+    },
+    "event_id": {
+      "$oid": "0ea6ed74cc3519fd74bd2ffa"
+    },
+    "organizer_id": {
+      "$oid": "bad046772f2e706a5ca5f00f"
+    },
+    "status": "paid",
+    "total_cents": 36489,
+    "placed_at": {
+      "$date": "2026-08-21T23:37:11Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d53e6971242afbee16e9315a"
+    },
+    "event_id": {
+      "$oid": "309e70c5484ae488ddc2859f"
+    },
+    "organizer_id": {
+      "$oid": "3947294793b212742f37bca2"
+    },
+    "status": "refunded",
+    "total_cents": 56868,
+    "placed_at": {
+      "$date": "2026-05-25T08:40:37Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6d548f692d96a1c309121ca2"
+    },
+    "event_id": {
+      "$oid": "d65ac8c8314afdcb17957fcc"
+    },
+    "organizer_id": {
+      "$oid": "a76eb5b7aa00c7570bf41e34"
+    },
+    "status": "refunded",
+    "total_cents": 41372,
+    "placed_at": {
+      "$date": "2026-04-04T11:41:48Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5c402a905e29ae8b85fec336"
+    },
+    "event_id": {
+      "$oid": "f8048f6901482c094623a08e"
+    },
+    "organizer_id": {
+      "$oid": "cd7aec659b2aa0462b4b9730"
+    },
+    "status": "refunded",
+    "total_cents": 25093,
+    "placed_at": {
+      "$date": "2026-06-25T16:42:21Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "97588f72d90db7f530baa765"
+    },
+    "event_id": {
+      "$oid": "2ea4e47f1f5d59a31ec80b98"
+    },
+    "organizer_id": {
+      "$oid": "b9eaa60b8a646bf9c66af50d"
+    },
+    "status": "pending",
+    "total_cents": 20143,
+    "placed_at": {
+      "$date": "2026-08-20T08:54:43Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ad652c04080c82840afa9422"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "organizer_id": {
+      "$oid": "3c9fa6b4c9e37c6db097978f"
+    },
+    "status": "pending",
+    "total_cents": 21182,
+    "placed_at": {
+      "$date": "2026-03-28T04:08:02Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b4a0fe367f7e10dbcd979d50"
+    },
+    "event_id": {
+      "$oid": "f54f2023987a95b389dfe702"
+    },
+    "organizer_id": {
+      "$oid": "62cfc8a21dba5a019626ebcd"
+    },
+    "status": "refunded",
+    "total_cents": 37784,
+    "placed_at": {
+      "$date": "2026-07-18T13:23:44Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "85306b8eb04f1792f74009ed"
+    },
+    "event_id": {
+      "$oid": "6b066db849f653004b64530c"
+    },
+    "organizer_id": {
+      "$oid": "d7945117c2dec0d2853e3425"
+    },
+    "status": "pending",
+    "total_cents": 3973,
+    "placed_at": {
+      "$date": "2026-06-28T18:57:27Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "70410c5baca2f62732b86e23"
+    },
+    "event_id": {
+      "$oid": "365b2be8ff1e276b09cb9367"
+    },
+    "organizer_id": {
+      "$oid": "0329c4ccf5c26e9ae6f6d6e5"
+    },
+    "status": "refunded",
+    "total_cents": 59802,
+    "placed_at": {
+      "$date": "2026-08-15T02:05:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "419ff63f2681a53b2e329941"
+    },
+    "event_id": {
+      "$oid": "48794ed58cd4f187bea2c930"
+    },
+    "organizer_id": {
+      "$oid": "3c9fa6b4c9e37c6db097978f"
+    },
+    "status": "pending",
+    "total_cents": 38887,
+    "placed_at": {
+      "$date": "2026-06-05T06:23:23Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4c3dae915b4dfaea24f8a937"
+    },
+    "event_id": {
+      "$oid": "e3e19d762b8fd743ca453cda"
+    },
+    "organizer_id": {
+      "$oid": "3947294793b212742f37bca2"
+    },
+    "status": "refunded",
+    "total_cents": 53463,
+    "placed_at": {
+      "$date": "2026-07-07T09:32:06Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6756432c92aeff7c3a6b61d3"
+    },
+    "event_id": {
+      "$oid": "12f95d1f5725ee0a3c4e39f1"
+    },
+    "organizer_id": {
+      "$oid": "109de812f333157165f6faf1"
+    },
+    "status": "refunded",
+    "total_cents": 3949,
+    "placed_at": {
+      "$date": "2026-10-11T19:27:01Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6172efce135487938a01ad61"
+    },
+    "event_id": {
+      "$oid": "7b08e14de4138ed3bd8867b4"
+    },
+    "organizer_id": {
+      "$oid": "815080e1a34e9c11c3da17e1"
+    },
+    "status": "pending",
+    "total_cents": 52021,
+    "placed_at": {
+      "$date": "2026-05-10T20:44:14Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2ef41159ca143ae1db3230d1"
+    },
+    "event_id": {
+      "$oid": "70e457402d86fd338221dd9e"
+    },
+    "organizer_id": {
+      "$oid": "790b7f2c275d4f8d9e733713"
+    },
+    "status": "cancelled",
+    "total_cents": 58374,
+    "placed_at": {
+      "$date": "2026-02-16T19:31:08Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3e54aade724838c5592b0a3a"
+    },
+    "event_id": {
+      "$oid": "1da7fb6638fd19156940faa3"
+    },
+    "organizer_id": {
+      "$oid": "c60b000558ca52db25b772e1"
+    },
+    "status": "cancelled",
+    "total_cents": 5047,
+    "placed_at": {
+      "$date": "2026-04-29T08:47:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d6fc3d8694eb8a0a8ebabe51"
+    },
+    "event_id": {
+      "$oid": "1f4ded3c488cc858a13b7dfb"
+    },
+    "organizer_id": {
+      "$oid": "d92c6774b92aac539f6f6656"
+    },
+    "status": "refunded",
+    "total_cents": 34425,
+    "placed_at": {
+      "$date": "2026-09-28T23:40:30Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ff29863845f33727c2ddee0c"
+    },
+    "event_id": {
+      "$oid": "b9697fb738d082562589961b"
+    },
+    "organizer_id": {
+      "$oid": "27d87e4ec9fd5b408b8a043b"
+    },
+    "status": "cancelled",
+    "total_cents": 50838,
+    "placed_at": {
+      "$date": "2026-08-20T03:02:02Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eae643935af1358132ad0f17"
+    },
+    "event_id": {
+      "$oid": "5b49ec4ca57166f92aac64be"
+    },
+    "organizer_id": {
+      "$oid": "1870137d2407208e291417c2"
+    },
+    "status": "cancelled",
+    "total_cents": 20491,
+    "placed_at": {
+      "$date": "2026-06-03T03:21:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0324e4253224d7212d1e0f56"
+    },
+    "event_id": {
+      "$oid": "1407880cc8e35bad3ad3804c"
+    },
+    "organizer_id": {
+      "$oid": "a49990ab85a85844fe7eaab3"
+    },
+    "status": "cancelled",
+    "total_cents": 38949,
+    "placed_at": {
+      "$date": "2026-10-17T10:50:22Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e6a69f0c4cb7538ca7663166"
+    },
+    "event_id": {
+      "$oid": "4d0246ae8d6bd2230204a6b8"
+    },
+    "organizer_id": {
+      "$oid": "fa46bf78324705ed6aafa999"
+    },
+    "status": "pending",
+    "total_cents": 27617,
+    "placed_at": {
+      "$date": "2026-07-14T21:19:49Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "33cf3a6f736719c675a4a7b2"
+    },
+    "event_id": {
+      "$oid": "827c5d7a25cb2c00ce84ec54"
+    },
+    "organizer_id": {
+      "$oid": "b9cc46e75f1669076610c60b"
+    },
+    "status": "paid",
+    "total_cents": 33017,
+    "placed_at": {
+      "$date": "2026-08-06T05:01:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "803db7320e77e47cf09c3365"
+    },
+    "event_id": {
+      "$oid": "f56536141ae611651a681ce7"
+    },
+    "organizer_id": {
+      "$oid": "ec81c6318184e5b7a74544b2"
+    },
+    "status": "paid",
+    "total_cents": 17380,
+    "placed_at": {
+      "$date": "2026-01-28T19:46:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a26c2944f185dac6b3c9186e"
+    },
+    "event_id": {
+      "$oid": "b5d0d919df7b98a974fc3285"
+    },
+    "organizer_id": {
+      "$oid": "1a2fd40ea9c2a93db83cc5e0"
+    },
+    "status": "pending",
+    "total_cents": 8874,
+    "placed_at": {
+      "$date": "2026-09-18T21:08:27Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7083e0692b286d6c3a2e825d"
+    },
+    "event_id": {
+      "$oid": "d99cc5d9d0436e7aed2fc6cc"
+    },
+    "organizer_id": {
+      "$oid": "b54967337139d5215ee758c9"
+    },
+    "status": "paid",
+    "total_cents": 22519,
+    "placed_at": {
+      "$date": "2026-05-14T19:12:17Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2c550898c5f0c8a7366b3206"
+    },
+    "event_id": {
+      "$oid": "8ffb564ceb7ecef2bfb0734a"
+    },
+    "organizer_id": {
+      "$oid": "a2020498292f4c7810f88f4a"
+    },
+    "status": "paid",
+    "total_cents": 24419,
+    "placed_at": {
+      "$date": "2026-08-28T07:35:45Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "155553d279127bfd470a84cd"
+    },
+    "event_id": {
+      "$oid": "d234a5434d0a4c2111a23229"
+    },
+    "organizer_id": {
+      "$oid": "97ed8d9fbc1655b19577c165"
+    },
+    "status": "paid",
+    "total_cents": 30366,
+    "placed_at": {
+      "$date": "2026-01-18T10:17:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "803c99ec0bb773d17ff9c53b"
+    },
+    "event_id": {
+      "$oid": "c7ceec0a2c4c626c89f50f14"
+    },
+    "organizer_id": {
+      "$oid": "fc44c01bcce4b8980c923f6f"
+    },
+    "status": "refunded",
+    "total_cents": 11723,
+    "placed_at": {
+      "$date": "2026-10-22T06:35:26Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "861b7eba4cc04eda61eff715"
+    },
+    "event_id": {
+      "$oid": "c169082e1010ac06dff5a151"
+    },
+    "organizer_id": {
+      "$oid": "1a6d23e382a79c890ee1ba22"
+    },
+    "status": "pending",
+    "total_cents": 17428,
+    "placed_at": {
+      "$date": "2026-08-30T04:09:44Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "46283eed212ace25d08d66de"
+    },
+    "event_id": {
+      "$oid": "6cdc2b2e7fb068c7620fb014"
+    },
+    "organizer_id": {
+      "$oid": "5bdf0e065aeff7a837f47031"
+    },
+    "status": "pending",
+    "total_cents": 23996,
+    "placed_at": {
+      "$date": "2026-09-27T10:38:24Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4858e5cdedb67c1c62371c4e"
+    },
+    "event_id": {
+      "$oid": "570374114b3848c9c9e05081"
+    },
+    "organizer_id": {
+      "$oid": "38cc5d4494a8998c36158a21"
+    },
+    "status": "cancelled",
+    "total_cents": 2990,
+    "placed_at": {
+      "$date": "2026-05-09T21:18:54Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "32a68135a37d71bdc8b9ba89"
+    },
+    "event_id": {
+      "$oid": "0b230f623d2aa0a7e4484f7c"
+    },
+    "organizer_id": {
+      "$oid": "58d6971446ee1899fc50340a"
+    },
+    "status": "paid",
+    "total_cents": 37310,
+    "placed_at": {
+      "$date": "2026-07-23T05:11:29Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6e4617c02a69374204297e8c"
+    },
+    "event_id": {
+      "$oid": "39e6479bca342516e9861148"
+    },
+    "organizer_id": {
+      "$oid": "5de5746f6b639016b6936710"
+    },
+    "status": "paid",
+    "total_cents": 47052,
+    "placed_at": {
+      "$date": "2026-09-29T08:52:14Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "322013ab121cb5046d4b6960"
+    },
+    "event_id": {
+      "$oid": "255b705f360f911e47c18580"
+    },
+    "organizer_id": {
+      "$oid": "4656fdf7d6c2f80ec0284594"
+    },
+    "status": "refunded",
+    "total_cents": 12662,
+    "placed_at": {
+      "$date": "2026-01-24T08:15:58Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "881cb54815d16033de4108ca"
+    },
+    "event_id": {
+      "$oid": "5d656dd8f33e842bfe1834d7"
+    },
+    "organizer_id": {
+      "$oid": "125f402a08612bd77ce1a677"
+    },
+    "status": "pending",
+    "total_cents": 31971,
+    "placed_at": {
+      "$date": "2026-09-12T06:47:08Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0516f7f15d302202928d0c11"
+    },
+    "event_id": {
+      "$oid": "4e47b75f2f91bcb319ef371b"
+    },
+    "organizer_id": {
+      "$oid": "477d416ee00f44251fb9833e"
+    },
+    "status": "refunded",
+    "total_cents": 44949,
+    "placed_at": {
+      "$date": "2026-09-14T08:34:53Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5452375c679a41ddf9c59e1b"
+    },
+    "event_id": {
+      "$oid": "8c67b4ec15513a6ffc4bb11d"
+    },
+    "organizer_id": {
+      "$oid": "43ff59435eefc5381e0def5e"
+    },
+    "status": "refunded",
+    "total_cents": 58346,
+    "placed_at": {
+      "$date": "2026-09-10T04:57:02Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ae2ff362c9dd2d3b4cb4d3fa"
+    },
+    "event_id": {
+      "$oid": "d70aca7449794af382384257"
+    },
+    "organizer_id": {
+      "$oid": "fdbee3c0392ad66395907bda"
+    },
+    "status": "pending",
+    "total_cents": 22173,
+    "placed_at": {
+      "$date": "2026-07-08T05:22:43Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "94d1e4dd32f7db98de5b1488"
+    },
+    "event_id": {
+      "$oid": "fc4793d471feecc7c88689fb"
+    },
+    "organizer_id": {
+      "$oid": "702b80033659608df9137268"
+    },
+    "status": "paid",
+    "total_cents": 14533,
+    "placed_at": {
+      "$date": "2026-07-14T10:24:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a7a37ff762963e75fa37898f"
+    },
+    "event_id": {
+      "$oid": "f54f2023987a95b389dfe702"
+    },
+    "organizer_id": {
+      "$oid": "477d416ee00f44251fb9833e"
+    },
+    "status": "pending",
+    "total_cents": 17713,
+    "placed_at": {
+      "$date": "2026-07-25T14:30:31Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e1ba0f4ed3d164552a3d6c7d"
+    },
+    "event_id": {
+      "$oid": "b9697fb738d082562589961b"
+    },
+    "organizer_id": {
+      "$oid": "3443ae98105a4310451c8062"
+    },
+    "status": "paid",
+    "total_cents": 2704,
+    "placed_at": {
+      "$date": "2026-05-15T16:13:22Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "73072fafd9f9165ab30ffa5a"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "organizer_id": {
+      "$oid": "790b7f2c275d4f8d9e733713"
+    },
+    "status": "paid",
+    "total_cents": 34350,
+    "placed_at": {
+      "$date": "2026-04-18T03:22:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fc35d8cf19dedf0faded33a0"
+    },
+    "event_id": {
+      "$oid": "0dbdac1b9e35537b02a05710"
+    },
+    "organizer_id": {
+      "$oid": "9394ea2d297d8fbc0133abec"
+    },
+    "status": "cancelled",
+    "total_cents": 59853,
+    "placed_at": {
+      "$date": "2026-01-12T10:38:31Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "43f1b2f14f81108e2c4bf9f2"
+    },
+    "event_id": {
+      "$oid": "7b2565954a668f9498b5bdf1"
+    },
+    "organizer_id": {
+      "$oid": "125f402a08612bd77ce1a677"
+    },
+    "status": "paid",
+    "total_cents": 11442,
+    "placed_at": {
+      "$date": "2026-05-13T17:40:40Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1d48ade52b98916418ae2ca8"
+    },
+    "event_id": {
+      "$oid": "b31f9652077fee224a01d2f9"
+    },
+    "organizer_id": {
+      "$oid": "fc7b7d14c750e99b7055aa09"
+    },
+    "status": "pending",
+    "total_cents": 49334,
+    "placed_at": {
+      "$date": "2026-05-29T10:25:42Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bfc34d852841eaf5c51291ad"
+    },
+    "event_id": {
+      "$oid": "591d9fca1b6bb2280446cc10"
+    },
+    "organizer_id": {
+      "$oid": "790b7f2c275d4f8d9e733713"
+    },
+    "status": "cancelled",
+    "total_cents": 17252,
+    "placed_at": {
+      "$date": "2026-08-11T11:48:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9f911a2742cf2c6dd41f75f8"
+    },
+    "event_id": {
+      "$oid": "64bc27ba9b1021fcb5b39621"
+    },
+    "organizer_id": {
+      "$oid": "5934a0f23b86cc3798770c77"
+    },
+    "status": "refunded",
+    "total_cents": 30936,
+    "placed_at": {
+      "$date": "2026-07-30T13:59:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "83d1bb21670bee34807208a7"
+    },
+    "event_id": {
+      "$oid": "b31f9652077fee224a01d2f9"
+    },
+    "organizer_id": {
+      "$oid": "e23e1e278ee2d7b4ac9dc536"
+    },
+    "status": "paid",
+    "total_cents": 58030,
+    "placed_at": {
+      "$date": "2026-02-23T15:16:30Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cb841a4f9aa343b062d183b4"
+    },
+    "event_id": {
+      "$oid": "af2de7f5606e911231a5a35f"
+    },
+    "organizer_id": {
+      "$oid": "af044c46977d9b70f7f2d513"
+    },
+    "status": "cancelled",
+    "total_cents": 51965,
+    "placed_at": {
+      "$date": "2026-02-26T08:55:06Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cdcdfea7e50cdbee83a29990"
+    },
+    "event_id": {
+      "$oid": "bf0e17f8f627952af9ff71e2"
+    },
+    "organizer_id": {
+      "$oid": "b9eaa60b8a646bf9c66af50d"
+    },
+    "status": "refunded",
+    "total_cents": 5944,
+    "placed_at": {
+      "$date": "2026-08-05T10:47:17Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e72a7088538dd7f2de402db8"
+    },
+    "event_id": {
+      "$oid": "9330bc3d0f1d3b4407e19f88"
+    },
+    "organizer_id": {
+      "$oid": "a2b3625c93e1ef2dbd68614d"
+    },
+    "status": "paid",
+    "total_cents": 22314,
+    "placed_at": {
+      "$date": "2026-02-26T12:22:15Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69e221ba75388c078c8cf3c3"
+    },
+    "event_id": {
+      "$oid": "884f58611feda31fc7b21a8c"
+    },
+    "organizer_id": {
+      "$oid": "13e72aef1fd9a7c9b318fb81"
+    },
+    "status": "cancelled",
+    "total_cents": 28451,
+    "placed_at": {
+      "$date": "2026-04-28T19:24:33Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ecbd68716247e0be3e740bef"
+    },
+    "event_id": {
+      "$oid": "700789a76e5adc16279be538"
+    },
+    "organizer_id": {
+      "$oid": "a71f3d1a6d2d3cadb3669cbd"
+    },
+    "status": "paid",
+    "total_cents": 52559,
+    "placed_at": {
+      "$date": "2026-03-14T23:40:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6d5f551bb5fdac21e88b4b2f"
+    },
+    "event_id": {
+      "$oid": "4058f1bfa1bdf7c71e149bdf"
+    },
+    "organizer_id": {
+      "$oid": "666ace15146b71fe4271893f"
+    },
+    "status": "refunded",
+    "total_cents": 41188,
+    "placed_at": {
+      "$date": "2026-08-09T05:13:28Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f5c1c39c81011d3b2c18ab98"
+    },
+    "event_id": {
+      "$oid": "34d50be07fe53ad576d46233"
+    },
+    "organizer_id": {
+      "$oid": "54bc25182b75d018fa17b3a8"
+    },
+    "status": "paid",
+    "total_cents": 46547,
+    "placed_at": {
+      "$date": "2026-01-11T03:07:30Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1d8df85b63805814ee062ab0"
+    },
+    "event_id": {
+      "$oid": "8cbada6e64deff5079f75204"
+    },
+    "organizer_id": {
+      "$oid": "de94b2e18dc267738bd56d3e"
+    },
+    "status": "paid",
+    "total_cents": 34420,
+    "placed_at": {
+      "$date": "2026-08-23T20:19:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7ae20078b1e246b6e81f4aa6"
+    },
+    "event_id": {
+      "$oid": "7b0e73728868e9506192631e"
+    },
+    "organizer_id": {
+      "$oid": "fc58e443cf4930edc6d9b8c8"
+    },
+    "status": "paid",
+    "total_cents": 57345,
+    "placed_at": {
+      "$date": "2026-05-31T11:23:29Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fd60cf7d38084e79ba083423"
+    },
+    "event_id": {
+      "$oid": "ee43d9422021a0f3c542cf1a"
+    },
+    "organizer_id": {
+      "$oid": "a0657d21b4dc19a3e209d4fa"
+    },
+    "status": "paid",
+    "total_cents": 16329,
+    "placed_at": {
+      "$date": "2026-01-13T12:24:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "844c996879d1b8c3ee4304f8"
+    },
+    "event_id": {
+      "$oid": "cefa0664e6be20968d1b61a2"
+    },
+    "organizer_id": {
+      "$oid": "3443ae98105a4310451c8062"
+    },
+    "status": "refunded",
+    "total_cents": 28569,
+    "placed_at": {
+      "$date": "2026-03-28T10:21:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ddbd0bbedae0dcab4785fdfc"
+    },
+    "event_id": {
+      "$oid": "1c1c88d51e0b559833d70442"
+    },
+    "organizer_id": {
+      "$oid": "8d963135cac021a054bf0536"
+    },
+    "status": "paid",
+    "total_cents": 5834,
+    "placed_at": {
+      "$date": "2026-03-10T18:29:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a0a256ed662867f4cc1752fc"
+    },
+    "event_id": {
+      "$oid": "2e3b4f4be988e57282c86b2d"
+    },
+    "organizer_id": {
+      "$oid": "4b7c78b97c306362165f41ee"
+    },
+    "status": "cancelled",
+    "total_cents": 46579,
+    "placed_at": {
+      "$date": "2026-05-07T04:14:48Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c1f5e4dd18aa217579e538e3"
+    },
+    "event_id": {
+      "$oid": "cde0562c4c70e499e27905cd"
+    },
+    "organizer_id": {
+      "$oid": "6fe1f6fb2d9fec8259f69a1d"
+    },
+    "status": "cancelled",
+    "total_cents": 28033,
+    "placed_at": {
+      "$date": "2026-01-17T05:50:56Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "354ca19b02b43ebc983107d3"
+    },
+    "event_id": {
+      "$oid": "d70aca7449794af382384257"
+    },
+    "organizer_id": {
+      "$oid": "3115f9aa9abc2dd1566afa8d"
+    },
+    "status": "refunded",
+    "total_cents": 27331,
+    "placed_at": {
+      "$date": "2026-08-26T11:38:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "126c6bf08f5f12bed04b6a92"
+    },
+    "event_id": {
+      "$oid": "4f902d5d58f10a628cf793eb"
+    },
+    "organizer_id": {
+      "$oid": "b4fce223616f006c7612f92e"
+    },
+    "status": "pending",
+    "total_cents": 31096,
+    "placed_at": {
+      "$date": "2026-06-27T10:37:14Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1befb6d31556b5e0ffc4db0a"
+    },
+    "event_id": {
+      "$oid": "1b6358dd1bfbc1c71f6196f7"
+    },
+    "organizer_id": {
+      "$oid": "7aca04fc51a9906644d92c9d"
+    },
+    "status": "cancelled",
+    "total_cents": 49680,
+    "placed_at": {
+      "$date": "2026-01-16T05:51:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "477dc58e7e812c63d8e02084"
+    },
+    "event_id": {
+      "$oid": "97440a02ca7f715e592f5f33"
+    },
+    "organizer_id": {
+      "$oid": "832310f8b711e017e96226ed"
+    },
+    "status": "paid",
+    "total_cents": 20582,
+    "placed_at": {
+      "$date": "2026-06-20T16:56:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3ff1e5652be167e2ae42f74d"
+    },
+    "event_id": {
+      "$oid": "bb96b8fcfc6ec4917d7f91e4"
+    },
+    "organizer_id": {
+      "$oid": "c60b000558ca52db25b772e1"
+    },
+    "status": "cancelled",
+    "total_cents": 12410,
+    "placed_at": {
+      "$date": "2026-06-14T01:37:58Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4b175f4b335ef69c38bc45eb"
+    },
+    "event_id": {
+      "$oid": "a37383e6784eeb8b74f6aec2"
+    },
+    "organizer_id": {
+      "$oid": "13e72aef1fd9a7c9b318fb81"
+    },
+    "status": "paid",
+    "total_cents": 31881,
+    "placed_at": {
+      "$date": "2026-09-08T22:06:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7b7ca273fa2027175c61ffb8"
+    },
+    "event_id": {
+      "$oid": "509ab9129c36684a9690f3ab"
+    },
+    "organizer_id": {
+      "$oid": "a37eddfa72c2bc6570fd9ef7"
+    },
+    "status": "pending",
+    "total_cents": 13281,
+    "placed_at": {
+      "$date": "2026-08-16T08:46:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b7116f04caef2e4488934b2"
+    },
+    "event_id": {
+      "$oid": "af2de7f5606e911231a5a35f"
+    },
+    "organizer_id": {
+      "$oid": "cb1b4de6b4d97f848f989473"
+    },
+    "status": "cancelled",
+    "total_cents": 28603,
+    "placed_at": {
+      "$date": "2026-05-06T14:52:27Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7c416d73e9a3600682fcca2d"
+    },
+    "event_id": {
+      "$oid": "c2c6c0541b3f5d5c79b0274b"
+    },
+    "organizer_id": {
+      "$oid": "9d29afe931c94995f25ca324"
+    },
+    "status": "paid",
+    "total_cents": 59338,
+    "placed_at": {
+      "$date": "2026-06-26T13:57:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b1031617b86405408190f652"
+    },
+    "event_id": {
+      "$oid": "ee43d9422021a0f3c542cf1a"
+    },
+    "organizer_id": {
+      "$oid": "a0657d21b4dc19a3e209d4fa"
+    },
+    "status": "pending",
+    "total_cents": 7476,
+    "placed_at": {
+      "$date": "2026-02-14T08:05:39Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1346cbb457c60b73f39152a2"
+    },
+    "event_id": {
+      "$oid": "0fdd05bae0bda23f41be5f7b"
+    },
+    "organizer_id": {
+      "$oid": "b4b993973b1bccb0a757a0d4"
+    },
+    "status": "pending",
+    "total_cents": 35828,
+    "placed_at": {
+      "$date": "2026-10-02T16:19:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "df8c5362576714ba095783ca"
+    },
+    "event_id": {
+      "$oid": "023ac88b43c71660cb38f719"
+    },
+    "organizer_id": {
+      "$oid": "13e19884d6bdec76a41cdb0c"
+    },
+    "status": "cancelled",
+    "total_cents": 37567,
+    "placed_at": {
+      "$date": "2026-05-28T19:30:52Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c96d3d0b7db5acc4351ebf2b"
+    },
+    "event_id": {
+      "$oid": "cf078fc72e1fff820c5c3613"
+    },
+    "organizer_id": {
+      "$oid": "99cd5c89e882a31f77db6c74"
+    },
+    "status": "paid",
+    "total_cents": 12124,
+    "placed_at": {
+      "$date": "2026-02-26T03:50:18Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5a36ca2db975e7c48abe48b6"
+    },
+    "event_id": {
+      "$oid": "1dfc193e42e6c376222e475e"
+    },
+    "organizer_id": {
+      "$oid": "dfa27e33e6d283b69aa3cc4f"
+    },
+    "status": "cancelled",
+    "total_cents": 21689,
+    "placed_at": {
+      "$date": "2026-05-01T04:55:10Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5de1ebba9ff6c4c405e001f6"
+    },
+    "event_id": {
+      "$oid": "5526cd98b6dc040dd5a40ec6"
+    },
+    "organizer_id": {
+      "$oid": "a2b3625c93e1ef2dbd68614d"
+    },
+    "status": "refunded",
+    "total_cents": 42555,
+    "placed_at": {
+      "$date": "2026-03-12T04:12:32Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6d04181ec2d706e69ba3ae21"
+    },
+    "event_id": {
+      "$oid": "1c1c88d51e0b559833d70442"
+    },
+    "organizer_id": {
+      "$oid": "ef62b8b0f26f06400331f374"
+    },
+    "status": "pending",
+    "total_cents": 42300,
+    "placed_at": {
+      "$date": "2026-10-25T06:00:21Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "88e1cb404e0c2003ef9a6975"
+    },
+    "event_id": {
+      "$oid": "7e8f8538832bec9da911b2d5"
+    },
+    "organizer_id": {
+      "$oid": "feadc84603677eb9d62aef96"
+    },
+    "status": "cancelled",
+    "total_cents": 37118,
+    "placed_at": {
+      "$date": "2026-01-03T05:35:56Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a6d5a49b92d1f8e102d7537e"
+    },
+    "event_id": {
+      "$oid": "ad20217da13d1398afd53372"
+    },
+    "organizer_id": {
+      "$oid": "9719fba78a9e6085360c5649"
+    },
+    "status": "paid",
+    "total_cents": 40091,
+    "placed_at": {
+      "$date": "2026-09-14T02:42:42Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cb42c8799134287417aeff68"
+    },
+    "event_id": {
+      "$oid": "d234a5434d0a4c2111a23229"
+    },
+    "organizer_id": {
+      "$oid": "324f70d50c55108b43311bb4"
+    },
+    "status": "pending",
+    "total_cents": 40901,
+    "placed_at": {
+      "$date": "2026-08-22T01:21:25Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "05c5ae01a985a53edcc0d5e1"
+    },
+    "event_id": {
+      "$oid": "33ef464b3604b9765827e9d9"
+    },
+    "organizer_id": {
+      "$oid": "534dd0a5d95507d5cea66a27"
+    },
+    "status": "paid",
+    "total_cents": 4705,
+    "placed_at": {
+      "$date": "2026-03-13T18:50:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d61df42596ab180e46273da7"
+    },
+    "event_id": {
+      "$oid": "d99cc5d9d0436e7aed2fc6cc"
+    },
+    "organizer_id": {
+      "$oid": "8124b83671ba59dd8593aa66"
+    },
+    "status": "pending",
+    "total_cents": 11027,
+    "placed_at": {
+      "$date": "2026-01-13T14:17:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1249c0aa48e2fd933e1d88d6"
+    },
+    "event_id": {
+      "$oid": "0dfaa588f5cf0c3319790cbb"
+    },
+    "organizer_id": {
+      "$oid": "615774fa8c9133198996a7c2"
+    },
+    "status": "refunded",
+    "total_cents": 7247,
+    "placed_at": {
+      "$date": "2026-01-20T01:00:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8e0fe01b5ab0bd6acc6d65fe"
+    },
+    "event_id": {
+      "$oid": "e3cf6e16a197674b18efead2"
+    },
+    "organizer_id": {
+      "$oid": "63dc9206b68ccbed1b6edc4f"
+    },
+    "status": "paid",
+    "total_cents": 45546,
+    "placed_at": {
+      "$date": "2026-04-21T10:37:07Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "da60709ce15a32a94e0907b1"
+    },
+    "event_id": {
+      "$oid": "61b400d749c9ae7d86ab5127"
+    },
+    "organizer_id": {
+      "$oid": "63ea0bf5ee5974c3790f2b56"
+    },
+    "status": "cancelled",
+    "total_cents": 50608,
+    "placed_at": {
+      "$date": "2026-08-13T20:21:25Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b352355c377675ee30d02c09"
+    },
+    "event_id": {
+      "$oid": "a2f845ff453d811017c49f32"
+    },
+    "organizer_id": {
+      "$oid": "472ee13ffa25bcaac3ae501a"
+    },
+    "status": "refunded",
+    "total_cents": 22656,
+    "placed_at": {
+      "$date": "2026-05-24T03:18:57Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ff82c4e5562b0261dddefcd1"
+    },
+    "event_id": {
+      "$oid": "4802d7f6301976218a129d3c"
+    },
+    "organizer_id": {
+      "$oid": "a49990ab85a85844fe7eaab3"
+    },
+    "status": "cancelled",
+    "total_cents": 56767,
+    "placed_at": {
+      "$date": "2026-08-02T18:45:44Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "40fb9e10b715f74aed738778"
+    },
+    "event_id": {
+      "$oid": "dd042c96b6fa66b4a933cfea"
+    },
+    "organizer_id": {
+      "$oid": "b1cc2bb6e3e3a9f640f6f398"
+    },
+    "status": "pending",
+    "total_cents": 47022,
+    "placed_at": {
+      "$date": "2026-04-17T13:45:58Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9002475499edec86d509ec69"
+    },
+    "event_id": {
+      "$oid": "c53d90c76282da1921a026c9"
+    },
+    "organizer_id": {
+      "$oid": "cd6d2ed38861f5fcab6f4b00"
+    },
+    "status": "paid",
+    "total_cents": 41611,
+    "placed_at": {
+      "$date": "2026-01-23T14:19:10Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3d3bfb1bc41c4592fc7ccfba"
+    },
+    "event_id": {
+      "$oid": "8c99161a6a2dcccd971d37cb"
+    },
+    "organizer_id": {
+      "$oid": "a7e5b50e386f1af20c340bc6"
+    },
+    "status": "cancelled",
+    "total_cents": 48952,
+    "placed_at": {
+      "$date": "2026-09-25T10:43:23Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "72bbd29a4b8613ef517bc6c9"
+    },
+    "event_id": {
+      "$oid": "6cdc2b2e7fb068c7620fb014"
+    },
+    "organizer_id": {
+      "$oid": "8124b83671ba59dd8593aa66"
+    },
+    "status": "cancelled",
+    "total_cents": 41401,
+    "placed_at": {
+      "$date": "2026-05-03T21:53:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "901479420b0a8086008d3c93"
+    },
+    "event_id": {
+      "$oid": "ae4f77c76c23cd5b46fc819c"
+    },
+    "organizer_id": {
+      "$oid": "a682fad18791de2ca221eaa3"
+    },
+    "status": "paid",
+    "total_cents": 41758,
+    "placed_at": {
+      "$date": "2026-08-07T12:07:55Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "67de137f73700b85f2d9abba"
+    },
+    "event_id": {
+      "$oid": "7e8f8538832bec9da911b2d5"
+    },
+    "organizer_id": {
+      "$oid": "8e5ee724ce5bf4688976f5de"
+    },
+    "status": "cancelled",
+    "total_cents": 54451,
+    "placed_at": {
+      "$date": "2026-03-11T20:51:24Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "77c837e20d04029c3fa5933b"
+    },
+    "event_id": {
+      "$oid": "88e73b505b866ea295fad90e"
+    },
+    "organizer_id": {
+      "$oid": "8d963135cac021a054bf0536"
+    },
+    "status": "paid",
+    "total_cents": 1603,
+    "placed_at": {
+      "$date": "2026-02-15T21:46:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bfff2306babe0277f5311ea0"
+    },
+    "event_id": {
+      "$oid": "9330bc3d0f1d3b4407e19f88"
+    },
+    "organizer_id": {
+      "$oid": "12ed8e7eeb786070beeabd02"
+    },
+    "status": "paid",
+    "total_cents": 53900,
+    "placed_at": {
+      "$date": "2026-08-27T23:05:10Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dd9cbdff2e54256aa999fe69"
+    },
+    "event_id": {
+      "$oid": "63f03dfbe5f9c10b488c3ef4"
+    },
+    "organizer_id": {
+      "$oid": "cd6d2ed38861f5fcab6f4b00"
+    },
+    "status": "refunded",
+    "total_cents": 24414,
+    "placed_at": {
+      "$date": "2026-08-06T15:27:03Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "20de58cea86e33a363c75b36"
+    },
+    "event_id": {
+      "$oid": "1da7fb6638fd19156940faa3"
+    },
+    "organizer_id": {
+      "$oid": "71a1f3cc5e9296dc270ef91b"
+    },
+    "status": "paid",
+    "total_cents": 46720,
+    "placed_at": {
+      "$date": "2026-04-20T08:57:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a3812141bc404aca4fb45d11"
+    },
+    "event_id": {
+      "$oid": "be47d7fe3b064022c956bd57"
+    },
+    "organizer_id": {
+      "$oid": "5bbcb2669eaa8a4481bcf110"
+    },
+    "status": "refunded",
+    "total_cents": 34706,
+    "placed_at": {
+      "$date": "2026-08-02T14:18:42Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "27acec52bb3f5cc49dd19101"
+    },
+    "event_id": {
+      "$oid": "0d34eb47bdd5ff0ec8f003cf"
+    },
+    "organizer_id": {
+      "$oid": "fc58e443cf4930edc6d9b8c8"
+    },
+    "status": "refunded",
+    "total_cents": 23871,
+    "placed_at": {
+      "$date": "2026-06-03T19:26:50Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ec0e72b996d7a4915ebdb19d"
+    },
+    "event_id": {
+      "$oid": "5348c355bd9e9ece0a37e86d"
+    },
+    "organizer_id": {
+      "$oid": "70341733d0d10bd1f2a91feb"
+    },
+    "status": "paid",
+    "total_cents": 14215,
+    "placed_at": {
+      "$date": "2026-05-09T08:37:17Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "379375d583078356d3861aec"
+    },
+    "event_id": {
+      "$oid": "fb4734a47ba464b8dd244c9e"
+    },
+    "organizer_id": {
+      "$oid": "299d8a118138549810e26511"
+    },
+    "status": "cancelled",
+    "total_cents": 53748,
+    "placed_at": {
+      "$date": "2026-01-14T19:25:36Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d07649a575c4c022724a437b"
+    },
+    "event_id": {
+      "$oid": "6b066db849f653004b64530c"
+    },
+    "organizer_id": {
+      "$oid": "790b7f2c275d4f8d9e733713"
+    },
+    "status": "cancelled",
+    "total_cents": 59961,
+    "placed_at": {
+      "$date": "2026-07-28T12:54:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ad935be50fbfc95543706476"
+    },
+    "event_id": {
+      "$oid": "6472c99face7e1b6f56a634a"
+    },
+    "organizer_id": {
+      "$oid": "5934a0f23b86cc3798770c77"
+    },
+    "status": "pending",
+    "total_cents": 56229,
+    "placed_at": {
+      "$date": "2026-07-22T08:45:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bdcaa14cab14a090244097b9"
+    },
+    "event_id": {
+      "$oid": "309e70c5484ae488ddc2859f"
+    },
+    "organizer_id": {
+      "$oid": "814107257ab1326255d7cb30"
+    },
+    "status": "pending",
+    "total_cents": 15148,
+    "placed_at": {
+      "$date": "2026-08-13T05:44:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2b7d7caf208eeb54fe58aecc"
+    },
+    "event_id": {
+      "$oid": "ae4f77c76c23cd5b46fc819c"
+    },
+    "organizer_id": {
+      "$oid": "9e9261690b9994b1d70ed77e"
+    },
+    "status": "pending",
+    "total_cents": 11284,
+    "placed_at": {
+      "$date": "2026-04-19T22:04:36Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7bae3ad7f7f6fa074db1d256"
+    },
+    "event_id": {
+      "$oid": "f8048f6901482c094623a08e"
+    },
+    "organizer_id": {
+      "$oid": "f315a333ffccbed97c9029a8"
+    },
+    "status": "paid",
+    "total_cents": 38919,
+    "placed_at": {
+      "$date": "2026-08-24T05:25:53Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "869dba637a10f82f897e5e98"
+    },
+    "event_id": {
+      "$oid": "9429e6ff744c963b95be56f9"
+    },
+    "organizer_id": {
+      "$oid": "0b3341c2bd2b4acec46edf28"
+    },
+    "status": "refunded",
+    "total_cents": 47720,
+    "placed_at": {
+      "$date": "2026-05-03T03:20:48Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5113b8b565c91808c2da8045"
+    },
+    "event_id": {
+      "$oid": "6472c99face7e1b6f56a634a"
+    },
+    "organizer_id": {
+      "$oid": "99cd5c89e882a31f77db6c74"
+    },
+    "status": "pending",
+    "total_cents": 34074,
+    "placed_at": {
+      "$date": "2026-04-03T06:59:10Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ea19205f0d22b073055357d4"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "organizer_id": {
+      "$oid": "ee036806839f9a9eeb365de2"
+    },
+    "status": "paid",
+    "total_cents": 35912,
+    "placed_at": {
+      "$date": "2026-04-28T09:48:38Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "afa2cd2c4b30bb1c7d99cc5f"
+    },
+    "event_id": {
+      "$oid": "4f902d5d58f10a628cf793eb"
+    },
+    "organizer_id": {
+      "$oid": "9d29afe931c94995f25ca324"
+    },
+    "status": "paid",
+    "total_cents": 7568,
+    "placed_at": {
+      "$date": "2026-06-22T08:16:27Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "48de88810c206206a9eb8ccc"
+    },
+    "event_id": {
+      "$oid": "39e6479bca342516e9861148"
+    },
+    "organizer_id": {
+      "$oid": "d0f372b53577a16fe3d66e00"
+    },
+    "status": "paid",
+    "total_cents": 13965,
+    "placed_at": {
+      "$date": "2026-05-13T02:06:35Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "987573ec38d1c47bf04181bb"
+    },
+    "event_id": {
+      "$oid": "30ce352aeaa7b5f279382ae8"
+    },
+    "organizer_id": {
+      "$oid": "cd2f46ee340acdcd8bb1a584"
+    },
+    "status": "refunded",
+    "total_cents": 10890,
+    "placed_at": {
+      "$date": "2026-10-26T20:05:11Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e7372edfa703271964ab77d2"
+    },
+    "event_id": {
+      "$oid": "863989b791026e2da03735eb"
+    },
+    "organizer_id": {
+      "$oid": "acbb8c1d5736c4e3a9b5661b"
+    },
+    "status": "paid",
+    "total_cents": 48985,
+    "placed_at": {
+      "$date": "2026-01-15T04:41:39Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0a2b997529fb3863bc8fb3b6"
+    },
+    "event_id": {
+      "$oid": "9429e6ff744c963b95be56f9"
+    },
+    "organizer_id": {
+      "$oid": "0fb9374917e8da314f9f9a08"
+    },
+    "status": "pending",
+    "total_cents": 21880,
+    "placed_at": {
+      "$date": "2026-01-18T02:23:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "40a9e2afe6a71ed9063b2398"
+    },
+    "event_id": {
+      "$oid": "8c99161a6a2dcccd971d37cb"
+    },
+    "organizer_id": {
+      "$oid": "64d264d6ed8c4196c9db7594"
+    },
+    "status": "refunded",
+    "total_cents": 32097,
+    "placed_at": {
+      "$date": "2026-01-18T22:03:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7df2641aab944485776224c4"
+    },
+    "event_id": {
+      "$oid": "64bc27ba9b1021fcb5b39621"
+    },
+    "organizer_id": {
+      "$oid": "27d87e4ec9fd5b408b8a043b"
+    },
+    "status": "pending",
+    "total_cents": 39350,
+    "placed_at": {
+      "$date": "2026-10-22T13:40:29Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d898e84fa4ba8ba364ff62e4"
+    },
+    "event_id": {
+      "$oid": "c53d90c76282da1921a026c9"
+    },
+    "organizer_id": {
+      "$oid": "a2b3625c93e1ef2dbd68614d"
+    },
+    "status": "refunded",
+    "total_cents": 14643,
+    "placed_at": {
+      "$date": "2026-03-16T18:39:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c87a5c490981d246383a4388"
+    },
+    "event_id": {
+      "$oid": "884f58611feda31fc7b21a8c"
+    },
+    "organizer_id": {
+      "$oid": "7d05d4fe8e618ac834d5468e"
+    },
+    "status": "cancelled",
+    "total_cents": 45482,
+    "placed_at": {
+      "$date": "2026-02-15T16:35:07Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "93aacc4514e23926bea85128"
+    },
+    "event_id": {
+      "$oid": "700789a76e5adc16279be538"
+    },
+    "organizer_id": {
+      "$oid": "e190b1c826cf79998443b382"
+    },
+    "status": "pending",
+    "total_cents": 2499,
+    "placed_at": {
+      "$date": "2026-08-30T22:16:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "50a2438fc57a99837544351a"
+    },
+    "event_id": {
+      "$oid": "6d1fcbea1f7c9bdf1a462a03"
+    },
+    "organizer_id": {
+      "$oid": "63dc9206b68ccbed1b6edc4f"
+    },
+    "status": "refunded",
+    "total_cents": 37503,
+    "placed_at": {
+      "$date": "2026-05-04T16:29:40Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "beab63456d113d24a9a77af1"
+    },
+    "event_id": {
+      "$oid": "2af8efde2975afdaab6a9926"
+    },
+    "organizer_id": {
+      "$oid": "b05c0c840a9acdb2f5c94e3b"
+    },
+    "status": "paid",
+    "total_cents": 12724,
+    "placed_at": {
+      "$date": "2026-01-28T16:01:54Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9470b64fd8cbfe9c420b6ae4"
+    },
+    "event_id": {
+      "$oid": "a4138d19f9752cd0fc41b92c"
+    },
+    "organizer_id": {
+      "$oid": "ac6724dd1ab7a4baa629de0d"
+    },
+    "status": "cancelled",
+    "total_cents": 4824,
+    "placed_at": {
+      "$date": "2026-02-20T12:22:39Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8d106c0764208278c52b3ee7"
+    },
+    "event_id": {
+      "$oid": "97440a02ca7f715e592f5f33"
+    },
+    "organizer_id": {
+      "$oid": "d0fc63074c2620f9c22349a1"
+    },
+    "status": "pending",
+    "total_cents": 26639,
+    "placed_at": {
+      "$date": "2026-01-21T21:27:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d4ee0b16f9db2c6d2aa85464"
+    },
+    "event_id": {
+      "$oid": "e3cf6e16a197674b18efead2"
+    },
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
+    },
+    "status": "cancelled",
+    "total_cents": 41890,
+    "placed_at": {
+      "$date": "2026-05-19T02:39:31Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "541cfc4f4fb71355a2e043d1"
+    },
+    "event_id": {
+      "$oid": "ab44f472d3cb412c76b1f5f2"
+    },
+    "organizer_id": {
+      "$oid": "299d8a118138549810e26511"
+    },
+    "status": "pending",
+    "total_cents": 51028,
+    "placed_at": {
+      "$date": "2026-10-24T20:59:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b5cf3777c0a35a91eb55bd21"
+    },
+    "event_id": {
+      "$oid": "a2f845ff453d811017c49f32"
+    },
+    "organizer_id": {
+      "$oid": "afdbcd7e0ebcfef6101e7a09"
+    },
+    "status": "cancelled",
+    "total_cents": 7874,
+    "placed_at": {
+      "$date": "2026-06-26T22:21:08Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5ad4754fcef239af239ef8a4"
+    },
+    "event_id": {
+      "$oid": "559714159f02bef2c9999018"
+    },
+    "organizer_id": {
+      "$oid": "6a58d12c0945371451a7079c"
+    },
+    "status": "cancelled",
+    "total_cents": 16684,
+    "placed_at": {
+      "$date": "2026-03-28T21:54:55Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b8f1ca2422ce70dccaa64ce5"
+    },
+    "event_id": {
+      "$oid": "a7b68adc40eee1460986da42"
+    },
+    "organizer_id": {
+      "$oid": "50b072fdc7cac76d45662d4e"
+    },
+    "status": "refunded",
+    "total_cents": 27195,
+    "placed_at": {
+      "$date": "2026-03-13T04:58:28Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8df119b358d7d1eaf44649aa"
+    },
+    "event_id": {
+      "$oid": "361a117fcb210de9c86e2b35"
+    },
+    "organizer_id": {
+      "$oid": "5bdf0e065aeff7a837f47031"
+    },
+    "status": "refunded",
+    "total_cents": 31206,
+    "placed_at": {
+      "$date": "2026-07-09T07:53:31Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ee63bf070dc6bb104883af79"
+    },
+    "event_id": {
+      "$oid": "c169082e1010ac06dff5a151"
+    },
+    "organizer_id": {
+      "$oid": "fc58e443cf4930edc6d9b8c8"
+    },
+    "status": "refunded",
+    "total_cents": 32868,
+    "placed_at": {
+      "$date": "2026-06-29T03:05:02Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "542384d861a6b92bd5044248"
+    },
+    "event_id": {
+      "$oid": "d99cc5d9d0436e7aed2fc6cc"
+    },
+    "organizer_id": {
+      "$oid": "fabaa59505e38a61abf089d2"
+    },
+    "status": "paid",
+    "total_cents": 34788,
+    "placed_at": {
+      "$date": "2026-02-09T23:23:51Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4309db676c254bd1cd99dab6"
+    },
+    "event_id": {
+      "$oid": "a3aa0f3335e084a4429678e2"
+    },
+    "organizer_id": {
+      "$oid": "1b6e3fc7fe9da2bed5083ef9"
+    },
+    "status": "refunded",
+    "total_cents": 37947,
+    "placed_at": {
+      "$date": "2026-09-10T05:19:33Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0b1328120fc1dcca009d574d"
+    },
+    "event_id": {
+      "$oid": "317756b9307b6748471d5306"
+    },
+    "organizer_id": {
+      "$oid": "9f605a428e7174c0701a4b3f"
+    },
+    "status": "cancelled",
+    "total_cents": 40201,
+    "placed_at": {
+      "$date": "2026-06-10T13:33:28Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2645133d4fa7f19e8189623e"
+    },
+    "event_id": {
+      "$oid": "023ac88b43c71660cb38f719"
+    },
+    "organizer_id": {
+      "$oid": "1870137d2407208e291417c2"
+    },
+    "status": "cancelled",
+    "total_cents": 26653,
+    "placed_at": {
+      "$date": "2026-01-26T15:43:23Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "030b39574e184f358dc75cd0"
+    },
+    "event_id": {
+      "$oid": "d65ac8c8314afdcb17957fcc"
+    },
+    "organizer_id": {
+      "$oid": "832cff452b935d6ae077b0d5"
+    },
+    "status": "cancelled",
+    "total_cents": 38672,
+    "placed_at": {
+      "$date": "2026-05-13T21:32:34Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1f1d668bf8b5b2b1169c743c"
+    },
+    "event_id": {
+      "$oid": "2f7dd7b82964f2ec9793dfba"
+    },
+    "organizer_id": {
+      "$oid": "534dd0a5d95507d5cea66a27"
+    },
+    "status": "pending",
+    "total_cents": 49955,
+    "placed_at": {
+      "$date": "2026-10-04T11:28:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e800fe922d2135d6c3cd937c"
+    },
+    "event_id": {
+      "$oid": "0d34eb47bdd5ff0ec8f003cf"
+    },
+    "organizer_id": {
+      "$oid": "971c3f6697ccab5cb8672538"
+    },
+    "status": "cancelled",
+    "total_cents": 22823,
+    "placed_at": {
+      "$date": "2026-08-04T13:47:32Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "add8ff18521a70d2e2b0f971"
+    },
+    "event_id": {
+      "$oid": "61b400d749c9ae7d86ab5127"
+    },
+    "organizer_id": {
+      "$oid": "a0657d21b4dc19a3e209d4fa"
+    },
+    "status": "refunded",
+    "total_cents": 28094,
+    "placed_at": {
+      "$date": "2026-01-28T00:47:24Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9b8327993db0d61b217f7daf"
+    },
+    "event_id": {
+      "$oid": "d70aca7449794af382384257"
+    },
+    "organizer_id": {
+      "$oid": "125f402a08612bd77ce1a677"
+    },
+    "status": "refunded",
+    "total_cents": 33894,
+    "placed_at": {
+      "$date": "2026-09-08T11:44:03Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cd8e00a9814cbd0fd02b2d17"
+    },
+    "event_id": {
+      "$oid": "63d7bbebb5f1c144e9d8a3e5"
+    },
+    "organizer_id": {
+      "$oid": "63f8e9dd9dde317621cb852e"
+    },
+    "status": "paid",
+    "total_cents": 59647,
+    "placed_at": {
+      "$date": "2026-08-14T13:08:56Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "13c93be752ed46c1ba99d9a2"
+    },
+    "event_id": {
+      "$oid": "2ea4e47f1f5d59a31ec80b98"
+    },
+    "organizer_id": {
+      "$oid": "50bc9f832ddfed3c3b494a47"
+    },
+    "status": "paid",
+    "total_cents": 44811,
+    "placed_at": {
+      "$date": "2026-02-27T22:47:52Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a821f673b66100880ef59f4a"
+    },
+    "event_id": {
+      "$oid": "b90464d2d5e183b7873115be"
+    },
+    "organizer_id": {
+      "$oid": "00315dfac5d2b6c2666e5f88"
+    },
+    "status": "cancelled",
+    "total_cents": 14323,
+    "placed_at": {
+      "$date": "2026-03-21T20:54:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "49e277aea3f29ee0488c0c51"
+    },
+    "event_id": {
+      "$oid": "48794ed58cd4f187bea2c930"
+    },
+    "organizer_id": {
+      "$oid": "0b3341c2bd2b4acec46edf28"
+    },
+    "status": "refunded",
+    "total_cents": 29990,
+    "placed_at": {
+      "$date": "2026-10-06T18:17:56Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eb618afbfd2a45eaf8b92158"
+    },
+    "event_id": {
+      "$oid": "fc4793d471feecc7c88689fb"
+    },
+    "organizer_id": {
+      "$oid": "4d2d00ff155f9819e036c112"
+    },
+    "status": "pending",
+    "total_cents": 41574,
+    "placed_at": {
+      "$date": "2026-07-18T05:29:43Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "587b7967deb8fed8787da720"
+    },
+    "event_id": {
+      "$oid": "62db9dc7b8e08916babf2021"
+    },
+    "organizer_id": {
+      "$oid": "a2020498292f4c7810f88f4a"
+    },
+    "status": "pending",
+    "total_cents": 25697,
+    "placed_at": {
+      "$date": "2026-08-02T03:58:48Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5f43c8f771c0990d7f443700"
+    },
+    "event_id": {
+      "$oid": "0c59aca7f0e57150e0092a03"
+    },
+    "organizer_id": {
+      "$oid": "a1fd6dca42aa509ecaa1c639"
+    },
+    "status": "pending",
+    "total_cents": 57942,
+    "placed_at": {
+      "$date": "2026-04-20T14:22:50Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4d2e9ddd20b9fb07f0c3383c"
+    },
+    "event_id": {
+      "$oid": "b515a46a976beaf445adc1c9"
+    },
+    "organizer_id": {
+      "$oid": "1b6e3fc7fe9da2bed5083ef9"
+    },
+    "status": "cancelled",
+    "total_cents": 42474,
+    "placed_at": {
+      "$date": "2026-05-04T13:09:41Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4ccc36b60a80fe618bc1f167"
+    },
+    "event_id": {
+      "$oid": "6f28fc54bd0b668fbf6675c4"
+    },
+    "organizer_id": {
+      "$oid": "5093b499af1437cee976fd1e"
+    },
+    "status": "cancelled",
+    "total_cents": 37224,
+    "placed_at": {
+      "$date": "2026-03-24T00:40:35Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e1c898a9df9a642c512c9179"
+    },
+    "event_id": {
+      "$oid": "9dad30a6067c3951ca8b982c"
+    },
+    "organizer_id": {
+      "$oid": "b4fce223616f006c7612f92e"
+    },
+    "status": "paid",
+    "total_cents": 37900,
+    "placed_at": {
+      "$date": "2026-05-30T08:41:08Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7a52e4d7fbdaaaecb5d33b5c"
+    },
+    "event_id": {
+      "$oid": "ff26c2c2bc412c5a8698f18f"
+    },
+    "organizer_id": {
+      "$oid": "56177d9d183b632bafdc8cac"
+    },
+    "status": "paid",
+    "total_cents": 20405,
+    "placed_at": {
+      "$date": "2026-09-18T05:28:06Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4bfd2320c6016022f865f802"
+    },
+    "event_id": {
+      "$oid": "03f2cd3b23b71e13dccc8cf1"
+    },
+    "organizer_id": {
+      "$oid": "c778e59b89d6eb327d792027"
+    },
+    "status": "pending",
+    "total_cents": 10936,
+    "placed_at": {
+      "$date": "2026-10-08T03:22:08Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9d1088e26f75987c51e26da8"
+    },
+    "event_id": {
+      "$oid": "5bc5a4b56e3ccba52448245e"
+    },
+    "organizer_id": {
+      "$oid": "baa98c95eacf0e7a64cdba80"
+    },
+    "status": "paid",
+    "total_cents": 7048,
+    "placed_at": {
+      "$date": "2026-02-23T06:59:08Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c2076aa49d3052cee280756a"
+    },
+    "event_id": {
+      "$oid": "808b2bfb548838a69af54002"
+    },
+    "organizer_id": {
+      "$oid": "0a742dbe61612e892bb66cf3"
+    },
+    "status": "cancelled",
+    "total_cents": 42345,
+    "placed_at": {
+      "$date": "2026-03-11T19:49:58Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "443053741a046982696f936c"
+    },
+    "event_id": {
+      "$oid": "570374114b3848c9c9e05081"
+    },
+    "organizer_id": {
+      "$oid": "305c223d9d546192ac600a62"
+    },
+    "status": "cancelled",
+    "total_cents": 24785,
+    "placed_at": {
+      "$date": "2026-03-29T16:03:28Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5800902f31d9bd6c2350c59a"
+    },
+    "event_id": {
+      "$oid": "96d049114df787030f931e43"
+    },
+    "organizer_id": {
+      "$oid": "814107257ab1326255d7cb30"
+    },
+    "status": "cancelled",
+    "total_cents": 56996,
+    "placed_at": {
+      "$date": "2026-10-11T20:36:23Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "42a59b3ccf264eb68a4c7180"
+    },
+    "event_id": {
+      "$oid": "4dcbec383d8bb2af80d8dd88"
+    },
+    "organizer_id": {
+      "$oid": "9925bb0b998d48a98e8a573a"
+    },
+    "status": "cancelled",
+    "total_cents": 37293,
+    "placed_at": {
+      "$date": "2026-08-12T19:59:35Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6fbff15d06f59008ee816dfa"
+    },
+    "event_id": {
+      "$oid": "4f902d5d58f10a628cf793eb"
+    },
+    "organizer_id": {
+      "$oid": "a263cba5402b242619a78de8"
+    },
+    "status": "cancelled",
+    "total_cents": 47695,
+    "placed_at": {
+      "$date": "2026-05-24T03:24:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0b57f81cb47e8c949cbd457b"
+    },
+    "event_id": {
+      "$oid": "7b08e14de4138ed3bd8867b4"
+    },
+    "organizer_id": {
+      "$oid": "666ace15146b71fe4271893f"
+    },
+    "status": "paid",
+    "total_cents": 49353,
+    "placed_at": {
+      "$date": "2026-10-12T00:08:47Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8fadc286ecd6cbfb9a67fedb"
+    },
+    "event_id": {
+      "$oid": "7b2565954a668f9498b5bdf1"
+    },
+    "organizer_id": {
+      "$oid": "33186008cf3bb6b03c0ddb5e"
+    },
+    "status": "cancelled",
+    "total_cents": 35378,
+    "placed_at": {
+      "$date": "2026-01-31T09:11:57Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "eab5fa853c80d1e372962d9c"
+    },
+    "event_id": {
+      "$oid": "fc4793d471feecc7c88689fb"
+    },
+    "organizer_id": {
+      "$oid": "cb1b4de6b4d97f848f989473"
+    },
+    "status": "paid",
+    "total_cents": 32462,
+    "placed_at": {
+      "$date": "2026-09-02T22:12:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1624dfbdffa9eaa9927fddf5"
+    },
+    "event_id": {
+      "$oid": "e3e19d762b8fd743ca453cda"
+    },
+    "organizer_id": {
+      "$oid": "6ef40fc33421bc2d1c6df781"
+    },
+    "status": "refunded",
+    "total_cents": 41676,
+    "placed_at": {
+      "$date": "2026-01-21T11:53:30Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4b5d51e75fa4f25797f0f788"
+    },
+    "event_id": {
+      "$oid": "1da7fb6638fd19156940faa3"
+    },
+    "organizer_id": {
+      "$oid": "a2b3625c93e1ef2dbd68614d"
+    },
+    "status": "cancelled",
+    "total_cents": 31255,
+    "placed_at": {
+      "$date": "2026-07-19T02:21:59Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dc39f3e73f9d1f78c163ef92"
+    },
+    "event_id": {
+      "$oid": "361a117fcb210de9c86e2b35"
+    },
+    "organizer_id": {
+      "$oid": "6a58d12c0945371451a7079c"
+    },
+    "status": "cancelled",
+    "total_cents": 24628,
+    "placed_at": {
+      "$date": "2026-04-25T10:02:17Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8890094abcd0e12aed230b09"
+    },
+    "event_id": {
+      "$oid": "275d3062caa8da804a1fb396"
+    },
+    "organizer_id": {
+      "$oid": "50bc9f832ddfed3c3b494a47"
+    },
+    "status": "refunded",
+    "total_cents": 5525,
+    "placed_at": {
+      "$date": "2026-09-02T09:30:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7c0c2179fe0d0194e6c6482b"
+    },
+    "event_id": {
+      "$oid": "1dfc193e42e6c376222e475e"
+    },
+    "organizer_id": {
+      "$oid": "13e72aef1fd9a7c9b318fb81"
+    },
+    "status": "refunded",
+    "total_cents": 54511,
+    "placed_at": {
+      "$date": "2026-10-14T08:52:49Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "403dd39fe601fd063ac06c49"
+    },
+    "event_id": {
+      "$oid": "9ac3e307bb415779acd00428"
+    },
+    "organizer_id": {
+      "$oid": "85ebd84d21bf21b35ccc0a67"
+    },
+    "status": "pending",
+    "total_cents": 9811,
+    "placed_at": {
+      "$date": "2026-07-16T08:29:50Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ad3ead13e950f8d921aea4c8"
+    },
+    "event_id": {
+      "$oid": "33ef464b3604b9765827e9d9"
+    },
+    "organizer_id": {
+      "$oid": "9d79b1a37f31801cd11a6706"
+    },
+    "status": "refunded",
+    "total_cents": 10186,
+    "placed_at": {
+      "$date": "2026-08-28T03:39:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ddc6ed47eba074467c9b9cdb"
+    },
+    "event_id": {
+      "$oid": "0dbdac1b9e35537b02a05710"
+    },
+    "organizer_id": {
+      "$oid": "fd80c0db9944e9fb78450a25"
+    },
+    "status": "pending",
+    "total_cents": 50090,
+    "placed_at": {
+      "$date": "2026-02-13T07:42:56Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6c0c949a237eb32c9560fee8"
+    },
+    "event_id": {
+      "$oid": "906d58d283c87eb5fdba86ab"
+    },
+    "organizer_id": {
+      "$oid": "724d3b09b5eb175c1bec3f3d"
+    },
+    "status": "cancelled",
+    "total_cents": 25733,
+    "placed_at": {
+      "$date": "2026-03-10T02:50:26Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0273e14255bc53c87cfb65b3"
+    },
+    "event_id": {
+      "$oid": "57f64f8158029e658c37aaa2"
+    },
+    "organizer_id": {
+      "$oid": "4555afa799d3120005eec3f9"
+    },
+    "status": "cancelled",
+    "total_cents": 13349,
+    "placed_at": {
+      "$date": "2026-07-24T19:37:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "54faacdcf09e7808c3e2c457"
+    },
+    "event_id": {
+      "$oid": "b626c7daa674c37342fc528e"
+    },
+    "organizer_id": {
+      "$oid": "4202dabbd2319185514929f7"
+    },
+    "status": "paid",
+    "total_cents": 40529,
+    "placed_at": {
+      "$date": "2026-03-01T20:47:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a1e26dd65b77f67ed6f6b4c0"
+    },
+    "event_id": {
+      "$oid": "6472c99face7e1b6f56a634a"
+    },
+    "organizer_id": {
+      "$oid": "a2020498292f4c7810f88f4a"
+    },
+    "status": "cancelled",
+    "total_cents": 17094,
+    "placed_at": {
+      "$date": "2026-09-14T13:51:55Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ebf6af708813dbb9fa1738a3"
+    },
+    "event_id": {
+      "$oid": "e50d3bfc18d2179d6d78aae4"
+    },
+    "organizer_id": {
+      "$oid": "5093b499af1437cee976fd1e"
+    },
+    "status": "paid",
+    "total_cents": 39363,
+    "placed_at": {
+      "$date": "2026-10-13T04:44:29Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a35e82d7fce15658634be80d"
+    },
+    "event_id": {
+      "$oid": "365b2be8ff1e276b09cb9367"
+    },
+    "organizer_id": {
+      "$oid": "0329c4ccf5c26e9ae6f6d6e5"
+    },
+    "status": "pending",
+    "total_cents": 4942,
+    "placed_at": {
+      "$date": "2026-03-07T02:08:56Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b2aec976a72314662156ea79"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "organizer_id": {
+      "$oid": "a49990ab85a85844fe7eaab3"
+    },
+    "status": "cancelled",
+    "total_cents": 50399,
+    "placed_at": {
+      "$date": "2026-10-20T05:08:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0c4a26ec0b495388433ad13b"
+    },
+    "event_id": {
+      "$oid": "d70aca7449794af382384257"
+    },
+    "organizer_id": {
+      "$oid": "1e99170aa039164f7460e2c9"
+    },
+    "status": "cancelled",
+    "total_cents": 32602,
+    "placed_at": {
+      "$date": "2026-04-12T23:50:37Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1b8a28252a0ecb879885cade"
+    },
+    "event_id": {
+      "$oid": "70e457402d86fd338221dd9e"
+    },
+    "organizer_id": {
+      "$oid": "d44c4e2881543b1683682fff"
+    },
+    "status": "pending",
+    "total_cents": 20426,
+    "placed_at": {
+      "$date": "2026-06-24T07:18:41Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2705cb617abeb1ad3df8d050"
+    },
+    "event_id": {
+      "$oid": "cbca8f6a2d7575ea08ca64b8"
+    },
+    "organizer_id": {
+      "$oid": "b163fb6e972cf6f5ed5ab85c"
+    },
+    "status": "pending",
+    "total_cents": 36318,
+    "placed_at": {
+      "$date": "2026-09-05T13:13:25Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "407a945aa773c8f4d11020d8"
+    },
+    "event_id": {
+      "$oid": "b515a46a976beaf445adc1c9"
+    },
+    "organizer_id": {
+      "$oid": "a0657d21b4dc19a3e209d4fa"
+    },
+    "status": "refunded",
+    "total_cents": 23452,
+    "placed_at": {
+      "$date": "2026-04-15T23:37:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e1dd5f44ff9a64cde5aa2819"
+    },
+    "event_id": {
+      "$oid": "939adaff712090a923976bf7"
+    },
+    "organizer_id": {
+      "$oid": "a2b3625c93e1ef2dbd68614d"
+    },
+    "status": "cancelled",
+    "total_cents": 31719,
+    "placed_at": {
+      "$date": "2026-09-20T06:10:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0e6cc4bff967e63d6cf7fbbb"
+    },
+    "event_id": {
+      "$oid": "b9782b6b946033f7e8781789"
+    },
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
+    },
+    "status": "refunded",
+    "total_cents": 45914,
+    "placed_at": {
+      "$date": "2026-09-26T01:51:37Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1a5443fe84040f2e9c733250"
+    },
+    "event_id": {
+      "$oid": "1da7fb6638fd19156940faa3"
+    },
+    "organizer_id": {
+      "$oid": "f848869736fe7b90275abaa9"
+    },
+    "status": "pending",
+    "total_cents": 56005,
+    "placed_at": {
+      "$date": "2026-01-27T09:21:29Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3ee70f03749947693bc90219"
+    },
+    "event_id": {
+      "$oid": "67c5a17a00539c0f65eb7416"
+    },
+    "organizer_id": {
+      "$oid": "1d689de4876a478acbbca014"
+    },
+    "status": "cancelled",
+    "total_cents": 24536,
+    "placed_at": {
+      "$date": "2026-03-27T05:06:30Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f506aab94c27864870437c40"
+    },
+    "event_id": {
+      "$oid": "782880f88328a7c1f74ff896"
+    },
+    "organizer_id": {
+      "$oid": "702b80033659608df9137268"
+    },
+    "status": "pending",
+    "total_cents": 3053,
+    "placed_at": {
+      "$date": "2026-08-29T13:12:02Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "de7689170bd08f0ef7e441f0"
+    },
+    "event_id": {
+      "$oid": "63d7bbebb5f1c144e9d8a3e5"
+    },
+    "organizer_id": {
+      "$oid": "71cca34645a498c754494166"
+    },
+    "status": "pending",
+    "total_cents": 47904,
+    "placed_at": {
+      "$date": "2026-02-16T14:16:03Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cf6a1d16a2b43fdb0db0cc9a"
+    },
+    "event_id": {
+      "$oid": "827c5d7a25cb2c00ce84ec54"
+    },
+    "organizer_id": {
+      "$oid": "cd7aec659b2aa0462b4b9730"
+    },
+    "status": "cancelled",
+    "total_cents": 44517,
+    "placed_at": {
+      "$date": "2026-10-24T15:40:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "faa95fe63628dda594e2e990"
+    },
+    "event_id": {
+      "$oid": "08bf5417e05a51a4e7d74b8b"
+    },
+    "organizer_id": {
+      "$oid": "1693665addf86eab70192865"
+    },
+    "status": "pending",
+    "total_cents": 47090,
+    "placed_at": {
+      "$date": "2026-03-13T13:27:20Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7d9cda404dd9684b9f668a77"
+    },
+    "event_id": {
+      "$oid": "e23411684c9ae81ef3593289"
+    },
+    "organizer_id": {
+      "$oid": "7aa2cb678e590996918a4733"
+    },
+    "status": "cancelled",
+    "total_cents": 19613,
+    "placed_at": {
+      "$date": "2026-10-26T18:56:48Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4c84e6d676d35b130aa44e7"
+    },
+    "event_id": {
+      "$oid": "b5d0d919df7b98a974fc3285"
+    },
+    "organizer_id": {
+      "$oid": "24c98a84770fef03eb26a7bc"
+    },
+    "status": "refunded",
+    "total_cents": 12114,
+    "placed_at": {
+      "$date": "2026-01-29T17:42:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f24ffc46716af0c68a9ef80f"
+    },
+    "event_id": {
+      "$oid": "6f28fc54bd0b668fbf6675c4"
+    },
+    "organizer_id": {
+      "$oid": "bfbbdd5e0926a71176a58681"
+    },
+    "status": "cancelled",
+    "total_cents": 23300,
+    "placed_at": {
+      "$date": "2026-01-24T07:47:13Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "caec1b423293a2f4a3b713d0"
+    },
+    "event_id": {
+      "$oid": "365b2be8ff1e276b09cb9367"
+    },
+    "organizer_id": {
+      "$oid": "76dc7def63dbe3e15ae12f92"
+    },
+    "status": "paid",
+    "total_cents": 30373,
+    "placed_at": {
+      "$date": "2026-01-27T22:50:26Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "857ae17d0966bbfae4d4b7ed"
+    },
+    "event_id": {
+      "$oid": "c7ceec0a2c4c626c89f50f14"
+    },
+    "organizer_id": {
+      "$oid": "039120b415e5901138364feb"
+    },
+    "status": "cancelled",
+    "total_cents": 13194,
+    "placed_at": {
+      "$date": "2026-09-08T16:20:21Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9177f77d7e19c21ba3d5d424"
+    },
+    "event_id": {
+      "$oid": "d65ac8c8314afdcb17957fcc"
+    },
+    "organizer_id": {
+      "$oid": "feadc84603677eb9d62aef96"
+    },
+    "status": "paid",
+    "total_cents": 41736,
+    "placed_at": {
+      "$date": "2026-09-07T20:20:46Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "432e331b0dc2a0e9a97f0b71"
+    },
+    "event_id": {
+      "$oid": "a7b68adc40eee1460986da42"
+    },
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
+    },
+    "status": "pending",
+    "total_cents": 3784,
+    "placed_at": {
+      "$date": "2026-01-29T07:39:32Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d68a061201a343922f6640ba"
+    },
+    "event_id": {
+      "$oid": "e9e48075dafc8240788cdc37"
+    },
+    "organizer_id": {
+      "$oid": "3c9fa6b4c9e37c6db097978f"
+    },
+    "status": "cancelled",
+    "total_cents": 2729,
+    "placed_at": {
+      "$date": "2026-07-13T06:54:47Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "48501b26a22e22a73a03eda3"
+    },
+    "event_id": {
+      "$oid": "2ea4e47f1f5d59a31ec80b98"
+    },
+    "organizer_id": {
+      "$oid": "fd7e81e234e37689108739c0"
+    },
+    "status": "pending",
+    "total_cents": 45055,
+    "placed_at": {
+      "$date": "2026-06-01T15:34:22Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f2e354451bfcf2643d136b3"
+    },
+    "event_id": {
+      "$oid": "e0c3a05b4a6e14b4cdc8e568"
+    },
+    "organizer_id": {
+      "$oid": "d0f372b53577a16fe3d66e00"
+    },
+    "status": "cancelled",
+    "total_cents": 39159,
+    "placed_at": {
+      "$date": "2026-01-02T10:31:17Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fd23f083d9a425b502039ef0"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "organizer_id": {
+      "$oid": "031c1517a21ab28ca495d448"
+    },
+    "status": "cancelled",
+    "total_cents": 30077,
+    "placed_at": {
+      "$date": "2026-06-06T20:44:22Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f79a13d82ff74eba437debc7"
+    },
+    "event_id": {
+      "$oid": "d2c062b32263f7d4fa1540bc"
+    },
+    "organizer_id": {
+      "$oid": "58d6971446ee1899fc50340a"
+    },
+    "status": "paid",
+    "total_cents": 1716,
+    "placed_at": {
+      "$date": "2026-05-30T07:05:24Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4c8643f4d16d73b008eb66d1"
+    },
+    "event_id": {
+      "$oid": "673c925b8b8994ed30ecb980"
+    },
+    "organizer_id": {
+      "$oid": "f751b7f63f0e78bf7c42e6b7"
+    },
+    "status": "pending",
+    "total_cents": 38674,
+    "placed_at": {
+      "$date": "2026-07-27T21:23:44Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a5ec5eef8196d9fd4f12e25b"
+    },
+    "event_id": {
+      "$oid": "648b43033e26f0abd7e3c816"
+    },
+    "organizer_id": {
+      "$oid": "0b614d449130c1283f6091c9"
+    },
+    "status": "refunded",
+    "total_cents": 27754,
+    "placed_at": {
+      "$date": "2026-01-22T10:27:05Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ab9cdca14e6d3cff777b75f5"
+    },
+    "event_id": {
+      "$oid": "971a4b5f0664b0af182e5ba1"
+    },
+    "organizer_id": {
+      "$oid": "ef39e4b956776bd40416228f"
+    },
+    "status": "refunded",
+    "total_cents": 36537,
+    "placed_at": {
+      "$date": "2026-05-13T01:36:53Z"
+    }
+  }
+]

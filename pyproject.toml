@@ -1,5 +1,5 @@
 [project]
-name = "seams"
+name = "seams-mongo"
 version = "0.1.0"
 description = "Infer how MongoDB collections reference each other and give AI agents a queryable join map in Relate."
 readme = "README.md"
@@ -25,6 +25,9 @@ seams = "seams:main"
 [build-system]
 requires = ["uv_build>=0.11.32,<0.12.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "seams"
 
 [dependency-groups]
 dev = [

@@ -2,29 +2,87 @@
 
 **A MongoDB join map for AI agents: Seams infers how collections reference each other, flags the hazards that break joins, and stores it all as one Relate graph file agents can query over MCP.**
 
-> Entry for the [Relate by Neo4j Hackathon](https://relate.devpost.com/). Work in progress.
+> Entry for the [Relate by Neo4j Hackathon](https://relate.devpost.com/).
 
 ## Use case
 
-<!-- TODO: The problem (MongoDB has no foreign keys; agents guess joins and get them wrong),
-the user (a developer running coding agents against a MongoDB codebase), and which
-relationships matter: collection -> collection references, with confidence, evidence and hazards
-(mixed id types, orphans, naming drift, array-index references). -->
+MongoDB has no foreign keys. A field such as `order_id` holds another collection's `_id`, but
+nothing in the database records that link. Coding agents guess the joins and get them wrong in
+predictable ways:
+
+| Hazard | What goes wrong |
+|---|---|
+| `MIXED_TYPE` | The same id is an ObjectId in some documents and a string in others, so `$lookup` silently misses rows |
+| `ORPHAN` | References point at deleted documents |
+| `NAMING_DRIFT` | One target, many names: `organizer` here, `organizer_id` there |
+| `ARRAY_INDEX` | An integer like `section_index` points at a position in an array, not at an id |
+
+**Who it is for:** developers who run coding agents (Claude Code, Cursor) against a MongoDB
+codebase with no ODM.
+
+**What Seams does:** it samples each collection, proposes references from field names and
+value types, and confirms each one by checking how many values actually resolve in the target
+collection. Every reference gets a confidence score, and every hazard gets counts. The result is
+a graph in one Relate file that agents query to get a join route plus an aggregation pipeline
+with the type fixes already in it.
+
+**Does it matter?** On a real MongoDB loaded with the fixtures, the join
+`orders → tickets → sessions → checkins → feedback` returns
+**1,298 rows** with Seams' pipeline and **1,161** with a plain `$lookup` chain. The plain join
+silently drops 137 rows because 12% of `tickets.session_ids` are strings.
 
 ## How it uses Relate
 
 - **Mode:** single file (`data/seams.rl`).
-- **Why this mode:** <!-- TODO: one file can be committed to git, opened read-only by judges and agents, and served over MCP with no server to run. -->
-- **What the graph models:** <!-- TODO: node labels (Collection, Field, Reference, Hazard, Evidence, Scan), relationship types, and which queries run in Cypher (weighted join paths, hazard traversal). -->
+- **Why this mode:** one file can be committed to git, opened read-only by judges and agents,
+  and served over MCP with no server to run. Seams stores only schema and statistics, never
+  document bodies or raw id values, so the file is small and safe to commit.
+- **What the graph models:**
+  - Nodes: `Scan`, `Collection`, `Field`, `Reference` (confidence, overlap, cardinality,
+    class), `Hazard` (type, severity, count, guidance), `JoinRecipe` (precomputed routes and
+    pipelines).
+  - Relationships: `(Collection)-[:HAS_FIELD]->(Field)`, `(Reference)-[:FROM]->(Field)`,
+    `(Reference)-[:TO]->(Collection)`, `(Hazard)-[:ON_FIELD|ON_REFERENCE]->`, and
+    `(Collection)-[:JOINS]->(Collection)` for path finding.
+- **What runs in Cypher:** join path search, ranked by the sum of `1 - confidence` over
+  variable-length `JOINS` paths (`shortestPath` counts hops and ignores confidence), plus hazard
+  lookups and recipe reads.
+
+**The join map** (`seams graph --format html`, one offline HTML file). Arrows are references
+labelled with field and confidence; red marks mixed id types, orange marks orphans. Pick two
+collections to light up the join route and see its pipeline:
+
+![Seams join map: the orders to feedback route highlighted, with the mixed-type session_ids hop in red](docs/graph.png)
+
+The same graph in Mermaid (edge labels are field and confidence):
+
+```mermaid
+flowchart LR
+    checkins -->|"session_id 1.00"| sessions
+    events -->|"host_id 1.00"| hosts
+    events -->|"organizer_id 0.99"| organizers
+    feedback -->|"checkin_id 0.97"| checkins
+    hosts -->|"organizer_id 1.00"| organizers
+    orders -->|"event_id 1.00"| events
+    orders -->|"organizer_id 0.88"| organizers
+    seating_charts -->|"event_id 1.00"| events
+    seating_charts -->|"organizer 1.00"| organizers
+    sessions -->|"event_id 1.00"| events
+    sessions -->|"host_id 1.00"| hosts
+    tickets -->|"order_id 1.00"| orders
+    tickets -->|"session_ids 0.98"| sessions
+    email_logs
+```
 
 ## Setup and run
 
 **Prerequisites**
 
 - [uv](https://docs.astral.sh/uv/) (it installs Python 3.12 for you)
-- Optional, for the MCP server: the Relate CLI (`curl -sSfL https://relatedb.ai/install.sh | bash`)
+- For MCP only: the Relate CLI, `curl -sSfL https://relatedb.ai/install.sh | bash`
+  (it installs to `~/.local/bin`; `seams serve` finds it there even if that folder is not on your PATH)
 
-**Install and run**
+**Run the demo** (offline, no MongoDB, about 3 seconds)
 
 ```bash
 git clone https://github.com/Amaanrais/seams.git
@@ -33,25 +91,70 @@ uv sync
 uv run seams demo
 ```
 
-<!-- TODO: expected output, then `seams path`, `seams hazards`, and the MCP setup. -->
+It scans the 10 bundled collections (a synthetic event-ticketing platform), finds 13 confirmed references and all planted hazards,
+shows a join path, and writes `DATABASE.md` and the join map (`docs/graph.html`; open it in a browser).
+
+**Commands**
+
+| Command | What it does |
+|---|---|
+| `seams scan --from-json DIR` or `--uri URI --db NAME` | Scan a folder of JSON exports or a live MongoDB (read-only) and write the store |
+| `seams path A B [--via C]` | Join route from A to B and its aggregation pipeline |
+| `seams hazards [--type T]` | Hazards, high severity first |
+| `seams explain C` | A collection's fields, references in and out, and hazards |
+| `seams context` | Write `DATABASE.md`, a briefing to paste into `CLAUDE.md` or `AGENTS.md` |
+| `seams graph --format html\|mermaid\|json` | Interactive join map (HTML), Mermaid, or JSON |
+| `seams serve` | Serve the store read-only over MCP |
+
+Every command takes `--json`.
+
+**Use it from Claude Code (MCP)**
+
+The repo ships [`.mcp.json`](.mcp.json). Open the repo in Claude Code and the `seams` server
+starts, giving the agent `get_schema` and `read_cypher` on the store. Then ask: *"How do I join
+orders to feedback?"* Five ready queries are in
+[`docs/queries.md`](docs/queries.md).
+
+Rescans need no restart: `seams serve` runs Relate's server on a private copy of the store,
+and after a new `seams scan` the agent's next query sees the new map in the same session.
 
 **Tests**
 
 ```bash
-uv run pytest
+uv run pytest -q                         # offline, no MongoDB needed
+uv run python scripts/live_check.py      # needs MongoDB on localhost:27017
 ```
+
+`live_check.py` loads the fixtures into a scratch database, checks that the live scan matches
+the fixture scan, and runs all 202 stored join pipelines against MongoDB.
 
 ## Where the data lives
 
 - Relate store: [`data/seams.rl`](data/seams.rl) (committed, single file)
-- Fixture data: [`fixtures/`](fixtures/) (synthetic, generated in-repo)
+- Agent briefing: [`DATABASE.md`](DATABASE.md) (generated from the store)
+- Fixtures: [`src/seams/sample/collections/`](src/seams/sample/collections/) (synthetic, generated in-repo, shipped inside the package),
+  with the planted answers in [`src/seams/sample/ground_truth.json`](src/seams/sample/ground_truth.json)
 
-<!-- TODO: how to inspect the store, e.g.
-relate --database data/seams.rl --read-only "MATCH (c:Collection) RETURN count(c)" -->
+Inspect the store directly:
+
+```bash
+relate --database data/seams.rl --read-only "MATCH (c:Collection) RETURN count(c)"   # 10
+```
+
+## Security
+
+Seams only reads, but it can read whatever its credentials allow.
+
+- **Your AI agent never sees your data.** It gets only the map (collection names, field names, links, hazard counts), never a document or a value.
+- Use a database user with only the `read` role, and pass the URI via `MONGODB_URI`, not `--uri`.
+- For production, scan a secondary or staging copy, or scan `mongoexport` files instead.
+- The store holds structure only, so it is safe to commit and share.
+- The `relate` CLI sends anonymous usage metrics; `relate telemetry off` disables them.
 
 ## AI tools used
 
-<!-- TODO: required by the rules. List Claude Code for development, and any model used at runtime. -->
+- **Claude Code** (Anthropic) helped write the code, tests and docs.
+- **At runtime:** none. Seams needs no API key or model; agents reach it through Relate's MCP server.
 
 ## License
 

@@ -1,0 +1,7202 @@
+[
+  {
+    "_id": {
+      "$oid": "ddd0981438ad57d7b0ecaa75"
+    },
+    "event_id": {
+      "$oid": "88e73b505b866ea295fad90e"
+    },
+    "host_id": {
+      "$oid": "1fb7a8b18d5c9eead023a6ff"
+    },
+    "title": "Session 0",
+    "starts_at": {
+      "$date": "2026-03-10T14:12:06Z"
+    },
+    "capacity": 1155
+  },
+  {
+    "_id": {
+      "$oid": "ac9b110ae8edaef7e98c5862"
+    },
+    "event_id": {
+      "$oid": "96eb4bb29236dfaad280c118"
+    },
+    "host_id": {
+      "$oid": "3a2a4b59591d7c8fcbfc06ef"
+    },
+    "title": "Session 1",
+    "starts_at": {
+      "$date": "2026-09-28T06:05:34Z"
+    },
+    "capacity": 818
+  },
+  {
+    "_id": {
+      "$oid": "d3727ee51826551b8e1e70a1"
+    },
+    "event_id": {
+      "$oid": "0c59aca7f0e57150e0092a03"
+    },
+    "host_id": {
+      "$oid": "14d75cc8591eb113bdae725c"
+    },
+    "title": "Session 2",
+    "starts_at": {
+      "$date": "2026-02-02T22:58:32Z"
+    },
+    "capacity": 1832
+  },
+  {
+    "_id": {
+      "$oid": "c69bfea1eab31f70af343ebc"
+    },
+    "event_id": {
+      "$oid": "96eb4bb29236dfaad280c118"
+    },
+    "host_id": {
+      "$oid": "ef46fa5f515f7b39864c3707"
+    },
+    "title": "Session 3",
+    "starts_at": {
+      "$date": "2026-01-14T20:43:55Z"
+    },
+    "capacity": 415
+  },
+  {
+    "_id": {
+      "$oid": "724b7e0636d140b828fe12ff"
+    },
+    "event_id": {
+      "$oid": "6cdd8959f2b320583e07dc29"
+    },
+    "host_id": {
+      "$oid": "c0720f329f6b36759d8a621b"
+    },
+    "title": "Session 4",
+    "starts_at": {
+      "$date": "2026-05-31T23:34:33Z"
+    },
+    "capacity": 149
+  },
+  {
+    "_id": {
+      "$oid": "42f4f0ca649e618afa5cb6a4"
+    },
+    "event_id": {
+      "$oid": "be47d7fe3b064022c956bd57"
+    },
+    "host_id": {
+      "$oid": "d6c805d1938c2ec993659764"
+    },
+    "title": "Session 5",
+    "starts_at": {
+      "$date": "2026-07-27T08:40:54Z"
+    },
+    "capacity": 1996
+  },
+  {
+    "_id": {
+      "$oid": "496d91d540b0d0cf23cd0573"
+    },
+    "event_id": {
+      "$oid": "5d8ddeba19db13f47722b2d8"
+    },
+    "host_id": {
+      "$oid": "1a46cbacabee87a43c7f868e"
+    },
+    "title": "Session 6",
+    "starts_at": {
+      "$date": "2026-05-12T18:21:59Z"
+    },
+    "capacity": 134
+  },
+  {
+    "_id": {
+      "$oid": "e2b9745691daabc9f83d94b8"
+    },
+    "event_id": {
+      "$oid": "cbca8f6a2d7575ea08ca64b8"
+    },
+    "host_id": {
+      "$oid": "0947df9a7419599adfc91f0a"
+    },
+    "title": "Session 7",
+    "starts_at": {
+      "$date": "2026-02-15T21:35:01Z"
+    },
+    "capacity": 453
+  },
+  {
+    "_id": {
+      "$oid": "29599ece9cb562a7b83fd5aa"
+    },
+    "event_id": {
+      "$oid": "7c148de7ce6f6ba4df831b9d"
+    },
+    "host_id": {
+      "$oid": "ab0db72f616cf6a3c35445a8"
+    },
+    "title": "Session 8",
+    "starts_at": {
+      "$date": "2026-02-27T20:20:54Z"
+    },
+    "capacity": 1537
+  },
+  {
+    "_id": {
+      "$oid": "24005094baf2a43ba6bac0ec"
+    },
+    "event_id": {
+      "$oid": "03f2cd3b23b71e13dccc8cf1"
+    },
+    "host_id": {
+      "$oid": "1a46cbacabee87a43c7f868e"
+    },
+    "title": "Session 9",
+    "starts_at": {
+      "$date": "2026-10-13T14:58:53Z"
+    },
+    "capacity": 309
+  },
+  {
+    "_id": {
+      "$oid": "2134287dc78061a72a50e104"
+    },
+    "event_id": {
+      "$oid": "dc755c2741ac1406fac88f75"
+    },
+    "host_id": {
+      "$oid": "af7e88e15cff9b4cc7e71a23"
+    },
+    "title": "Session 10",
+    "starts_at": {
+      "$date": "2026-01-18T18:54:09Z"
+    },
+    "capacity": 517
+  },
+  {
+    "_id": {
+      "$oid": "0a3088b3e4dd16a6cfeb6a21"
+    },
+    "event_id": {
+      "$oid": "cefa0664e6be20968d1b61a2"
+    },
+    "host_id": {
+      "$oid": "4d903e49dfa8625b531cb5dc"
+    },
+    "title": "Session 11",
+    "starts_at": {
+      "$date": "2026-09-03T16:49:55Z"
+    },
+    "capacity": 122
+  },
+  {
+    "_id": {
+      "$oid": "aef397e7d3a8ad4e33f71bd2"
+    },
+    "event_id": {
+      "$oid": "0756e36e60f959d2de4c74b9"
+    },
+    "host_id": {
+      "$oid": "b0bf93c0d6c918d20d4174b6"
+    },
+    "title": "Session 12",
+    "starts_at": {
+      "$date": "2026-08-26T09:02:17Z"
+    },
+    "capacity": 369
+  },
+  {
+    "_id": {
+      "$oid": "85a3d9d5838f4e97aa865f10"
+    },
+    "event_id": {
+      "$oid": "a3aa0f3335e084a4429678e2"
+    },
+    "host_id": {
+      "$oid": "0dd57ff39454d5365ac57b57"
+    },
+    "title": "Session 13",
+    "starts_at": {
+      "$date": "2026-07-13T01:42:47Z"
+    },
+    "capacity": 1238
+  },
+  {
+    "_id": {
+      "$oid": "43bf96ccc5d4999df0707738"
+    },
+    "event_id": {
+      "$oid": "4b815d753c6c7cf9d75576bf"
+    },
+    "host_id": {
+      "$oid": "1fb7a8b18d5c9eead023a6ff"
+    },
+    "title": "Session 14",
+    "starts_at": {
+      "$date": "2026-06-15T12:34:43Z"
+    },
+    "capacity": 710
+  },
+  {
+    "_id": {
+      "$oid": "96d7bfcfd746fdd5f3fb70fb"
+    },
+    "event_id": {
+      "$oid": "0c4bd1eb68a701e995235d2d"
+    },
+    "host_id": {
+      "$oid": "94bd158b41bd3986550b717e"
+    },
+    "title": "Session 15",
+    "starts_at": {
+      "$date": "2026-02-16T21:57:37Z"
+    },
+    "capacity": 1421
+  },
+  {
+    "_id": {
+      "$oid": "e6927293301bbf8b1e052823"
+    },
+    "event_id": {
+      "$oid": "89509b34d91af8b188a88caf"
+    },
+    "host_id": {
+      "$oid": "a8f95de2c937121639ded410"
+    },
+    "title": "Session 16",
+    "starts_at": {
+      "$date": "2026-10-24T19:07:12Z"
+    },
+    "capacity": 113
+  },
+  {
+    "_id": {
+      "$oid": "616fd497bd10672c9592e355"
+    },
+    "event_id": {
+      "$oid": "4b815d753c6c7cf9d75576bf"
+    },
+    "host_id": {
+      "$oid": "e91b7d2780088929c4eb4b2e"
+    },
+    "title": "Session 17",
+    "starts_at": {
+      "$date": "2026-04-17T08:52:16Z"
+    },
+    "capacity": 309
+  },
+  {
+    "_id": {
+      "$oid": "7acdeec1df8d476a6761052b"
+    },
+    "event_id": {
+      "$oid": "654b03390747ed8c8e71b0a4"
+    },
+    "host_id": {
+      "$oid": "257d2693fcd03a620b454c6c"
+    },
+    "title": "Session 18",
+    "starts_at": {
+      "$date": "2026-03-06T01:58:06Z"
+    },
+    "capacity": 918
+  },
+  {
+    "_id": {
+      "$oid": "237e5f3e4512f9ec9405fd94"
+    },
+    "event_id": {
+      "$oid": "e2f998cd7079f8e92711cab6"
+    },
+    "host_id": {
+      "$oid": "b304e6d9e0e1ea1fd0e3f948"
+    },
+    "title": "Session 19",
+    "starts_at": {
+      "$date": "2026-02-08T19:46:04Z"
+    },
+    "capacity": 1640
+  },
+  {
+    "_id": {
+      "$oid": "4906edd89981d7a172f7c89c"
+    },
+    "event_id": {
+      "$oid": "f8048f6901482c094623a08e"
+    },
+    "host_id": {
+      "$oid": "855152c9da4a03fdd48df381"
+    },
+    "title": "Session 20",
+    "starts_at": {
+      "$date": "2026-01-07T01:41:06Z"
+    },
+    "capacity": 1821
+  },
+  {
+    "_id": {
+      "$oid": "8fe6a97ca33caa144720a001"
+    },
+    "event_id": {
+      "$oid": "96d049114df787030f931e43"
+    },
+    "host_id": {
+      "$oid": "820a18cd18072615650022ba"
+    },
+    "title": "Session 21",
+    "starts_at": {
+      "$date": "2026-02-04T14:51:23Z"
+    },
+    "capacity": 1467
+  },
+  {
+    "_id": {
+      "$oid": "a177d9a637b9fe97e2de0ce3"
+    },
+    "event_id": {
+      "$oid": "2af8efde2975afdaab6a9926"
+    },
+    "host_id": {
+      "$oid": "9584e65e51a81b50f153f769"
+    },
+    "title": "Session 22",
+    "starts_at": {
+      "$date": "2026-09-27T07:55:16Z"
+    },
+    "capacity": 1673
+  },
+  {
+    "_id": {
+      "$oid": "8249d0ca7dabc6c507f4db79"
+    },
+    "event_id": {
+      "$oid": "83c331d694f9edfc437376cf"
+    },
+    "host_id": {
+      "$oid": "678cf7aa23ddf0580072a4b5"
+    },
+    "title": "Session 23",
+    "starts_at": {
+      "$date": "2026-02-25T13:40:31Z"
+    },
+    "capacity": 1330
+  },
+  {
+    "_id": {
+      "$oid": "68f65c454f05e98510ab4e73"
+    },
+    "event_id": {
+      "$oid": "6d5457dc27755c50d5653db6"
+    },
+    "host_id": {
+      "$oid": "a1fa48b0f875560fd9f57728"
+    },
+    "title": "Session 24",
+    "starts_at": {
+      "$date": "2026-03-09T18:54:50Z"
+    },
+    "capacity": 1270
+  },
+  {
+    "_id": {
+      "$oid": "e78411b1348ba109b247a598"
+    },
+    "event_id": {
+      "$oid": "489d9606e1defa349da8bb2b"
+    },
+    "host_id": {
+      "$oid": "d6c805d1938c2ec993659764"
+    },
+    "title": "Session 25",
+    "starts_at": {
+      "$date": "2026-08-26T16:43:03Z"
+    },
+    "capacity": 1966
+  },
+  {
+    "_id": {
+      "$oid": "848e8816c6a18fa0c76d94d3"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "host_id": {
+      "$oid": "6e3b09c3f2e4593f41e32aae"
+    },
+    "title": "Session 26",
+    "starts_at": {
+      "$date": "2026-06-12T15:22:02Z"
+    },
+    "capacity": 29
+  },
+  {
+    "_id": {
+      "$oid": "e51bc68e8ad6523cde8b2031"
+    },
+    "event_id": {
+      "$oid": "9330bc3d0f1d3b4407e19f88"
+    },
+    "host_id": {
+      "$oid": "663a761d4b23c80572dc63d9"
+    },
+    "title": "Session 27",
+    "starts_at": {
+      "$date": "2026-02-07T03:50:17Z"
+    },
+    "capacity": 1287
+  },
+  {
+    "_id": {
+      "$oid": "5790a55c4ef1dbdcc94cd9c2"
+    },
+    "event_id": {
+      "$oid": "df66617cf3885d73017d0e54"
+    },
+    "host_id": {
+      "$oid": "e488c9a382247996d622952e"
+    },
+    "title": "Session 28",
+    "starts_at": {
+      "$date": "2026-06-30T06:48:24Z"
+    },
+    "capacity": 1597
+  },
+  {
+    "_id": {
+      "$oid": "e6f55fa031aac9a8b19c4635"
+    },
+    "event_id": {
+      "$oid": "0b17a46b7d4bc0c9dc2d08e3"
+    },
+    "host_id": {
+      "$oid": "60a5d797ccf6937c5327e586"
+    },
+    "title": "Session 29",
+    "starts_at": {
+      "$date": "2026-03-17T05:35:30Z"
+    },
+    "capacity": 250
+  },
+  {
+    "_id": {
+      "$oid": "e3d3eecbc61c332678226caf"
+    },
+    "event_id": {
+      "$oid": "3e83e40deee4902d11a951cb"
+    },
+    "host_id": {
+      "$oid": "4fe505a2aaa7b27d4452bff7"
+    },
+    "title": "Session 30",
+    "starts_at": {
+      "$date": "2026-03-10T11:27:25Z"
+    },
+    "capacity": 347
+  },
+  {
+    "_id": {
+      "$oid": "a1778eabf04c34eccc9f090b"
+    },
+    "event_id": {
+      "$oid": "a37383e6784eeb8b74f6aec2"
+    },
+    "host_id": {
+      "$oid": "f0b0898a62e37efebfe96c0f"
+    },
+    "title": "Session 31",
+    "starts_at": {
+      "$date": "2026-04-21T16:59:38Z"
+    },
+    "capacity": 449
+  },
+  {
+    "_id": {
+      "$oid": "1fa4466f7e8e5a402b559455"
+    },
+    "event_id": {
+      "$oid": "c2c6c0541b3f5d5c79b0274b"
+    },
+    "host_id": {
+      "$oid": "60247a6b6721227496f54457"
+    },
+    "title": "Session 32",
+    "starts_at": {
+      "$date": "2026-02-10T13:16:30Z"
+    },
+    "capacity": 1536
+  },
+  {
+    "_id": {
+      "$oid": "42cb6d0d99b6c3ec9c779089"
+    },
+    "event_id": {
+      "$oid": "61b400d749c9ae7d86ab5127"
+    },
+    "host_id": {
+      "$oid": "855152c9da4a03fdd48df381"
+    },
+    "title": "Session 33",
+    "starts_at": {
+      "$date": "2026-01-12T06:54:27Z"
+    },
+    "capacity": 1013
+  },
+  {
+    "_id": {
+      "$oid": "e7bad0830171b61d06d92312"
+    },
+    "event_id": {
+      "$oid": "57f64f8158029e658c37aaa2"
+    },
+    "host_id": {
+      "$oid": "ffc7d1395523cb4c1a5a1daf"
+    },
+    "title": "Session 34",
+    "starts_at": {
+      "$date": "2026-08-19T04:25:35Z"
+    },
+    "capacity": 1207
+  },
+  {
+    "_id": {
+      "$oid": "edeb725361ed476b175fe132"
+    },
+    "event_id": {
+      "$oid": "6138f782261001b81f74219e"
+    },
+    "host_id": {
+      "$oid": "85467927cdcdd32badb7a2a8"
+    },
+    "title": "Session 35",
+    "starts_at": {
+      "$date": "2026-02-12T18:30:45Z"
+    },
+    "capacity": 687
+  },
+  {
+    "_id": {
+      "$oid": "e7ec4f3a3dbb1a19fac9b33c"
+    },
+    "event_id": {
+      "$oid": "6472c99face7e1b6f56a634a"
+    },
+    "host_id": {
+      "$oid": "c1cb0343851264c6a659a242"
+    },
+    "title": "Session 36",
+    "starts_at": {
+      "$date": "2026-05-26T20:12:55Z"
+    },
+    "capacity": 1845
+  },
+  {
+    "_id": {
+      "$oid": "dd5a7d38e6d7d21245d19278"
+    },
+    "event_id": {
+      "$oid": "9ac3e307bb415779acd00428"
+    },
+    "host_id": {
+      "$oid": "60a5d797ccf6937c5327e586"
+    },
+    "title": "Session 37",
+    "starts_at": {
+      "$date": "2026-06-19T06:33:24Z"
+    },
+    "capacity": 316
+  },
+  {
+    "_id": {
+      "$oid": "9b9956378c028aed5cd6039c"
+    },
+    "event_id": {
+      "$oid": "c2c6c0541b3f5d5c79b0274b"
+    },
+    "host_id": {
+      "$oid": "820a18cd18072615650022ba"
+    },
+    "title": "Session 38",
+    "starts_at": {
+      "$date": "2026-05-31T10:10:48Z"
+    },
+    "capacity": 784
+  },
+  {
+    "_id": {
+      "$oid": "b169eb2213762e75133446b8"
+    },
+    "event_id": {
+      "$oid": "b9782b6b946033f7e8781789"
+    },
+    "host_id": {
+      "$oid": "e3356483ce43596aaebef074"
+    },
+    "title": "Session 39",
+    "starts_at": {
+      "$date": "2026-04-15T17:44:06Z"
+    },
+    "capacity": 434
+  },
+  {
+    "_id": {
+      "$oid": "91f9fc555ef39020f8593708"
+    },
+    "event_id": {
+      "$oid": "3f79adfb208df83c010d796b"
+    },
+    "host_id": {
+      "$oid": "6bcdf943e5f191f750cfd4a7"
+    },
+    "title": "Session 40",
+    "starts_at": {
+      "$date": "2026-02-23T00:17:10Z"
+    },
+    "capacity": 247
+  },
+  {
+    "_id": {
+      "$oid": "fcd205da6d412d77af6d6575"
+    },
+    "event_id": {
+      "$oid": "eb66d4e4184a65d7b1daad88"
+    },
+    "host_id": {
+      "$oid": "392537fdee73bed0490f048b"
+    },
+    "title": "Session 41",
+    "starts_at": {
+      "$date": "2026-10-23T06:52:42Z"
+    },
+    "capacity": 723
+  },
+  {
+    "_id": {
+      "$oid": "b6524838d2b2ebe275b48f4b"
+    },
+    "event_id": {
+      "$oid": "bf0e17f8f627952af9ff71e2"
+    },
+    "host_id": {
+      "$oid": "f1a4e739724cfa841e5913ae"
+    },
+    "title": "Session 42",
+    "starts_at": {
+      "$date": "2026-03-07T23:54:48Z"
+    },
+    "capacity": 1203
+  },
+  {
+    "_id": {
+      "$oid": "87d25af8b064818d288be1da"
+    },
+    "event_id": {
+      "$oid": "c97deed9049f3786d4f01be1"
+    },
+    "host_id": {
+      "$oid": "69c1347691a0b073f6a0a009"
+    },
+    "title": "Session 43",
+    "starts_at": {
+      "$date": "2026-06-09T21:17:10Z"
+    },
+    "capacity": 1775
+  },
+  {
+    "_id": {
+      "$oid": "8fa39285ca163d7db413b9dc"
+    },
+    "event_id": {
+      "$oid": "ae22bbe31c5e03e1a5cbdc54"
+    },
+    "host_id": {
+      "$oid": "7bcc39478718d8b139b9b3ef"
+    },
+    "title": "Session 44",
+    "starts_at": {
+      "$date": "2026-07-03T21:14:14Z"
+    },
+    "capacity": 1734
+  },
+  {
+    "_id": {
+      "$oid": "66a1777621be77475786b603"
+    },
+    "event_id": {
+      "$oid": "18614fbda1b1d78f714066dd"
+    },
+    "host_id": {
+      "$oid": "16a6c818ef77f40c63554b4a"
+    },
+    "title": "Session 45",
+    "starts_at": {
+      "$date": "2026-04-07T05:57:23Z"
+    },
+    "capacity": 690
+  },
+  {
+    "_id": {
+      "$oid": "8aec2a6f88f35794bca3ef38"
+    },
+    "event_id": {
+      "$oid": "1f4ded3c488cc858a13b7dfb"
+    },
+    "host_id": {
+      "$oid": "b2a82173cadb47432b573c59"
+    },
+    "title": "Session 46",
+    "starts_at": {
+      "$date": "2026-01-02T23:19:35Z"
+    },
+    "capacity": 875
+  },
+  {
+    "_id": {
+      "$oid": "7757edfaf346520b1949410a"
+    },
+    "event_id": {
+      "$oid": "9342aa896cdf28d4c6f4e6b3"
+    },
+    "host_id": {
+      "$oid": "ee55d27f203ea123964f22a2"
+    },
+    "title": "Session 47",
+    "starts_at": {
+      "$date": "2026-01-14T01:21:58Z"
+    },
+    "capacity": 891
+  },
+  {
+    "_id": {
+      "$oid": "fa97f7877c2af2643365b17a"
+    },
+    "event_id": {
+      "$oid": "b20ae7ae75da396de2173d2c"
+    },
+    "host_id": {
+      "$oid": "0a63ba79487c6645347ceb0b"
+    },
+    "title": "Session 48",
+    "starts_at": {
+      "$date": "2026-07-12T08:23:28Z"
+    },
+    "capacity": 512
+  },
+  {
+    "_id": {
+      "$oid": "647c45156000f98eedc3c9c0"
+    },
+    "event_id": {
+      "$oid": "d50e564fc5c13a144adde482"
+    },
+    "host_id": {
+      "$oid": "3ed3108f10658e372894b97a"
+    },
+    "title": "Session 49",
+    "starts_at": {
+      "$date": "2026-03-26T15:58:03Z"
+    },
+    "capacity": 291
+  },
+  {
+    "_id": {
+      "$oid": "8879c05be2ebb84b6431333d"
+    },
+    "event_id": {
+      "$oid": "971a4b5f0664b0af182e5ba1"
+    },
+    "host_id": {
+      "$oid": "1540fd9a098b216e6dc26319"
+    },
+    "title": "Session 50",
+    "starts_at": {
+      "$date": "2026-07-06T07:54:04Z"
+    },
+    "capacity": 1390
+  },
+  {
+    "_id": {
+      "$oid": "96c5094e03e96b2953c30bb4"
+    },
+    "event_id": {
+      "$oid": "ce9fbae28ded28529ca2a161"
+    },
+    "host_id": {
+      "$oid": "3bf161fd11f0d66cbdf6371a"
+    },
+    "title": "Session 51",
+    "starts_at": {
+      "$date": "2026-10-18T05:13:00Z"
+    },
+    "capacity": 1215
+  },
+  {
+    "_id": {
+      "$oid": "1ef63f0641b6f6f94c727074"
+    },
+    "event_id": {
+      "$oid": "5a041072c33b9f7ccfdc390b"
+    },
+    "host_id": {
+      "$oid": "18af366a5c3ea20dc9017e65"
+    },
+    "title": "Session 52",
+    "starts_at": {
+      "$date": "2026-10-01T01:41:31Z"
+    },
+    "capacity": 850
+  },
+  {
+    "_id": {
+      "$oid": "819a582f3c2e34cacb041edf"
+    },
+    "event_id": {
+      "$oid": "654b03390747ed8c8e71b0a4"
+    },
+    "host_id": {
+      "$oid": "a856ec9af58dddc49945269d"
+    },
+    "title": "Session 53",
+    "starts_at": {
+      "$date": "2026-10-01T08:50:33Z"
+    },
+    "capacity": 1317
+  },
+  {
+    "_id": {
+      "$oid": "295e5900800942dcf40f97a0"
+    },
+    "event_id": {
+      "$oid": "03f2cd3b23b71e13dccc8cf1"
+    },
+    "host_id": {
+      "$oid": "5f02f23b375ed7d0f8fe98ea"
+    },
+    "title": "Session 54",
+    "starts_at": {
+      "$date": "2026-09-26T06:15:45Z"
+    },
+    "capacity": 701
+  },
+  {
+    "_id": {
+      "$oid": "1b65ea87d1f45f083c52ed4b"
+    },
+    "event_id": {
+      "$oid": "2f3b4508b19cd25ba80564d0"
+    },
+    "host_id": {
+      "$oid": "d133fd74a9f92026a4e3339b"
+    },
+    "title": "Session 55",
+    "starts_at": {
+      "$date": "2026-09-29T02:20:38Z"
+    },
+    "capacity": 1957
+  },
+  {
+    "_id": {
+      "$oid": "9fe1cc9cf906dd8a4f3b4293"
+    },
+    "event_id": {
+      "$oid": "9df54e260a6bf025b74c0c91"
+    },
+    "host_id": {
+      "$oid": "4e0558947474eb7265c35eae"
+    },
+    "title": "Session 56",
+    "starts_at": {
+      "$date": "2026-08-29T23:03:42Z"
+    },
+    "capacity": 1823
+  },
+  {
+    "_id": {
+      "$oid": "0016f05595d15abca87ea7ee"
+    },
+    "event_id": {
+      "$oid": "95fb1e0676bda53bc9b4a28a"
+    },
+    "host_id": {
+      "$oid": "8b75d89c2007570b65342f90"
+    },
+    "title": "Session 57",
+    "starts_at": {
+      "$date": "2026-09-20T00:13:17Z"
+    },
+    "capacity": 765
+  },
+  {
+    "_id": {
+      "$oid": "398552e39634330db04d681c"
+    },
+    "event_id": {
+      "$oid": "1bdf005d721b46b7ce2ad973"
+    },
+    "host_id": {
+      "$oid": "8d41132e625adbc45277ab22"
+    },
+    "title": "Session 58",
+    "starts_at": {
+      "$date": "2026-06-30T17:24:11Z"
+    },
+    "capacity": 1287
+  },
+  {
+    "_id": {
+      "$oid": "91bd760a0d12965d9b8dce5d"
+    },
+    "event_id": {
+      "$oid": "f372224cebf6cf3c3bf28d18"
+    },
+    "host_id": {
+      "$oid": "9d540f7c68f0f322c0f0f331"
+    },
+    "title": "Session 59",
+    "starts_at": {
+      "$date": "2026-10-01T17:53:55Z"
+    },
+    "capacity": 157
+  },
+  {
+    "_id": {
+      "$oid": "95d98d8f431e97b5780b09c6"
+    },
+    "event_id": {
+      "$oid": "63e26d8e940eb965756c538d"
+    },
+    "host_id": {
+      "$oid": "18af366a5c3ea20dc9017e65"
+    },
+    "title": "Session 60",
+    "starts_at": {
+      "$date": "2026-05-11T01:46:15Z"
+    },
+    "capacity": 508
+  },
+  {
+    "_id": {
+      "$oid": "5971258aaf1d121d676127a6"
+    },
+    "event_id": {
+      "$oid": "8cbada6e64deff5079f75204"
+    },
+    "host_id": {
+      "$oid": "44be114a92cc9e9248987044"
+    },
+    "title": "Session 61",
+    "starts_at": {
+      "$date": "2026-09-30T22:58:38Z"
+    },
+    "capacity": 449
+  },
+  {
+    "_id": {
+      "$oid": "73facfc04a6ab9be286bc9c2"
+    },
+    "event_id": {
+      "$oid": "7ebbd6e93ba9efd20e513c68"
+    },
+    "host_id": {
+      "$oid": "bfa646ffa16911d6a96fa165"
+    },
+    "title": "Session 62",
+    "starts_at": {
+      "$date": "2026-05-17T23:30:39Z"
+    },
+    "capacity": 1858
+  },
+  {
+    "_id": {
+      "$oid": "6790714400b3e980f35623ae"
+    },
+    "event_id": {
+      "$oid": "0ace2c3306b058440c200cc0"
+    },
+    "host_id": {
+      "$oid": "67ead4d0db51420487b24c5e"
+    },
+    "title": "Session 63",
+    "starts_at": {
+      "$date": "2026-01-22T03:36:14Z"
+    },
+    "capacity": 149
+  },
+  {
+    "_id": {
+      "$oid": "51b9705ff4c460583e2fd173"
+    },
+    "event_id": {
+      "$oid": "9ac3e307bb415779acd00428"
+    },
+    "host_id": {
+      "$oid": "0fc14cff1e59ae8bb3b50f2e"
+    },
+    "title": "Session 64",
+    "starts_at": {
+      "$date": "2026-07-24T13:02:15Z"
+    },
+    "capacity": 1718
+  },
+  {
+    "_id": {
+      "$oid": "b1e2691f7ba85c78241cb7b5"
+    },
+    "event_id": {
+      "$oid": "1d90ddc2c4dd06c636bf292b"
+    },
+    "host_id": {
+      "$oid": "0a63ba79487c6645347ceb0b"
+    },
+    "title": "Session 65",
+    "starts_at": {
+      "$date": "2026-08-30T03:41:07Z"
+    },
+    "capacity": 773
+  },
+  {
+    "_id": {
+      "$oid": "fd7fc6cc2dd05dac337603f2"
+    },
+    "event_id": {
+      "$oid": "169120a39116e9d1d634f464"
+    },
+    "host_id": {
+      "$oid": "3ea014cd7d50f9bf80daedad"
+    },
+    "title": "Session 66",
+    "starts_at": {
+      "$date": "2026-06-27T19:41:46Z"
+    },
+    "capacity": 198
+  },
+  {
+    "_id": {
+      "$oid": "2d0c8614bcc40364afc7dfe5"
+    },
+    "event_id": {
+      "$oid": "e3cf6e16a197674b18efead2"
+    },
+    "host_id": {
+      "$oid": "a79564c674d3899cd242a7eb"
+    },
+    "title": "Session 67",
+    "starts_at": {
+      "$date": "2026-01-30T21:12:03Z"
+    },
+    "capacity": 243
+  },
+  {
+    "_id": {
+      "$oid": "6a1e2e2ae12ea4468aa4ad1c"
+    },
+    "event_id": {
+      "$oid": "cbf7a61a77c5caeff5fb057f"
+    },
+    "host_id": {
+      "$oid": "4fe505a2aaa7b27d4452bff7"
+    },
+    "title": "Session 68",
+    "starts_at": {
+      "$date": "2026-02-28T10:44:37Z"
+    },
+    "capacity": 1811
+  },
+  {
+    "_id": {
+      "$oid": "b7214a34fac84b854823bdf3"
+    },
+    "event_id": {
+      "$oid": "f54f2023987a95b389dfe702"
+    },
+    "host_id": {
+      "$oid": "12b905ad5c1fa1c54a991ede"
+    },
+    "title": "Session 69",
+    "starts_at": {
+      "$date": "2026-06-11T18:24:10Z"
+    },
+    "capacity": 1417
+  },
+  {
+    "_id": {
+      "$oid": "207b9b8a724c85eea78bcc21"
+    },
+    "event_id": {
+      "$oid": "3e83e40deee4902d11a951cb"
+    },
+    "host_id": {
+      "$oid": "aae0a55fb7db746a3763b2b3"
+    },
+    "title": "Session 70",
+    "starts_at": {
+      "$date": "2026-06-13T03:53:42Z"
+    },
+    "capacity": 929
+  },
+  {
+    "_id": {
+      "$oid": "5f83dabc290a0aa520dd7f05"
+    },
+    "event_id": {
+      "$oid": "1d90ddc2c4dd06c636bf292b"
+    },
+    "host_id": {
+      "$oid": "3ea014cd7d50f9bf80daedad"
+    },
+    "title": "Session 71",
+    "starts_at": {
+      "$date": "2026-01-25T10:43:55Z"
+    },
+    "capacity": 65
+  },
+  {
+    "_id": {
+      "$oid": "20df2ddf75284fcd1eda793b"
+    },
+    "event_id": {
+      "$oid": "cf078fc72e1fff820c5c3613"
+    },
+    "host_id": {
+      "$oid": "150fba9a932d2ab434f95a34"
+    },
+    "title": "Session 72",
+    "starts_at": {
+      "$date": "2026-08-13T17:55:04Z"
+    },
+    "capacity": 722
+  },
+  {
+    "_id": {
+      "$oid": "92ebdfa7f49c63a55e526dc9"
+    },
+    "event_id": {
+      "$oid": "c6d36b7ff081da32ec8ae79b"
+    },
+    "host_id": {
+      "$oid": "1cfc5b25b3463210a91ace2a"
+    },
+    "title": "Session 73",
+    "starts_at": {
+      "$date": "2026-08-19T10:29:25Z"
+    },
+    "capacity": 1383
+  },
+  {
+    "_id": {
+      "$oid": "c2a665b25cf9b8873d4687d7"
+    },
+    "event_id": {
+      "$oid": "807d61779d32aeb5f4a2ffef"
+    },
+    "host_id": {
+      "$oid": "f4958f3dc0fb1291aea8abd5"
+    },
+    "title": "Session 74",
+    "starts_at": {
+      "$date": "2026-04-29T02:15:10Z"
+    },
+    "capacity": 1181
+  },
+  {
+    "_id": {
+      "$oid": "f6c0c721c8cdf5e549ba12ca"
+    },
+    "event_id": {
+      "$oid": "8ffb564ceb7ecef2bfb0734a"
+    },
+    "host_id": {
+      "$oid": "392537fdee73bed0490f048b"
+    },
+    "title": "Session 75",
+    "starts_at": {
+      "$date": "2026-04-11T23:26:42Z"
+    },
+    "capacity": 484
+  },
+  {
+    "_id": {
+      "$oid": "575bf77b6cfd345f185f81f8"
+    },
+    "event_id": {
+      "$oid": "6cdc2b2e7fb068c7620fb014"
+    },
+    "host_id": {
+      "$oid": "b3b522c1aca42a9e033cbd0c"
+    },
+    "title": "Session 76",
+    "starts_at": {
+      "$date": "2026-02-27T14:36:48Z"
+    },
+    "capacity": 743
+  },
+  {
+    "_id": {
+      "$oid": "c042cd48ec99b774706ecaf4"
+    },
+    "event_id": {
+      "$oid": "e50d3bfc18d2179d6d78aae4"
+    },
+    "host_id": {
+      "$oid": "af7e88e15cff9b4cc7e71a23"
+    },
+    "title": "Session 77",
+    "starts_at": {
+      "$date": "2026-03-04T10:40:13Z"
+    },
+    "capacity": 1477
+  },
+  {
+    "_id": {
+      "$oid": "b4830a8993eb05496cefa92e"
+    },
+    "event_id": {
+      "$oid": "f372224cebf6cf3c3bf28d18"
+    },
+    "host_id": {
+      "$oid": "3229649de626525a3f9e953d"
+    },
+    "title": "Session 78",
+    "starts_at": {
+      "$date": "2026-03-04T15:00:10Z"
+    },
+    "capacity": 507
+  },
+  {
+    "_id": {
+      "$oid": "6d4bee1dcae6880ae9e867fe"
+    },
+    "event_id": {
+      "$oid": "0e3550a703f60bd6fecb0d05"
+    },
+    "host_id": {
+      "$oid": "8e368acf4f34d4bc222e8296"
+    },
+    "title": "Session 79",
+    "starts_at": {
+      "$date": "2026-02-19T02:49:06Z"
+    },
+    "capacity": 922
+  },
+  {
+    "_id": {
+      "$oid": "c70baa426bd5a25e182b3b2f"
+    },
+    "event_id": {
+      "$oid": "6d1fcbea1f7c9bdf1a462a03"
+    },
+    "host_id": {
+      "$oid": "5b07bd68f04748af5dbfe17d"
+    },
+    "title": "Session 80",
+    "starts_at": {
+      "$date": "2026-10-02T14:58:12Z"
+    },
+    "capacity": 91
+  },
+  {
+    "_id": {
+      "$oid": "2fb361aafa392351dbaf5ffa"
+    },
+    "event_id": {
+      "$oid": "1eb980f4fcbe2e9fb7ecaf44"
+    },
+    "host_id": {
+      "$oid": "7ffdd53cba3e184d0574311f"
+    },
+    "title": "Session 81",
+    "starts_at": {
+      "$date": "2026-05-25T19:49:08Z"
+    },
+    "capacity": 938
+  },
+  {
+    "_id": {
+      "$oid": "6bb2348a651eb8f930ff9f29"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "host_id": {
+      "$oid": "5c6d2f0bb6072e69e9b9425d"
+    },
+    "title": "Session 82",
+    "starts_at": {
+      "$date": "2026-01-10T16:19:11Z"
+    },
+    "capacity": 848
+  },
+  {
+    "_id": {
+      "$oid": "56885aee6fc9d97f599bbdc4"
+    },
+    "event_id": {
+      "$oid": "4b3c4a08ffe89c2ed624369a"
+    },
+    "host_id": {
+      "$oid": "f4958f3dc0fb1291aea8abd5"
+    },
+    "title": "Session 83",
+    "starts_at": {
+      "$date": "2026-05-05T08:38:50Z"
+    },
+    "capacity": 339
+  },
+  {
+    "_id": {
+      "$oid": "6d6e1901d3c25bf8ce010ebd"
+    },
+    "event_id": {
+      "$oid": "df66617cf3885d73017d0e54"
+    },
+    "host_id": {
+      "$oid": "4a48ddc1b50473310d3ced2c"
+    },
+    "title": "Session 84",
+    "starts_at": {
+      "$date": "2026-09-09T08:45:03Z"
+    },
+    "capacity": 1464
+  },
+  {
+    "_id": {
+      "$oid": "789da94bad35527949c75ee5"
+    },
+    "event_id": {
+      "$oid": "88e73b505b866ea295fad90e"
+    },
+    "host_id": {
+      "$oid": "b2a82173cadb47432b573c59"
+    },
+    "title": "Session 85",
+    "starts_at": {
+      "$date": "2026-09-16T23:50:39Z"
+    },
+    "capacity": 321
+  },
+  {
+    "_id": {
+      "$oid": "3d06b1cc2d03b39060d881ba"
+    },
+    "event_id": {
+      "$oid": "d234a5434d0a4c2111a23229"
+    },
+    "host_id": {
+      "$oid": "ce73ed02b925f54210cb57a7"
+    },
+    "title": "Session 86",
+    "starts_at": {
+      "$date": "2026-09-25T15:18:55Z"
+    },
+    "capacity": 250
+  },
+  {
+    "_id": {
+      "$oid": "14cb4cbb94839e7a82d571e6"
+    },
+    "event_id": {
+      "$oid": "e2f998cd7079f8e92711cab6"
+    },
+    "host_id": {
+      "$oid": "ef46fa5f515f7b39864c3707"
+    },
+    "title": "Session 87",
+    "starts_at": {
+      "$date": "2026-09-21T07:29:44Z"
+    },
+    "capacity": 1148
+  },
+  {
+    "_id": {
+      "$oid": "9d97eb1db679de4e0a015906"
+    },
+    "event_id": {
+      "$oid": "0c4bd1eb68a701e995235d2d"
+    },
+    "host_id": {
+      "$oid": "af7e88e15cff9b4cc7e71a23"
+    },
+    "title": "Session 88",
+    "starts_at": {
+      "$date": "2026-03-27T13:56:55Z"
+    },
+    "capacity": 933
+  },
+  {
+    "_id": {
+      "$oid": "ca247e5be9d7ac17cac08c53"
+    },
+    "event_id": {
+      "$oid": "95fb1e0676bda53bc9b4a28a"
+    },
+    "host_id": {
+      "$oid": "80da354e8c5fdab9e8960eb3"
+    },
+    "title": "Session 89",
+    "starts_at": {
+      "$date": "2026-09-07T01:28:01Z"
+    },
+    "capacity": 419
+  },
+  {
+    "_id": {
+      "$oid": "46c35b95425ec4866e6bde38"
+    },
+    "event_id": {
+      "$oid": "33ef464b3604b9765827e9d9"
+    },
+    "host_id": {
+      "$oid": "d9ae8a878c6ef05d348fe565"
+    },
+    "title": "Session 90",
+    "starts_at": {
+      "$date": "2026-01-09T18:10:07Z"
+    },
+    "capacity": 191
+  },
+  {
+    "_id": {
+      "$oid": "5763d58962a575d97b8a0972"
+    },
+    "event_id": {
+      "$oid": "8c99161a6a2dcccd971d37cb"
+    },
+    "host_id": {
+      "$oid": "79a2ff1b2e2cdac497108c3f"
+    },
+    "title": "Session 91",
+    "starts_at": {
+      "$date": "2026-06-03T04:17:40Z"
+    },
+    "capacity": 418
+  },
+  {
+    "_id": {
+      "$oid": "50238f7d75935851cf78699a"
+    },
+    "event_id": {
+      "$oid": "95fb1e0676bda53bc9b4a28a"
+    },
+    "host_id": {
+      "$oid": "360192ce4e33e44e3fe228b9"
+    },
+    "title": "Session 92",
+    "starts_at": {
+      "$date": "2026-06-04T09:30:32Z"
+    },
+    "capacity": 322
+  },
+  {
+    "_id": {
+      "$oid": "cb6649b740e792dabfd8796d"
+    },
+    "event_id": {
+      "$oid": "654b03390747ed8c8e71b0a4"
+    },
+    "host_id": {
+      "$oid": "5f02f23b375ed7d0f8fe98ea"
+    },
+    "title": "Session 93",
+    "starts_at": {
+      "$date": "2026-05-25T19:02:17Z"
+    },
+    "capacity": 44
+  },
+  {
+    "_id": {
+      "$oid": "bed8de48f7b04c584c67f259"
+    },
+    "event_id": {
+      "$oid": "be47d7fe3b064022c956bd57"
+    },
+    "host_id": {
+      "$oid": "707217615c2f8e6072d77d8d"
+    },
+    "title": "Session 94",
+    "starts_at": {
+      "$date": "2026-08-06T21:12:24Z"
+    },
+    "capacity": 199
+  },
+  {
+    "_id": {
+      "$oid": "38cc3737fd9854ba252e47e3"
+    },
+    "event_id": {
+      "$oid": "807d61779d32aeb5f4a2ffef"
+    },
+    "host_id": {
+      "$oid": "daf14783c0f6ffe18c904d7f"
+    },
+    "title": "Session 95",
+    "starts_at": {
+      "$date": "2026-06-21T20:26:22Z"
+    },
+    "capacity": 611
+  },
+  {
+    "_id": {
+      "$oid": "f429ee294a9240ce66405eba"
+    },
+    "event_id": {
+      "$oid": "bc547c2500bae1d61a62e10f"
+    },
+    "host_id": {
+      "$oid": "daf14783c0f6ffe18c904d7f"
+    },
+    "title": "Session 96",
+    "starts_at": {
+      "$date": "2026-02-24T04:51:54Z"
+    },
+    "capacity": 1731
+  },
+  {
+    "_id": {
+      "$oid": "c26e519690501299d1340916"
+    },
+    "event_id": {
+      "$oid": "cc7b654b1fe79920454a7e2d"
+    },
+    "host_id": {
+      "$oid": "0dddf2d985435228041f39b6"
+    },
+    "title": "Session 97",
+    "starts_at": {
+      "$date": "2026-04-28T18:19:08Z"
+    },
+    "capacity": 992
+  },
+  {
+    "_id": {
+      "$oid": "79a106fd172c16de1a217a86"
+    },
+    "event_id": {
+      "$oid": "cf078fc72e1fff820c5c3613"
+    },
+    "host_id": {
+      "$oid": "5a52ca920942886749b9a1b5"
+    },
+    "title": "Session 98",
+    "starts_at": {
+      "$date": "2026-08-18T09:31:34Z"
+    },
+    "capacity": 1568
+  },
+  {
+    "_id": {
+      "$oid": "e69e3260fa8ba41626c6b101"
+    },
+    "event_id": {
+      "$oid": "cb2234b38686ede234e798bf"
+    },
+    "host_id": {
+      "$oid": "efbb9929e9ab986433fe98fd"
+    },
+    "title": "Session 99",
+    "starts_at": {
+      "$date": "2026-06-10T23:33:02Z"
+    },
+    "capacity": 378
+  },
+  {
+    "_id": {
+      "$oid": "f9d0498e7c7e4d767fbfd2b5"
+    },
+    "event_id": {
+      "$oid": "b31f9652077fee224a01d2f9"
+    },
+    "host_id": {
+      "$oid": "c1cb0343851264c6a659a242"
+    },
+    "title": "Session 100",
+    "starts_at": {
+      "$date": "2026-03-14T05:42:19Z"
+    },
+    "capacity": 1724
+  },
+  {
+    "_id": {
+      "$oid": "fba5bb6119421a4a0839ca8d"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "host_id": {
+      "$oid": "848f17a2ae8fc8f8ce24d907"
+    },
+    "title": "Session 101",
+    "starts_at": {
+      "$date": "2026-04-28T06:46:40Z"
+    },
+    "capacity": 1729
+  },
+  {
+    "_id": {
+      "$oid": "4535d0953455cd4d885e7d7e"
+    },
+    "event_id": {
+      "$oid": "5a041072c33b9f7ccfdc390b"
+    },
+    "host_id": {
+      "$oid": "88fa4aef7cca96b5b26bb839"
+    },
+    "title": "Session 102",
+    "starts_at": {
+      "$date": "2026-01-11T10:10:01Z"
+    },
+    "capacity": 1640
+  },
+  {
+    "_id": {
+      "$oid": "6e58a000671d6e272ccd3e43"
+    },
+    "event_id": {
+      "$oid": "48794ed58cd4f187bea2c930"
+    },
+    "host_id": {
+      "$oid": "67067b27ebad47614d7930b6"
+    },
+    "title": "Session 103",
+    "starts_at": {
+      "$date": "2026-02-18T05:24:46Z"
+    },
+    "capacity": 1359
+  },
+  {
+    "_id": {
+      "$oid": "e74d79aab31a87e40dfda549"
+    },
+    "event_id": {
+      "$oid": "ff26c2c2bc412c5a8698f18f"
+    },
+    "host_id": {
+      "$oid": "820a18cd18072615650022ba"
+    },
+    "title": "Session 104",
+    "starts_at": {
+      "$date": "2026-07-11T00:42:52Z"
+    },
+    "capacity": 1877
+  },
+  {
+    "_id": {
+      "$oid": "b87d16b065af10a519f4a73e"
+    },
+    "event_id": {
+      "$oid": "5348c355bd9e9ece0a37e86d"
+    },
+    "host_id": {
+      "$oid": "e91b7d2780088929c4eb4b2e"
+    },
+    "title": "Session 105",
+    "starts_at": {
+      "$date": "2026-10-24T23:41:30Z"
+    },
+    "capacity": 587
+  },
+  {
+    "_id": {
+      "$oid": "198a387eab9a8cfedee67af8"
+    },
+    "event_id": {
+      "$oid": "4802d7f6301976218a129d3c"
+    },
+    "host_id": {
+      "$oid": "9675f393e59f6e2167b0ee90"
+    },
+    "title": "Session 106",
+    "starts_at": {
+      "$date": "2026-10-17T13:10:29Z"
+    },
+    "capacity": 760
+  },
+  {
+    "_id": {
+      "$oid": "e0b9c094dd1f017b007fc990"
+    },
+    "event_id": {
+      "$oid": "5bc5a4b56e3ccba52448245e"
+    },
+    "host_id": {
+      "$oid": "7e9ee8e1e57eb443fff73dba"
+    },
+    "title": "Session 107",
+    "starts_at": {
+      "$date": "2026-09-01T21:20:50Z"
+    },
+    "capacity": 1424
+  },
+  {
+    "_id": {
+      "$oid": "d4cddd79790569f9ea0bbab1"
+    },
+    "event_id": {
+      "$oid": "ef79d45a80a969effd44d7d6"
+    },
+    "host_id": {
+      "$oid": "626c8776857c6aaceb8a16b8"
+    },
+    "title": "Session 108",
+    "starts_at": {
+      "$date": "2026-07-19T01:05:14Z"
+    },
+    "capacity": 1521
+  },
+  {
+    "_id": {
+      "$oid": "2f7b449383d57d045a4664d8"
+    },
+    "event_id": {
+      "$oid": "a7b68adc40eee1460986da42"
+    },
+    "host_id": {
+      "$oid": "cab5b5c186f01f559f212722"
+    },
+    "title": "Session 109",
+    "starts_at": {
+      "$date": "2026-08-14T21:24:46Z"
+    },
+    "capacity": 139
+  },
+  {
+    "_id": {
+      "$oid": "133e6925119fd65134fa0676"
+    },
+    "event_id": {
+      "$oid": "af2de7f5606e911231a5a35f"
+    },
+    "host_id": {
+      "$oid": "79d4237d87f34717de9c1de6"
+    },
+    "title": "Session 110",
+    "starts_at": {
+      "$date": "2026-03-05T10:08:55Z"
+    },
+    "capacity": 128
+  },
+  {
+    "_id": {
+      "$oid": "6bb9cd452c35755c0b45656b"
+    },
+    "event_id": {
+      "$oid": "7178e91c1a5b39e3e5ec4969"
+    },
+    "host_id": {
+      "$oid": "b3b522c1aca42a9e033cbd0c"
+    },
+    "title": "Session 111",
+    "starts_at": {
+      "$date": "2026-04-23T13:39:20Z"
+    },
+    "capacity": 617
+  },
+  {
+    "_id": {
+      "$oid": "7eac9487dbff91a3fd78b2ef"
+    },
+    "event_id": {
+      "$oid": "e3e19d762b8fd743ca453cda"
+    },
+    "host_id": {
+      "$oid": "8b75d89c2007570b65342f90"
+    },
+    "title": "Session 112",
+    "starts_at": {
+      "$date": "2026-03-17T06:29:06Z"
+    },
+    "capacity": 1589
+  },
+  {
+    "_id": {
+      "$oid": "2392c6a0d94ee92ee6aec2c3"
+    },
+    "event_id": {
+      "$oid": "12f95d1f5725ee0a3c4e39f1"
+    },
+    "host_id": {
+      "$oid": "9675f393e59f6e2167b0ee90"
+    },
+    "title": "Session 113",
+    "starts_at": {
+      "$date": "2026-10-20T07:00:22Z"
+    },
+    "capacity": 362
+  },
+  {
+    "_id": {
+      "$oid": "4cbb308bf35c9652ff6e58df"
+    },
+    "event_id": {
+      "$oid": "309e70c5484ae488ddc2859f"
+    },
+    "host_id": {
+      "$oid": "9e1d37adb18e0e8b4da33361"
+    },
+    "title": "Session 114",
+    "starts_at": {
+      "$date": "2026-04-16T10:10:51Z"
+    },
+    "capacity": 1423
+  },
+  {
+    "_id": {
+      "$oid": "a6ffadb2527c37b05d49ce5c"
+    },
+    "event_id": {
+      "$oid": "0756e36e60f959d2de4c74b9"
+    },
+    "host_id": {
+      "$oid": "f8bcbb54d342528f378b266d"
+    },
+    "title": "Session 115",
+    "starts_at": {
+      "$date": "2026-08-14T06:25:35Z"
+    },
+    "capacity": 740
+  },
+  {
+    "_id": {
+      "$oid": "86c2c4d2cbabca24fd424d03"
+    },
+    "event_id": {
+      "$oid": "b31f9652077fee224a01d2f9"
+    },
+    "host_id": {
+      "$oid": "0da8d88ed4d89c944cc60ab0"
+    },
+    "title": "Session 116",
+    "starts_at": {
+      "$date": "2026-04-20T07:00:13Z"
+    },
+    "capacity": 783
+  },
+  {
+    "_id": {
+      "$oid": "68f35fc7a057227cc1787869"
+    },
+    "event_id": {
+      "$oid": "a7920d5097050e6d7cf810bd"
+    },
+    "host_id": {
+      "$oid": "cab5b5c186f01f559f212722"
+    },
+    "title": "Session 117",
+    "starts_at": {
+      "$date": "2026-02-09T18:36:13Z"
+    },
+    "capacity": 466
+  },
+  {
+    "_id": {
+      "$oid": "2fe9902786b3dd80fde49a38"
+    },
+    "event_id": {
+      "$oid": "493c6e438a03eb391fcb4ad6"
+    },
+    "host_id": {
+      "$oid": "9d540f7c68f0f322c0f0f331"
+    },
+    "title": "Session 118",
+    "starts_at": {
+      "$date": "2026-08-27T05:34:00Z"
+    },
+    "capacity": 1432
+  },
+  {
+    "_id": {
+      "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+    },
+    "event_id": {
+      "$oid": "0d34eb47bdd5ff0ec8f003cf"
+    },
+    "host_id": {
+      "$oid": "9584e65e51a81b50f153f769"
+    },
+    "title": "Session 119",
+    "starts_at": {
+      "$date": "2026-06-28T20:05:25Z"
+    },
+    "capacity": 1896
+  },
+  {
+    "_id": {
+      "$oid": "ccf88e131f3fd71d31cf9fd1"
+    },
+    "event_id": {
+      "$oid": "863989b791026e2da03735eb"
+    },
+    "host_id": {
+      "$oid": "1540fd9a098b216e6dc26319"
+    },
+    "title": "Session 120",
+    "starts_at": {
+      "$date": "2026-07-06T05:26:01Z"
+    },
+    "capacity": 733
+  },
+  {
+    "_id": {
+      "$oid": "5947c34ffab2e8b0224bd15c"
+    },
+    "event_id": {
+      "$oid": "9dad30a6067c3951ca8b982c"
+    },
+    "host_id": {
+      "$oid": "ff9a3a14eb4e805f548a94f5"
+    },
+    "title": "Session 121",
+    "starts_at": {
+      "$date": "2026-08-21T02:29:20Z"
+    },
+    "capacity": 1091
+  },
+  {
+    "_id": {
+      "$oid": "b09a7ac36d3959f815459057"
+    },
+    "event_id": {
+      "$oid": "2f7dd7b82964f2ec9793dfba"
+    },
+    "host_id": {
+      "$oid": "4124a2499c708ff4bbf6d1b6"
+    },
+    "title": "Session 122",
+    "starts_at": {
+      "$date": "2026-01-12T04:03:29Z"
+    },
+    "capacity": 1544
+  },
+  {
+    "_id": {
+      "$oid": "cbed87d0a85d5c1eaa71ec38"
+    },
+    "event_id": {
+      "$oid": "f7fdb709801b1b175f06610e"
+    },
+    "host_id": {
+      "$oid": "fb3cce099aed7049a379daea"
+    },
+    "title": "Session 123",
+    "starts_at": {
+      "$date": "2026-09-25T05:03:51Z"
+    },
+    "capacity": 484
+  },
+  {
+    "_id": {
+      "$oid": "639fb34e6d8e1620e423b835"
+    },
+    "event_id": {
+      "$oid": "827c5d7a25cb2c00ce84ec54"
+    },
+    "host_id": {
+      "$oid": "c672592dbde187f3515fd9c5"
+    },
+    "title": "Session 124",
+    "starts_at": {
+      "$date": "2026-06-14T23:28:12Z"
+    },
+    "capacity": 1434
+  },
+  {
+    "_id": {
+      "$oid": "3e8555c3182cb6c866d3991c"
+    },
+    "event_id": {
+      "$oid": "e3e19d762b8fd743ca453cda"
+    },
+    "host_id": {
+      "$oid": "4210196e471a9973e1ee59e3"
+    },
+    "title": "Session 125",
+    "starts_at": {
+      "$date": "2026-07-08T01:34:57Z"
+    },
+    "capacity": 1571
+  },
+  {
+    "_id": {
+      "$oid": "0a3c666ee063e20a070f4432"
+    },
+    "event_id": {
+      "$oid": "3a0b7bcbb2eaff04208e49fd"
+    },
+    "host_id": {
+      "$oid": "b8c3707b811c68392f01e7d8"
+    },
+    "title": "Session 126",
+    "starts_at": {
+      "$date": "2026-09-14T05:40:39Z"
+    },
+    "capacity": 1071
+  },
+  {
+    "_id": {
+      "$oid": "cb64da97b7012c0fdfc71578"
+    },
+    "event_id": {
+      "$oid": "9330bc3d0f1d3b4407e19f88"
+    },
+    "host_id": {
+      "$oid": "d4e1ee0507750d17e7c6faf1"
+    },
+    "title": "Session 127",
+    "starts_at": {
+      "$date": "2026-01-17T19:24:46Z"
+    },
+    "capacity": 155
+  },
+  {
+    "_id": {
+      "$oid": "d0a8384da1f1e6aa2936a102"
+    },
+    "event_id": {
+      "$oid": "0756e36e60f959d2de4c74b9"
+    },
+    "host_id": {
+      "$oid": "6d09f14806b59cc0c216a0bf"
+    },
+    "title": "Session 128",
+    "starts_at": {
+      "$date": "2026-08-22T17:06:27Z"
+    },
+    "capacity": 440
+  },
+  {
+    "_id": {
+      "$oid": "35276d966165b3e607cd3433"
+    },
+    "event_id": {
+      "$oid": "08bf5417e05a51a4e7d74b8b"
+    },
+    "host_id": {
+      "$oid": "845a368756042ab4e0ee9d5c"
+    },
+    "title": "Session 129",
+    "starts_at": {
+      "$date": "2026-01-12T08:42:53Z"
+    },
+    "capacity": 205
+  },
+  {
+    "_id": {
+      "$oid": "df3843257b618ad820d506bf"
+    },
+    "event_id": {
+      "$oid": "33ef464b3604b9765827e9d9"
+    },
+    "host_id": {
+      "$oid": "e28d43881930f54752aacb98"
+    },
+    "title": "Session 130",
+    "starts_at": {
+      "$date": "2026-05-16T02:04:17Z"
+    },
+    "capacity": 741
+  },
+  {
+    "_id": {
+      "$oid": "05491a294a54eadab1932980"
+    },
+    "event_id": {
+      "$oid": "c2f7f5625ceeb50cb14cb429"
+    },
+    "host_id": {
+      "$oid": "ee55d27f203ea123964f22a2"
+    },
+    "title": "Session 131",
+    "starts_at": {
+      "$date": "2026-08-10T10:58:43Z"
+    },
+    "capacity": 159
+  },
+  {
+    "_id": {
+      "$oid": "72fd5e19cd6bd0d191910094"
+    },
+    "event_id": {
+      "$oid": "cefa0664e6be20968d1b61a2"
+    },
+    "host_id": {
+      "$oid": "4898d4b8df135fb25794d373"
+    },
+    "title": "Session 132",
+    "starts_at": {
+      "$date": "2026-03-26T06:34:07Z"
+    },
+    "capacity": 1485
+  },
+  {
+    "_id": {
+      "$oid": "1142093117fed9f640c42748"
+    },
+    "event_id": {
+      "$oid": "5c9dc254a9f49e34c12c72f9"
+    },
+    "host_id": {
+      "$oid": "7cab12e2a4da83321a591773"
+    },
+    "title": "Session 133",
+    "starts_at": {
+      "$date": "2026-01-02T16:20:54Z"
+    },
+    "capacity": 1505
+  },
+  {
+    "_id": {
+      "$oid": "917743199e799aec57b6c936"
+    },
+    "event_id": {
+      "$oid": "cb13cda74e580a3c948d9c19"
+    },
+    "host_id": {
+      "$oid": "a9faeb21891c59167ee8f82f"
+    },
+    "title": "Session 134",
+    "starts_at": {
+      "$date": "2026-05-23T07:40:58Z"
+    },
+    "capacity": 1449
+  },
+  {
+    "_id": {
+      "$oid": "22a5e1962f67642f94f08d70"
+    },
+    "event_id": {
+      "$oid": "a3aa0f3335e084a4429678e2"
+    },
+    "host_id": {
+      "$oid": "cc35a48bbc46344b93e93a52"
+    },
+    "title": "Session 135",
+    "starts_at": {
+      "$date": "2026-05-18T19:11:02Z"
+    },
+    "capacity": 797
+  },
+  {
+    "_id": {
+      "$oid": "8248916c3aa9da3621f4a583"
+    },
+    "event_id": {
+      "$oid": "591d9fca1b6bb2280446cc10"
+    },
+    "host_id": {
+      "$oid": "3ed3108f10658e372894b97a"
+    },
+    "title": "Session 136",
+    "starts_at": {
+      "$date": "2026-02-13T19:47:45Z"
+    },
+    "capacity": 1579
+  },
+  {
+    "_id": {
+      "$oid": "cd940ffc13ac74505142a51f"
+    },
+    "event_id": {
+      "$oid": "559714159f02bef2c9999018"
+    },
+    "host_id": {
+      "$oid": "c1e02cd08517b72097bf8cab"
+    },
+    "title": "Session 137",
+    "starts_at": {
+      "$date": "2026-07-21T20:12:43Z"
+    },
+    "capacity": 298
+  },
+  {
+    "_id": {
+      "$oid": "65cced7e355e24c3efe87a5c"
+    },
+    "event_id": {
+      "$oid": "6cdc2b2e7fb068c7620fb014"
+    },
+    "host_id": {
+      "$oid": "40b1e52fd3508850d3578cd7"
+    },
+    "title": "Session 138",
+    "starts_at": {
+      "$date": "2026-10-08T10:48:02Z"
+    },
+    "capacity": 103
+  },
+  {
+    "_id": {
+      "$oid": "88330e151f5fff5354f6637e"
+    },
+    "event_id": {
+      "$oid": "9429e6ff744c963b95be56f9"
+    },
+    "host_id": {
+      "$oid": "5f02f23b375ed7d0f8fe98ea"
+    },
+    "title": "Session 139",
+    "starts_at": {
+      "$date": "2026-04-21T03:27:00Z"
+    },
+    "capacity": 955
+  },
+  {
+    "_id": {
+      "$oid": "7020b39953ed75bc5dafdf4f"
+    },
+    "event_id": {
+      "$oid": "807d61779d32aeb5f4a2ffef"
+    },
+    "host_id": {
+      "$oid": "a1d74032fa1993a2c175d3f4"
+    },
+    "title": "Session 140",
+    "starts_at": {
+      "$date": "2026-08-04T02:52:13Z"
+    },
+    "capacity": 854
+  },
+  {
+    "_id": {
+      "$oid": "c10f644aa67d26fc993ef9da"
+    },
+    "event_id": {
+      "$oid": "18614fbda1b1d78f714066dd"
+    },
+    "host_id": {
+      "$oid": "3ea014cd7d50f9bf80daedad"
+    },
+    "title": "Session 141",
+    "starts_at": {
+      "$date": "2026-01-28T00:48:15Z"
+    },
+    "capacity": 1852
+  },
+  {
+    "_id": {
+      "$oid": "44984fd7dd786ccd5af4c579"
+    },
+    "event_id": {
+      "$oid": "13a4dc7dd80e15521416ab3d"
+    },
+    "host_id": {
+      "$oid": "820a18cd18072615650022ba"
+    },
+    "title": "Session 142",
+    "starts_at": {
+      "$date": "2026-01-05T23:10:21Z"
+    },
+    "capacity": 1400
+  },
+  {
+    "_id": {
+      "$oid": "f6aadc7d07730eac708bec1a"
+    },
+    "event_id": {
+      "$oid": "2d53bc96f14a8b1f574eabc5"
+    },
+    "host_id": {
+      "$oid": "7d6c8daca80b3a6e990161ce"
+    },
+    "title": "Session 143",
+    "starts_at": {
+      "$date": "2026-07-22T23:33:59Z"
+    },
+    "capacity": 1368
+  },
+  {
+    "_id": {
+      "$oid": "ce5330ad97f2c215800f851e"
+    },
+    "event_id": {
+      "$oid": "cc7b654b1fe79920454a7e2d"
+    },
+    "host_id": {
+      "$oid": "824441b25440946a6eac8368"
+    },
+    "title": "Session 144",
+    "starts_at": {
+      "$date": "2026-06-05T14:05:20Z"
+    },
+    "capacity": 1443
+  },
+  {
+    "_id": {
+      "$oid": "3ec22e976e1542fa80760a1a"
+    },
+    "event_id": {
+      "$oid": "8d413d2afa2a799bdbdec6e3"
+    },
+    "host_id": {
+      "$oid": "5a52ca920942886749b9a1b5"
+    },
+    "title": "Session 145",
+    "starts_at": {
+      "$date": "2026-05-22T06:01:22Z"
+    },
+    "capacity": 427
+  },
+  {
+    "_id": {
+      "$oid": "5290b056eb774433565a4f98"
+    },
+    "event_id": {
+      "$oid": "3c83821a02032d63615953a8"
+    },
+    "host_id": {
+      "$oid": "5c6d2f0bb6072e69e9b9425d"
+    },
+    "title": "Session 146",
+    "starts_at": {
+      "$date": "2026-04-01T10:30:08Z"
+    },
+    "capacity": 1736
+  },
+  {
+    "_id": {
+      "$oid": "2c6ab96c75bda6b923aec57f"
+    },
+    "event_id": {
+      "$oid": "33ef464b3604b9765827e9d9"
+    },
+    "host_id": {
+      "$oid": "44be114a92cc9e9248987044"
+    },
+    "title": "Session 147",
+    "starts_at": {
+      "$date": "2026-08-19T13:13:07Z"
+    },
+    "capacity": 579
+  },
+  {
+    "_id": {
+      "$oid": "c5119dc118321cca734d0dcd"
+    },
+    "event_id": {
+      "$oid": "51306f0c883da08d015d70ef"
+    },
+    "host_id": {
+      "$oid": "79d4237d87f34717de9c1de6"
+    },
+    "title": "Session 148",
+    "starts_at": {
+      "$date": "2026-07-04T19:01:20Z"
+    },
+    "capacity": 1385
+  },
+  {
+    "_id": {
+      "$oid": "ad0c699a364c3cf3929d8967"
+    },
+    "event_id": {
+      "$oid": "9ac3e307bb415779acd00428"
+    },
+    "host_id": {
+      "$oid": "9baf6cca6ee6eaf7eb1f0a5c"
+    },
+    "title": "Session 149",
+    "starts_at": {
+      "$date": "2026-04-19T07:26:56Z"
+    },
+    "capacity": 321
+  },
+  {
+    "_id": {
+      "$oid": "629e9bc444f16274914aa81b"
+    },
+    "event_id": {
+      "$oid": "f2bb68511acb63ceaa74f4bc"
+    },
+    "host_id": {
+      "$oid": "1daaca2883548e7fead9f7fe"
+    },
+    "title": "Session 150",
+    "starts_at": {
+      "$date": "2026-07-10T00:59:32Z"
+    },
+    "capacity": 1038
+  },
+  {
+    "_id": {
+      "$oid": "1923173b7decdca0c75241f1"
+    },
+    "event_id": {
+      "$oid": "dd042c96b6fa66b4a933cfea"
+    },
+    "host_id": {
+      "$oid": "b1a6fc4f117c055a0d91851a"
+    },
+    "title": "Session 151",
+    "starts_at": {
+      "$date": "2026-02-08T16:22:15Z"
+    },
+    "capacity": 1531
+  },
+  {
+    "_id": {
+      "$oid": "72bc870da35b8fd4216f7711"
+    },
+    "event_id": {
+      "$oid": "4535c5ab7185b6cc34173a91"
+    },
+    "host_id": {
+      "$oid": "d3e95a0f48932296e559e5f4"
+    },
+    "title": "Session 152",
+    "starts_at": {
+      "$date": "2026-03-11T13:17:34Z"
+    },
+    "capacity": 803
+  },
+  {
+    "_id": {
+      "$oid": "0603c69a4856e0ad8b61b353"
+    },
+    "event_id": {
+      "$oid": "88dead35f3e8e13fdffc73b1"
+    },
+    "host_id": {
+      "$oid": "4124a2499c708ff4bbf6d1b6"
+    },
+    "title": "Session 153",
+    "starts_at": {
+      "$date": "2026-08-30T13:09:01Z"
+    },
+    "capacity": 1296
+  },
+  {
+    "_id": {
+      "$oid": "1052a9188f989ac289a29613"
+    },
+    "event_id": {
+      "$oid": "d33d6df2afdfca15553d004e"
+    },
+    "host_id": {
+      "$oid": "8dc2f8455b9c96c8a91b1afe"
+    },
+    "title": "Session 154",
+    "starts_at": {
+      "$date": "2026-03-20T10:08:25Z"
+    },
+    "capacity": 621
+  },
+  {
+    "_id": {
+      "$oid": "31f17ea9ce4f767f210c817d"
+    },
+    "event_id": {
+      "$oid": "cb13cda74e580a3c948d9c19"
+    },
+    "host_id": {
+      "$oid": "95ab180d4ffafd91fc3ad38f"
+    },
+    "title": "Session 155",
+    "starts_at": {
+      "$date": "2026-07-30T15:53:22Z"
+    },
+    "capacity": 723
+  },
+  {
+    "_id": {
+      "$oid": "8d2f3acf047c13dc921b608a"
+    },
+    "event_id": {
+      "$oid": "8c67b4ec15513a6ffc4bb11d"
+    },
+    "host_id": {
+      "$oid": "b8c3707b811c68392f01e7d8"
+    },
+    "title": "Session 156",
+    "starts_at": {
+      "$date": "2026-06-17T03:40:42Z"
+    },
+    "capacity": 1822
+  },
+  {
+    "_id": {
+      "$oid": "ff7339eaad927f1e44913562"
+    },
+    "event_id": {
+      "$oid": "570374114b3848c9c9e05081"
+    },
+    "host_id": {
+      "$oid": "e18b0f33156383c11812c3f6"
+    },
+    "title": "Session 157",
+    "starts_at": {
+      "$date": "2026-05-27T03:42:39Z"
+    },
+    "capacity": 926
+  },
+  {
+    "_id": {
+      "$oid": "1908ac75020f3609fa7f6908"
+    },
+    "event_id": {
+      "$oid": "61b400d749c9ae7d86ab5127"
+    },
+    "host_id": {
+      "$oid": "40b1e52fd3508850d3578cd7"
+    },
+    "title": "Session 158",
+    "starts_at": {
+      "$date": "2026-09-14T02:09:22Z"
+    },
+    "capacity": 1782
+  },
+  {
+    "_id": {
+      "$oid": "059c85c73454944dc4b67be2"
+    },
+    "event_id": {
+      "$oid": "71093129f55f63bbc95b3313"
+    },
+    "host_id": {
+      "$oid": "8df973d748eac49ed3774061"
+    },
+    "title": "Session 159",
+    "starts_at": {
+      "$date": "2026-06-17T06:14:20Z"
+    },
+    "capacity": 295
+  },
+  {
+    "_id": {
+      "$oid": "7a5bfd4f8aa239b771c79a63"
+    },
+    "event_id": {
+      "$oid": "b7161864b525f9cb86f327cc"
+    },
+    "host_id": {
+      "$oid": "c1e02cd08517b72097bf8cab"
+    },
+    "title": "Session 160",
+    "starts_at": {
+      "$date": "2026-08-09T22:06:53Z"
+    },
+    "capacity": 1402
+  },
+  {
+    "_id": {
+      "$oid": "9fed947d04e9faa81fc8c48d"
+    },
+    "event_id": {
+      "$oid": "9342aa896cdf28d4c6f4e6b3"
+    },
+    "host_id": {
+      "$oid": "a9faeb21891c59167ee8f82f"
+    },
+    "title": "Session 161",
+    "starts_at": {
+      "$date": "2026-08-07T08:36:00Z"
+    },
+    "capacity": 1769
+  },
+  {
+    "_id": {
+      "$oid": "b5fe0328871cb681dcc9440e"
+    },
+    "event_id": {
+      "$oid": "d8e8273231d802306032e91e"
+    },
+    "host_id": {
+      "$oid": "a6c1e762fce31681a36c4a73"
+    },
+    "title": "Session 162",
+    "starts_at": {
+      "$date": "2026-07-12T02:51:19Z"
+    },
+    "capacity": 1230
+  },
+  {
+    "_id": {
+      "$oid": "64fc8af8a959b7603fc2ef9d"
+    },
+    "event_id": {
+      "$oid": "2f94907b883961cdda46a691"
+    },
+    "host_id": {
+      "$oid": "f26458d2211e44ae0e98003e"
+    },
+    "title": "Session 163",
+    "starts_at": {
+      "$date": "2026-05-05T11:06:57Z"
+    },
+    "capacity": 145
+  },
+  {
+    "_id": {
+      "$oid": "03a434075e9c28971fe28c0b"
+    },
+    "event_id": {
+      "$oid": "f7fdb709801b1b175f06610e"
+    },
+    "host_id": {
+      "$oid": "8d41132e625adbc45277ab22"
+    },
+    "title": "Session 164",
+    "starts_at": {
+      "$date": "2026-05-16T11:46:02Z"
+    },
+    "capacity": 1677
+  },
+  {
+    "_id": {
+      "$oid": "c874f7bd3cdc7e9561e8e206"
+    },
+    "event_id": {
+      "$oid": "a7920d5097050e6d7cf810bd"
+    },
+    "host_id": {
+      "$oid": "eac3c13412fa3911eb5dd419"
+    },
+    "title": "Session 165",
+    "starts_at": {
+      "$date": "2026-02-07T19:22:05Z"
+    },
+    "capacity": 896
+  },
+  {
+    "_id": {
+      "$oid": "174b5b585024f0fde8577c5b"
+    },
+    "event_id": {
+      "$oid": "6d5457dc27755c50d5653db6"
+    },
+    "host_id": {
+      "$oid": "845a368756042ab4e0ee9d5c"
+    },
+    "title": "Session 166",
+    "starts_at": {
+      "$date": "2026-01-22T22:08:42Z"
+    },
+    "capacity": 1374
+  },
+  {
+    "_id": {
+      "$oid": "c4c8853e65a0633f6d31103c"
+    },
+    "event_id": {
+      "$oid": "64bc27ba9b1021fcb5b39621"
+    },
+    "host_id": {
+      "$oid": "6713a20030bd70deeaba2dc6"
+    },
+    "title": "Session 167",
+    "starts_at": {
+      "$date": "2026-02-02T23:42:51Z"
+    },
+    "capacity": 1884
+  },
+  {
+    "_id": {
+      "$oid": "1b3220b09e9fc41070d972de"
+    },
+    "event_id": {
+      "$oid": "8ffb564ceb7ecef2bfb0734a"
+    },
+    "host_id": {
+      "$oid": "0dd57ff39454d5365ac57b57"
+    },
+    "title": "Session 168",
+    "starts_at": {
+      "$date": "2026-05-12T02:36:23Z"
+    },
+    "capacity": 367
+  },
+  {
+    "_id": {
+      "$oid": "48d80b0523afd589b0647c53"
+    },
+    "event_id": {
+      "$oid": "4f902d5d58f10a628cf793eb"
+    },
+    "host_id": {
+      "$oid": "cc9b6fc193f05fbd4ccdd323"
+    },
+    "title": "Session 169",
+    "starts_at": {
+      "$date": "2026-09-13T10:50:24Z"
+    },
+    "capacity": 1788
+  },
+  {
+    "_id": {
+      "$oid": "6b31276c87af6b91be4cc783"
+    },
+    "event_id": {
+      "$oid": "1ea6411b343c78068ab78061"
+    },
+    "host_id": {
+      "$oid": "feee5ef01561985dc76545c1"
+    },
+    "title": "Session 170",
+    "starts_at": {
+      "$date": "2026-01-08T22:09:46Z"
+    },
+    "capacity": 1445
+  },
+  {
+    "_id": {
+      "$oid": "ab403e7876768696a049b105"
+    },
+    "event_id": {
+      "$oid": "0e3550a703f60bd6fecb0d05"
+    },
+    "host_id": {
+      "$oid": "f862e31cc3643f0848f639cf"
+    },
+    "title": "Session 171",
+    "starts_at": {
+      "$date": "2026-08-10T12:04:49Z"
+    },
+    "capacity": 819
+  },
+  {
+    "_id": {
+      "$oid": "f3348a5293e49192a78c0419"
+    },
+    "event_id": {
+      "$oid": "406e4d4c94d062ad72ff10e3"
+    },
+    "host_id": {
+      "$oid": "af3dccad5b0c0f998ed3670d"
+    },
+    "title": "Session 172",
+    "starts_at": {
+      "$date": "2026-09-26T07:19:07Z"
+    },
+    "capacity": 1402
+  },
+  {
+    "_id": {
+      "$oid": "5d68b634a5f60156e7c9297f"
+    },
+    "event_id": {
+      "$oid": "aa37c0b9b0eaa194a082b87c"
+    },
+    "host_id": {
+      "$oid": "ce73ed02b925f54210cb57a7"
+    },
+    "title": "Session 173",
+    "starts_at": {
+      "$date": "2026-03-06T17:04:41Z"
+    },
+    "capacity": 1279
+  },
+  {
+    "_id": {
+      "$oid": "c566ad4c067a035dd86a2cf8"
+    },
+    "event_id": {
+      "$oid": "5bc5a4b56e3ccba52448245e"
+    },
+    "host_id": {
+      "$oid": "1fb7a8b18d5c9eead023a6ff"
+    },
+    "title": "Session 174",
+    "starts_at": {
+      "$date": "2026-07-12T23:55:32Z"
+    },
+    "capacity": 1321
+  },
+  {
+    "_id": {
+      "$oid": "1be3ead8e6175ff900a382c9"
+    },
+    "event_id": {
+      "$oid": "e23411684c9ae81ef3593289"
+    },
+    "host_id": {
+      "$oid": "ab0db72f616cf6a3c35445a8"
+    },
+    "title": "Session 175",
+    "starts_at": {
+      "$date": "2026-03-25T03:22:16Z"
+    },
+    "capacity": 608
+  },
+  {
+    "_id": {
+      "$oid": "6d34e143e4032b0c432e1d4c"
+    },
+    "event_id": {
+      "$oid": "0c4bd1eb68a701e995235d2d"
+    },
+    "host_id": {
+      "$oid": "a1d74032fa1993a2c175d3f4"
+    },
+    "title": "Session 176",
+    "starts_at": {
+      "$date": "2026-08-31T13:26:08Z"
+    },
+    "capacity": 1541
+  },
+  {
+    "_id": {
+      "$oid": "20a03bf5738c8a17aaa2bbb7"
+    },
+    "event_id": {
+      "$oid": "12f95d1f5725ee0a3c4e39f1"
+    },
+    "host_id": {
+      "$oid": "6713a20030bd70deeaba2dc6"
+    },
+    "title": "Session 177",
+    "starts_at": {
+      "$date": "2026-05-11T19:33:29Z"
+    },
+    "capacity": 579
+  },
+  {
+    "_id": {
+      "$oid": "8b973811d27101910d811acd"
+    },
+    "event_id": {
+      "$oid": "856a36e9bfc036422b9f5a68"
+    },
+    "host_id": {
+      "$oid": "aa7766b8c175ea8b6d4c027d"
+    },
+    "title": "Session 178",
+    "starts_at": {
+      "$date": "2026-03-23T10:54:38Z"
+    },
+    "capacity": 731
+  },
+  {
+    "_id": {
+      "$oid": "42d5afcb1b18a013da1dcba6"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "host_id": {
+      "$oid": "ee55d27f203ea123964f22a2"
+    },
+    "title": "Session 179",
+    "starts_at": {
+      "$date": "2026-04-27T11:21:16Z"
+    },
+    "capacity": 906
+  },
+  {
+    "_id": {
+      "$oid": "4f4cd8a929013a8a69e63750"
+    },
+    "event_id": {
+      "$oid": "c7ceec0a2c4c626c89f50f14"
+    },
+    "host_id": {
+      "$oid": "daf14783c0f6ffe18c904d7f"
+    },
+    "title": "Session 180",
+    "starts_at": {
+      "$date": "2026-06-06T05:43:00Z"
+    },
+    "capacity": 534
+  },
+  {
+    "_id": {
+      "$oid": "e7a1fd9fe93cef8332ca0674"
+    },
+    "event_id": {
+      "$oid": "489d9606e1defa349da8bb2b"
+    },
+    "host_id": {
+      "$oid": "4210196e471a9973e1ee59e3"
+    },
+    "title": "Session 181",
+    "starts_at": {
+      "$date": "2026-09-01T19:55:46Z"
+    },
+    "capacity": 1460
+  },
+  {
+    "_id": {
+      "$oid": "78432784c18cdadc0304c12f"
+    },
+    "event_id": {
+      "$oid": "4535c5ab7185b6cc34173a91"
+    },
+    "host_id": {
+      "$oid": "a8f95de2c937121639ded410"
+    },
+    "title": "Session 182",
+    "starts_at": {
+      "$date": "2026-09-14T15:09:37Z"
+    },
+    "capacity": 1990
+  },
+  {
+    "_id": {
+      "$oid": "77a2ebd2025801be888427f0"
+    },
+    "event_id": {
+      "$oid": "54c6f5353d159bab6bdc27a1"
+    },
+    "host_id": {
+      "$oid": "101b058052254e0a3400990b"
+    },
+    "title": "Session 183",
+    "starts_at": {
+      "$date": "2026-09-05T17:54:16Z"
+    },
+    "capacity": 1111
+  },
+  {
+    "_id": {
+      "$oid": "a04316cf8bc74a9d6b704fda"
+    },
+    "event_id": {
+      "$oid": "70e457402d86fd338221dd9e"
+    },
+    "host_id": {
+      "$oid": "9b568f39ebb7a089224ce649"
+    },
+    "title": "Session 184",
+    "starts_at": {
+      "$date": "2026-10-10T04:32:35Z"
+    },
+    "capacity": 1303
+  },
+  {
+    "_id": {
+      "$oid": "8167540faa75b38546ab5d33"
+    },
+    "event_id": {
+      "$oid": "d02a5ee461e9dffcd1eee79c"
+    },
+    "host_id": {
+      "$oid": "f8406df9873f8a58af0cbf0d"
+    },
+    "title": "Session 185",
+    "starts_at": {
+      "$date": "2026-02-27T09:04:15Z"
+    },
+    "capacity": 512
+  },
+  {
+    "_id": {
+      "$oid": "2c608526544416bf644170af"
+    },
+    "event_id": {
+      "$oid": "48794ed58cd4f187bea2c930"
+    },
+    "host_id": {
+      "$oid": "7906e47c44ff0604e958b101"
+    },
+    "title": "Session 186",
+    "starts_at": {
+      "$date": "2026-06-09T07:54:10Z"
+    },
+    "capacity": 672
+  },
+  {
+    "_id": {
+      "$oid": "772535dcffed88d4af5340e9"
+    },
+    "event_id": {
+      "$oid": "4b815d753c6c7cf9d75576bf"
+    },
+    "host_id": {
+      "$oid": "d811b9730c35332c20d40fe6"
+    },
+    "title": "Session 187",
+    "starts_at": {
+      "$date": "2026-06-10T04:12:15Z"
+    },
+    "capacity": 566
+  },
+  {
+    "_id": {
+      "$oid": "7db4ded23bc17b493a0d63a5"
+    },
+    "event_id": {
+      "$oid": "5a9ede12de0398ccf8e383d8"
+    },
+    "host_id": {
+      "$oid": "714f2aac406178785fce2649"
+    },
+    "title": "Session 188",
+    "starts_at": {
+      "$date": "2026-09-24T17:57:06Z"
+    },
+    "capacity": 1251
+  },
+  {
+    "_id": {
+      "$oid": "3b01733c9ad4e667fd3f0d3d"
+    },
+    "event_id": {
+      "$oid": "0d34eb47bdd5ff0ec8f003cf"
+    },
+    "host_id": {
+      "$oid": "f565057531211410c22e611c"
+    },
+    "title": "Session 189",
+    "starts_at": {
+      "$date": "2026-03-16T12:47:12Z"
+    },
+    "capacity": 76
+  },
+  {
+    "_id": {
+      "$oid": "8ec3de3e0d200bcca344c5d3"
+    },
+    "event_id": {
+      "$oid": "30ce352aeaa7b5f279382ae8"
+    },
+    "host_id": {
+      "$oid": "a856ec9af58dddc49945269d"
+    },
+    "title": "Session 190",
+    "starts_at": {
+      "$date": "2026-07-08T12:05:29Z"
+    },
+    "capacity": 1166
+  },
+  {
+    "_id": {
+      "$oid": "8562c5fd1c68a66f0472096c"
+    },
+    "event_id": {
+      "$oid": "125942827354a8007311460b"
+    },
+    "host_id": {
+      "$oid": "1fb7a8b18d5c9eead023a6ff"
+    },
+    "title": "Session 191",
+    "starts_at": {
+      "$date": "2026-03-03T21:19:43Z"
+    },
+    "capacity": 578
+  },
+  {
+    "_id": {
+      "$oid": "251eed2278d77507a44b2642"
+    },
+    "event_id": {
+      "$oid": "33ef464b3604b9765827e9d9"
+    },
+    "host_id": {
+      "$oid": "01680faca6664a22eef02c50"
+    },
+    "title": "Session 192",
+    "starts_at": {
+      "$date": "2026-03-10T08:18:04Z"
+    },
+    "capacity": 1339
+  },
+  {
+    "_id": {
+      "$oid": "5ad13eda89bdcf0accbcbaf6"
+    },
+    "event_id": {
+      "$oid": "9ac3e307bb415779acd00428"
+    },
+    "host_id": {
+      "$oid": "364c7e6ab9e2c7baaf8b5718"
+    },
+    "title": "Session 193",
+    "starts_at": {
+      "$date": "2026-01-22T11:41:15Z"
+    },
+    "capacity": 1780
+  },
+  {
+    "_id": {
+      "$oid": "0f6281e513687c1521105c50"
+    },
+    "event_id": {
+      "$oid": "0dfaa588f5cf0c3319790cbb"
+    },
+    "host_id": {
+      "$oid": "3052d40a7316ac6fde3ecc04"
+    },
+    "title": "Session 194",
+    "starts_at": {
+      "$date": "2026-06-08T01:34:43Z"
+    },
+    "capacity": 1856
+  },
+  {
+    "_id": {
+      "$oid": "d3060a5d69b3f2ab255f4da8"
+    },
+    "event_id": {
+      "$oid": "971a4b5f0664b0af182e5ba1"
+    },
+    "host_id": {
+      "$oid": "b0aab5898a8738794e17b03d"
+    },
+    "title": "Session 195",
+    "starts_at": {
+      "$date": "2026-10-09T06:21:15Z"
+    },
+    "capacity": 1745
+  },
+  {
+    "_id": {
+      "$oid": "1fc0fb2373316d3c7299a71c"
+    },
+    "event_id": {
+      "$oid": "509ab9129c36684a9690f3ab"
+    },
+    "host_id": {
+      "$oid": "e91b7d2780088929c4eb4b2e"
+    },
+    "title": "Session 196",
+    "starts_at": {
+      "$date": "2026-07-22T16:59:49Z"
+    },
+    "capacity": 1380
+  },
+  {
+    "_id": {
+      "$oid": "1d2338d44f63969425de1df3"
+    },
+    "event_id": {
+      "$oid": "e9e48075dafc8240788cdc37"
+    },
+    "host_id": {
+      "$oid": "4fe505a2aaa7b27d4452bff7"
+    },
+    "title": "Session 197",
+    "starts_at": {
+      "$date": "2026-02-05T01:10:46Z"
+    },
+    "capacity": 507
+  },
+  {
+    "_id": {
+      "$oid": "d8e38d99ce884d1f70d6efc5"
+    },
+    "event_id": {
+      "$oid": "9695422b328b871ffcefd85d"
+    },
+    "host_id": {
+      "$oid": "df0cf6b70bbeaa2f8c059b03"
+    },
+    "title": "Session 198",
+    "starts_at": {
+      "$date": "2026-08-15T22:18:54Z"
+    },
+    "capacity": 1529
+  },
+  {
+    "_id": {
+      "$oid": "8eced363bba24bce037495bf"
+    },
+    "event_id": {
+      "$oid": "57f64f8158029e658c37aaa2"
+    },
+    "host_id": {
+      "$oid": "206394a77ae486f1941b52af"
+    },
+    "title": "Session 199",
+    "starts_at": {
+      "$date": "2026-03-26T15:59:07Z"
+    },
+    "capacity": 315
+  },
+  {
+    "_id": {
+      "$oid": "c929581bdfe8d62cd5d2cf36"
+    },
+    "event_id": {
+      "$oid": "700789a76e5adc16279be538"
+    },
+    "host_id": {
+      "$oid": "3522b03d9275223108f5a99e"
+    },
+    "title": "Session 200",
+    "starts_at": {
+      "$date": "2026-06-08T14:20:09Z"
+    },
+    "capacity": 540
+  },
+  {
+    "_id": {
+      "$oid": "8902e7dc2239e8968320510e"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "host_id": {
+      "$oid": "f8bcbb54d342528f378b266d"
+    },
+    "title": "Session 201",
+    "starts_at": {
+      "$date": "2026-05-26T12:30:12Z"
+    },
+    "capacity": 1452
+  },
+  {
+    "_id": {
+      "$oid": "98b7def2fe08eb1c357c0551"
+    },
+    "event_id": {
+      "$oid": "0ace2c3306b058440c200cc0"
+    },
+    "host_id": {
+      "$oid": "a9faeb21891c59167ee8f82f"
+    },
+    "title": "Session 202",
+    "starts_at": {
+      "$date": "2026-09-23T03:35:00Z"
+    },
+    "capacity": 524
+  },
+  {
+    "_id": {
+      "$oid": "96d59bf65c8f1947758e22e1"
+    },
+    "event_id": {
+      "$oid": "4b3c4a08ffe89c2ed624369a"
+    },
+    "host_id": {
+      "$oid": "5261c83703350c942d10b212"
+    },
+    "title": "Session 203",
+    "starts_at": {
+      "$date": "2026-07-04T13:23:16Z"
+    },
+    "capacity": 1485
+  },
+  {
+    "_id": {
+      "$oid": "6e29245e390045d22752e44e"
+    },
+    "event_id": {
+      "$oid": "3aa0dfbd851e76a848c69bbd"
+    },
+    "host_id": {
+      "$oid": "3d27315fc63f1daa5a745fe7"
+    },
+    "title": "Session 204",
+    "starts_at": {
+      "$date": "2026-01-14T12:26:50Z"
+    },
+    "capacity": 1743
+  },
+  {
+    "_id": {
+      "$oid": "8c934cbd9b7987a91c6b87cc"
+    },
+    "event_id": {
+      "$oid": "a37383e6784eeb8b74f6aec2"
+    },
+    "host_id": {
+      "$oid": "a1fa48b0f875560fd9f57728"
+    },
+    "title": "Session 205",
+    "starts_at": {
+      "$date": "2026-04-09T05:58:17Z"
+    },
+    "capacity": 1151
+  },
+  {
+    "_id": {
+      "$oid": "dd0e7b626f382c4f4e2a92a3"
+    },
+    "event_id": {
+      "$oid": "0fdd05bae0bda23f41be5f7b"
+    },
+    "host_id": {
+      "$oid": "5c6d2f0bb6072e69e9b9425d"
+    },
+    "title": "Session 206",
+    "starts_at": {
+      "$date": "2026-07-27T17:43:44Z"
+    },
+    "capacity": 1795
+  },
+  {
+    "_id": {
+      "$oid": "1e86833c5bc38edb584f4171"
+    },
+    "event_id": {
+      "$oid": "4e47b75f2f91bcb319ef371b"
+    },
+    "host_id": {
+      "$oid": "8b6bcaf6057df907e140920f"
+    },
+    "title": "Session 207",
+    "starts_at": {
+      "$date": "2026-06-02T14:47:51Z"
+    },
+    "capacity": 1919
+  },
+  {
+    "_id": {
+      "$oid": "40bd5dfa7b3efdeaf6a76a41"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "host_id": {
+      "$oid": "6f457476c27790946cade78d"
+    },
+    "title": "Session 208",
+    "starts_at": {
+      "$date": "2026-10-21T20:39:22Z"
+    },
+    "capacity": 502
+  },
+  {
+    "_id": {
+      "$oid": "44e8234c96e3db3529bc02dc"
+    },
+    "event_id": {
+      "$oid": "5a9ede12de0398ccf8e383d8"
+    },
+    "host_id": {
+      "$oid": "7d6c8daca80b3a6e990161ce"
+    },
+    "title": "Session 209",
+    "starts_at": {
+      "$date": "2026-09-03T04:38:01Z"
+    },
+    "capacity": 669
+  },
+  {
+    "_id": {
+      "$oid": "f2c324e11178efcfb62149c4"
+    },
+    "event_id": {
+      "$oid": "132472f803f54e4b23b2ed73"
+    },
+    "host_id": {
+      "$oid": "6c1f3ac31d3f5047d437f892"
+    },
+    "title": "Session 210",
+    "starts_at": {
+      "$date": "2026-04-17T10:12:19Z"
+    },
+    "capacity": 1794
+  },
+  {
+    "_id": {
+      "$oid": "b4138114ec16bdd200798ac7"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "host_id": {
+      "$oid": "67067b27ebad47614d7930b6"
+    },
+    "title": "Session 211",
+    "starts_at": {
+      "$date": "2026-10-14T04:47:49Z"
+    },
+    "capacity": 865
+  },
+  {
+    "_id": {
+      "$oid": "eaeb2eed357d56d765482d55"
+    },
+    "event_id": {
+      "$oid": "0ace2c3306b058440c200cc0"
+    },
+    "host_id": {
+      "$oid": "af3dccad5b0c0f998ed3670d"
+    },
+    "title": "Session 212",
+    "starts_at": {
+      "$date": "2026-03-04T06:30:29Z"
+    },
+    "capacity": 1450
+  },
+  {
+    "_id": {
+      "$oid": "41efce4293239f816471fd10"
+    },
+    "event_id": {
+      "$oid": "2f94907b883961cdda46a691"
+    },
+    "host_id": {
+      "$oid": "fb9f39322d0d72542380e23a"
+    },
+    "title": "Session 213",
+    "starts_at": {
+      "$date": "2026-08-22T20:07:38Z"
+    },
+    "capacity": 1513
+  },
+  {
+    "_id": {
+      "$oid": "0ad23cd064e2378c0283dfbc"
+    },
+    "event_id": {
+      "$oid": "c6d36b7ff081da32ec8ae79b"
+    },
+    "host_id": {
+      "$oid": "f8d879a85f406c082d2dea2d"
+    },
+    "title": "Session 214",
+    "starts_at": {
+      "$date": "2026-09-27T23:49:40Z"
+    },
+    "capacity": 76
+  },
+  {
+    "_id": {
+      "$oid": "a2d210c32359560de40131a4"
+    },
+    "event_id": {
+      "$oid": "08bf5417e05a51a4e7d74b8b"
+    },
+    "host_id": {
+      "$oid": "ffc7d1395523cb4c1a5a1daf"
+    },
+    "title": "Session 215",
+    "starts_at": {
+      "$date": "2026-09-06T23:28:26Z"
+    },
+    "capacity": 298
+  },
+  {
+    "_id": {
+      "$oid": "7093c90064c69166d1223833"
+    },
+    "event_id": {
+      "$oid": "8ffb564ceb7ecef2bfb0734a"
+    },
+    "host_id": {
+      "$oid": "275b58fa1a7ad9ed90d36e28"
+    },
+    "title": "Session 216",
+    "starts_at": {
+      "$date": "2026-08-12T14:55:55Z"
+    },
+    "capacity": 188
+  },
+  {
+    "_id": {
+      "$oid": "ba3c5f1c3b0d6728f404e63f"
+    },
+    "event_id": {
+      "$oid": "827c5d7a25cb2c00ce84ec54"
+    },
+    "host_id": {
+      "$oid": "c48781b2187cb45b0790a0d9"
+    },
+    "title": "Session 217",
+    "starts_at": {
+      "$date": "2026-09-24T07:41:05Z"
+    },
+    "capacity": 860
+  },
+  {
+    "_id": {
+      "$oid": "e59aeaca71b67df03b24c451"
+    },
+    "event_id": {
+      "$oid": "4357466763be8917c5787259"
+    },
+    "host_id": {
+      "$oid": "45957568c767711aaa19b906"
+    },
+    "title": "Session 218",
+    "starts_at": {
+      "$date": "2026-10-13T12:18:02Z"
+    },
+    "capacity": 293
+  },
+  {
+    "_id": {
+      "$oid": "aeeabb42041f692c3bd4fdaf"
+    },
+    "event_id": {
+      "$oid": "c6d36b7ff081da32ec8ae79b"
+    },
+    "host_id": {
+      "$oid": "aa9c250d13c8619514b1fe7a"
+    },
+    "title": "Session 219",
+    "starts_at": {
+      "$date": "2026-03-19T03:40:48Z"
+    },
+    "capacity": 192
+  },
+  {
+    "_id": {
+      "$oid": "1b701c6a5f011b5e5c4b902e"
+    },
+    "event_id": {
+      "$oid": "b9697fb738d082562589961b"
+    },
+    "host_id": {
+      "$oid": "f862e31cc3643f0848f639cf"
+    },
+    "title": "Session 220",
+    "starts_at": {
+      "$date": "2026-08-10T12:25:31Z"
+    },
+    "capacity": 479
+  },
+  {
+    "_id": {
+      "$oid": "71dd4e052249b7f22f5ee105"
+    },
+    "event_id": {
+      "$oid": "c97deed9049f3786d4f01be1"
+    },
+    "host_id": {
+      "$oid": "7e7d3fdde8d234faa781f4da"
+    },
+    "title": "Session 221",
+    "starts_at": {
+      "$date": "2026-06-29T14:06:44Z"
+    },
+    "capacity": 426
+  },
+  {
+    "_id": {
+      "$oid": "b5380443ded985b3849611da"
+    },
+    "event_id": {
+      "$oid": "8d413d2afa2a799bdbdec6e3"
+    },
+    "host_id": {
+      "$oid": "6a3b8c6c5f53547c4d55699b"
+    },
+    "title": "Session 222",
+    "starts_at": {
+      "$date": "2026-06-05T17:54:58Z"
+    },
+    "capacity": 1285
+  },
+  {
+    "_id": {
+      "$oid": "609ccc6d8d56b39951b39942"
+    },
+    "event_id": {
+      "$oid": "1f4ded3c488cc858a13b7dfb"
+    },
+    "host_id": {
+      "$oid": "7e7d3fdde8d234faa781f4da"
+    },
+    "title": "Session 223",
+    "starts_at": {
+      "$date": "2026-05-23T21:15:51Z"
+    },
+    "capacity": 368
+  },
+  {
+    "_id": {
+      "$oid": "e78c7ef2add4369112af0a1e"
+    },
+    "event_id": {
+      "$oid": "cefa0664e6be20968d1b61a2"
+    },
+    "host_id": {
+      "$oid": "2aebc5c8c041f53405c86785"
+    },
+    "title": "Session 224",
+    "starts_at": {
+      "$date": "2026-06-18T23:58:24Z"
+    },
+    "capacity": 1603
+  },
+  {
+    "_id": {
+      "$oid": "e46684ebc613a4edd7322674"
+    },
+    "event_id": {
+      "$oid": "1d3dd7e74fc45ba50235f9d9"
+    },
+    "host_id": {
+      "$oid": "c1d1a909db3174a994303656"
+    },
+    "title": "Session 225",
+    "starts_at": {
+      "$date": "2026-03-29T04:20:31Z"
+    },
+    "capacity": 1481
+  },
+  {
+    "_id": {
+      "$oid": "bd5501349b80c730227c30f2"
+    },
+    "event_id": {
+      "$oid": "3a2ea8fe6e5f7192e556e6d0"
+    },
+    "host_id": {
+      "$oid": "a79564c674d3899cd242a7eb"
+    },
+    "title": "Session 226",
+    "starts_at": {
+      "$date": "2026-10-17T21:21:11Z"
+    },
+    "capacity": 1032
+  },
+  {
+    "_id": {
+      "$oid": "fb91cf614abe54215b3d6a6e"
+    },
+    "event_id": {
+      "$oid": "6d1fcbea1f7c9bdf1a462a03"
+    },
+    "host_id": {
+      "$oid": "144d4da0cfffacc8311d32d6"
+    },
+    "title": "Session 227",
+    "starts_at": {
+      "$date": "2026-03-25T17:13:34Z"
+    },
+    "capacity": 1707
+  },
+  {
+    "_id": {
+      "$oid": "928a7048278a09ba493c5cad"
+    },
+    "event_id": {
+      "$oid": "493c6e438a03eb391fcb4ad6"
+    },
+    "host_id": {
+      "$oid": "c9fc26049717c2429bd3a58d"
+    },
+    "title": "Session 228",
+    "starts_at": {
+      "$date": "2026-03-12T01:10:08Z"
+    },
+    "capacity": 856
+  },
+  {
+    "_id": {
+      "$oid": "ece3decac7825c25d4ac5d07"
+    },
+    "event_id": {
+      "$oid": "88e73b505b866ea295fad90e"
+    },
+    "host_id": {
+      "$oid": "a6c1e762fce31681a36c4a73"
+    },
+    "title": "Session 229",
+    "starts_at": {
+      "$date": "2026-04-02T10:53:06Z"
+    },
+    "capacity": 1285
+  },
+  {
+    "_id": {
+      "$oid": "54357373dfa946e819c4913f"
+    },
+    "event_id": {
+      "$oid": "654b03390747ed8c8e71b0a4"
+    },
+    "host_id": {
+      "$oid": "640c23c9a95e5e693a6d34eb"
+    },
+    "title": "Session 230",
+    "starts_at": {
+      "$date": "2026-09-23T17:49:53Z"
+    },
+    "capacity": 1345
+  },
+  {
+    "_id": {
+      "$oid": "483e4a755af8f215e158a402"
+    },
+    "event_id": {
+      "$oid": "9342aa896cdf28d4c6f4e6b3"
+    },
+    "host_id": {
+      "$oid": "b304e6d9e0e1ea1fd0e3f948"
+    },
+    "title": "Session 231",
+    "starts_at": {
+      "$date": "2026-05-06T12:52:15Z"
+    },
+    "capacity": 1439
+  },
+  {
+    "_id": {
+      "$oid": "4825c665e78fd5af88e55336"
+    },
+    "event_id": {
+      "$oid": "1bdf005d721b46b7ce2ad973"
+    },
+    "host_id": {
+      "$oid": "206394a77ae486f1941b52af"
+    },
+    "title": "Session 232",
+    "starts_at": {
+      "$date": "2026-10-13T20:59:15Z"
+    },
+    "capacity": 1243
+  },
+  {
+    "_id": {
+      "$oid": "29009841ebc5b3126a3b6418"
+    },
+    "event_id": {
+      "$oid": "3f79adfb208df83c010d796b"
+    },
+    "host_id": {
+      "$oid": "b7202983e624231d863f5d58"
+    },
+    "title": "Session 233",
+    "starts_at": {
+      "$date": "2026-05-10T06:30:13Z"
+    },
+    "capacity": 1926
+  },
+  {
+    "_id": {
+      "$oid": "9b911e3ced068f78c38881e8"
+    },
+    "event_id": {
+      "$oid": "ae4f77c76c23cd5b46fc819c"
+    },
+    "host_id": {
+      "$oid": "3d27315fc63f1daa5a745fe7"
+    },
+    "title": "Session 234",
+    "starts_at": {
+      "$date": "2026-09-18T12:13:49Z"
+    },
+    "capacity": 2000
+  },
+  {
+    "_id": {
+      "$oid": "792860cd9bbc2599611da6b5"
+    },
+    "event_id": {
+      "$oid": "63f03dfbe5f9c10b488c3ef4"
+    },
+    "host_id": {
+      "$oid": "047ffa97acf6ea1b9ba0b673"
+    },
+    "title": "Session 235",
+    "starts_at": {
+      "$date": "2026-04-09T12:15:12Z"
+    },
+    "capacity": 1053
+  },
+  {
+    "_id": {
+      "$oid": "17e6a19eab218561281f714d"
+    },
+    "event_id": {
+      "$oid": "2d53bc96f14a8b1f574eabc5"
+    },
+    "host_id": {
+      "$oid": "a0c0e2df08950f8aa99e0b22"
+    },
+    "title": "Session 236",
+    "starts_at": {
+      "$date": "2026-02-21T08:32:59Z"
+    },
+    "capacity": 1847
+  },
+  {
+    "_id": {
+      "$oid": "95593f8fc22a870a46ca9a94"
+    },
+    "event_id": {
+      "$oid": "e3cf6e16a197674b18efead2"
+    },
+    "host_id": {
+      "$oid": "95ab180d4ffafd91fc3ad38f"
+    },
+    "title": "Session 237",
+    "starts_at": {
+      "$date": "2026-03-07T23:16:13Z"
+    },
+    "capacity": 1051
+  },
+  {
+    "_id": {
+      "$oid": "3ac02a7e0ee829ee5249d456"
+    },
+    "event_id": {
+      "$oid": "54c6f5353d159bab6bdc27a1"
+    },
+    "host_id": {
+      "$oid": "234f24a431fd077bce20c6df"
+    },
+    "title": "Session 238",
+    "starts_at": {
+      "$date": "2026-02-04T19:34:47Z"
+    },
+    "capacity": 669
+  },
+  {
+    "_id": {
+      "$oid": "2f4fd3b5acdac9876d7ad46e"
+    },
+    "event_id": {
+      "$oid": "e76fc596b81280d022d8e32c"
+    },
+    "host_id": {
+      "$oid": "95ab180d4ffafd91fc3ad38f"
+    },
+    "title": "Session 239",
+    "starts_at": {
+      "$date": "2026-02-15T09:02:48Z"
+    },
+    "capacity": 661
+  },
+  {
+    "_id": {
+      "$oid": "0a364e0b621080faa02fbc20"
+    },
+    "event_id": {
+      "$oid": "4535c5ab7185b6cc34173a91"
+    },
+    "host_id": {
+      "$oid": "6bcdf943e5f191f750cfd4a7"
+    },
+    "title": "Session 240",
+    "starts_at": {
+      "$date": "2026-10-18T10:13:08Z"
+    },
+    "capacity": 758
+  },
+  {
+    "_id": {
+      "$oid": "fade1ded1b1e1a6e57ce6d48"
+    },
+    "event_id": {
+      "$oid": "4d0246ae8d6bd2230204a6b8"
+    },
+    "host_id": {
+      "$oid": "f1a4e739724cfa841e5913ae"
+    },
+    "title": "Session 241",
+    "starts_at": {
+      "$date": "2026-10-23T18:17:24Z"
+    },
+    "capacity": 1917
+  },
+  {
+    "_id": {
+      "$oid": "e3a385436b525884bd712150"
+    },
+    "event_id": {
+      "$oid": "5bc5a4b56e3ccba52448245e"
+    },
+    "host_id": {
+      "$oid": "04a4d22cf00594d495e375c7"
+    },
+    "title": "Session 242",
+    "starts_at": {
+      "$date": "2026-05-03T13:04:23Z"
+    },
+    "capacity": 1529
+  },
+  {
+    "_id": {
+      "$oid": "e1d09bfe122fc47d4a3b80c3"
+    },
+    "event_id": {
+      "$oid": "906d58d283c87eb5fdba86ab"
+    },
+    "host_id": {
+      "$oid": "ee0542eecf6af9ffa81d592c"
+    },
+    "title": "Session 243",
+    "starts_at": {
+      "$date": "2026-09-13T07:35:37Z"
+    },
+    "capacity": 1323
+  },
+  {
+    "_id": {
+      "$oid": "722858cc8328a3703df89f0d"
+    },
+    "event_id": {
+      "$oid": "493c6e438a03eb391fcb4ad6"
+    },
+    "host_id": {
+      "$oid": "f565057531211410c22e611c"
+    },
+    "title": "Session 244",
+    "starts_at": {
+      "$date": "2026-01-22T04:36:10Z"
+    },
+    "capacity": 490
+  },
+  {
+    "_id": {
+      "$oid": "8959e22eb7442e096c246278"
+    },
+    "event_id": {
+      "$oid": "3621f6c3c96f843de1e351e6"
+    },
+    "host_id": {
+      "$oid": "cab5b5c186f01f559f212722"
+    },
+    "title": "Session 245",
+    "starts_at": {
+      "$date": "2026-10-02T04:03:02Z"
+    },
+    "capacity": 976
+  },
+  {
+    "_id": {
+      "$oid": "37deb96f75c0b31d898ac5fe"
+    },
+    "event_id": {
+      "$oid": "1d3dd7e74fc45ba50235f9d9"
+    },
+    "host_id": {
+      "$oid": "8d52afde3021ac24576bfa90"
+    },
+    "title": "Session 246",
+    "starts_at": {
+      "$date": "2026-06-21T11:15:42Z"
+    },
+    "capacity": 750
+  },
+  {
+    "_id": {
+      "$oid": "f43623fd0cef82b57729948f"
+    },
+    "event_id": {
+      "$oid": "9ac3e307bb415779acd00428"
+    },
+    "host_id": {
+      "$oid": "f4958f3dc0fb1291aea8abd5"
+    },
+    "title": "Session 247",
+    "starts_at": {
+      "$date": "2026-07-11T10:59:10Z"
+    },
+    "capacity": 250
+  },
+  {
+    "_id": {
+      "$oid": "b6dc88d8797342b85ccdebdd"
+    },
+    "event_id": {
+      "$oid": "cbf7a61a77c5caeff5fb057f"
+    },
+    "host_id": {
+      "$oid": "6d09f14806b59cc0c216a0bf"
+    },
+    "title": "Session 248",
+    "starts_at": {
+      "$date": "2026-05-16T18:32:53Z"
+    },
+    "capacity": 211
+  },
+  {
+    "_id": {
+      "$oid": "66e42734c39740de12dbbb48"
+    },
+    "event_id": {
+      "$oid": "489d9606e1defa349da8bb2b"
+    },
+    "host_id": {
+      "$oid": "56e3360b252286ca75741033"
+    },
+    "title": "Session 249",
+    "starts_at": {
+      "$date": "2026-10-19T05:54:58Z"
+    },
+    "capacity": 1061
+  },
+  {
+    "_id": {
+      "$oid": "0f1094d2cbaad5450cfb3090"
+    },
+    "event_id": {
+      "$oid": "0b230f623d2aa0a7e4484f7c"
+    },
+    "host_id": {
+      "$oid": "640c23c9a95e5e693a6d34eb"
+    },
+    "title": "Session 250",
+    "starts_at": {
+      "$date": "2026-01-02T14:27:16Z"
+    },
+    "capacity": 1097
+  },
+  {
+    "_id": {
+      "$oid": "522050c46f261f929ac2392e"
+    },
+    "event_id": {
+      "$oid": "ff26c2c2bc412c5a8698f18f"
+    },
+    "host_id": {
+      "$oid": "525e7d252b228741a1678032"
+    },
+    "title": "Session 251",
+    "starts_at": {
+      "$date": "2026-04-06T14:21:12Z"
+    },
+    "capacity": 1593
+  },
+  {
+    "_id": {
+      "$oid": "0430847f72e049ad15632418"
+    },
+    "event_id": {
+      "$oid": "e0c3a05b4a6e14b4cdc8e568"
+    },
+    "host_id": {
+      "$oid": "d3e95a0f48932296e559e5f4"
+    },
+    "title": "Session 252",
+    "starts_at": {
+      "$date": "2026-04-21T09:41:35Z"
+    },
+    "capacity": 1415
+  },
+  {
+    "_id": {
+      "$oid": "6cbc38fb68623eae68cc3a1f"
+    },
+    "event_id": {
+      "$oid": "b9697fb738d082562589961b"
+    },
+    "host_id": {
+      "$oid": "626c8776857c6aaceb8a16b8"
+    },
+    "title": "Session 253",
+    "starts_at": {
+      "$date": "2026-08-18T06:21:12Z"
+    },
+    "capacity": 1922
+  },
+  {
+    "_id": {
+      "$oid": "f72483f3f665271b652344d6"
+    },
+    "event_id": {
+      "$oid": "b5d0d919df7b98a974fc3285"
+    },
+    "host_id": {
+      "$oid": "3229649de626525a3f9e953d"
+    },
+    "title": "Session 254",
+    "starts_at": {
+      "$date": "2026-01-12T05:07:47Z"
+    },
+    "capacity": 186
+  },
+  {
+    "_id": {
+      "$oid": "76d7d1755ab4a8d458432cb5"
+    },
+    "event_id": {
+      "$oid": "fb4734a47ba464b8dd244c9e"
+    },
+    "host_id": {
+      "$oid": "f8d879a85f406c082d2dea2d"
+    },
+    "title": "Session 255",
+    "starts_at": {
+      "$date": "2026-09-02T00:42:33Z"
+    },
+    "capacity": 1976
+  },
+  {
+    "_id": {
+      "$oid": "970df24430c51d98fe1973a8"
+    },
+    "event_id": {
+      "$oid": "464ad5aedcac3a2cdb0142c3"
+    },
+    "host_id": {
+      "$oid": "df0cf6b70bbeaa2f8c059b03"
+    },
+    "title": "Session 256",
+    "starts_at": {
+      "$date": "2026-01-18T00:41:01Z"
+    },
+    "capacity": 1363
+  },
+  {
+    "_id": {
+      "$oid": "9a4d539f13eb6df31d7efe73"
+    },
+    "event_id": {
+      "$oid": "6138f782261001b81f74219e"
+    },
+    "host_id": {
+      "$oid": "60a9c2d24134abfd37a7ea5d"
+    },
+    "title": "Session 257",
+    "starts_at": {
+      "$date": "2026-02-20T05:21:05Z"
+    },
+    "capacity": 452
+  },
+  {
+    "_id": {
+      "$oid": "b6d7ffdc9270760c12e732cd"
+    },
+    "event_id": {
+      "$oid": "09491f80d941ac1e3b5514de"
+    },
+    "host_id": {
+      "$oid": "956e634cedf265910cfc4f9a"
+    },
+    "title": "Session 258",
+    "starts_at": {
+      "$date": "2026-01-22T13:37:26Z"
+    },
+    "capacity": 1543
+  },
+  {
+    "_id": {
+      "$oid": "52f91a120e6e128c09bbaff3"
+    },
+    "event_id": {
+      "$oid": "6f28fc54bd0b668fbf6675c4"
+    },
+    "host_id": {
+      "$oid": "33763030ff934f5291a9e19a"
+    },
+    "title": "Session 259",
+    "starts_at": {
+      "$date": "2026-06-04T21:37:50Z"
+    },
+    "capacity": 542
+  },
+  {
+    "_id": {
+      "$oid": "ab1d922d23e4753da0780df7"
+    },
+    "event_id": {
+      "$oid": "51306f0c883da08d015d70ef"
+    },
+    "host_id": {
+      "$oid": "7e7d3fdde8d234faa781f4da"
+    },
+    "title": "Session 260",
+    "starts_at": {
+      "$date": "2026-01-08T23:11:09Z"
+    },
+    "capacity": 1765
+  },
+  {
+    "_id": {
+      "$oid": "ec154e35147bb62914ed7463"
+    },
+    "event_id": {
+      "$oid": "3c83821a02032d63615953a8"
+    },
+    "host_id": {
+      "$oid": "f26458d2211e44ae0e98003e"
+    },
+    "title": "Session 261",
+    "starts_at": {
+      "$date": "2026-09-09T08:02:34Z"
+    },
+    "capacity": 1561
+  },
+  {
+    "_id": {
+      "$oid": "73af55f417c270a79d5e7527"
+    },
+    "event_id": {
+      "$oid": "ef79d45a80a969effd44d7d6"
+    },
+    "host_id": {
+      "$oid": "4cad6bc5d82cfc49496374b4"
+    },
+    "title": "Session 262",
+    "starts_at": {
+      "$date": "2026-07-10T15:00:28Z"
+    },
+    "capacity": 1660
+  },
+  {
+    "_id": {
+      "$oid": "900aaf6e6c3d63bcbf296dce"
+    },
+    "event_id": {
+      "$oid": "30ce352aeaa7b5f279382ae8"
+    },
+    "host_id": {
+      "$oid": "705fde74224c2c00421ce9fd"
+    },
+    "title": "Session 263",
+    "starts_at": {
+      "$date": "2026-02-20T23:40:49Z"
+    },
+    "capacity": 755
+  },
+  {
+    "_id": {
+      "$oid": "ca895faa5dc39a18da6a01d5"
+    },
+    "event_id": {
+      "$oid": "13a4dc7dd80e15521416ab3d"
+    },
+    "host_id": {
+      "$oid": "79a2ff1b2e2cdac497108c3f"
+    },
+    "title": "Session 264",
+    "starts_at": {
+      "$date": "2026-03-19T14:56:06Z"
+    },
+    "capacity": 1022
+  },
+  {
+    "_id": {
+      "$oid": "8e830872c76daae2ced55963"
+    },
+    "event_id": {
+      "$oid": "856a36e9bfc036422b9f5a68"
+    },
+    "host_id": {
+      "$oid": "101b058052254e0a3400990b"
+    },
+    "title": "Session 265",
+    "starts_at": {
+      "$date": "2026-08-07T16:04:20Z"
+    },
+    "capacity": 1249
+  },
+  {
+    "_id": {
+      "$oid": "8c5a4e6cdecf1817e25ea9c1"
+    },
+    "event_id": {
+      "$oid": "0ace2c3306b058440c200cc0"
+    },
+    "host_id": {
+      "$oid": "5854d3725b6f9fdea10dc8ea"
+    },
+    "title": "Session 266",
+    "starts_at": {
+      "$date": "2026-08-27T09:39:44Z"
+    },
+    "capacity": 401
+  },
+  {
+    "_id": {
+      "$oid": "cb90216f85a774a1e6740f6d"
+    },
+    "event_id": {
+      "$oid": "a2f845ff453d811017c49f32"
+    },
+    "host_id": {
+      "$oid": "8d52afde3021ac24576bfa90"
+    },
+    "title": "Session 267",
+    "starts_at": {
+      "$date": "2026-07-19T08:41:21Z"
+    },
+    "capacity": 719
+  },
+  {
+    "_id": {
+      "$oid": "065728f9f190a976822c2bad"
+    },
+    "event_id": {
+      "$oid": "159eb16a81e9df9a8e1443a5"
+    },
+    "host_id": {
+      "$oid": "cfcbea156a150386e0f482f9"
+    },
+    "title": "Session 268",
+    "starts_at": {
+      "$date": "2026-07-12T08:44:16Z"
+    },
+    "capacity": 1099
+  },
+  {
+    "_id": {
+      "$oid": "19d12aa12490b0a586485186"
+    },
+    "event_id": {
+      "$oid": "1407880cc8e35bad3ad3804c"
+    },
+    "host_id": {
+      "$oid": "466cc884905814358546968f"
+    },
+    "title": "Session 269",
+    "starts_at": {
+      "$date": "2026-07-01T20:07:08Z"
+    },
+    "capacity": 915
+  },
+  {
+    "_id": {
+      "$oid": "7e584514a0c33ee8780832cd"
+    },
+    "event_id": {
+      "$oid": "8cbada6e64deff5079f75204"
+    },
+    "host_id": {
+      "$oid": "3a2a4b59591d7c8fcbfc06ef"
+    },
+    "title": "Session 270",
+    "starts_at": {
+      "$date": "2026-02-27T17:06:47Z"
+    },
+    "capacity": 281
+  },
+  {
+    "_id": {
+      "$oid": "a7322faf19b124e7d794e74c"
+    },
+    "event_id": {
+      "$oid": "69161ace05c668f14b9b324e"
+    },
+    "host_id": {
+      "$oid": "3d7269fff6bc4906d1e2967b"
+    },
+    "title": "Session 271",
+    "starts_at": {
+      "$date": "2026-06-16T02:44:57Z"
+    },
+    "capacity": 625
+  },
+  {
+    "_id": {
+      "$oid": "188e8b9180eb370cf6f60d8d"
+    },
+    "event_id": {
+      "$oid": "e3e19d762b8fd743ca453cda"
+    },
+    "host_id": {
+      "$oid": "f0b2dec6a71300f1aecf4d91"
+    },
+    "title": "Session 272",
+    "starts_at": {
+      "$date": "2026-07-19T09:22:12Z"
+    },
+    "capacity": 240
+  },
+  {
+    "_id": {
+      "$oid": "ed0fba82f021c76cc4a3bb69"
+    },
+    "event_id": {
+      "$oid": "12f95d1f5725ee0a3c4e39f1"
+    },
+    "host_id": {
+      "$oid": "a856ec9af58dddc49945269d"
+    },
+    "title": "Session 273",
+    "starts_at": {
+      "$date": "2026-09-14T15:37:02Z"
+    },
+    "capacity": 1495
+  },
+  {
+    "_id": {
+      "$oid": "a0c98791984815d09588dd40"
+    },
+    "event_id": {
+      "$oid": "ae4f77c76c23cd5b46fc819c"
+    },
+    "host_id": {
+      "$oid": "2d0a56953955575a0fdc740c"
+    },
+    "title": "Session 274",
+    "starts_at": {
+      "$date": "2026-08-16T09:53:17Z"
+    },
+    "capacity": 187
+  },
+  {
+    "_id": {
+      "$oid": "eb08c6c44dbee180642f2a04"
+    },
+    "event_id": {
+      "$oid": "0d34eb47bdd5ff0ec8f003cf"
+    },
+    "host_id": {
+      "$oid": "f8406df9873f8a58af0cbf0d"
+    },
+    "title": "Session 275",
+    "starts_at": {
+      "$date": "2026-03-11T17:32:51Z"
+    },
+    "capacity": 1630
+  },
+  {
+    "_id": {
+      "$oid": "2a31a52e2cf0c8d739da9864"
+    },
+    "event_id": {
+      "$oid": "63f03dfbe5f9c10b488c3ef4"
+    },
+    "host_id": {
+      "$oid": "927aee50e324a526db4b9470"
+    },
+    "title": "Session 276",
+    "starts_at": {
+      "$date": "2026-06-11T15:44:44Z"
+    },
+    "capacity": 1815
+  },
+  {
+    "_id": {
+      "$oid": "382752b4a2a0324cd6c95e50"
+    },
+    "event_id": {
+      "$oid": "c2c6c0541b3f5d5c79b0274b"
+    },
+    "host_id": {
+      "$oid": "610911e5a2703587428f4deb"
+    },
+    "title": "Session 277",
+    "starts_at": {
+      "$date": "2026-08-31T06:20:03Z"
+    },
+    "capacity": 1674
+  },
+  {
+    "_id": {
+      "$oid": "42eadb4399b06157e1ef7af7"
+    },
+    "event_id": {
+      "$oid": "911b915e49e6c32f19541e72"
+    },
+    "host_id": {
+      "$oid": "f3b6635c5b59d48daac58092"
+    },
+    "title": "Session 278",
+    "starts_at": {
+      "$date": "2026-03-13T21:08:22Z"
+    },
+    "capacity": 180
+  },
+  {
+    "_id": {
+      "$oid": "23503dbfd78d70fb8035a39a"
+    },
+    "event_id": {
+      "$oid": "a7b68adc40eee1460986da42"
+    },
+    "host_id": {
+      "$oid": "78a6342443e5afeaecda8d59"
+    },
+    "title": "Session 279",
+    "starts_at": {
+      "$date": "2026-06-18T11:17:56Z"
+    },
+    "capacity": 1114
+  },
+  {
+    "_id": {
+      "$oid": "951796049f317f0177621a65"
+    },
+    "event_id": {
+      "$oid": "9429e6ff744c963b95be56f9"
+    },
+    "host_id": {
+      "$oid": "bf34f925118dd0108c174e20"
+    },
+    "title": "Session 280",
+    "starts_at": {
+      "$date": "2026-03-08T16:41:22Z"
+    },
+    "capacity": 1363
+  },
+  {
+    "_id": {
+      "$oid": "2087247a5c3ecd7596361ab1"
+    },
+    "event_id": {
+      "$oid": "cc9c2d6bc48fc0faab02e79b"
+    },
+    "host_id": {
+      "$oid": "705fde74224c2c00421ce9fd"
+    },
+    "title": "Session 281",
+    "starts_at": {
+      "$date": "2026-10-09T21:59:04Z"
+    },
+    "capacity": 1016
+  },
+  {
+    "_id": {
+      "$oid": "b64c844d8df9559e3c7329d0"
+    },
+    "event_id": {
+      "$oid": "74b7e384e016ea85af9a30b0"
+    },
+    "host_id": {
+      "$oid": "824441b25440946a6eac8368"
+    },
+    "title": "Session 282",
+    "starts_at": {
+      "$date": "2026-04-28T12:57:52Z"
+    },
+    "capacity": 199
+  },
+  {
+    "_id": {
+      "$oid": "7edd0520f6d396225a5f8d03"
+    },
+    "event_id": {
+      "$oid": "96eb4bb29236dfaad280c118"
+    },
+    "host_id": {
+      "$oid": "cb01a3ab155c646c324d2c82"
+    },
+    "title": "Session 283",
+    "starts_at": {
+      "$date": "2026-01-07T04:03:40Z"
+    },
+    "capacity": 1445
+  },
+  {
+    "_id": {
+      "$oid": "ca0574f80e422f306436e8db"
+    },
+    "event_id": {
+      "$oid": "4058f1bfa1bdf7c71e149bdf"
+    },
+    "host_id": {
+      "$oid": "0ae667390f9c111f97a531fc"
+    },
+    "title": "Session 284",
+    "starts_at": {
+      "$date": "2026-07-06T20:20:14Z"
+    },
+    "capacity": 1348
+  },
+  {
+    "_id": {
+      "$oid": "2dd328256c5955a6e24ee53d"
+    },
+    "event_id": {
+      "$oid": "5bc5a4b56e3ccba52448245e"
+    },
+    "host_id": {
+      "$oid": "7cab12e2a4da83321a591773"
+    },
+    "title": "Session 285",
+    "starts_at": {
+      "$date": "2026-03-16T03:27:06Z"
+    },
+    "capacity": 196
+  },
+  {
+    "_id": {
+      "$oid": "16f4084df4710cc5b00ea376"
+    },
+    "event_id": {
+      "$oid": "cbf7a61a77c5caeff5fb057f"
+    },
+    "host_id": {
+      "$oid": "dceb461b1fe26d1750795401"
+    },
+    "title": "Session 286",
+    "starts_at": {
+      "$date": "2026-06-13T20:11:57Z"
+    },
+    "capacity": 64
+  },
+  {
+    "_id": {
+      "$oid": "cd3ed01db1e3852a15b104e7"
+    },
+    "event_id": {
+      "$oid": "88dead35f3e8e13fdffc73b1"
+    },
+    "host_id": {
+      "$oid": "ffc7d1395523cb4c1a5a1daf"
+    },
+    "title": "Session 287",
+    "starts_at": {
+      "$date": "2026-07-08T08:57:51Z"
+    },
+    "capacity": 985
+  },
+  {
+    "_id": {
+      "$oid": "6c530605b19e1bdca57f1373"
+    },
+    "event_id": {
+      "$oid": "45f1a039816f7dad6452ec34"
+    },
+    "host_id": {
+      "$oid": "1fb7a8b18d5c9eead023a6ff"
+    },
+    "title": "Session 288",
+    "starts_at": {
+      "$date": "2026-04-25T12:01:40Z"
+    },
+    "capacity": 1186
+  },
+  {
+    "_id": {
+      "$oid": "9de256d4377176d5d5a34864"
+    },
+    "event_id": {
+      "$oid": "1dfc193e42e6c376222e475e"
+    },
+    "host_id": {
+      "$oid": "7300f3535b723416ff019d66"
+    },
+    "title": "Session 289",
+    "starts_at": {
+      "$date": "2026-01-04T01:23:37Z"
+    },
+    "capacity": 230
+  },
+  {
+    "_id": {
+      "$oid": "bf8a62a1b83ffed837408db6"
+    },
+    "event_id": {
+      "$oid": "b515a46a976beaf445adc1c9"
+    },
+    "host_id": {
+      "$oid": "daf14783c0f6ffe18c904d7f"
+    },
+    "title": "Session 290",
+    "starts_at": {
+      "$date": "2026-07-12T12:17:19Z"
+    },
+    "capacity": 1529
+  },
+  {
+    "_id": {
+      "$oid": "1e252394d9f08898bcf627bb"
+    },
+    "event_id": {
+      "$oid": "88e73b505b866ea295fad90e"
+    },
+    "host_id": {
+      "$oid": "1a46cbacabee87a43c7f868e"
+    },
+    "title": "Session 291",
+    "starts_at": {
+      "$date": "2026-07-09T07:47:48Z"
+    },
+    "capacity": 838
+  },
+  {
+    "_id": {
+      "$oid": "c81c717cc3476b838d594e97"
+    },
+    "event_id": {
+      "$oid": "b7161864b525f9cb86f327cc"
+    },
+    "host_id": {
+      "$oid": "b4b58b0a08af42d3bfc320dd"
+    },
+    "title": "Session 292",
+    "starts_at": {
+      "$date": "2026-10-05T09:40:06Z"
+    },
+    "capacity": 144
+  },
+  {
+    "_id": {
+      "$oid": "033f3f87f878de046c7d086c"
+    },
+    "event_id": {
+      "$oid": "309e70c5484ae488ddc2859f"
+    },
+    "host_id": {
+      "$oid": "257d2693fcd03a620b454c6c"
+    },
+    "title": "Session 293",
+    "starts_at": {
+      "$date": "2026-01-25T15:57:41Z"
+    },
+    "capacity": 568
+  },
+  {
+    "_id": {
+      "$oid": "8a9993e4fe01f7a52885c96a"
+    },
+    "event_id": {
+      "$oid": "3e83e40deee4902d11a951cb"
+    },
+    "host_id": {
+      "$oid": "bc7caa275417c113ec07b94b"
+    },
+    "title": "Session 294",
+    "starts_at": {
+      "$date": "2026-07-12T03:45:57Z"
+    },
+    "capacity": 1295
+  },
+  {
+    "_id": {
+      "$oid": "c3f95ff0560a6ca57588c558"
+    },
+    "event_id": {
+      "$oid": "274cd78c4a7fab5bc550a812"
+    },
+    "host_id": {
+      "$oid": "21ea8787569fe1b8b7685546"
+    },
+    "title": "Session 295",
+    "starts_at": {
+      "$date": "2026-01-09T01:56:04Z"
+    },
+    "capacity": 350
+  },
+  {
+    "_id": {
+      "$oid": "1313bb4981d7e8b9b81a3431"
+    },
+    "event_id": {
+      "$oid": "9342aa896cdf28d4c6f4e6b3"
+    },
+    "host_id": {
+      "$oid": "d3cf1838949415f550903122"
+    },
+    "title": "Session 296",
+    "starts_at": {
+      "$date": "2026-06-20T03:29:15Z"
+    },
+    "capacity": 495
+  },
+  {
+    "_id": {
+      "$oid": "fd6df481a4693e3819cd7096"
+    },
+    "event_id": {
+      "$oid": "a4138d19f9752cd0fc41b92c"
+    },
+    "host_id": {
+      "$oid": "705fde74224c2c00421ce9fd"
+    },
+    "title": "Session 297",
+    "starts_at": {
+      "$date": "2026-10-05T18:08:21Z"
+    },
+    "capacity": 1365
+  },
+  {
+    "_id": {
+      "$oid": "d978ed77939b9321dfa617e2"
+    },
+    "event_id": {
+      "$oid": "62db9dc7b8e08916babf2021"
+    },
+    "host_id": {
+      "$oid": "9fb57085dd419638e914df69"
+    },
+    "title": "Session 298",
+    "starts_at": {
+      "$date": "2026-06-11T21:25:36Z"
+    },
+    "capacity": 1726
+  },
+  {
+    "_id": {
+      "$oid": "3349f2f060c250ac9d400aa7"
+    },
+    "event_id": {
+      "$oid": "74b7e384e016ea85af9a30b0"
+    },
+    "host_id": {
+      "$oid": "67067b27ebad47614d7930b6"
+    },
+    "title": "Session 299",
+    "starts_at": {
+      "$date": "2026-03-04T22:11:22Z"
+    },
+    "capacity": 1293
+  },
+  {
+    "_id": {
+      "$oid": "519f0b35b91d4f48f18dd1b0"
+    },
+    "event_id": {
+      "$oid": "8c99161a6a2dcccd971d37cb"
+    },
+    "host_id": {
+      "$oid": "70de70af71a777617c77642b"
+    },
+    "title": "Session 300",
+    "starts_at": {
+      "$date": "2026-02-20T03:16:01Z"
+    },
+    "capacity": 374
+  },
+  {
+    "_id": {
+      "$oid": "e06511335a330428fb5d129b"
+    },
+    "event_id": {
+      "$oid": "fd133124e0568c1f04a5b10a"
+    },
+    "host_id": {
+      "$oid": "af3dccad5b0c0f998ed3670d"
+    },
+    "title": "Session 301",
+    "starts_at": {
+      "$date": "2026-06-11T13:15:18Z"
+    },
+    "capacity": 1951
+  },
+  {
+    "_id": {
+      "$oid": "978767fe4fc4647e7c21bc4d"
+    },
+    "event_id": {
+      "$oid": "57f64f8158029e658c37aaa2"
+    },
+    "host_id": {
+      "$oid": "0ae667390f9c111f97a531fc"
+    },
+    "title": "Session 302",
+    "starts_at": {
+      "$date": "2026-08-05T06:02:11Z"
+    },
+    "capacity": 116
+  },
+  {
+    "_id": {
+      "$oid": "6e95cfffe734a404c772d95b"
+    },
+    "event_id": {
+      "$oid": "3621f6c3c96f843de1e351e6"
+    },
+    "host_id": {
+      "$oid": "79d4237d87f34717de9c1de6"
+    },
+    "title": "Session 303",
+    "starts_at": {
+      "$date": "2026-09-20T21:25:29Z"
+    },
+    "capacity": 344
+  },
+  {
+    "_id": {
+      "$oid": "c61bba2ce771f4d303ae05dc"
+    },
+    "event_id": {
+      "$oid": "aa37c0b9b0eaa194a082b87c"
+    },
+    "host_id": {
+      "$oid": "b8c3707b811c68392f01e7d8"
+    },
+    "title": "Session 304",
+    "starts_at": {
+      "$date": "2026-01-25T17:24:22Z"
+    },
+    "capacity": 711
+  },
+  {
+    "_id": {
+      "$oid": "94243d6e71172d1d989a189e"
+    },
+    "event_id": {
+      "$oid": "591d9fca1b6bb2280446cc10"
+    },
+    "host_id": {
+      "$oid": "e91b7d2780088929c4eb4b2e"
+    },
+    "title": "Session 305",
+    "starts_at": {
+      "$date": "2026-08-07T06:02:48Z"
+    },
+    "capacity": 478
+  },
+  {
+    "_id": {
+      "$oid": "be6f827caaa10042deaf60fe"
+    },
+    "event_id": {
+      "$oid": "a7920d5097050e6d7cf810bd"
+    },
+    "host_id": {
+      "$oid": "4e98bfda691a358573761c71"
+    },
+    "title": "Session 306",
+    "starts_at": {
+      "$date": "2026-10-26T19:05:04Z"
+    },
+    "capacity": 115
+  },
+  {
+    "_id": {
+      "$oid": "47f024c562d7b1e05704998e"
+    },
+    "event_id": {
+      "$oid": "3a2ea8fe6e5f7192e556e6d0"
+    },
+    "host_id": {
+      "$oid": "f3a9ef837e4f369349a8ef3d"
+    },
+    "title": "Session 307",
+    "starts_at": {
+      "$date": "2026-09-26T00:31:47Z"
+    },
+    "capacity": 1809
+  },
+  {
+    "_id": {
+      "$oid": "7d6ef08335b7b29a666d63ab"
+    },
+    "event_id": {
+      "$oid": "67c5a17a00539c0f65eb7416"
+    },
+    "host_id": {
+      "$oid": "6a3b8c6c5f53547c4d55699b"
+    },
+    "title": "Session 308",
+    "starts_at": {
+      "$date": "2026-06-20T00:50:26Z"
+    },
+    "capacity": 1656
+  },
+  {
+    "_id": {
+      "$oid": "4cd70675620a70f63ee672d7"
+    },
+    "event_id": {
+      "$oid": "95210cc87af4137cb29e1258"
+    },
+    "host_id": {
+      "$oid": "78a6342443e5afeaecda8d59"
+    },
+    "title": "Session 309",
+    "starts_at": {
+      "$date": "2026-08-26T02:56:54Z"
+    },
+    "capacity": 1268
+  },
+  {
+    "_id": {
+      "$oid": "67643bc8ed46bfdb89b987f2"
+    },
+    "event_id": {
+      "$oid": "2e37f29d4ac0eb3e8309b4a5"
+    },
+    "host_id": {
+      "$oid": "5b07bd68f04748af5dbfe17d"
+    },
+    "title": "Session 310",
+    "starts_at": {
+      "$date": "2026-01-17T07:11:00Z"
+    },
+    "capacity": 1058
+  },
+  {
+    "_id": {
+      "$oid": "8c38fc1ad38bc32a8fd642a1"
+    },
+    "event_id": {
+      "$oid": "9330bc3d0f1d3b4407e19f88"
+    },
+    "host_id": {
+      "$oid": "678cf7aa23ddf0580072a4b5"
+    },
+    "title": "Session 311",
+    "starts_at": {
+      "$date": "2026-05-21T10:42:52Z"
+    },
+    "capacity": 341
+  },
+  {
+    "_id": {
+      "$oid": "211975ba7e92c84aba314ab5"
+    },
+    "event_id": {
+      "$oid": "d234a5434d0a4c2111a23229"
+    },
+    "host_id": {
+      "$oid": "68bb19b7131d526c58ef00ca"
+    },
+    "title": "Session 312",
+    "starts_at": {
+      "$date": "2026-07-13T13:20:26Z"
+    },
+    "capacity": 1520
+  },
+  {
+    "_id": {
+      "$oid": "479cd8def1586b19c6ec7f27"
+    },
+    "event_id": {
+      "$oid": "d02a5ee461e9dffcd1eee79c"
+    },
+    "host_id": {
+      "$oid": "108fd752b64092ef8503803f"
+    },
+    "title": "Session 313",
+    "starts_at": {
+      "$date": "2026-02-23T12:07:56Z"
+    },
+    "capacity": 271
+  },
+  {
+    "_id": {
+      "$oid": "22873dd9be15af3377696970"
+    },
+    "event_id": {
+      "$oid": "f25ca5f9f8e154f51222852d"
+    },
+    "host_id": {
+      "$oid": "659081c841f3a3e8eb75f2dd"
+    },
+    "title": "Session 314",
+    "starts_at": {
+      "$date": "2026-04-06T06:30:41Z"
+    },
+    "capacity": 1729
+  },
+  {
+    "_id": {
+      "$oid": "132424cf0a00427994c06057"
+    },
+    "event_id": {
+      "$oid": "bb96b8fcfc6ec4917d7f91e4"
+    },
+    "host_id": {
+      "$oid": "ee55d27f203ea123964f22a2"
+    },
+    "title": "Session 315",
+    "starts_at": {
+      "$date": "2026-03-08T12:16:32Z"
+    },
+    "capacity": 194
+  },
+  {
+    "_id": {
+      "$oid": "b699194427fd575f8d5417b7"
+    },
+    "event_id": {
+      "$oid": "f25ca5f9f8e154f51222852d"
+    },
+    "host_id": {
+      "$oid": "360192ce4e33e44e3fe228b9"
+    },
+    "title": "Session 316",
+    "starts_at": {
+      "$date": "2026-09-02T10:48:35Z"
+    },
+    "capacity": 1381
+  },
+  {
+    "_id": {
+      "$oid": "2ee5d53e04fecf261b20d2c0"
+    },
+    "event_id": {
+      "$oid": "1ea6411b343c78068ab78061"
+    },
+    "host_id": {
+      "$oid": "f92b4b9d2f04928883ecea17"
+    },
+    "title": "Session 317",
+    "starts_at": {
+      "$date": "2026-02-23T14:12:01Z"
+    },
+    "capacity": 1662
+  },
+  {
+    "_id": {
+      "$oid": "8755c76d1733d569da5c03eb"
+    },
+    "event_id": {
+      "$oid": "cb2234b38686ede234e798bf"
+    },
+    "host_id": {
+      "$oid": "f4958f3dc0fb1291aea8abd5"
+    },
+    "title": "Session 318",
+    "starts_at": {
+      "$date": "2026-07-20T10:54:57Z"
+    },
+    "capacity": 1647
+  },
+  {
+    "_id": {
+      "$oid": "fc91a4aead3e9d5c2ef698f1"
+    },
+    "event_id": {
+      "$oid": "5cea9cf9a2719f93e6fda5a0"
+    },
+    "host_id": {
+      "$oid": "ff9a3a14eb4e805f548a94f5"
+    },
+    "title": "Session 319",
+    "starts_at": {
+      "$date": "2026-02-26T12:56:38Z"
+    },
+    "capacity": 1597
+  },
+  {
+    "_id": {
+      "$oid": "b6ff8b02ee51b6b7cb3166ce"
+    },
+    "event_id": {
+      "$oid": "d2c062b32263f7d4fa1540bc"
+    },
+    "host_id": {
+      "$oid": "1843dccb6703514600496797"
+    },
+    "title": "Session 320",
+    "starts_at": {
+      "$date": "2026-05-12T09:13:06Z"
+    },
+    "capacity": 664
+  },
+  {
+    "_id": {
+      "$oid": "5297d2661cbe60fbaf36bac5"
+    },
+    "event_id": {
+      "$oid": "71093129f55f63bbc95b3313"
+    },
+    "host_id": {
+      "$oid": "7906e47c44ff0604e958b101"
+    },
+    "title": "Session 321",
+    "starts_at": {
+      "$date": "2026-01-24T20:55:34Z"
+    },
+    "capacity": 825
+  },
+  {
+    "_id": {
+      "$oid": "b36e5ac28df97e09334e01a9"
+    },
+    "event_id": {
+      "$oid": "906d58d283c87eb5fdba86ab"
+    },
+    "host_id": {
+      "$oid": "8e368acf4f34d4bc222e8296"
+    },
+    "title": "Session 322",
+    "starts_at": {
+      "$date": "2026-01-23T10:49:35Z"
+    },
+    "capacity": 1313
+  },
+  {
+    "_id": {
+      "$oid": "7c5de4fa7c629fb6cee68fcc"
+    },
+    "event_id": {
+      "$oid": "9ecb4467969cd46da6b91ff7"
+    },
+    "host_id": {
+      "$oid": "c9fc26049717c2429bd3a58d"
+    },
+    "title": "Session 323",
+    "starts_at": {
+      "$date": "2026-06-06T02:56:16Z"
+    },
+    "capacity": 1834
+  },
+  {
+    "_id": {
+      "$oid": "198a4daed1ff66b3af69b98d"
+    },
+    "event_id": {
+      "$oid": "275d3062caa8da804a1fb396"
+    },
+    "host_id": {
+      "$oid": "275b58fa1a7ad9ed90d36e28"
+    },
+    "title": "Session 324",
+    "starts_at": {
+      "$date": "2026-05-14T15:46:44Z"
+    },
+    "capacity": 36
+  },
+  {
+    "_id": {
+      "$oid": "5081b6d3f3b59f47de1074e6"
+    },
+    "event_id": {
+      "$oid": "cbf7a61a77c5caeff5fb057f"
+    },
+    "host_id": {
+      "$oid": "63b8ab1712691f8924627eb9"
+    },
+    "title": "Session 325",
+    "starts_at": {
+      "$date": "2026-06-23T06:47:00Z"
+    },
+    "capacity": 1338
+  },
+  {
+    "_id": {
+      "$oid": "3ba28334526d38e3aa745f8b"
+    },
+    "event_id": {
+      "$oid": "d234a5434d0a4c2111a23229"
+    },
+    "host_id": {
+      "$oid": "d3cf1838949415f550903122"
+    },
+    "title": "Session 326",
+    "starts_at": {
+      "$date": "2026-09-09T22:51:12Z"
+    },
+    "capacity": 848
+  },
+  {
+    "_id": {
+      "$oid": "e5a280c676f98132938e87e1"
+    },
+    "event_id": {
+      "$oid": "47dfb23fa18cec397dd68ab1"
+    },
+    "host_id": {
+      "$oid": "1843dccb6703514600496797"
+    },
+    "title": "Session 327",
+    "starts_at": {
+      "$date": "2026-01-15T08:35:13Z"
+    },
+    "capacity": 1120
+  },
+  {
+    "_id": {
+      "$oid": "1454a155d89dd6633711a0b9"
+    },
+    "event_id": {
+      "$oid": "83c331d694f9edfc437376cf"
+    },
+    "host_id": {
+      "$oid": "7e4f8b766b38b8c52459f7ad"
+    },
+    "title": "Session 328",
+    "starts_at": {
+      "$date": "2026-07-30T00:31:48Z"
+    },
+    "capacity": 601
+  },
+  {
+    "_id": {
+      "$oid": "274eb736fc05c31708e9fc82"
+    },
+    "event_id": {
+      "$oid": "64bc27ba9b1021fcb5b39621"
+    },
+    "host_id": {
+      "$oid": "7e4f8b766b38b8c52459f7ad"
+    },
+    "title": "Session 329",
+    "starts_at": {
+      "$date": "2026-05-13T07:38:12Z"
+    },
+    "capacity": 1570
+  },
+  {
+    "_id": {
+      "$oid": "1e49bca2498df728bcf7fe05"
+    },
+    "event_id": {
+      "$oid": "5348c355bd9e9ece0a37e86d"
+    },
+    "host_id": {
+      "$oid": "ace0fc36bd4aae34489b4147"
+    },
+    "title": "Session 330",
+    "starts_at": {
+      "$date": "2026-08-19T02:32:01Z"
+    },
+    "capacity": 549
+  },
+  {
+    "_id": {
+      "$oid": "9c71c83d7ef50cd561342fc6"
+    },
+    "event_id": {
+      "$oid": "275d3062caa8da804a1fb396"
+    },
+    "host_id": {
+      "$oid": "206394a77ae486f1941b52af"
+    },
+    "title": "Session 331",
+    "starts_at": {
+      "$date": "2026-07-16T05:30:01Z"
+    },
+    "capacity": 246
+  },
+  {
+    "_id": {
+      "$oid": "1d7263bb939a580f300372d7"
+    },
+    "event_id": {
+      "$oid": "20398775a15cb671a3751fcd"
+    },
+    "host_id": {
+      "$oid": "7e9ee8e1e57eb443fff73dba"
+    },
+    "title": "Session 332",
+    "starts_at": {
+      "$date": "2026-09-01T11:57:57Z"
+    },
+    "capacity": 1059
+  },
+  {
+    "_id": {
+      "$oid": "fac3be5ac435b21fa538380c"
+    },
+    "event_id": {
+      "$oid": "58d7075a853593f298995191"
+    },
+    "host_id": {
+      "$oid": "ecea2a1524b8f67f8b8867d8"
+    },
+    "title": "Session 333",
+    "starts_at": {
+      "$date": "2026-04-26T17:11:55Z"
+    },
+    "capacity": 1192
+  },
+  {
+    "_id": {
+      "$oid": "81c5a2bc51aa5501c1730174"
+    },
+    "event_id": {
+      "$oid": "a4138d19f9752cd0fc41b92c"
+    },
+    "host_id": {
+      "$oid": "16d1c0070a6c7f7fb14c95e3"
+    },
+    "title": "Session 334",
+    "starts_at": {
+      "$date": "2026-10-17T14:58:08Z"
+    },
+    "capacity": 1211
+  },
+  {
+    "_id": {
+      "$oid": "c3faca90021df3b6d564f3e4"
+    },
+    "event_id": {
+      "$oid": "f973f10c9c1504eb838a415c"
+    },
+    "host_id": {
+      "$oid": "845a368756042ab4e0ee9d5c"
+    },
+    "title": "Session 335",
+    "starts_at": {
+      "$date": "2026-04-27T04:45:40Z"
+    },
+    "capacity": 602
+  },
+  {
+    "_id": {
+      "$oid": "ac6cbbaaf6f2e7c84008a9d0"
+    },
+    "event_id": {
+      "$oid": "9dad30a6067c3951ca8b982c"
+    },
+    "host_id": {
+      "$oid": "f862e31cc3643f0848f639cf"
+    },
+    "title": "Session 336",
+    "starts_at": {
+      "$date": "2026-07-21T19:38:39Z"
+    },
+    "capacity": 1530
+  },
+  {
+    "_id": {
+      "$oid": "eee5643fdf26f01a4fc7ed53"
+    },
+    "event_id": {
+      "$oid": "782880f88328a7c1f74ff896"
+    },
+    "host_id": {
+      "$oid": "360192ce4e33e44e3fe228b9"
+    },
+    "title": "Session 337",
+    "starts_at": {
+      "$date": "2026-06-26T10:28:20Z"
+    },
+    "capacity": 220
+  },
+  {
+    "_id": {
+      "$oid": "858384250a112eb6cf28fa6c"
+    },
+    "event_id": {
+      "$oid": "6d5457dc27755c50d5653db6"
+    },
+    "host_id": {
+      "$oid": "4e0558947474eb7265c35eae"
+    },
+    "title": "Session 338",
+    "starts_at": {
+      "$date": "2026-02-05T19:49:09Z"
+    },
+    "capacity": 147
+  },
+  {
+    "_id": {
+      "$oid": "7160c56c675875e373d44b21"
+    },
+    "event_id": {
+      "$oid": "856a36e9bfc036422b9f5a68"
+    },
+    "host_id": {
+      "$oid": "a8f95de2c937121639ded410"
+    },
+    "title": "Session 339",
+    "starts_at": {
+      "$date": "2026-06-23T06:33:02Z"
+    },
+    "capacity": 179
+  },
+  {
+    "_id": {
+      "$oid": "da108a5e483c44adefafb886"
+    },
+    "event_id": {
+      "$oid": "3c83821a02032d63615953a8"
+    },
+    "host_id": {
+      "$oid": "d46d35a2c7d06acb93e04fe1"
+    },
+    "title": "Session 340",
+    "starts_at": {
+      "$date": "2026-08-06T01:57:48Z"
+    },
+    "capacity": 1082
+  },
+  {
+    "_id": {
+      "$oid": "830e61c7d67610658a5c3cdf"
+    },
+    "event_id": {
+      "$oid": "365b2be8ff1e276b09cb9367"
+    },
+    "host_id": {
+      "$oid": "0ad9ea3fdb35702506f91db6"
+    },
+    "title": "Session 341",
+    "starts_at": {
+      "$date": "2026-07-13T17:24:26Z"
+    },
+    "capacity": 1323
+  },
+  {
+    "_id": {
+      "$oid": "9d65656c4d651bff7714a970"
+    },
+    "event_id": {
+      "$oid": "406e4d4c94d062ad72ff10e3"
+    },
+    "host_id": {
+      "$oid": "9584e65e51a81b50f153f769"
+    },
+    "title": "Session 342",
+    "starts_at": {
+      "$date": "2026-03-05T05:48:16Z"
+    },
+    "capacity": 315
+  },
+  {
+    "_id": {
+      "$oid": "212f7b816a328b201585197c"
+    },
+    "event_id": {
+      "$oid": "7c148de7ce6f6ba4df831b9d"
+    },
+    "host_id": {
+      "$oid": "095b2d6b9f595df7ffa47c29"
+    },
+    "title": "Session 343",
+    "starts_at": {
+      "$date": "2026-10-01T14:38:45Z"
+    },
+    "capacity": 1071
+  },
+  {
+    "_id": {
+      "$oid": "1e5fffdcbfca7587210f391e"
+    },
+    "event_id": {
+      "$oid": "0b230f623d2aa0a7e4484f7c"
+    },
+    "host_id": {
+      "$oid": "b0bf93c0d6c918d20d4174b6"
+    },
+    "title": "Session 344",
+    "starts_at": {
+      "$date": "2026-07-03T19:59:37Z"
+    },
+    "capacity": 86
+  },
+  {
+    "_id": {
+      "$oid": "d7611abf61a52628f98aaef1"
+    },
+    "event_id": {
+      "$oid": "654b03390747ed8c8e71b0a4"
+    },
+    "host_id": {
+      "$oid": "c1d1a909db3174a994303656"
+    },
+    "title": "Session 345",
+    "starts_at": {
+      "$date": "2026-08-22T15:19:13Z"
+    },
+    "capacity": 1765
+  },
+  {
+    "_id": {
+      "$oid": "b24f9b68a4fd3e1c271af11e"
+    },
+    "event_id": {
+      "$oid": "654b03390747ed8c8e71b0a4"
+    },
+    "host_id": {
+      "$oid": "3bf161fd11f0d66cbdf6371a"
+    },
+    "title": "Session 346",
+    "starts_at": {
+      "$date": "2026-04-23T11:10:47Z"
+    },
+    "capacity": 102
+  },
+  {
+    "_id": {
+      "$oid": "0fbfd485f4f63e27975a241e"
+    },
+    "event_id": {
+      "$oid": "20398775a15cb671a3751fcd"
+    },
+    "host_id": {
+      "$oid": "629351bf52f0a47afad6c736"
+    },
+    "title": "Session 347",
+    "starts_at": {
+      "$date": "2026-05-26T10:13:04Z"
+    },
+    "capacity": 641
+  },
+  {
+    "_id": {
+      "$oid": "ba5b424bc99d657c478d2907"
+    },
+    "event_id": {
+      "$oid": "cc7b654b1fe79920454a7e2d"
+    },
+    "host_id": {
+      "$oid": "fb3cce099aed7049a379daea"
+    },
+    "title": "Session 348",
+    "starts_at": {
+      "$date": "2026-08-17T23:41:46Z"
+    },
+    "capacity": 883
+  },
+  {
+    "_id": {
+      "$oid": "1865740c6d7ad3ef95c2ede4"
+    },
+    "event_id": {
+      "$oid": "8ffb564ceb7ecef2bfb0734a"
+    },
+    "host_id": {
+      "$oid": "f26458d2211e44ae0e98003e"
+    },
+    "title": "Session 349",
+    "starts_at": {
+      "$date": "2026-03-25T17:21:53Z"
+    },
+    "capacity": 394
+  },
+  {
+    "_id": {
+      "$oid": "3c2eb2d112615abdcb94217d"
+    },
+    "event_id": {
+      "$oid": "5da1c921d1d40763784e5edc"
+    },
+    "host_id": {
+      "$oid": "5c6d2f0bb6072e69e9b9425d"
+    },
+    "title": "Session 350",
+    "starts_at": {
+      "$date": "2026-08-01T15:25:03Z"
+    },
+    "capacity": 734
+  },
+  {
+    "_id": {
+      "$oid": "cae84b111746d4de974f700b"
+    },
+    "event_id": {
+      "$oid": "ff26c2c2bc412c5a8698f18f"
+    },
+    "host_id": {
+      "$oid": "7fa077c70fdeae15be5d8fb9"
+    },
+    "title": "Session 351",
+    "starts_at": {
+      "$date": "2026-08-11T13:17:52Z"
+    },
+    "capacity": 654
+  },
+  {
+    "_id": {
+      "$oid": "7ee8d5907ccfce734b3a79e6"
+    },
+    "event_id": {
+      "$oid": "0ea6ed74cc3519fd74bd2ffa"
+    },
+    "host_id": {
+      "$oid": "f862e31cc3643f0848f639cf"
+    },
+    "title": "Session 352",
+    "starts_at": {
+      "$date": "2026-07-04T13:26:30Z"
+    },
+    "capacity": 1728
+  },
+  {
+    "_id": {
+      "$oid": "6a1d54b88f476cd5a7ca0f9b"
+    },
+    "event_id": {
+      "$oid": "863989b791026e2da03735eb"
+    },
+    "host_id": {
+      "$oid": "18af366a5c3ea20dc9017e65"
+    },
+    "title": "Session 353",
+    "starts_at": {
+      "$date": "2026-07-16T00:44:24Z"
+    },
+    "capacity": 1323
+  },
+  {
+    "_id": {
+      "$oid": "9ae9ff757761fdc280922e73"
+    },
+    "event_id": {
+      "$oid": "274cd78c4a7fab5bc550a812"
+    },
+    "host_id": {
+      "$oid": "f565057531211410c22e611c"
+    },
+    "title": "Session 354",
+    "starts_at": {
+      "$date": "2026-10-10T16:11:08Z"
+    },
+    "capacity": 686
+  },
+  {
+    "_id": {
+      "$oid": "af58dd164674c0cc66f4f09f"
+    },
+    "event_id": {
+      "$oid": "cb2234b38686ede234e798bf"
+    },
+    "host_id": {
+      "$oid": "6010c5c5fc0c2bacd18381d1"
+    },
+    "title": "Session 355",
+    "starts_at": {
+      "$date": "2026-04-01T10:03:39Z"
+    },
+    "capacity": 1863
+  },
+  {
+    "_id": {
+      "$oid": "11bf3865a590c856ce9c7e8a"
+    },
+    "event_id": {
+      "$oid": "63f03dfbe5f9c10b488c3ef4"
+    },
+    "host_id": {
+      "$oid": "ff9a3a14eb4e805f548a94f5"
+    },
+    "title": "Session 356",
+    "starts_at": {
+      "$date": "2026-10-13T19:12:15Z"
+    },
+    "capacity": 588
+  },
+  {
+    "_id": {
+      "$oid": "2fc95aa518e5a9163322afdd"
+    },
+    "event_id": {
+      "$oid": "71093129f55f63bbc95b3313"
+    },
+    "host_id": {
+      "$oid": "81eddd17a1758f6e4572b818"
+    },
+    "title": "Session 357",
+    "starts_at": {
+      "$date": "2026-08-11T03:22:40Z"
+    },
+    "capacity": 1310
+  },
+  {
+    "_id": {
+      "$oid": "dc0fd1cb434287c54f1718b5"
+    },
+    "event_id": {
+      "$oid": "30ce352aeaa7b5f279382ae8"
+    },
+    "host_id": {
+      "$oid": "5b07bd68f04748af5dbfe17d"
+    },
+    "title": "Session 358",
+    "starts_at": {
+      "$date": "2026-09-08T13:19:26Z"
+    },
+    "capacity": 273
+  },
+  {
+    "_id": {
+      "$oid": "648fd7a42ebf318f1a86cc15"
+    },
+    "event_id": {
+      "$oid": "782880f88328a7c1f74ff896"
+    },
+    "host_id": {
+      "$oid": "af7e88e15cff9b4cc7e71a23"
+    },
+    "title": "Session 359",
+    "starts_at": {
+      "$date": "2026-07-30T10:15:43Z"
+    },
+    "capacity": 1201
+  },
+  {
+    "_id": {
+      "$oid": "4311f3c1ed2c890d382411f5"
+    },
+    "event_id": {
+      "$oid": "493c6e438a03eb391fcb4ad6"
+    },
+    "host_id": {
+      "$oid": "a9faeb21891c59167ee8f82f"
+    },
+    "title": "Session 360",
+    "starts_at": {
+      "$date": "2026-07-15T04:55:59Z"
+    },
+    "capacity": 1856
+  },
+  {
+    "_id": {
+      "$oid": "2a2bc704c0e0ca1e665c83a8"
+    },
+    "event_id": {
+      "$oid": "489d9606e1defa349da8bb2b"
+    },
+    "host_id": {
+      "$oid": "4210196e471a9973e1ee59e3"
+    },
+    "title": "Session 361",
+    "starts_at": {
+      "$date": "2026-04-17T18:50:11Z"
+    },
+    "capacity": 1631
+  },
+  {
+    "_id": {
+      "$oid": "e1a2af34d61bcb3e849966d4"
+    },
+    "event_id": {
+      "$oid": "807d61779d32aeb5f4a2ffef"
+    },
+    "host_id": {
+      "$oid": "1843dccb6703514600496797"
+    },
+    "title": "Session 362",
+    "starts_at": {
+      "$date": "2026-07-27T04:59:21Z"
+    },
+    "capacity": 1262
+  },
+  {
+    "_id": {
+      "$oid": "ccc607528939dc6683b1c196"
+    },
+    "event_id": {
+      "$oid": "63f03dfbe5f9c10b488c3ef4"
+    },
+    "host_id": {
+      "$oid": "8df973d748eac49ed3774061"
+    },
+    "title": "Session 363",
+    "starts_at": {
+      "$date": "2026-01-10T00:49:45Z"
+    },
+    "capacity": 716
+  },
+  {
+    "_id": {
+      "$oid": "a25fe06fc8c5352e0746396a"
+    },
+    "event_id": {
+      "$oid": "4db76884b3d771c868cf8fd2"
+    },
+    "host_id": {
+      "$oid": "4898d4b8df135fb25794d373"
+    },
+    "title": "Session 364",
+    "starts_at": {
+      "$date": "2026-05-04T06:13:07Z"
+    },
+    "capacity": 802
+  },
+  {
+    "_id": {
+      "$oid": "6a67d641876b4d178c59591d"
+    },
+    "event_id": {
+      "$oid": "b20ae7ae75da396de2173d2c"
+    },
+    "host_id": {
+      "$oid": "b52faccc8a093adfea8e7189"
+    },
+    "title": "Session 365",
+    "starts_at": {
+      "$date": "2026-03-07T07:19:38Z"
+    },
+    "capacity": 604
+  },
+  {
+    "_id": {
+      "$oid": "cc6ddf241164c32e62056c41"
+    },
+    "event_id": {
+      "$oid": "fc4793d471feecc7c88689fb"
+    },
+    "host_id": {
+      "$oid": "3229649de626525a3f9e953d"
+    },
+    "title": "Session 366",
+    "starts_at": {
+      "$date": "2026-04-30T03:31:45Z"
+    },
+    "capacity": 1970
+  },
+  {
+    "_id": {
+      "$oid": "a1444368814ab9add71a502b"
+    },
+    "event_id": {
+      "$oid": "3f79adfb208df83c010d796b"
+    },
+    "host_id": {
+      "$oid": "b50e2ed1fa3bdf1e42b8f7fc"
+    },
+    "title": "Session 367",
+    "starts_at": {
+      "$date": "2026-05-07T07:55:44Z"
+    },
+    "capacity": 391
+  },
+  {
+    "_id": {
+      "$oid": "eeb0f406acde9ab603f9f90e"
+    },
+    "event_id": {
+      "$oid": "0dfaa588f5cf0c3319790cbb"
+    },
+    "host_id": {
+      "$oid": "9fb57085dd419638e914df69"
+    },
+    "title": "Session 368",
+    "starts_at": {
+      "$date": "2026-02-08T08:21:46Z"
+    },
+    "capacity": 675
+  },
+  {
+    "_id": {
+      "$oid": "7d4b78247bc1ae69dd5e9ce4"
+    },
+    "event_id": {
+      "$oid": "b5d0d919df7b98a974fc3285"
+    },
+    "host_id": {
+      "$oid": "7e9ee8e1e57eb443fff73dba"
+    },
+    "title": "Session 369",
+    "starts_at": {
+      "$date": "2026-05-26T20:02:10Z"
+    },
+    "capacity": 1948
+  },
+  {
+    "_id": {
+      "$oid": "21dce6d300bb45e62ea5f71e"
+    },
+    "event_id": {
+      "$oid": "1dfc193e42e6c376222e475e"
+    },
+    "host_id": {
+      "$oid": "1fb7a8b18d5c9eead023a6ff"
+    },
+    "title": "Session 370",
+    "starts_at": {
+      "$date": "2026-04-04T01:26:52Z"
+    },
+    "capacity": 1560
+  },
+  {
+    "_id": {
+      "$oid": "7e4bd5986a00069687ae8a3c"
+    },
+    "event_id": {
+      "$oid": "d33d6df2afdfca15553d004e"
+    },
+    "host_id": {
+      "$oid": "a0f10d95b8299b66494dcc88"
+    },
+    "title": "Session 371",
+    "starts_at": {
+      "$date": "2026-10-20T04:46:58Z"
+    },
+    "capacity": 1053
+  },
+  {
+    "_id": {
+      "$oid": "dc8c92626e1009f301f9751d"
+    },
+    "event_id": {
+      "$oid": "4dcbec383d8bb2af80d8dd88"
+    },
+    "host_id": {
+      "$oid": "6b311180ee81088f7db356d5"
+    },
+    "title": "Session 372",
+    "starts_at": {
+      "$date": "2026-05-04T15:06:38Z"
+    },
+    "capacity": 971
+  },
+  {
+    "_id": {
+      "$oid": "fa57998dce2936689cdec110"
+    },
+    "event_id": {
+      "$oid": "39e6479bca342516e9861148"
+    },
+    "host_id": {
+      "$oid": "39c12a695067855a9fbba4df"
+    },
+    "title": "Session 373",
+    "starts_at": {
+      "$date": "2026-06-08T06:07:02Z"
+    },
+    "capacity": 1317
+  },
+  {
+    "_id": {
+      "$oid": "066ad63b108beae9e31cdbe2"
+    },
+    "event_id": {
+      "$oid": "8c67b4ec15513a6ffc4bb11d"
+    },
+    "host_id": {
+      "$oid": "101b058052254e0a3400990b"
+    },
+    "title": "Session 374",
+    "starts_at": {
+      "$date": "2026-08-04T04:21:20Z"
+    },
+    "capacity": 1993
+  },
+  {
+    "_id": {
+      "$oid": "fc690f96622fd3ac7985fc19"
+    },
+    "event_id": {
+      "$oid": "cde0562c4c70e499e27905cd"
+    },
+    "host_id": {
+      "$oid": "ee0542eecf6af9ffa81d592c"
+    },
+    "title": "Session 375",
+    "starts_at": {
+      "$date": "2026-09-11T00:53:40Z"
+    },
+    "capacity": 1628
+  },
+  {
+    "_id": {
+      "$oid": "947125206e1bfb4ddd8b7891"
+    },
+    "event_id": {
+      "$oid": "132472f803f54e4b23b2ed73"
+    },
+    "host_id": {
+      "$oid": "707217615c2f8e6072d77d8d"
+    },
+    "title": "Session 376",
+    "starts_at": {
+      "$date": "2026-02-02T14:04:57Z"
+    },
+    "capacity": 1753
+  },
+  {
+    "_id": {
+      "$oid": "17b9c3a217561c8076c01534"
+    },
+    "event_id": {
+      "$oid": "e76fc596b81280d022d8e32c"
+    },
+    "host_id": {
+      "$oid": "626c8776857c6aaceb8a16b8"
+    },
+    "title": "Session 377",
+    "starts_at": {
+      "$date": "2026-07-29T21:15:48Z"
+    },
+    "capacity": 364
+  },
+  {
+    "_id": {
+      "$oid": "f0b332c82ae7c23e4bef9b89"
+    },
+    "event_id": {
+      "$oid": "0ace2c3306b058440c200cc0"
+    },
+    "host_id": {
+      "$oid": "ee0542eecf6af9ffa81d592c"
+    },
+    "title": "Session 378",
+    "starts_at": {
+      "$date": "2026-06-25T10:32:26Z"
+    },
+    "capacity": 105
+  },
+  {
+    "_id": {
+      "$oid": "fc9a41002a6b09d0c76ff376"
+    },
+    "event_id": {
+      "$oid": "88e73b505b866ea295fad90e"
+    },
+    "host_id": {
+      "$oid": "e94fbecfefb28522535b2710"
+    },
+    "title": "Session 379",
+    "starts_at": {
+      "$date": "2026-01-01T05:03:37Z"
+    },
+    "capacity": 143
+  },
+  {
+    "_id": {
+      "$oid": "764dfaee7ac9fbeb158f707b"
+    },
+    "event_id": {
+      "$oid": "7d18857875f2c0205edcacbd"
+    },
+    "host_id": {
+      "$oid": "9675f393e59f6e2167b0ee90"
+    },
+    "title": "Session 380",
+    "starts_at": {
+      "$date": "2026-04-08T10:27:16Z"
+    },
+    "capacity": 1739
+  },
+  {
+    "_id": {
+      "$oid": "f45514ae93bd5161b350ceff"
+    },
+    "event_id": {
+      "$oid": "563038b23b14f6b93773030f"
+    },
+    "host_id": {
+      "$oid": "f3b6635c5b59d48daac58092"
+    },
+    "title": "Session 381",
+    "starts_at": {
+      "$date": "2026-08-16T06:04:43Z"
+    },
+    "capacity": 1741
+  },
+  {
+    "_id": {
+      "$oid": "2ee2a4824c0404482be3a40b"
+    },
+    "event_id": {
+      "$oid": "5a9ede12de0398ccf8e383d8"
+    },
+    "host_id": {
+      "$oid": "f8bcbb54d342528f378b266d"
+    },
+    "title": "Session 382",
+    "starts_at": {
+      "$date": "2026-08-07T16:18:02Z"
+    },
+    "capacity": 163
+  },
+  {
+    "_id": {
+      "$oid": "97a2f64cac91f716aeb33265"
+    },
+    "event_id": {
+      "$oid": "f2bb68511acb63ceaa74f4bc"
+    },
+    "host_id": {
+      "$oid": "ef46fa5f515f7b39864c3707"
+    },
+    "title": "Session 383",
+    "starts_at": {
+      "$date": "2026-10-09T14:10:38Z"
+    },
+    "capacity": 1159
+  },
+  {
+    "_id": {
+      "$oid": "e1bfb2ff3a948a4769e9d6e0"
+    },
+    "event_id": {
+      "$oid": "b515a46a976beaf445adc1c9"
+    },
+    "host_id": {
+      "$oid": "0ae667390f9c111f97a531fc"
+    },
+    "title": "Session 384",
+    "starts_at": {
+      "$date": "2026-08-26T01:45:45Z"
+    },
+    "capacity": 1053
+  },
+  {
+    "_id": {
+      "$oid": "b94a19f5179453cdec5d7c51"
+    },
+    "event_id": {
+      "$oid": "abe27902ae961cda76d16d23"
+    },
+    "host_id": {
+      "$oid": "95ab180d4ffafd91fc3ad38f"
+    },
+    "title": "Session 385",
+    "starts_at": {
+      "$date": "2026-10-20T07:36:59Z"
+    },
+    "capacity": 1469
+  },
+  {
+    "_id": {
+      "$oid": "0d55e5737a30e445fe27f53e"
+    },
+    "event_id": {
+      "$oid": "89509b34d91af8b188a88caf"
+    },
+    "host_id": {
+      "$oid": "d2fb431e412024774bdc8a4e"
+    },
+    "title": "Session 386",
+    "starts_at": {
+      "$date": "2026-03-23T19:09:25Z"
+    },
+    "capacity": 961
+  },
+  {
+    "_id": {
+      "$oid": "598b80f546ba799936c61554"
+    },
+    "event_id": {
+      "$oid": "5d8ddeba19db13f47722b2d8"
+    },
+    "host_id": {
+      "$oid": "b304e6d9e0e1ea1fd0e3f948"
+    },
+    "title": "Session 387",
+    "starts_at": {
+      "$date": "2026-09-09T01:17:17Z"
+    },
+    "capacity": 1908
+  },
+  {
+    "_id": {
+      "$oid": "9e2f8600ca72d99b33cdfd79"
+    },
+    "event_id": {
+      "$oid": "464ad5aedcac3a2cdb0142c3"
+    },
+    "host_id": {
+      "$oid": "8b6bcaf6057df907e140920f"
+    },
+    "title": "Session 388",
+    "starts_at": {
+      "$date": "2026-09-19T06:04:41Z"
+    },
+    "capacity": 375
+  },
+  {
+    "_id": {
+      "$oid": "690dc569c04b488e874b30e5"
+    },
+    "event_id": {
+      "$oid": "406e4d4c94d062ad72ff10e3"
+    },
+    "host_id": {
+      "$oid": "8a98000c5b03e8f8ee912b58"
+    },
+    "title": "Session 389",
+    "starts_at": {
+      "$date": "2026-07-28T23:44:55Z"
+    },
+    "capacity": 186
+  },
+  {
+    "_id": {
+      "$oid": "fbd58cc9b9bd70e0303d2ba6"
+    },
+    "event_id": {
+      "$oid": "e3e19d762b8fd743ca453cda"
+    },
+    "host_id": {
+      "$oid": "7cab12e2a4da83321a591773"
+    },
+    "title": "Session 390",
+    "starts_at": {
+      "$date": "2026-01-13T00:27:06Z"
+    },
+    "capacity": 1847
+  },
+  {
+    "_id": {
+      "$oid": "a87203d5d415e9d0b2d5eeab"
+    },
+    "event_id": {
+      "$oid": "807d61779d32aeb5f4a2ffef"
+    },
+    "host_id": {
+      "$oid": "6d09f14806b59cc0c216a0bf"
+    },
+    "title": "Session 391",
+    "starts_at": {
+      "$date": "2026-05-18T02:08:57Z"
+    },
+    "capacity": 1684
+  },
+  {
+    "_id": {
+      "$oid": "f5345a60d3ddd4d37f82ef99"
+    },
+    "event_id": {
+      "$oid": "0c59aca7f0e57150e0092a03"
+    },
+    "host_id": {
+      "$oid": "6010c5c5fc0c2bacd18381d1"
+    },
+    "title": "Session 392",
+    "starts_at": {
+      "$date": "2026-03-10T19:29:56Z"
+    },
+    "capacity": 1738
+  },
+  {
+    "_id": {
+      "$oid": "dd6899c461b1d6cf039170b2"
+    },
+    "event_id": {
+      "$oid": "803bb181a24357495102eaa0"
+    },
+    "host_id": {
+      "$oid": "6d09f14806b59cc0c216a0bf"
+    },
+    "title": "Session 393",
+    "starts_at": {
+      "$date": "2026-06-29T16:36:25Z"
+    },
+    "capacity": 778
+  },
+  {
+    "_id": {
+      "$oid": "69f0adef47d9673172d7cf71"
+    },
+    "event_id": {
+      "$oid": "803bb181a24357495102eaa0"
+    },
+    "host_id": {
+      "$oid": "3507d6d4f805c91f6c57a284"
+    },
+    "title": "Session 394",
+    "starts_at": {
+      "$date": "2026-10-16T14:36:29Z"
+    },
+    "capacity": 60
+  },
+  {
+    "_id": {
+      "$oid": "f2e027c2e46df84746cf38ae"
+    },
+    "event_id": {
+      "$oid": "0c59aca7f0e57150e0092a03"
+    },
+    "host_id": {
+      "$oid": "9ce6b55ce6be0262dc4610f3"
+    },
+    "title": "Session 395",
+    "starts_at": {
+      "$date": "2026-02-04T22:32:55Z"
+    },
+    "capacity": 1691
+  },
+  {
+    "_id": {
+      "$oid": "df940a9dd4800fa0b11b9d4d"
+    },
+    "event_id": {
+      "$oid": "5b49ec4ca57166f92aac64be"
+    },
+    "host_id": {
+      "$oid": "9247a793437dc0435874b0a6"
+    },
+    "title": "Session 396",
+    "starts_at": {
+      "$date": "2026-07-11T18:37:49Z"
+    },
+    "capacity": 763
+  },
+  {
+    "_id": {
+      "$oid": "24776b0907a6df47739f2a7e"
+    },
+    "event_id": {
+      "$oid": "c53d90c76282da1921a026c9"
+    },
+    "host_id": {
+      "$oid": "659081c841f3a3e8eb75f2dd"
+    },
+    "title": "Session 397",
+    "starts_at": {
+      "$date": "2026-03-18T03:39:40Z"
+    },
+    "capacity": 1701
+  },
+  {
+    "_id": {
+      "$oid": "7f8c70a379e76565d9fd661c"
+    },
+    "event_id": {
+      "$oid": "33ef464b3604b9765827e9d9"
+    },
+    "host_id": {
+      "$oid": "60a9c2d24134abfd37a7ea5d"
+    },
+    "title": "Session 398",
+    "starts_at": {
+      "$date": "2026-07-14T07:22:22Z"
+    },
+    "capacity": 1031
+  },
+  {
+    "_id": {
+      "$oid": "0863a42b4ccb418d6aed9a31"
+    },
+    "event_id": {
+      "$oid": "f372224cebf6cf3c3bf28d18"
+    },
+    "host_id": {
+      "$oid": "5a52ca920942886749b9a1b5"
+    },
+    "title": "Session 399",
+    "starts_at": {
+      "$date": "2026-08-17T10:05:28Z"
+    },
+    "capacity": 282
+  },
+  {
+    "_id": {
+      "$oid": "851df8be9812a710f24f9f20"
+    },
+    "event_id": {
+      "$oid": "a7b68adc40eee1460986da42"
+    },
+    "host_id": {
+      "$oid": "60a9c2d24134abfd37a7ea5d"
+    },
+    "title": "Session 400",
+    "starts_at": {
+      "$date": "2026-03-30T12:47:21Z"
+    },
+    "capacity": 1824
+  },
+  {
+    "_id": {
+      "$oid": "6591e885a01d99baa8b641c8"
+    },
+    "event_id": {
+      "$oid": "700789a76e5adc16279be538"
+    },
+    "host_id": {
+      "$oid": "9ce6b55ce6be0262dc4610f3"
+    },
+    "title": "Session 401",
+    "starts_at": {
+      "$date": "2026-09-21T07:13:10Z"
+    },
+    "capacity": 67
+  },
+  {
+    "_id": {
+      "$oid": "1e86f0fd6e8445f8b18467b1"
+    },
+    "event_id": {
+      "$oid": "be0806d327a6a49fffc9ab65"
+    },
+    "host_id": {
+      "$oid": "9d540f7c68f0f322c0f0f331"
+    },
+    "title": "Session 402",
+    "starts_at": {
+      "$date": "2026-06-26T06:53:53Z"
+    },
+    "capacity": 24
+  },
+  {
+    "_id": {
+      "$oid": "5f9519f0d15f576dd15d16a4"
+    },
+    "event_id": {
+      "$oid": "1dfc193e42e6c376222e475e"
+    },
+    "host_id": {
+      "$oid": "956e634cedf265910cfc4f9a"
+    },
+    "title": "Session 403",
+    "starts_at": {
+      "$date": "2026-06-17T23:38:28Z"
+    },
+    "capacity": 1749
+  },
+  {
+    "_id": {
+      "$oid": "564cbffeca04296872322746"
+    },
+    "event_id": {
+      "$oid": "f2bb68511acb63ceaa74f4bc"
+    },
+    "host_id": {
+      "$oid": "0da8d88ed4d89c944cc60ab0"
+    },
+    "title": "Session 404",
+    "starts_at": {
+      "$date": "2026-07-01T04:54:12Z"
+    },
+    "capacity": 1034
+  },
+  {
+    "_id": {
+      "$oid": "2a6b895ce6f26a844c3f4fc2"
+    },
+    "event_id": {
+      "$oid": "255b705f360f911e47c18580"
+    },
+    "host_id": {
+      "$oid": "88fa4aef7cca96b5b26bb839"
+    },
+    "title": "Session 405",
+    "starts_at": {
+      "$date": "2026-01-19T05:44:32Z"
+    },
+    "capacity": 589
+  },
+  {
+    "_id": {
+      "$oid": "7fb41beb0030896b550a4c88"
+    },
+    "event_id": {
+      "$oid": "274cd78c4a7fab5bc550a812"
+    },
+    "host_id": {
+      "$oid": "e18b0f33156383c11812c3f6"
+    },
+    "title": "Session 406",
+    "starts_at": {
+      "$date": "2026-01-03T00:05:16Z"
+    },
+    "capacity": 822
+  },
+  {
+    "_id": {
+      "$oid": "cbd6d131da47af55926df114"
+    },
+    "event_id": {
+      "$oid": "4db76884b3d771c868cf8fd2"
+    },
+    "host_id": {
+      "$oid": "a1d74032fa1993a2c175d3f4"
+    },
+    "title": "Session 407",
+    "starts_at": {
+      "$date": "2026-09-25T19:03:43Z"
+    },
+    "capacity": 887
+  },
+  {
+    "_id": {
+      "$oid": "8dc930f518860e13fa32c0ea"
+    },
+    "event_id": {
+      "$oid": "69161ace05c668f14b9b324e"
+    },
+    "host_id": {
+      "$oid": "d9ae8a878c6ef05d348fe565"
+    },
+    "title": "Session 408",
+    "starts_at": {
+      "$date": "2026-03-05T21:04:45Z"
+    },
+    "capacity": 694
+  },
+  {
+    "_id": {
+      "$oid": "1af9904f658d16101d3041a0"
+    },
+    "event_id": {
+      "$oid": "0756e36e60f959d2de4c74b9"
+    },
+    "host_id": {
+      "$oid": "39c12a695067855a9fbba4df"
+    },
+    "title": "Session 409",
+    "starts_at": {
+      "$date": "2026-07-06T09:36:40Z"
+    },
+    "capacity": 904
+  },
+  {
+    "_id": {
+      "$oid": "bff5dccefc672606b018b097"
+    },
+    "event_id": {
+      "$oid": "cf078fc72e1fff820c5c3613"
+    },
+    "host_id": {
+      "$oid": "1daaca2883548e7fead9f7fe"
+    },
+    "title": "Session 410",
+    "starts_at": {
+      "$date": "2026-04-06T23:38:17Z"
+    },
+    "capacity": 240
+  },
+  {
+    "_id": {
+      "$oid": "bf4f3c79f41b053d5b1774f5"
+    },
+    "event_id": {
+      "$oid": "a7920d5097050e6d7cf810bd"
+    },
+    "host_id": {
+      "$oid": "60a5d797ccf6937c5327e586"
+    },
+    "title": "Session 411",
+    "starts_at": {
+      "$date": "2026-05-10T13:16:11Z"
+    },
+    "capacity": 1084
+  },
+  {
+    "_id": {
+      "$oid": "c6dd4acb843b9b3c81558cf1"
+    },
+    "event_id": {
+      "$oid": "c3a4e51b6cfcc827eb620c1b"
+    },
+    "host_id": {
+      "$oid": "144d4da0cfffacc8311d32d6"
+    },
+    "title": "Session 412",
+    "starts_at": {
+      "$date": "2026-08-29T14:46:43Z"
+    },
+    "capacity": 918
+  },
+  {
+    "_id": {
+      "$oid": "def69bc3c5e07d1834db16a0"
+    },
+    "event_id": {
+      "$oid": "5526cd98b6dc040dd5a40ec6"
+    },
+    "host_id": {
+      "$oid": "e28d43881930f54752aacb98"
+    },
+    "title": "Session 413",
+    "starts_at": {
+      "$date": "2026-02-18T11:27:58Z"
+    },
+    "capacity": 195
+  },
+  {
+    "_id": {
+      "$oid": "2c827af9f62d890f2fcbadea"
+    },
+    "event_id": {
+      "$oid": "94494f41f8e2f8c5e4f9571a"
+    },
+    "host_id": {
+      "$oid": "f862e31cc3643f0848f639cf"
+    },
+    "title": "Session 414",
+    "starts_at": {
+      "$date": "2026-05-02T15:58:33Z"
+    },
+    "capacity": 1842
+  },
+  {
+    "_id": {
+      "$oid": "2c5a02d9034880b173b0a510"
+    },
+    "event_id": {
+      "$oid": "f7fdb709801b1b175f06610e"
+    },
+    "host_id": {
+      "$oid": "6b311180ee81088f7db356d5"
+    },
+    "title": "Session 415",
+    "starts_at": {
+      "$date": "2026-06-21T14:58:41Z"
+    },
+    "capacity": 132
+  },
+  {
+    "_id": {
+      "$oid": "57352d4d035e599c84ac4da0"
+    },
+    "event_id": {
+      "$oid": "b515a46a976beaf445adc1c9"
+    },
+    "host_id": {
+      "$oid": "5a52ca920942886749b9a1b5"
+    },
+    "title": "Session 416",
+    "starts_at": {
+      "$date": "2026-02-09T13:06:06Z"
+    },
+    "capacity": 1407
+  },
+  {
+    "_id": {
+      "$oid": "3440480e2b892b8f642f5d0d"
+    },
+    "event_id": {
+      "$oid": "62db9dc7b8e08916babf2021"
+    },
+    "host_id": {
+      "$oid": "81910ab4375049df280d760c"
+    },
+    "title": "Session 417",
+    "starts_at": {
+      "$date": "2026-06-05T23:57:27Z"
+    },
+    "capacity": 216
+  },
+  {
+    "_id": {
+      "$oid": "9d80079ea4ab80c0cf5f3e69"
+    },
+    "event_id": {
+      "$oid": "f973f10c9c1504eb838a415c"
+    },
+    "host_id": {
+      "$oid": "9675f393e59f6e2167b0ee90"
+    },
+    "title": "Session 418",
+    "starts_at": {
+      "$date": "2026-09-14T05:04:25Z"
+    },
+    "capacity": 1297
+  },
+  {
+    "_id": {
+      "$oid": "511cb70272c212743e954862"
+    },
+    "event_id": {
+      "$oid": "5a041072c33b9f7ccfdc390b"
+    },
+    "host_id": {
+      "$oid": "5531cdd6e728c1d857510713"
+    },
+    "title": "Session 419",
+    "starts_at": {
+      "$date": "2026-08-29T20:46:57Z"
+    },
+    "capacity": 1288
+  },
+  {
+    "_id": {
+      "$oid": "a559ed19fb1af15645c9a2a6"
+    },
+    "event_id": {
+      "$oid": "4058f1bfa1bdf7c71e149bdf"
+    },
+    "host_id": {
+      "$oid": "f8d879a85f406c082d2dea2d"
+    },
+    "title": "Session 420",
+    "starts_at": {
+      "$date": "2026-07-20T20:46:24Z"
+    },
+    "capacity": 692
+  },
+  {
+    "_id": {
+      "$oid": "bbef7a96a6744631ed51a61b"
+    },
+    "event_id": {
+      "$oid": "2e37f29d4ac0eb3e8309b4a5"
+    },
+    "host_id": {
+      "$oid": "bf34f925118dd0108c174e20"
+    },
+    "title": "Session 421",
+    "starts_at": {
+      "$date": "2026-08-20T03:26:02Z"
+    },
+    "capacity": 1480
+  },
+  {
+    "_id": {
+      "$oid": "27984a11d668c797d03117ca"
+    },
+    "event_id": {
+      "$oid": "b9782b6b946033f7e8781789"
+    },
+    "host_id": {
+      "$oid": "b2a82173cadb47432b573c59"
+    },
+    "title": "Session 422",
+    "starts_at": {
+      "$date": "2026-02-18T22:14:01Z"
+    },
+    "capacity": 1325
+  },
+  {
+    "_id": {
+      "$oid": "c32347824ef79b4132ebfa5a"
+    },
+    "event_id": {
+      "$oid": "1ea6411b343c78068ab78061"
+    },
+    "host_id": {
+      "$oid": "7fa077c70fdeae15be5d8fb9"
+    },
+    "title": "Session 423",
+    "starts_at": {
+      "$date": "2026-10-09T09:58:34Z"
+    },
+    "capacity": 1291
+  },
+  {
+    "_id": {
+      "$oid": "3fe6d27133ad982fa03d3f3e"
+    },
+    "event_id": {
+      "$oid": "b31f9652077fee224a01d2f9"
+    },
+    "host_id": {
+      "$oid": "60247a6b6721227496f54457"
+    },
+    "title": "Session 424",
+    "starts_at": {
+      "$date": "2026-01-24T11:49:07Z"
+    },
+    "capacity": 281
+  },
+  {
+    "_id": {
+      "$oid": "3f66c94fd940a3952abe936f"
+    },
+    "event_id": {
+      "$oid": "0c59aca7f0e57150e0092a03"
+    },
+    "host_id": {
+      "$oid": "4e1ece696b1f8e5419c7a4b7"
+    },
+    "title": "Session 425",
+    "starts_at": {
+      "$date": "2026-08-15T16:09:38Z"
+    },
+    "capacity": 1832
+  },
+  {
+    "_id": {
+      "$oid": "c764888a51e286c6dca84725"
+    },
+    "event_id": {
+      "$oid": "cbf7a61a77c5caeff5fb057f"
+    },
+    "host_id": {
+      "$oid": "b40cf01554c3acc57a9c5d9e"
+    },
+    "title": "Session 426",
+    "starts_at": {
+      "$date": "2026-04-30T21:03:14Z"
+    },
+    "capacity": 1255
+  },
+  {
+    "_id": {
+      "$oid": "b050c857b52a834a60a46b5e"
+    },
+    "event_id": {
+      "$oid": "803bb181a24357495102eaa0"
+    },
+    "host_id": {
+      "$oid": "0da8d88ed4d89c944cc60ab0"
+    },
+    "title": "Session 427",
+    "starts_at": {
+      "$date": "2026-08-16T18:00:58Z"
+    },
+    "capacity": 1366
+  },
+  {
+    "_id": {
+      "$oid": "e317a5ade4870425905eac0e"
+    },
+    "event_id": {
+      "$oid": "ad20217da13d1398afd53372"
+    },
+    "host_id": {
+      "$oid": "68bb19b7131d526c58ef00ca"
+    },
+    "title": "Session 428",
+    "starts_at": {
+      "$date": "2026-08-06T06:27:04Z"
+    },
+    "capacity": 1778
+  },
+  {
+    "_id": {
+      "$oid": "46befa0df9320c6c0b550458"
+    },
+    "event_id": {
+      "$oid": "f56536141ae611651a681ce7"
+    },
+    "host_id": {
+      "$oid": "c1cb0343851264c6a659a242"
+    },
+    "title": "Session 429",
+    "starts_at": {
+      "$date": "2026-09-06T18:24:12Z"
+    },
+    "capacity": 1880
+  },
+  {
+    "_id": {
+      "$oid": "3bdb8533970c07c9e7e88211"
+    },
+    "event_id": {
+      "$oid": "a7920d5097050e6d7cf810bd"
+    },
+    "host_id": {
+      "$oid": "3ea014cd7d50f9bf80daedad"
+    },
+    "title": "Session 430",
+    "starts_at": {
+      "$date": "2026-09-17T08:54:27Z"
+    },
+    "capacity": 994
+  },
+  {
+    "_id": {
+      "$oid": "8c34ddb1ff7d1cb190525ffb"
+    },
+    "event_id": {
+      "$oid": "54c6f5353d159bab6bdc27a1"
+    },
+    "host_id": {
+      "$oid": "144d4da0cfffacc8311d32d6"
+    },
+    "title": "Session 431",
+    "starts_at": {
+      "$date": "2026-09-26T21:45:53Z"
+    },
+    "capacity": 698
+  },
+  {
+    "_id": {
+      "$oid": "ab3d1dda0fba129412baeb90"
+    },
+    "event_id": {
+      "$oid": "cf078fc72e1fff820c5c3613"
+    },
+    "host_id": {
+      "$oid": "08439c3af6de1062c966de16"
+    },
+    "title": "Session 432",
+    "starts_at": {
+      "$date": "2026-04-27T08:46:07Z"
+    },
+    "capacity": 877
+  },
+  {
+    "_id": {
+      "$oid": "ce602054782e8b29d44fd71a"
+    },
+    "event_id": {
+      "$oid": "c2c6c0541b3f5d5c79b0274b"
+    },
+    "host_id": {
+      "$oid": "848f17a2ae8fc8f8ce24d907"
+    },
+    "title": "Session 433",
+    "starts_at": {
+      "$date": "2026-07-12T14:24:32Z"
+    },
+    "capacity": 469
+  },
+  {
+    "_id": {
+      "$oid": "351482eb964af200d13c86a3"
+    },
+    "event_id": {
+      "$oid": "159eb16a81e9df9a8e1443a5"
+    },
+    "host_id": {
+      "$oid": "85467927cdcdd32badb7a2a8"
+    },
+    "title": "Session 434",
+    "starts_at": {
+      "$date": "2026-07-01T04:26:15Z"
+    },
+    "capacity": 1297
+  },
+  {
+    "_id": {
+      "$oid": "db3e9036075a303de52e127b"
+    },
+    "event_id": {
+      "$oid": "361a117fcb210de9c86e2b35"
+    },
+    "host_id": {
+      "$oid": "f3f25c3fc289eb75b0ec9d58"
+    },
+    "title": "Session 435",
+    "starts_at": {
+      "$date": "2026-03-21T17:41:13Z"
+    },
+    "capacity": 839
+  },
+  {
+    "_id": {
+      "$oid": "e8a52a2f0a437ad3d7a568fd"
+    },
+    "event_id": {
+      "$oid": "96d049114df787030f931e43"
+    },
+    "host_id": {
+      "$oid": "5261c83703350c942d10b212"
+    },
+    "title": "Session 436",
+    "starts_at": {
+      "$date": "2026-01-04T20:12:03Z"
+    },
+    "capacity": 171
+  },
+  {
+    "_id": {
+      "$oid": "f4759e5b8a3baf07e244008e"
+    },
+    "event_id": {
+      "$oid": "0d34eb47bdd5ff0ec8f003cf"
+    },
+    "host_id": {
+      "$oid": "fb3cce099aed7049a379daea"
+    },
+    "title": "Session 437",
+    "starts_at": {
+      "$date": "2026-04-23T20:21:59Z"
+    },
+    "capacity": 921
+  },
+  {
+    "_id": {
+      "$oid": "9e6cc43185249fa11b8bef95"
+    },
+    "event_id": {
+      "$oid": "74b7e384e016ea85af9a30b0"
+    },
+    "host_id": {
+      "$oid": "60247a6b6721227496f54457"
+    },
+    "title": "Session 438",
+    "starts_at": {
+      "$date": "2026-01-12T12:41:22Z"
+    },
+    "capacity": 427
+  },
+  {
+    "_id": {
+      "$oid": "a4a8a432fbd5ba485adf942c"
+    },
+    "event_id": {
+      "$oid": "985f9a4f51ccc447edcac4d7"
+    },
+    "host_id": {
+      "$oid": "a6c1e762fce31681a36c4a73"
+    },
+    "title": "Session 439",
+    "starts_at": {
+      "$date": "2026-10-07T04:02:36Z"
+    },
+    "capacity": 376
+  },
+  {
+    "_id": {
+      "$oid": "6947fe561800f8d87b09f48d"
+    },
+    "event_id": {
+      "$oid": "1b6358dd1bfbc1c71f6196f7"
+    },
+    "host_id": {
+      "$oid": "820a18cd18072615650022ba"
+    },
+    "title": "Session 440",
+    "starts_at": {
+      "$date": "2026-03-18T02:44:11Z"
+    },
+    "capacity": 64
+  },
+  {
+    "_id": {
+      "$oid": "f368132db713c7d7f0930443"
+    },
+    "event_id": {
+      "$oid": "428ca44713ce2d72e30f28e2"
+    },
+    "host_id": {
+      "$oid": "364c7e6ab9e2c7baaf8b5718"
+    },
+    "title": "Session 441",
+    "starts_at": {
+      "$date": "2026-09-21T02:18:49Z"
+    },
+    "capacity": 301
+  },
+  {
+    "_id": {
+      "$oid": "f4140161e881a5a719f893c9"
+    },
+    "event_id": {
+      "$oid": "95210cc87af4137cb29e1258"
+    },
+    "host_id": {
+      "$oid": "ce73ed02b925f54210cb57a7"
+    },
+    "title": "Session 442",
+    "starts_at": {
+      "$date": "2026-03-23T15:33:15Z"
+    },
+    "capacity": 644
+  },
+  {
+    "_id": {
+      "$oid": "adc3c9744e777a3d03c5a05e"
+    },
+    "event_id": {
+      "$oid": "20398775a15cb671a3751fcd"
+    },
+    "host_id": {
+      "$oid": "392537fdee73bed0490f048b"
+    },
+    "title": "Session 443",
+    "starts_at": {
+      "$date": "2026-07-24T15:18:47Z"
+    },
+    "capacity": 1656
+  },
+  {
+    "_id": {
+      "$oid": "1aef68ff62488a9fefb7b4e1"
+    },
+    "event_id": {
+      "$oid": "70e457402d86fd338221dd9e"
+    },
+    "host_id": {
+      "$oid": "5a52ca920942886749b9a1b5"
+    },
+    "title": "Session 444",
+    "starts_at": {
+      "$date": "2026-02-16T00:26:16Z"
+    },
+    "capacity": 315
+  },
+  {
+    "_id": {
+      "$oid": "6624fae1e97395ec9ec27b21"
+    },
+    "event_id": {
+      "$oid": "96eb4bb29236dfaad280c118"
+    },
+    "host_id": {
+      "$oid": "9ce6b55ce6be0262dc4610f3"
+    },
+    "title": "Session 445",
+    "starts_at": {
+      "$date": "2026-07-26T19:46:10Z"
+    },
+    "capacity": 794
+  },
+  {
+    "_id": {
+      "$oid": "4b2dc1b11932cf5fca466551"
+    },
+    "event_id": {
+      "$oid": "18614fbda1b1d78f714066dd"
+    },
+    "host_id": {
+      "$oid": "3c94b1515988e23d09bf6a77"
+    },
+    "title": "Session 446",
+    "starts_at": {
+      "$date": "2026-01-18T22:34:13Z"
+    },
+    "capacity": 1582
+  },
+  {
+    "_id": {
+      "$oid": "f102b49d0ffd5a96ddff6830"
+    },
+    "event_id": {
+      "$oid": "62db9dc7b8e08916babf2021"
+    },
+    "host_id": {
+      "$oid": "f565057531211410c22e611c"
+    },
+    "title": "Session 447",
+    "starts_at": {
+      "$date": "2026-05-08T06:12:16Z"
+    },
+    "capacity": 526
+  },
+  {
+    "_id": {
+      "$oid": "5461a20dea3b24a11639adcb"
+    },
+    "event_id": {
+      "$oid": "7b2565954a668f9498b5bdf1"
+    },
+    "host_id": {
+      "$oid": "495731f744f901cffe7cccc8"
+    },
+    "title": "Session 448",
+    "starts_at": {
+      "$date": "2026-07-17T09:24:53Z"
+    },
+    "capacity": 1216
+  },
+  {
+    "_id": {
+      "$oid": "3e09c6e29e7d2e7de0979035"
+    },
+    "event_id": {
+      "$oid": "748cf82596ba59175c690eb6"
+    },
+    "host_id": {
+      "$oid": "b40cf01554c3acc57a9c5d9e"
+    },
+    "title": "Session 449",
+    "starts_at": {
+      "$date": "2026-09-15T16:17:19Z"
+    },
+    "capacity": 1279
+  }
+]

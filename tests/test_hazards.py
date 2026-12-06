@@ -7,12 +7,12 @@ from pathlib import Path
 import pytest
 
 from seams import profile
-from seams.fixtures import load_ground_truth
+from seams.fixtures import SAMPLE_DIR, load_ground_truth
 from seams.hazards import detect_hazards
 from seams.models import CollectionProfile, FieldProfile, Reference
 from seams.profile import profile_json_dir
 
-FIXTURES = Path(__file__).resolve().parent.parent / "fixtures"
+FIXTURES = SAMPLE_DIR
 
 
 def _hex(i: int) -> str:

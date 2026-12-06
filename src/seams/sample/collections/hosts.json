@@ -1,28 +1,14 @@
 [
   {
     "_id": {
-      "$oid": "cd123ba96687cfdd31879906"
-    },
-    "client_id": {
-      "$oid": "50bc9f832ddfed3c3b494a47"
-    },
-    "name": "Ada Ito",
-    "email": "user0@example.test",
-    "role": "admin",
-    "created_at": {
-      "$date": "2026-08-17T16:30:25Z"
-    }
-  },
-  {
-    "_id": {
       "$oid": "d9afe252ae3a0a042e669b2c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "5bdf0e065aeff7a837f47031"
     },
     "name": "Ada Silva",
-    "email": "user1@example.test",
-    "role": "viewer",
+    "email": "host0@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-13T11:38:12Z"
     }
@@ -31,12 +17,12 @@
     "_id": {
       "$oid": "8c8aad86e91e181d79ebe3be"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "1999b7be7bd2b58f686afa89"
     },
     "name": "Hana Reyes",
-    "email": "user2@example.test",
-    "role": "editor",
+    "email": "host1@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-19T07:43:28Z"
     }
@@ -45,12 +31,12 @@
     "_id": {
       "$oid": "047ffa97acf6ea1b9ba0b673"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "666ace15146b71fe4271893f"
     },
     "name": "Dara Khan",
-    "email": "user3@example.test",
-    "role": "admin",
+    "email": "host2@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-10T10:23:45Z"
     }
@@ -59,12 +45,12 @@
     "_id": {
       "$oid": "659081c841f3a3e8eb75f2dd"
     },
-    "client_id": {
-      "$oid": "477d416ee00f44251fb9833e"
+    "organizer_id": {
+      "$oid": "6a58d12c0945371451a7079c"
     },
     "name": "Ivo Haddad",
-    "email": "user4@example.test",
-    "role": "editor",
+    "email": "host3@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-07T20:22:11Z"
     }
@@ -73,12 +59,12 @@
     "_id": {
       "$oid": "8b6bcaf6057df907e140920f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "feadc84603677eb9d62aef96"
     },
     "name": "Gus Novak",
-    "email": "user5@example.test",
-    "role": "viewer",
+    "email": "host4@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-11T22:16:37Z"
     }
@@ -87,12 +73,12 @@
     "_id": {
       "$oid": "6442827da9ee5fb64327e2e8"
     },
-    "client_id": {
-      "$oid": "bf361fc05522f77696aae191"
+    "organizer_id": {
+      "$oid": "d1161e5601e25807e7de8a7e"
     },
     "name": "Ben Okafor",
-    "email": "user6@example.test",
-    "role": "editor",
+    "email": "host5@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-25T05:44:34Z"
     }
@@ -101,12 +87,12 @@
     "_id": {
       "$oid": "bf34f925118dd0108c174e20"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "fc44c01bcce4b8980c923f6f"
     },
     "name": "Jun Khan",
-    "email": "user7@example.test",
-    "role": "viewer",
+    "email": "host6@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-04T13:44:42Z"
     }
@@ -115,12 +101,12 @@
     "_id": {
       "$oid": "725a3f5347f38261aaec9ffe"
     },
-    "client_id": {
-      "$oid": "7c89957fdc59c2eeca5073b7"
+    "organizer_id": {
+      "$oid": "832cff452b935d6ae077b0d5"
     },
     "name": "Ivo Haddad",
-    "email": "user8@example.test",
-    "role": "editor",
+    "email": "host7@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-16T08:04:39Z"
     }
@@ -129,12 +115,12 @@
     "_id": {
       "$oid": "1540fd9a098b216e6dc26319"
     },
-    "client_id": {
-      "$oid": "1e99170aa039164f7460e2c9"
+    "organizer_id": {
+      "$oid": "4f34a42116fb12175a5edde8"
     },
     "name": "Ben Berg",
-    "email": "user9@example.test",
-    "role": "viewer",
+    "email": "host8@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-25T12:09:36Z"
     }
@@ -143,12 +129,12 @@
     "_id": {
       "$oid": "4210196e471a9973e1ee59e3"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a0657d21b4dc19a3e209d4fa"
     },
     "name": "Gus Ito",
-    "email": "user10@example.test",
-    "role": "editor",
+    "email": "host9@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-06-04T20:26:04Z"
     }
@@ -157,12 +143,12 @@
     "_id": {
       "$oid": "364c7e6ab9e2c7baaf8b5718"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ff0c8239f6e77acee82dfa32"
     },
     "name": "Gus Ito",
-    "email": "user11@example.test",
-    "role": "viewer",
+    "email": "host10@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-09T23:44:42Z"
     }
@@ -171,12 +157,12 @@
     "_id": {
       "$oid": "0931d25faca31ef42c581327"
     },
-    "client_id": {
-      "$oid": "5dd59d05ca915afa7b577dd4"
+    "organizer_id": {
+      "$oid": "1b6e3fc7fe9da2bed5083ef9"
     },
     "name": "Hana Okafor",
-    "email": "user12@example.test",
-    "role": "admin",
+    "email": "host11@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-03T03:39:12Z"
     }
@@ -185,12 +171,12 @@
     "_id": {
       "$oid": "81eddd17a1758f6e4572b818"
     },
-    "client_id": {
-      "$oid": "1a6d23e382a79c890ee1ba22"
+    "organizer_id": {
+      "$oid": "4fc64cb2985b2bf22d0e4a8a"
     },
     "name": "Lea Ito",
-    "email": "user13@example.test",
-    "role": "admin",
+    "email": "host12@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-05T01:45:04Z"
     }
@@ -199,12 +185,12 @@
     "_id": {
       "$oid": "d3e95a0f48932296e559e5f4"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "d3f913593e808968feb25355"
     },
     "name": "Ivo Ito",
-    "email": "user14@example.test",
-    "role": "viewer",
+    "email": "host13@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-17T11:16:41Z"
     }
@@ -213,12 +199,12 @@
     "_id": {
       "$oid": "39c12a695067855a9fbba4df"
     },
-    "client_id": {
-      "$oid": "9d29afe931c94995f25ca324"
+    "organizer_id": {
+      "$oid": "4a175d41c912b6aab3de6702"
     },
     "name": "Gus Ng",
-    "email": "user15@example.test",
-    "role": "editor",
+    "email": "host14@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-22T04:13:39Z"
     }
@@ -227,12 +213,12 @@
     "_id": {
       "$oid": "b1a6fc4f117c055a0d91851a"
     },
-    "client_id": {
-      "$oid": "a651e00dd2680530bb71b884"
+    "organizer_id": {
+      "$oid": "7d929d5cedee649f3b42a6c1"
     },
     "name": "Ivo Meyer",
-    "email": "user16@example.test",
-    "role": "admin",
+    "email": "host15@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-13T01:13:33Z"
     }
@@ -241,12 +227,12 @@
     "_id": {
       "$oid": "b8c3707b811c68392f01e7d8"
     },
-    "client_id": {
-      "$oid": "76476bf2076c29146962ed15"
+    "organizer_id": {
+      "$oid": "00315dfac5d2b6c2666e5f88"
     },
     "name": "Fay Berg",
-    "email": "user17@example.test",
-    "role": "editor",
+    "email": "host16@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-14T14:48:31Z"
     }
@@ -255,12 +241,12 @@
     "_id": {
       "$oid": "6c1f3ac31d3f5047d437f892"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "49dfa017237760a233766f6c"
     },
     "name": "Gus Berg",
-    "email": "user18@example.test",
-    "role": "viewer",
+    "email": "host17@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-27T06:55:02Z"
     }
@@ -269,12 +255,12 @@
     "_id": {
       "$oid": "1a46cbacabee87a43c7f868e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "1364f5d8717b0d5803ca8d9a"
     },
     "name": "Jun Haddad",
-    "email": "user19@example.test",
-    "role": "admin",
+    "email": "host18@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-12T01:35:58Z"
     }
@@ -283,12 +269,12 @@
     "_id": {
       "$oid": "520cf5450a11e4b326452dc3"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3653f2a9776908a24ce0879e"
     },
     "name": "Fay Ito",
-    "email": "user20@example.test",
-    "role": "admin",
+    "email": "host19@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-12T10:49:20Z"
     }
@@ -297,12 +283,12 @@
     "_id": {
       "$oid": "8d52afde3021ac24576bfa90"
     },
-    "client_id": {
-      "$oid": "477d416ee00f44251fb9833e"
+    "organizer_id": {
+      "$oid": "6a58d12c0945371451a7079c"
     },
     "name": "Gus Okafor",
-    "email": "user21@example.test",
-    "role": "admin",
+    "email": "host20@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-15T18:19:55Z"
     }
@@ -311,12 +297,12 @@
     "_id": {
       "$oid": "848f17a2ae8fc8f8ce24d907"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "6ef40fc33421bc2d1c6df781"
     },
     "name": "Lea Berg",
-    "email": "user22@example.test",
-    "role": "admin",
+    "email": "host21@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-27T02:23:09Z"
     }
@@ -325,12 +311,12 @@
     "_id": {
       "$oid": "60247a6b6721227496f54457"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "832310f8b711e017e96226ed"
     },
     "name": "Fay Haddad",
-    "email": "user23@example.test",
-    "role": "viewer",
+    "email": "host22@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-06T23:28:03Z"
     }
@@ -339,12 +325,12 @@
     "_id": {
       "$oid": "f0b2dec6a71300f1aecf4d91"
     },
-    "client_id": {
-      "$oid": "7c89957fdc59c2eeca5073b7"
+    "organizer_id": {
+      "$oid": "832cff452b935d6ae077b0d5"
     },
     "name": "Ben Ng",
-    "email": "user24@example.test",
-    "role": "admin",
+    "email": "host23@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-03T03:09:59Z"
     }
@@ -353,12 +339,12 @@
     "_id": {
       "$oid": "b3b522c1aca42a9e033cbd0c"
     },
-    "client_id": {
-      "$oid": "109de812f333157165f6faf1"
+    "organizer_id": {
+      "$oid": "ef62b8b0f26f06400331f374"
     },
     "name": "Ben Haddad",
-    "email": "user25@example.test",
-    "role": "editor",
+    "email": "host24@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-15T01:42:56Z"
     }
@@ -367,12 +353,12 @@
     "_id": {
       "$oid": "6a3b8c6c5f53547c4d55699b"
     },
-    "client_id": {
-      "$oid": "bf361fc05522f77696aae191"
+    "organizer_id": {
+      "$oid": "d1161e5601e25807e7de8a7e"
     },
     "name": "Gus Haddad",
-    "email": "user26@example.test",
-    "role": "admin",
+    "email": "host25@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-21T04:34:48Z"
     }
@@ -381,12 +367,12 @@
     "_id": {
       "$oid": "b7202983e624231d863f5d58"
     },
-    "client_id": {
-      "$oid": "88423ee4822926d4557ab175"
+    "organizer_id": {
+      "$oid": "4202dabbd2319185514929f7"
     },
     "name": "Ben Haddad",
-    "email": "user27@example.test",
-    "role": "viewer",
+    "email": "host26@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-21T11:57:00Z"
     }
@@ -395,12 +381,12 @@
     "_id": {
       "$oid": "60a5d797ccf6937c5327e586"
     },
-    "client_id": {
-      "$oid": "9d29afe931c94995f25ca324"
+    "organizer_id": {
+      "$oid": "4a175d41c912b6aab3de6702"
     },
     "name": "Eli Ng",
-    "email": "user28@example.test",
-    "role": "admin",
+    "email": "host27@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-03T12:07:18Z"
     }
@@ -409,12 +395,12 @@
     "_id": {
       "$oid": "68a104fc505c6d99cd30060e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a71f3d1a6d2d3cadb3669cbd"
     },
     "name": "Dara Haddad",
-    "email": "user29@example.test",
-    "role": "admin",
+    "email": "host28@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-26T00:12:57Z"
     }
@@ -423,12 +409,12 @@
     "_id": {
       "$oid": "e1d121236f0ca0c3fcb96941"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "dec7d28196472d4f497eb9aa"
     },
     "name": "Fay Okafor",
-    "email": "user30@example.test",
-    "role": "admin",
+    "email": "host29@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-07-13T03:58:02Z"
     }
@@ -437,12 +423,12 @@
     "_id": {
       "$oid": "40513cbf3a683f6eb055fa2c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "50bc9f832ddfed3c3b494a47"
     },
     "name": "Gus Berg",
-    "email": "user31@example.test",
-    "role": "viewer",
+    "email": "host30@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-31T08:47:14Z"
     }
@@ -451,12 +437,12 @@
     "_id": {
       "$oid": "6b311180ee81088f7db356d5"
     },
-    "client_id": {
-      "$oid": "4a175d41c912b6aab3de6702"
+    "organizer_id": {
+      "$oid": "109de812f333157165f6faf1"
     },
     "name": "Fay Okafor",
-    "email": "user32@example.test",
-    "role": "editor",
+    "email": "host31@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-10-16T04:19:35Z"
     }
@@ -465,12 +451,12 @@
     "_id": {
       "$oid": "3052d40a7316ac6fde3ecc04"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8577a67d2d91bb7213a6fdca"
     },
     "name": "Ben Ito",
-    "email": "user33@example.test",
-    "role": "viewer",
+    "email": "host32@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-16T17:13:10Z"
     }
@@ -479,12 +465,12 @@
     "_id": {
       "$oid": "5a52ca920942886749b9a1b5"
     },
-    "client_id": {
-      "$oid": "97ed8d9fbc1655b19577c165"
+    "organizer_id": {
+      "$oid": "0b7e42f492b4105127e975a0"
     },
     "name": "Gus Haddad",
-    "email": "user34@example.test",
-    "role": "admin",
+    "email": "host33@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-07T07:10:29Z"
     }
@@ -493,12 +479,12 @@
     "_id": {
       "$oid": "eada5605e2dc58f7fc012453"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "7d05d4fe8e618ac834d5468e"
     },
     "name": "Jun Reyes",
-    "email": "user35@example.test",
-    "role": "viewer",
+    "email": "host34@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-21T12:42:41Z"
     }
@@ -507,12 +493,12 @@
     "_id": {
       "$oid": "12ae8f16dd57cc6f812030d8"
     },
-    "client_id": {
-      "$oid": "76476bf2076c29146962ed15"
+    "organizer_id": {
+      "$oid": "00315dfac5d2b6c2666e5f88"
     },
     "name": "Dara Novak",
-    "email": "user36@example.test",
-    "role": "viewer",
+    "email": "host35@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-05T12:27:46Z"
     }
@@ -521,12 +507,12 @@
     "_id": {
       "$oid": "d16822863f3722144af75065"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3653f2a9776908a24ce0879e"
     },
     "name": "Lea Ito",
-    "email": "user37@example.test",
-    "role": "admin",
+    "email": "host36@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-10T08:25:28Z"
     }
@@ -535,12 +521,12 @@
     "_id": {
       "$oid": "cb4474c7ddbe0a2b4c998d13"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "50b072fdc7cac76d45662d4e"
     },
     "name": "Kai Okafor",
-    "email": "user38@example.test",
-    "role": "viewer",
+    "email": "host37@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-18T01:05:51Z"
     }
@@ -549,12 +535,12 @@
     "_id": {
       "$oid": "4daca3315a8deae7ade4b6c6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "1d689de4876a478acbbca014"
     },
     "name": "Fay Silva",
-    "email": "user39@example.test",
-    "role": "admin",
+    "email": "host38@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-09T22:12:27Z"
     }
@@ -563,12 +549,12 @@
     "_id": {
       "$oid": "525e7d252b228741a1678032"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "4656fdf7d6c2f80ec0284594"
     },
     "name": "Jun Silva",
-    "email": "user40@example.test",
-    "role": "viewer",
+    "email": "host39@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-01-30T06:20:36Z"
     }
@@ -577,12 +563,12 @@
     "_id": {
       "$oid": "c672592dbde187f3515fd9c5"
     },
-    "client_id": {
-      "$oid": "afdbcd7e0ebcfef6101e7a09"
+    "organizer_id": {
+      "$oid": "b7f0cadff08054d868e8b770"
     },
     "name": "Hana Reyes",
-    "email": "user41@example.test",
-    "role": "viewer",
+    "email": "host40@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-23T02:34:06Z"
     }
@@ -591,12 +577,12 @@
     "_id": {
       "$oid": "4e0558947474eb7265c35eae"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9e9261690b9994b1d70ed77e"
     },
     "name": "Kai Khan",
-    "email": "user42@example.test",
-    "role": "editor",
+    "email": "host41@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-01T14:05:23Z"
     }
@@ -605,12 +591,12 @@
     "_id": {
       "$oid": "927aee50e324a526db4b9470"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "971c3f6697ccab5cb8672538"
     },
     "name": "Hana Reyes",
-    "email": "user43@example.test",
-    "role": "viewer",
+    "email": "host42@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-28T14:29:27Z"
     }
@@ -619,12 +605,12 @@
     "_id": {
       "$oid": "1843dccb6703514600496797"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "5bbcb2669eaa8a4481bcf110"
     },
     "name": "Fay Berg",
-    "email": "user44@example.test",
-    "role": "admin",
+    "email": "host43@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-01T13:12:39Z"
     }
@@ -633,12 +619,12 @@
     "_id": {
       "$oid": "69c1347691a0b073f6a0a009"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "5bbcb2669eaa8a4481bcf110"
     },
     "name": "Fay Haddad",
-    "email": "user45@example.test",
-    "role": "admin",
+    "email": "host44@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-08T08:43:37Z"
     }
@@ -647,12 +633,12 @@
     "_id": {
       "$oid": "7e7d3fdde8d234faa781f4da"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "6ef40fc33421bc2d1c6df781"
     },
     "name": "Jun Khan",
-    "email": "user46@example.test",
-    "role": "viewer",
+    "email": "host45@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-30T07:38:11Z"
     }
@@ -661,12 +647,12 @@
     "_id": {
       "$oid": "6f457476c27790946cade78d"
     },
-    "client_id": {
-      "$oid": "34d99b0b3d323ef2ebbb8609"
+    "organizer_id": {
+      "$oid": "1a6d23e382a79c890ee1ba22"
     },
     "name": "Ada Reyes",
-    "email": "user47@example.test",
-    "role": "viewer",
+    "email": "host46@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-11T03:33:55Z"
     }
@@ -675,12 +661,12 @@
     "_id": {
       "$oid": "33763030ff934f5291a9e19a"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "0a742dbe61612e892bb66cf3"
     },
     "name": "Ivo Silva",
-    "email": "user48@example.test",
-    "role": "admin",
+    "email": "host47@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-24T23:10:47Z"
     }
@@ -689,12 +675,12 @@
     "_id": {
       "$oid": "5b197f1a58859bcf062d2de6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9f605a428e7174c0701a4b3f"
     },
     "name": "Lea Okafor",
-    "email": "user49@example.test",
-    "role": "viewer",
+    "email": "host48@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-08T22:20:27Z"
     }
@@ -703,12 +689,12 @@
     "_id": {
       "$oid": "2bd22c2cf037050af7216c3f"
     },
-    "client_id": {
-      "$oid": "b54967337139d5215ee758c9"
+    "organizer_id": {
+      "$oid": "8ccac841ae1cffe91adf1ed3"
     },
     "name": "Hana Reyes",
-    "email": "user50@example.test",
-    "role": "viewer",
+    "email": "host49@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-23T00:21:53Z"
     }
@@ -717,12 +703,12 @@
     "_id": {
       "$oid": "17351c9c7997a328a46a285d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "bf08537cba2b6e074c258c63"
     },
     "name": "Eli Novak",
-    "email": "user51@example.test",
-    "role": "editor",
+    "email": "host50@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-12T09:48:37Z"
     }
@@ -731,12 +717,12 @@
     "_id": {
       "$oid": "af3dccad5b0c0f998ed3670d"
     },
-    "client_id": {
-      "$oid": "b7f0cadff08054d868e8b770"
+    "organizer_id": {
+      "$oid": "8e5ee724ce5bf4688976f5de"
     },
     "name": "Kai Ito",
-    "email": "user52@example.test",
-    "role": "admin",
+    "email": "host51@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-09T00:56:26Z"
     }
@@ -745,12 +731,12 @@
     "_id": {
       "$oid": "a38a31185eadd68eca44aaad"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "63f8e9dd9dde317621cb852e"
     },
     "name": "Eli Haddad",
-    "email": "user53@example.test",
-    "role": "viewer",
+    "email": "host52@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-12T23:37:14Z"
     }
@@ -759,12 +745,12 @@
     "_id": {
       "$oid": "5693e3f63c1306e8b2994a9a"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b4fce223616f006c7612f92e"
     },
     "name": "Fay Okafor",
-    "email": "user54@example.test",
-    "role": "viewer",
+    "email": "host53@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-15T17:18:47Z"
     }
@@ -773,12 +759,12 @@
     "_id": {
       "$oid": "78a6342443e5afeaecda8d59"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3653f2a9776908a24ce0879e"
     },
     "name": "Kai Novak",
-    "email": "user55@example.test",
-    "role": "admin",
+    "email": "host54@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-20T02:11:10Z"
     }
@@ -787,12 +773,12 @@
     "_id": {
       "$oid": "5e2576b592e920f03025b015"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3653f2a9776908a24ce0879e"
     },
     "name": "Ivo Novak",
-    "email": "user56@example.test",
-    "role": "viewer",
+    "email": "host55@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-08T13:37:24Z"
     }
@@ -801,12 +787,12 @@
     "_id": {
       "$oid": "c1e02cd08517b72097bf8cab"
     },
-    "client_id": {
-      "$oid": "1e99170aa039164f7460e2c9"
+    "organizer_id": {
+      "$oid": "4f34a42116fb12175a5edde8"
     },
     "name": "Lea Berg",
-    "email": "user57@example.test",
-    "role": "admin",
+    "email": "host56@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-08T21:23:15Z"
     }
@@ -815,12 +801,12 @@
     "_id": {
       "$oid": "cb01a3ab155c646c324d2c82"
     },
-    "client_id": {
-      "$oid": "171f31f26ecb0db2c60b0005"
+    "organizer_id": {
+      "$oid": "c60b000558ca52db25b772e1"
     },
     "name": "Ada Ito",
-    "email": "user58@example.test",
-    "role": "editor",
+    "email": "host57@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-12T00:10:19Z"
     }
@@ -829,12 +815,12 @@
     "_id": {
       "$oid": "0dd57ff39454d5365ac57b57"
     },
-    "client_id": {
-      "$oid": "72be46a4ceceb5a3bb8ede98"
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
     },
     "name": "Hana Meyer",
-    "email": "user59@example.test",
-    "role": "admin",
+    "email": "host58@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-23T10:12:07Z"
     }
@@ -843,12 +829,12 @@
     "_id": {
       "$oid": "bc7caa275417c113ec07b94b"
     },
-    "client_id": {
-      "$oid": "dd6322ebd17a2500b46e5499"
+    "organizer_id": {
+      "$oid": "b46e54993be4fb528543157d"
     },
     "name": "Ivo Berg",
-    "email": "user60@example.test",
-    "role": "viewer",
+    "email": "host59@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-24T11:37:49Z"
     }
@@ -857,12 +843,12 @@
     "_id": {
       "$oid": "c1d1a909db3174a994303656"
     },
-    "client_id": {
-      "$oid": "72be46a4ceceb5a3bb8ede98"
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
     },
     "name": "Jun Silva",
-    "email": "user61@example.test",
-    "role": "viewer",
+    "email": "host60@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-27T07:17:01Z"
     }
@@ -871,12 +857,12 @@
     "_id": {
       "$oid": "e91b7d2780088929c4eb4b2e"
     },
-    "client_id": {
-      "$oid": "e6f596c6da1882ccfe09e93a"
+    "organizer_id": {
+      "$oid": "ec132940bdf881aded836dc1"
     },
     "name": "Jun Silva",
-    "email": "user62@example.test",
-    "role": "viewer",
+    "email": "host61@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-19T23:24:42Z"
     }
@@ -885,12 +871,12 @@
     "_id": {
       "$oid": "5c6d2f0bb6072e69e9b9425d"
     },
-    "client_id": {
-      "$oid": "ef62b8b0f26f06400331f374"
+    "organizer_id": {
+      "$oid": "5083b93c2917a16198866992"
     },
     "name": "Lea Meyer",
-    "email": "user63@example.test",
-    "role": "editor",
+    "email": "host62@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-26T03:09:42Z"
     }
@@ -899,12 +885,12 @@
     "_id": {
       "$oid": "6d09f14806b59cc0c216a0bf"
     },
-    "client_id": {
-      "$oid": "870e8d2e9d12d07c877c4d36"
+    "organizer_id": {
+      "$oid": "debd3ecc3b62234246722057"
     },
     "name": "Dara Berg",
-    "email": "user64@example.test",
-    "role": "admin",
+    "email": "host63@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-01T04:26:59Z"
     }
@@ -913,12 +899,12 @@
     "_id": {
       "$oid": "495731f744f901cffe7cccc8"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "27d87e4ec9fd5b408b8a043b"
     },
     "name": "Dara Ito",
-    "email": "user65@example.test",
-    "role": "viewer",
+    "email": "host64@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-10T12:41:38Z"
     }
@@ -927,12 +913,12 @@
     "_id": {
       "$oid": "083f04fcd8fdca70a7a83076"
     },
-    "client_id": {
-      "$oid": "72be46a4ceceb5a3bb8ede98"
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
     },
     "name": "Eli Novak",
-    "email": "user66@example.test",
-    "role": "viewer",
+    "email": "host65@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-24T20:16:53Z"
     }
@@ -941,12 +927,12 @@
     "_id": {
       "$oid": "095b2d6b9f595df7ffa47c29"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "4d2d00ff155f9819e036c112"
     },
     "name": "Jun Silva",
-    "email": "user67@example.test",
-    "role": "editor",
+    "email": "host66@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-21T06:21:03Z"
     }
@@ -955,12 +941,12 @@
     "_id": {
       "$oid": "234f24a431fd077bce20c6df"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "bf08537cba2b6e074c258c63"
     },
     "name": "Ivo Okafor",
-    "email": "user68@example.test",
-    "role": "viewer",
+    "email": "host67@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-20T08:37:26Z"
     }
@@ -969,12 +955,12 @@
     "_id": {
       "$oid": "b304e6d9e0e1ea1fd0e3f948"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "fd7e81e234e37689108739c0"
     },
     "name": "Chen Haddad",
-    "email": "user69@example.test",
-    "role": "editor",
+    "email": "host68@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-19T08:47:39Z"
     }
@@ -983,12 +969,12 @@
     "_id": {
       "$oid": "2fa4b8254b7abfd4b333fe6f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "6ef40fc33421bc2d1c6df781"
     },
     "name": "Dara Reyes",
-    "email": "user70@example.test",
-    "role": "editor",
+    "email": "host69@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-11T08:35:03Z"
     }
@@ -997,12 +983,12 @@
     "_id": {
       "$oid": "18af366a5c3ea20dc9017e65"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "666ace15146b71fe4271893f"
     },
     "name": "Fay Meyer",
-    "email": "user71@example.test",
-    "role": "editor",
+    "email": "host70@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-01T16:37:04Z"
     }
@@ -1011,12 +997,12 @@
     "_id": {
       "$oid": "ef46fa5f515f7b39864c3707"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "77737c9cdd6888d9a9b7bbc4"
     },
     "name": "Ben Ito",
-    "email": "user72@example.test",
-    "role": "admin",
+    "email": "host71@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-23T10:31:16Z"
     }
@@ -1025,12 +1011,12 @@
     "_id": {
       "$oid": "fb3cce099aed7049a379daea"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "27d87e4ec9fd5b408b8a043b"
     },
     "name": "Lea Silva",
-    "email": "user73@example.test",
-    "role": "viewer",
+    "email": "host72@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-02T04:25:23Z"
     }
@@ -1039,12 +1025,12 @@
     "_id": {
       "$oid": "dd8bd772a076879d63245801"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b99798f85b36a08ded0e5cdc"
     },
     "name": "Ada Haddad",
-    "email": "user74@example.test",
-    "role": "admin",
+    "email": "host73@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-28T01:37:25Z"
     }
@@ -1053,12 +1039,12 @@
     "_id": {
       "$oid": "426f7e8cd1a5b2f0190f2cba"
     },
-    "client_id": {
-      "$oid": "4910025713e72aef1fd9a7c9"
+    "organizer_id": {
+      "$oid": "64d264d6ed8c4196c9db7594"
     },
     "name": "Ivo Novak",
-    "email": "user75@example.test",
-    "role": "admin",
+    "email": "host74@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-22T21:18:04Z"
     }
@@ -1067,12 +1053,12 @@
     "_id": {
       "$oid": "7ffdd53cba3e184d0574311f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "d40da8bacbedab3eefbed429"
     },
     "name": "Dara Novak",
-    "email": "user76@example.test",
-    "role": "viewer",
+    "email": "host75@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-30T21:00:54Z"
     }
@@ -1081,12 +1067,12 @@
     "_id": {
       "$oid": "f565057531211410c22e611c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "43c39466511ae37d970cf712"
     },
     "name": "Jun Berg",
-    "email": "user77@example.test",
-    "role": "admin",
+    "email": "host76@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-03T10:14:49Z"
     }
@@ -1095,12 +1081,12 @@
     "_id": {
       "$oid": "f3a9ef837e4f369349a8ef3d"
     },
-    "client_id": {
-      "$oid": "c790e477db2c80f6a9d14613"
+    "organizer_id": {
+      "$oid": "a37eddfa72c2bc6570fd9ef7"
     },
     "name": "Chen Haddad",
-    "email": "user78@example.test",
-    "role": "editor",
+    "email": "host77@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-01T14:34:50Z"
     }
@@ -1109,12 +1095,12 @@
     "_id": {
       "$oid": "3229649de626525a3f9e953d"
     },
-    "client_id": {
-      "$oid": "b8c76add7894bc83cd6d2ed3"
+    "organizer_id": {
+      "$oid": "cd6d2ed38861f5fcab6f4b00"
     },
     "name": "Gus Silva",
-    "email": "user79@example.test",
-    "role": "viewer",
+    "email": "host78@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-17T12:12:51Z"
     }
@@ -1123,12 +1109,12 @@
     "_id": {
       "$oid": "cfcbea156a150386e0f482f9"
     },
-    "client_id": {
-      "$oid": "171f31f26ecb0db2c60b0005"
+    "organizer_id": {
+      "$oid": "c60b000558ca52db25b772e1"
     },
     "name": "Ben Berg",
-    "email": "user80@example.test",
-    "role": "viewer",
+    "email": "host79@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-17T00:38:12Z"
     }
@@ -1137,12 +1123,12 @@
     "_id": {
       "$oid": "855152c9da4a03fdd48df381"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8c1c5bc38cd59ac1bb4cd92c"
     },
     "name": "Ada Novak",
-    "email": "user81@example.test",
-    "role": "editor",
+    "email": "host80@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-17T21:46:12Z"
     }
@@ -1151,12 +1137,12 @@
     "_id": {
       "$oid": "2b52bba267a70a634d6625fb"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "bf08537cba2b6e074c258c63"
     },
     "name": "Eli Ng",
-    "email": "user82@example.test",
-    "role": "editor",
+    "email": "host81@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-27T05:42:02Z"
     }
@@ -1165,12 +1151,12 @@
     "_id": {
       "$oid": "fcf94458a86dba3dca05a2bb"
     },
-    "client_id": {
-      "$oid": "477d416ee00f44251fb9833e"
+    "organizer_id": {
+      "$oid": "6a58d12c0945371451a7079c"
     },
     "name": "Kai Okafor",
-    "email": "user83@example.test",
-    "role": "viewer",
+    "email": "host82@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-13T12:26:21Z"
     }
@@ -1179,12 +1165,12 @@
     "_id": {
       "$oid": "cab5b5c186f01f559f212722"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a49990ab85a85844fe7eaab3"
     },
     "name": "Fay Berg",
-    "email": "user84@example.test",
-    "role": "editor",
+    "email": "host83@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-07T15:17:21Z"
     }
@@ -1193,12 +1179,12 @@
     "_id": {
       "$oid": "04a4d22cf00594d495e375c7"
     },
-    "client_id": {
-      "$oid": "5dd59d05ca915afa7b577dd4"
+    "organizer_id": {
+      "$oid": "1b6e3fc7fe9da2bed5083ef9"
     },
     "name": "Hana Reyes",
-    "email": "user85@example.test",
-    "role": "viewer",
+    "email": "host84@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-12T18:57:14Z"
     }
@@ -1207,12 +1193,12 @@
     "_id": {
       "$oid": "e94fbecfefb28522535b2710"
     },
-    "client_id": {
-      "$oid": "c790e477db2c80f6a9d14613"
+    "organizer_id": {
+      "$oid": "a37eddfa72c2bc6570fd9ef7"
     },
     "name": "Hana Ng",
-    "email": "user86@example.test",
-    "role": "editor",
+    "email": "host85@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-20T06:57:51Z"
     }
@@ -1221,12 +1207,12 @@
     "_id": {
       "$oid": "56e3360b252286ca75741033"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3947294793b212742f37bca2"
     },
     "name": "Fay Haddad",
-    "email": "user87@example.test",
-    "role": "viewer",
+    "email": "host86@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-04T15:43:01Z"
     }
@@ -1235,12 +1221,12 @@
     "_id": {
       "$oid": "392537fdee73bed0490f048b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "0a742dbe61612e892bb66cf3"
     },
     "name": "Eli Ng",
-    "email": "user88@example.test",
-    "role": "viewer",
+    "email": "host87@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-16T05:12:47Z"
     }
@@ -1249,12 +1235,12 @@
     "_id": {
       "$oid": "4d903e49dfa8625b531cb5dc"
     },
-    "client_id": {
-      "$oid": "fd80c0db9944e9fb78450a25"
+    "organizer_id": {
+      "$oid": "cd123ba96687cfdd31879906"
     },
     "name": "Ada Ito",
-    "email": "user89@example.test",
-    "role": "editor",
+    "email": "host88@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-18T08:11:28Z"
     }
@@ -1263,12 +1249,12 @@
     "_id": {
       "$oid": "5cb4a1cc2781365ead0bdc6f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8dda0f9f8b8702270248113d"
     },
     "name": "Lea Reyes",
-    "email": "user90@example.test",
-    "role": "editor",
+    "email": "host89@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-12T16:03:01Z"
     }
@@ -1277,12 +1263,12 @@
     "_id": {
       "$oid": "fdf245f9c040d32fb92c077f"
     },
-    "client_id": {
-      "$oid": "e6f596c6da1882ccfe09e93a"
+    "organizer_id": {
+      "$oid": "ec132940bdf881aded836dc1"
     },
     "name": "Hana Ito",
-    "email": "user91@example.test",
-    "role": "viewer",
+    "email": "host90@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-14T14:01:01Z"
     }
@@ -1291,12 +1277,12 @@
     "_id": {
       "$oid": "820a18cd18072615650022ba"
     },
-    "client_id": {
-      "$oid": "682eaa6d637659a9bfbbdd5e"
+    "organizer_id": {
+      "$oid": "bfbbdd5e0926a71176a58681"
     },
     "name": "Ben Novak",
-    "email": "user92@example.test",
-    "role": "viewer",
+    "email": "host91@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-12T01:58:34Z"
     }
@@ -1305,12 +1291,12 @@
     "_id": {
       "$oid": "cc35a48bbc46344b93e93a52"
     },
-    "client_id": {
-      "$oid": "b0eaf3e08b053efc3908e8d4"
+    "organizer_id": {
+      "$oid": "1a2fd40ea9c2a93db83cc5e0"
     },
     "name": "Ben Ito",
-    "email": "user93@example.test",
-    "role": "viewer",
+    "email": "host92@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-25T19:33:50Z"
     }
@@ -1319,12 +1305,12 @@
     "_id": {
       "$oid": "3a83764e0e8927723d69459a"
     },
-    "client_id": {
-      "$oid": "c790e477db2c80f6a9d14613"
+    "organizer_id": {
+      "$oid": "a37eddfa72c2bc6570fd9ef7"
     },
     "name": "Gus Silva",
-    "email": "user94@example.test",
-    "role": "viewer",
+    "email": "host93@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-22T09:31:33Z"
     }
@@ -1333,12 +1319,12 @@
     "_id": {
       "$oid": "bcfbfe59ec167772a2c9d70a"
     },
-    "client_id": {
-      "$oid": "fabaa59505e38a61abf089d2"
+    "organizer_id": {
+      "$oid": "ee036806839f9a9eeb365de2"
     },
     "name": "Fay Khan",
-    "email": "user95@example.test",
-    "role": "editor",
+    "email": "host94@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-04-17T15:02:29Z"
     }
@@ -1347,12 +1333,12 @@
     "_id": {
       "$oid": "bd42b4a34b11e3fa624a9eca"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "5bbcb2669eaa8a4481bcf110"
     },
     "name": "Ben Novak",
-    "email": "user96@example.test",
-    "role": "editor",
+    "email": "host95@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-19T06:18:29Z"
     }
@@ -1361,12 +1347,12 @@
     "_id": {
       "$oid": "3ea014cd7d50f9bf80daedad"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "832310f8b711e017e96226ed"
     },
     "name": "Ada Silva",
-    "email": "user97@example.test",
-    "role": "viewer",
+    "email": "host96@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-21T08:14:46Z"
     }
@@ -1375,12 +1361,12 @@
     "_id": {
       "$oid": "b70f04c821182c70d795e808"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "6e1035b5b6f68fa1e059120f"
     },
     "name": "Ben Meyer",
-    "email": "user98@example.test",
-    "role": "viewer",
+    "email": "host97@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-23T06:25:43Z"
     }
@@ -1389,12 +1375,12 @@
     "_id": {
       "$oid": "9ce6b55ce6be0262dc4610f3"
     },
-    "client_id": {
-      "$oid": "bffb640991786f7425168b16"
+    "organizer_id": {
+      "$oid": "91786f7425168b1642328450"
     },
     "name": "Ada Khan",
-    "email": "user99@example.test",
-    "role": "admin",
+    "email": "host98@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-21T17:19:01Z"
     }
@@ -1403,12 +1389,12 @@
     "_id": {
       "$oid": "16202e735f19e6f2b887f75e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "bf08537cba2b6e074c258c63"
     },
     "name": "Hana Okafor",
-    "email": "user100@example.test",
-    "role": "viewer",
+    "email": "host99@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-23T11:24:41Z"
     }
@@ -1417,12 +1403,12 @@
     "_id": {
       "$oid": "d9ae8a878c6ef05d348fe565"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ff0c8239f6e77acee82dfa32"
     },
     "name": "Kai Haddad",
-    "email": "user101@example.test",
-    "role": "admin",
+    "email": "host100@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-14T01:25:03Z"
     }
@@ -1431,12 +1417,12 @@
     "_id": {
       "$oid": "af41a2060b3055bc42d8a02f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "43c39466511ae37d970cf712"
     },
     "name": "Ivo Novak",
-    "email": "user102@example.test",
-    "role": "viewer",
+    "email": "host101@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-15T17:36:43Z"
     }
@@ -1445,12 +1431,12 @@
     "_id": {
       "$oid": "c1cb0343851264c6a659a242"
     },
-    "client_id": {
-      "$oid": "4f34a42116fb12175a5edde8"
+    "organizer_id": {
+      "$oid": "b54967337139d5215ee758c9"
     },
     "name": "Hana Meyer",
-    "email": "user103@example.test",
-    "role": "viewer",
+    "email": "host102@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-21T21:46:09Z"
     }
@@ -1459,12 +1445,12 @@
     "_id": {
       "$oid": "1fb7a8b18d5c9eead023a6ff"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "f039aa7d0a2f431a938f6adf"
     },
     "name": "Dara Okafor",
-    "email": "user104@example.test",
-    "role": "admin",
+    "email": "host103@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-01-29T18:12:54Z"
     }
@@ -1473,12 +1459,12 @@
     "_id": {
       "$oid": "d811b9730c35332c20d40fe6"
     },
-    "client_id": {
-      "$oid": "8ccac841ae1cffe91adf1ed3"
+    "organizer_id": {
+      "$oid": "c790e477db2c80f6a9d14613"
     },
     "name": "Hana Okafor",
-    "email": "user105@example.test",
-    "role": "viewer",
+    "email": "host104@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-05T02:46:26Z"
     }
@@ -1487,12 +1473,12 @@
     "_id": {
       "$oid": "678cf7aa23ddf0580072a4b5"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "1999b7be7bd2b58f686afa89"
     },
     "name": "Ivo Berg",
-    "email": "user106@example.test",
-    "role": "editor",
+    "email": "host105@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-04-27T11:47:55Z"
     }
@@ -1501,12 +1487,12 @@
     "_id": {
       "$oid": "0dddf2d985435228041f39b6"
     },
-    "client_id": {
-      "$oid": "b54967337139d5215ee758c9"
+    "organizer_id": {
+      "$oid": "8ccac841ae1cffe91adf1ed3"
     },
     "name": "Lea Silva",
-    "email": "user107@example.test",
-    "role": "editor",
+    "email": "host106@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-17T13:56:50Z"
     }
@@ -1515,12 +1501,12 @@
     "_id": {
       "$oid": "0ae667390f9c111f97a531fc"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "4d2d00ff155f9819e036c112"
     },
     "name": "Chen Meyer",
-    "email": "user108@example.test",
-    "role": "editor",
+    "email": "host107@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-11T04:59:05Z"
     }
@@ -1529,12 +1515,12 @@
     "_id": {
       "$oid": "f3b6635c5b59d48daac58092"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "0329c4ccf5c26e9ae6f6d6e5"
     },
     "name": "Hana Berg",
-    "email": "user109@example.test",
-    "role": "admin",
+    "email": "host108@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-26T15:46:19Z"
     }
@@ -1543,12 +1529,12 @@
     "_id": {
       "$oid": "a8f95de2c937121639ded410"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3653f2a9776908a24ce0879e"
     },
     "name": "Gus Reyes",
-    "email": "user110@example.test",
-    "role": "viewer",
+    "email": "host109@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-09T12:53:16Z"
     }
@@ -1557,12 +1543,12 @@
     "_id": {
       "$oid": "ddf7e7c4a8a2d068e45ec6d2"
     },
-    "client_id": {
-      "$oid": "a651e00dd2680530bb71b884"
+    "organizer_id": {
+      "$oid": "7d929d5cedee649f3b42a6c1"
     },
     "name": "Ben Silva",
-    "email": "user111@example.test",
-    "role": "editor",
+    "email": "host110@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-07T11:01:46Z"
     }
@@ -1571,12 +1557,12 @@
     "_id": {
       "$oid": "877afc124987317331d84077"
     },
-    "client_id": {
-      "$oid": "5083b93c2917a16198866992"
+    "organizer_id": {
+      "$oid": "5dd59d05ca915afa7b577dd4"
     },
     "name": "Ivo Ito",
-    "email": "user112@example.test",
-    "role": "admin",
+    "email": "host111@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-03T02:31:13Z"
     }
@@ -1585,12 +1571,12 @@
     "_id": {
       "$oid": "e488c9a382247996d622952e"
     },
-    "client_id": {
-      "$oid": "72be46a4ceceb5a3bb8ede98"
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
     },
     "name": "Chen Novak",
-    "email": "user113@example.test",
-    "role": "viewer",
+    "email": "host112@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-01-22T12:29:06Z"
     }
@@ -1599,12 +1585,12 @@
     "_id": {
       "$oid": "3507d6d4f805c91f6c57a284"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "bb8bdacee75f81dc6ea520db"
     },
     "name": "Eli Silva",
-    "email": "user114@example.test",
-    "role": "admin",
+    "email": "host113@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-06T07:24:58Z"
     }
@@ -1613,12 +1599,12 @@
     "_id": {
       "$oid": "88fa4aef7cca96b5b26bb839"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "af044c46977d9b70f7f2d513"
     },
     "name": "Ivo Haddad",
-    "email": "user115@example.test",
-    "role": "admin",
+    "email": "host114@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-08T07:48:38Z"
     }
@@ -1627,12 +1613,12 @@
     "_id": {
       "$oid": "a1d74032fa1993a2c175d3f4"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8c1c5bc38cd59ac1bb4cd92c"
     },
     "name": "Eli Silva",
-    "email": "user116@example.test",
-    "role": "viewer",
+    "email": "host115@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-28T14:31:47Z"
     }
@@ -1641,12 +1627,12 @@
     "_id": {
       "$oid": "f92b4b9d2f04928883ecea17"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "666ace15146b71fe4271893f"
     },
     "name": "Kai Silva",
-    "email": "user117@example.test",
-    "role": "viewer",
+    "email": "host116@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-14T12:01:03Z"
     }
@@ -1655,12 +1641,12 @@
     "_id": {
       "$oid": "85467927cdcdd32badb7a2a8"
     },
-    "client_id": {
-      "$oid": "a8f8147970d089b4238fd6e9"
+    "organizer_id": {
+      "$oid": "afdbcd7e0ebcfef6101e7a09"
     },
     "name": "Lea Khan",
-    "email": "user118@example.test",
-    "role": "editor",
+    "email": "host117@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-07T21:18:03Z"
     }
@@ -1669,12 +1655,12 @@
     "_id": {
       "$oid": "b4b58b0a08af42d3bfc320dd"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "789bf41f4c1d1ef9a18c1bec"
     },
     "name": "Ben Ng",
-    "email": "user119@example.test",
-    "role": "viewer",
+    "email": "host118@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-27T10:26:57Z"
     }
@@ -1683,12 +1669,12 @@
     "_id": {
       "$oid": "9247a793437dc0435874b0a6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "324f70d50c55108b43311bb4"
     },
     "name": "Jun Novak",
-    "email": "user120@example.test",
-    "role": "viewer",
+    "email": "host119@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-06T03:49:46Z"
     }
@@ -1697,12 +1683,12 @@
     "_id": {
       "$oid": "16d1c0070a6c7f7fb14c95e3"
     },
-    "client_id": {
-      "$oid": "afdbcd7e0ebcfef6101e7a09"
+    "organizer_id": {
+      "$oid": "b7f0cadff08054d868e8b770"
     },
     "name": "Ivo Haddad",
-    "email": "user121@example.test",
-    "role": "viewer",
+    "email": "host120@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-28T07:43:16Z"
     }
@@ -1711,12 +1697,12 @@
     "_id": {
       "$oid": "8845a27b8151b03ef00a00ce"
     },
-    "client_id": {
-      "$oid": "5dd59d05ca915afa7b577dd4"
+    "organizer_id": {
+      "$oid": "1b6e3fc7fe9da2bed5083ef9"
     },
     "name": "Gus Haddad",
-    "email": "user122@example.test",
-    "role": "editor",
+    "email": "host121@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-29T08:09:28Z"
     }
@@ -1725,12 +1711,12 @@
     "_id": {
       "$oid": "a1fa48b0f875560fd9f57728"
     },
-    "client_id": {
-      "$oid": "f791b544808d8252a0df09da"
+    "organizer_id": {
+      "$oid": "de94b2e18dc267738bd56d3e"
     },
     "name": "Gus Reyes",
-    "email": "user123@example.test",
-    "role": "editor",
+    "email": "host122@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-21T05:37:56Z"
     }
@@ -1739,12 +1725,12 @@
     "_id": {
       "$oid": "2edc16574b164e9ba578c724"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ff0c8239f6e77acee82dfa32"
     },
     "name": "Lea Ito",
-    "email": "user124@example.test",
-    "role": "viewer",
+    "email": "host123@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-15T03:05:12Z"
     }
@@ -1753,12 +1739,12 @@
     "_id": {
       "$oid": "6e1eb2f9b44a1266f0e37921"
     },
-    "client_id": {
-      "$oid": "fa4d6f193b141efbecbd88af"
+    "organizer_id": {
+      "$oid": "cd7aec659b2aa0462b4b9730"
     },
     "name": "Fay Berg",
-    "email": "user125@example.test",
-    "role": "viewer",
+    "email": "host124@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-11T05:42:21Z"
     }
@@ -1767,12 +1753,12 @@
     "_id": {
       "$oid": "3c94b1515988e23d09bf6a77"
     },
-    "client_id": {
-      "$oid": "9bc68c565980620562669b96"
+    "organizer_id": {
+      "$oid": "5980620562669b9603cdcd8d"
     },
     "name": "Eli Reyes",
-    "email": "user126@example.test",
-    "role": "admin",
+    "email": "host125@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-24T17:04:29Z"
     }
@@ -1781,12 +1767,12 @@
     "_id": {
       "$oid": "16a6c818ef77f40c63554b4a"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "63f8e9dd9dde317621cb852e"
     },
     "name": "Jun Novak",
-    "email": "user127@example.test",
-    "role": "admin",
+    "email": "host126@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-04T00:30:31Z"
     }
@@ -1795,12 +1781,12 @@
     "_id": {
       "$oid": "871540d06dd5d2533d570aef"
     },
-    "client_id": {
-      "$oid": "a651e00dd2680530bb71b884"
+    "organizer_id": {
+      "$oid": "7d929d5cedee649f3b42a6c1"
     },
     "name": "Lea Ito",
-    "email": "user128@example.test",
-    "role": "admin",
+    "email": "host127@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-24T08:48:24Z"
     }
@@ -1809,12 +1795,12 @@
     "_id": {
       "$oid": "1daaca2883548e7fead9f7fe"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8d963135cac021a054bf0536"
     },
     "name": "Hana Reyes",
-    "email": "user129@example.test",
-    "role": "editor",
+    "email": "host128@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-13T03:49:37Z"
     }
@@ -1823,12 +1809,12 @@
     "_id": {
       "$oid": "d4e1ee0507750d17e7c6faf1"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "65076678864df604c80dc0bf"
     },
     "name": "Ivo Reyes",
-    "email": "user130@example.test",
-    "role": "admin",
+    "email": "host129@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-25T13:17:28Z"
     }
@@ -1837,12 +1823,12 @@
     "_id": {
       "$oid": "2d0a56953955575a0fdc740c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "d40da8bacbedab3eefbed429"
     },
     "name": "Eli Reyes",
-    "email": "user131@example.test",
-    "role": "viewer",
+    "email": "host130@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-12T02:08:43Z"
     }
@@ -1851,12 +1837,12 @@
     "_id": {
       "$oid": "714f2aac406178785fce2649"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a7b4e9cac3a5bf4e4ece5498"
     },
     "name": "Ada Okafor",
-    "email": "user132@example.test",
-    "role": "editor",
+    "email": "host131@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-22T00:21:50Z"
     }
@@ -1865,12 +1851,12 @@
     "_id": {
       "$oid": "7e9ee8e1e57eb443fff73dba"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "fdbee3c0392ad66395907bda"
     },
     "name": "Gus Ito",
-    "email": "user133@example.test",
-    "role": "admin",
+    "email": "host132@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-05T13:41:28Z"
     }
@@ -1879,12 +1865,12 @@
     "_id": {
       "$oid": "95ab180d4ffafd91fc3ad38f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "dd851a3d1150ff43a6385265"
     },
     "name": "Fay Berg",
-    "email": "user134@example.test",
-    "role": "editor",
+    "email": "host133@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-29T13:21:56Z"
     }
@@ -1893,12 +1879,12 @@
     "_id": {
       "$oid": "a6c1e762fce31681a36c4a73"
     },
-    "client_id": {
-      "$oid": "cd7aec659b2aa0462b4b9730"
+    "organizer_id": {
+      "$oid": "72be46a4ceceb5a3bb8ede98"
     },
     "name": "Ivo Haddad",
-    "email": "user135@example.test",
-    "role": "viewer",
+    "email": "host134@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-22T05:46:29Z"
     }
@@ -1907,12 +1893,12 @@
     "_id": {
       "$oid": "d5526d9c28666a1e6a15f020"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "c778e59b89d6eb327d792027"
     },
     "name": "Gus Ito",
-    "email": "user136@example.test",
-    "role": "editor",
+    "email": "host135@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-05T15:22:10Z"
     }
@@ -1921,12 +1907,12 @@
     "_id": {
       "$oid": "feee5ef01561985dc76545c1"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ac6724dd1ab7a4baa629de0d"
     },
     "name": "Dara Khan",
-    "email": "user137@example.test",
-    "role": "viewer",
+    "email": "host136@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-05T21:11:55Z"
     }
@@ -1935,12 +1921,12 @@
     "_id": {
       "$oid": "101b058052254e0a3400990b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9925bb0b998d48a98e8a573a"
     },
     "name": "Chen Ito",
-    "email": "user138@example.test",
-    "role": "editor",
+    "email": "host137@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-21T16:31:54Z"
     }
@@ -1949,12 +1935,12 @@
     "_id": {
       "$oid": "d133fd74a9f92026a4e3339b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8d963135cac021a054bf0536"
     },
     "name": "Chen Ito",
-    "email": "user139@example.test",
-    "role": "viewer",
+    "email": "host138@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-04T16:54:54Z"
     }
@@ -1963,12 +1949,12 @@
     "_id": {
       "$oid": "efbb9929e9ab986433fe98fd"
     },
-    "client_id": {
-      "$oid": "fa0a5a58eac81a55b8754a8d"
+    "organizer_id": {
+      "$oid": "305c223d9d546192ac600a62"
     },
     "name": "Lea Haddad",
-    "email": "user140@example.test",
-    "role": "viewer",
+    "email": "host139@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-11T15:13:40Z"
     }
@@ -1977,12 +1963,12 @@
     "_id": {
       "$oid": "1765df81e9c50ad48c9f7c82"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a263cba5402b242619a78de8"
     },
     "name": "Hana Khan",
-    "email": "user141@example.test",
-    "role": "editor",
+    "email": "host140@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-04T10:19:11Z"
     }
@@ -1991,12 +1977,12 @@
     "_id": {
       "$oid": "67ead4d0db51420487b24c5e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "13e19884d6bdec76a41cdb0c"
     },
     "name": "Kai Okafor",
-    "email": "user142@example.test",
-    "role": "editor",
+    "email": "host141@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-15T16:29:53Z"
     }
@@ -2005,12 +1991,12 @@
     "_id": {
       "$oid": "70f9c34e861ff8cbc89915e6"
     },
-    "client_id": {
-      "$oid": "99cd5c89e882a31f77db6c74"
+    "organizer_id": {
+      "$oid": "fabaa59505e38a61abf089d2"
     },
     "name": "Lea Ng",
-    "email": "user143@example.test",
-    "role": "viewer",
+    "email": "host142@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-04T07:30:05Z"
     }
@@ -2019,12 +2005,12 @@
     "_id": {
       "$oid": "6bcdf943e5f191f750cfd4a7"
     },
-    "client_id": {
-      "$oid": "723d24d0195ca4de2fcda53b"
+    "organizer_id": {
+      "$oid": "fd80c0db9944e9fb78450a25"
     },
     "name": "Jun Khan",
-    "email": "user144@example.test",
-    "role": "admin",
+    "email": "host143@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-08T03:56:11Z"
     }
@@ -2033,12 +2019,12 @@
     "_id": {
       "$oid": "aa9c250d13c8619514b1fe7a"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "7d05d4fe8e618ac834d5468e"
     },
     "name": "Ivo Khan",
-    "email": "user145@example.test",
-    "role": "editor",
+    "email": "host144@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-27T09:22:09Z"
     }
@@ -2047,12 +2033,12 @@
     "_id": {
       "$oid": "f26458d2211e44ae0e98003e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "7a4f579e2ff7ace2c1d298dc"
     },
     "name": "Jun Okafor",
-    "email": "user146@example.test",
-    "role": "admin",
+    "email": "host145@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-01-08T08:30:32Z"
     }
@@ -2061,12 +2047,12 @@
     "_id": {
       "$oid": "56e7e77087264e50852f356b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b4fce223616f006c7612f92e"
     },
     "name": "Gus Meyer",
-    "email": "user147@example.test",
-    "role": "editor",
+    "email": "host146@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-14T21:17:48Z"
     }
@@ -2075,12 +2061,12 @@
     "_id": {
       "$oid": "a79564c674d3899cd242a7eb"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "27d87e4ec9fd5b408b8a043b"
     },
     "name": "Lea Ng",
-    "email": "user148@example.test",
-    "role": "viewer",
+    "email": "host147@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-23T15:01:19Z"
     }
@@ -2089,12 +2075,12 @@
     "_id": {
       "$oid": "466cc884905814358546968f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "e96af3a7cc0508b087626b01"
     },
     "name": "Kai Reyes",
-    "email": "user149@example.test",
-    "role": "viewer",
+    "email": "host148@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-27T08:15:41Z"
     }
@@ -2103,12 +2089,12 @@
     "_id": {
       "$oid": "001752503457e9f4f7ae552c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8577a67d2d91bb7213a6fdca"
     },
     "name": "Ivo Ito",
-    "email": "user150@example.test",
-    "role": "viewer",
+    "email": "host149@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-18T14:11:38Z"
     }
@@ -2117,12 +2103,12 @@
     "_id": {
       "$oid": "12b905ad5c1fa1c54a991ede"
     },
-    "client_id": {
-      "$oid": "a37eddfa72c2bc6570fd9ef7"
+    "organizer_id": {
+      "$oid": "99cd5c89e882a31f77db6c74"
     },
     "name": "Kai Haddad",
-    "email": "user151@example.test",
-    "role": "viewer",
+    "email": "host150@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-08T00:53:08Z"
     }
@@ -2131,12 +2117,12 @@
     "_id": {
       "$oid": "75393831581014f5d0e01b3f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "6fe1f6fb2d9fec8259f69a1d"
     },
     "name": "Ivo Haddad",
-    "email": "user152@example.test",
-    "role": "admin",
+    "email": "host151@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-26T13:58:07Z"
     }
@@ -2145,12 +2131,12 @@
     "_id": {
       "$oid": "4cad6bc5d82cfc49496374b4"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "324f70d50c55108b43311bb4"
     },
     "name": "Lea Reyes",
-    "email": "user153@example.test",
-    "role": "editor",
+    "email": "host152@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-06T08:05:31Z"
     }
@@ -2159,12 +2145,12 @@
     "_id": {
       "$oid": "3a2a4b59591d7c8fcbfc06ef"
     },
-    "client_id": {
-      "$oid": "a37eddfa72c2bc6570fd9ef7"
+    "organizer_id": {
+      "$oid": "99cd5c89e882a31f77db6c74"
     },
     "name": "Eli Haddad",
-    "email": "user154@example.test",
-    "role": "admin",
+    "email": "host153@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-11T17:11:28Z"
     }
@@ -2173,12 +2159,12 @@
     "_id": {
       "$oid": "9e1d37adb18e0e8b4da33361"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9fe3fec753ab10f5a364d9a6"
     },
     "name": "Fay Silva",
-    "email": "user155@example.test",
-    "role": "editor",
+    "email": "host154@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-17T08:05:17Z"
     }
@@ -2187,12 +2173,12 @@
     "_id": {
       "$oid": "4124a2499c708ff4bbf6d1b6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b99798f85b36a08ded0e5cdc"
     },
     "name": "Fay Reyes",
-    "email": "user156@example.test",
-    "role": "viewer",
+    "email": "host155@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-10T14:13:51Z"
     }
@@ -2201,12 +2187,12 @@
     "_id": {
       "$oid": "629351bf52f0a47afad6c736"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "4d2d00ff155f9819e036c112"
     },
     "name": "Ivo Haddad",
-    "email": "user157@example.test",
-    "role": "viewer",
+    "email": "host156@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-28T08:47:12Z"
     }
@@ -2215,12 +2201,12 @@
     "_id": {
       "$oid": "1bfc884511522423f645f61b"
     },
-    "client_id": {
-      "$oid": "fa0a5a58eac81a55b8754a8d"
+    "organizer_id": {
+      "$oid": "305c223d9d546192ac600a62"
     },
     "name": "Lea Khan",
-    "email": "user158@example.test",
-    "role": "admin",
+    "email": "host157@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-05T03:52:21Z"
     }
@@ -2229,12 +2215,12 @@
     "_id": {
       "$oid": "83f6fe0c1c3d7aabac26bae7"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "4d73fc96a04a43a93ac3cccd"
     },
     "name": "Dara Meyer",
-    "email": "user159@example.test",
-    "role": "admin",
+    "email": "host158@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-08T21:54:45Z"
     }
@@ -2243,12 +2229,12 @@
     "_id": {
       "$oid": "4e1ece696b1f8e5419c7a4b7"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "27d87e4ec9fd5b408b8a043b"
     },
     "name": "Ben Silva",
-    "email": "user160@example.test",
-    "role": "admin",
+    "email": "host159@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-02T17:39:27Z"
     }
@@ -2257,12 +2243,12 @@
     "_id": {
       "$oid": "275b58fa1a7ad9ed90d36e28"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "f751b7f63f0e78bf7c42e6b7"
     },
     "name": "Kai Reyes",
-    "email": "user161@example.test",
-    "role": "editor",
+    "email": "host160@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-10T15:27:36Z"
     }
@@ -2271,12 +2257,12 @@
     "_id": {
       "$oid": "e18b0f33156383c11812c3f6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "85a3b7eb4ffd8754e71c879f"
     },
     "name": "Fay Haddad",
-    "email": "user162@example.test",
-    "role": "viewer",
+    "email": "host161@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-01-23T23:26:06Z"
     }
@@ -2285,12 +2271,12 @@
     "_id": {
       "$oid": "638e6ee84f29cbc4c0e5e616"
     },
-    "client_id": {
-      "$oid": "615774fa8c9133198996a7c2"
+    "organizer_id": {
+      "$oid": "b9cc46e75f1669076610c60b"
     },
     "name": "Jun Meyer",
-    "email": "user163@example.test",
-    "role": "viewer",
+    "email": "host162@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-14T21:03:26Z"
     }
@@ -2299,12 +2285,12 @@
     "_id": {
       "$oid": "6e3d1eb9096eafd99e90c9ef"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9925bb0b998d48a98e8a573a"
     },
     "name": "Chen Novak",
-    "email": "user164@example.test",
-    "role": "admin",
+    "email": "host163@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-01-15T02:42:42Z"
     }
@@ -2313,12 +2299,12 @@
     "_id": {
       "$oid": "bfa646ffa16911d6a96fa165"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3f90c2701d8138571e75322f"
     },
     "name": "Chen Haddad",
-    "email": "user165@example.test",
-    "role": "admin",
+    "email": "host164@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-01-04T14:22:34Z"
     }
@@ -2327,12 +2313,12 @@
     "_id": {
       "$oid": "956e634cedf265910cfc4f9a"
     },
-    "client_id": {
-      "$oid": "76476bf2076c29146962ed15"
+    "organizer_id": {
+      "$oid": "00315dfac5d2b6c2666e5f88"
     },
     "name": "Fay Haddad",
-    "email": "user166@example.test",
-    "role": "editor",
+    "email": "host165@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-07T01:27:53Z"
     }
@@ -2341,12 +2327,12 @@
     "_id": {
       "$oid": "94bd158b41bd3986550b717e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "76dc7def63dbe3e15ae12f92"
     },
     "name": "Ivo Reyes",
-    "email": "user167@example.test",
-    "role": "editor",
+    "email": "host166@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-16T21:07:56Z"
     }
@@ -2355,12 +2341,12 @@
     "_id": {
       "$oid": "2b6d0ecf096bd61c9bb6a754"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8124b83671ba59dd8593aa66"
     },
     "name": "Lea Reyes",
-    "email": "user168@example.test",
-    "role": "viewer",
+    "email": "host167@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-10T21:52:56Z"
     }
@@ -2369,12 +2355,12 @@
     "_id": {
       "$oid": "df0cf6b70bbeaa2f8c059b03"
     },
-    "client_id": {
-      "$oid": "d8d4a9a2382fe8d2a03cda76"
+    "organizer_id": {
+      "$oid": "34d99b0b3d323ef2ebbb8609"
     },
     "name": "Fay Haddad",
-    "email": "user169@example.test",
-    "role": "viewer",
+    "email": "host168@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-19T21:52:27Z"
     }
@@ -2383,12 +2369,12 @@
     "_id": {
       "$oid": "4a48ddc1b50473310d3ced2c"
     },
-    "client_id": {
-      "$oid": "64d264d6ed8c4196c9db7594"
+    "organizer_id": {
+      "$oid": "fa0a5a58eac81a55b8754a8d"
     },
     "name": "Kai Novak",
-    "email": "user170@example.test",
-    "role": "editor",
+    "email": "host169@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-20T02:45:49Z"
     }
@@ -2397,12 +2383,12 @@
     "_id": {
       "$oid": "7300f3535b723416ff019d66"
     },
-    "client_id": {
-      "$oid": "4a175d41c912b6aab3de6702"
+    "organizer_id": {
+      "$oid": "109de812f333157165f6faf1"
     },
     "name": "Ben Silva",
-    "email": "user171@example.test",
-    "role": "admin",
+    "email": "host170@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-07-05T10:11:41Z"
     }
@@ -2411,12 +2397,12 @@
     "_id": {
       "$oid": "108fd752b64092ef8503803f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a71f3d1a6d2d3cadb3669cbd"
     },
     "name": "Eli Novak",
-    "email": "user172@example.test",
-    "role": "admin",
+    "email": "host171@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-23T11:52:36Z"
     }
@@ -2425,12 +2411,12 @@
     "_id": {
       "$oid": "2932f6c06ebd594452a03bf4"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "13e19884d6bdec76a41cdb0c"
     },
     "name": "Eli Khan",
-    "email": "user173@example.test",
-    "role": "viewer",
+    "email": "host172@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-11T11:36:14Z"
     }
@@ -2439,12 +2425,12 @@
     "_id": {
       "$oid": "ce73ed02b925f54210cb57a7"
     },
-    "client_id": {
-      "$oid": "171f31f26ecb0db2c60b0005"
+    "organizer_id": {
+      "$oid": "c60b000558ca52db25b772e1"
     },
     "name": "Lea Meyer",
-    "email": "user174@example.test",
-    "role": "admin",
+    "email": "host173@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-17T08:13:03Z"
     }
@@ -2453,12 +2439,12 @@
     "_id": {
       "$oid": "d2fb431e412024774bdc8a4e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "832310f8b711e017e96226ed"
     },
     "name": "Gus Berg",
-    "email": "user175@example.test",
-    "role": "viewer",
+    "email": "host174@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-26T23:26:19Z"
     }
@@ -2467,12 +2453,12 @@
     "_id": {
       "$oid": "27409c4fdfdeb6b046f50e1e"
     },
-    "client_id": {
-      "$oid": "97ed8d9fbc1655b19577c165"
+    "organizer_id": {
+      "$oid": "0b7e42f492b4105127e975a0"
     },
     "name": "Eli Ito",
-    "email": "user176@example.test",
-    "role": "viewer",
+    "email": "host175@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-27T18:27:50Z"
     }
@@ -2481,12 +2467,12 @@
     "_id": {
       "$oid": "d3cf1838949415f550903122"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "feadc84603677eb9d62aef96"
     },
     "name": "Chen Reyes",
-    "email": "user177@example.test",
-    "role": "viewer",
+    "email": "host176@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-24T05:53:46Z"
     }
@@ -2495,12 +2481,12 @@
     "_id": {
       "$oid": "aae0a55fb7db746a3763b2b3"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "f1149f06ed3261175eca9a3a"
     },
     "name": "Hana Berg",
-    "email": "user178@example.test",
-    "role": "viewer",
+    "email": "host177@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-26T19:44:37Z"
     }
@@ -2509,12 +2495,12 @@
     "_id": {
       "$oid": "6e3b09c3f2e4593f41e32aae"
     },
-    "client_id": {
-      "$oid": "33186008cf3bb6b03c0ddb5e"
+    "organizer_id": {
+      "$oid": "fa4d6f193b141efbecbd88af"
     },
     "name": "Jun Okafor",
-    "email": "user179@example.test",
-    "role": "viewer",
+    "email": "host178@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-23T11:59:34Z"
     }
@@ -2523,12 +2509,12 @@
     "_id": {
       "$oid": "845a368756042ab4e0ee9d5c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3443ae98105a4310451c8062"
     },
     "name": "Jun Okafor",
-    "email": "user180@example.test",
-    "role": "admin",
+    "email": "host179@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-01T16:27:39Z"
     }
@@ -2537,12 +2523,12 @@
     "_id": {
       "$oid": "a3ad23e79f996781f18bc033"
     },
-    "client_id": {
-      "$oid": "b8c76add7894bc83cd6d2ed3"
+    "organizer_id": {
+      "$oid": "cd6d2ed38861f5fcab6f4b00"
     },
     "name": "Ivo Silva",
-    "email": "user181@example.test",
-    "role": "admin",
+    "email": "host180@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-08T10:16:40Z"
     }
@@ -2551,12 +2537,12 @@
     "_id": {
       "$oid": "4e98bfda691a358573761c71"
     },
-    "client_id": {
-      "$oid": "c07ce0f6216838365e46cded"
+    "organizer_id": {
+      "$oid": "dfa27e33e6d283b69aa3cc4f"
     },
     "name": "Kai Meyer",
-    "email": "user182@example.test",
-    "role": "viewer",
+    "email": "host181@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-15T11:19:49Z"
     }
@@ -2565,12 +2551,12 @@
     "_id": {
       "$oid": "79d4237d87f34717de9c1de6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "50b072fdc7cac76d45662d4e"
     },
     "name": "Hana Ng",
-    "email": "user183@example.test",
-    "role": "editor",
+    "email": "host182@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-21T05:48:37Z"
     }
@@ -2579,12 +2565,12 @@
     "_id": {
       "$oid": "e3356483ce43596aaebef074"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9e9261690b9994b1d70ed77e"
     },
     "name": "Ada Berg",
-    "email": "user184@example.test",
-    "role": "editor",
+    "email": "host183@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-19T06:38:58Z"
     }
@@ -2593,12 +2579,12 @@
     "_id": {
       "$oid": "360192ce4e33e44e3fe228b9"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "63ea0bf5ee5974c3790f2b56"
     },
     "name": "Gus Haddad",
-    "email": "user185@example.test",
-    "role": "admin",
+    "email": "host184@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-17T15:24:05Z"
     }
@@ -2607,12 +2593,12 @@
     "_id": {
       "$oid": "5261c83703350c942d10b212"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a49990ab85a85844fe7eaab3"
     },
     "name": "Gus Ito",
-    "email": "user186@example.test",
-    "role": "viewer",
+    "email": "host185@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-01-25T18:17:07Z"
     }
@@ -2621,12 +2607,12 @@
     "_id": {
       "$oid": "f0b0898a62e37efebfe96c0f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "971c3f6697ccab5cb8672538"
     },
     "name": "Hana Ng",
-    "email": "user187@example.test",
-    "role": "editor",
+    "email": "host186@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-06-08T18:54:57Z"
     }
@@ -2635,12 +2621,12 @@
     "_id": {
       "$oid": "8d41132e625adbc45277ab22"
     },
-    "client_id": {
-      "$oid": "72be46a4ceceb5a3bb8ede98"
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
     },
     "name": "Kai Novak",
-    "email": "user188@example.test",
-    "role": "editor",
+    "email": "host187@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-29T12:58:06Z"
     }
@@ -2649,12 +2635,12 @@
     "_id": {
       "$oid": "5854d3725b6f9fdea10dc8ea"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "125f402a08612bd77ce1a677"
     },
     "name": "Gus Okafor",
-    "email": "user189@example.test",
-    "role": "viewer",
+    "email": "host188@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-15T00:21:12Z"
     }
@@ -2663,12 +2649,12 @@
     "_id": {
       "$oid": "a0c0e2df08950f8aa99e0b22"
     },
-    "client_id": {
-      "$oid": "b9cc46e75f1669076610c60b"
+    "organizer_id": {
+      "$oid": "477d416ee00f44251fb9833e"
     },
     "name": "Fay Okafor",
-    "email": "user190@example.test",
-    "role": "admin",
+    "email": "host189@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-07-28T15:36:43Z"
     }
@@ -2677,12 +2663,12 @@
     "_id": {
       "$oid": "887d9f649739628780d19920"
     },
-    "client_id": {
-      "$oid": "fabaa59505e38a61abf089d2"
+    "organizer_id": {
+      "$oid": "ee036806839f9a9eeb365de2"
     },
     "name": "Dara Ng",
-    "email": "user191@example.test",
-    "role": "admin",
+    "email": "host190@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-26T20:56:40Z"
     }
@@ -2691,12 +2677,12 @@
     "_id": {
       "$oid": "626c8776857c6aaceb8a16b8"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "58d6971446ee1899fc50340a"
     },
     "name": "Gus Berg",
-    "email": "user192@example.test",
-    "role": "editor",
+    "email": "host191@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-31T04:37:27Z"
     }
@@ -2705,12 +2691,12 @@
     "_id": {
       "$oid": "f3f25c3fc289eb75b0ec9d58"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "bb8bdacee75f81dc6ea520db"
     },
     "name": "Eli Meyer",
-    "email": "user193@example.test",
-    "role": "viewer",
+    "email": "host192@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-25T06:52:59Z"
     }
@@ -2719,12 +2705,12 @@
     "_id": {
       "$oid": "f862e31cc3643f0848f639cf"
     },
-    "client_id": {
-      "$oid": "6a58d12c0945371451a7079c"
+    "organizer_id": {
+      "$oid": "9d29afe931c94995f25ca324"
     },
     "name": "Gus Khan",
-    "email": "user194@example.test",
-    "role": "admin",
+    "email": "host193@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-04T11:10:20Z"
     }
@@ -2733,12 +2719,12 @@
     "_id": {
       "$oid": "eac3c13412fa3911eb5dd419"
     },
-    "client_id": {
-      "$oid": "7c89957fdc59c2eeca5073b7"
+    "organizer_id": {
+      "$oid": "832cff452b935d6ae077b0d5"
     },
     "name": "Ada Reyes",
-    "email": "user195@example.test",
-    "role": "viewer",
+    "email": "host194@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-18T23:42:51Z"
     }
@@ -2747,12 +2733,12 @@
     "_id": {
       "$oid": "81910ab4375049df280d760c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "472ee13ffa25bcaac3ae501a"
     },
     "name": "Lea Ng",
-    "email": "user196@example.test",
-    "role": "editor",
+    "email": "host195@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-06-20T11:25:47Z"
     }
@@ -2761,12 +2747,12 @@
     "_id": {
       "$oid": "a6a8fd3be6b22d8a67f49e37"
     },
-    "client_id": {
-      "$oid": "33186008cf3bb6b03c0ddb5e"
+    "organizer_id": {
+      "$oid": "fa4d6f193b141efbecbd88af"
     },
     "name": "Ada Silva",
-    "email": "user197@example.test",
-    "role": "viewer",
+    "email": "host196@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-23T08:07:50Z"
     }
@@ -2775,12 +2761,12 @@
     "_id": {
       "$oid": "5f02f23b375ed7d0f8fe98ea"
     },
-    "client_id": {
-      "$oid": "ee036806839f9a9eeb365de2"
+    "organizer_id": {
+      "$oid": "d8d4a9a2382fe8d2a03cda76"
     },
     "name": "Jun Ito",
-    "email": "user198@example.test",
-    "role": "viewer",
+    "email": "host197@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-21T04:59:47Z"
     }
@@ -2789,12 +2775,12 @@
     "_id": {
       "$oid": "6010c5c5fc0c2bacd18381d1"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ec81c6318184e5b7a74544b2"
     },
     "name": "Dara Haddad",
-    "email": "user199@example.test",
-    "role": "admin",
+    "email": "host198@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-14T09:37:32Z"
     }
@@ -2803,12 +2789,12 @@
     "_id": {
       "$oid": "9fb57085dd419638e914df69"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a6431ee7440e8d2caf62929d"
     },
     "name": "Eli Ng",
-    "email": "user200@example.test",
-    "role": "viewer",
+    "email": "host199@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-18T18:44:14Z"
     }
@@ -2817,12 +2803,12 @@
     "_id": {
       "$oid": "fced34e159dc36bc61275de9"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "4656fdf7d6c2f80ec0284594"
     },
     "name": "Kai Novak",
-    "email": "user201@example.test",
-    "role": "viewer",
+    "email": "host200@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-12T11:31:14Z"
     }
@@ -2831,12 +2817,12 @@
     "_id": {
       "$oid": "8a98000c5b03e8f8ee912b58"
     },
-    "client_id": {
-      "$oid": "0b7e42f492b4105127e975a0"
+    "organizer_id": {
+      "$oid": "1de7193cb2c493a165cf34af"
     },
     "name": "Kai Novak",
-    "email": "user202@example.test",
-    "role": "viewer",
+    "email": "host201@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-04T18:49:13Z"
     }
@@ -2845,12 +2831,12 @@
     "_id": {
       "$oid": "824441b25440946a6eac8368"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b4fce223616f006c7612f92e"
     },
     "name": "Eli Novak",
-    "email": "user203@example.test",
-    "role": "admin",
+    "email": "host202@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-20T23:40:03Z"
     }
@@ -2859,12 +2845,12 @@
     "_id": {
       "$oid": "b0aab5898a8738794e17b03d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "49dfa017237760a233766f6c"
     },
     "name": "Eli Silva",
-    "email": "user204@example.test",
-    "role": "editor",
+    "email": "host203@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-23T09:05:38Z"
     }
@@ -2873,12 +2859,12 @@
     "_id": {
       "$oid": "9d86f88f4f3ba569f7d5c0f7"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b4b993973b1bccb0a757a0d4"
     },
     "name": "Ivo Berg",
-    "email": "user205@example.test",
-    "role": "admin",
+    "email": "host204@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-31T20:19:40Z"
     }
@@ -2887,12 +2873,12 @@
     "_id": {
       "$oid": "c9f92b3e0665474149e00d34"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "13e19884d6bdec76a41cdb0c"
     },
     "name": "Kai Okafor",
-    "email": "user206@example.test",
-    "role": "editor",
+    "email": "host205@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-25T02:41:34Z"
     }
@@ -2901,12 +2887,12 @@
     "_id": {
       "$oid": "63b8ab1712691f8924627eb9"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9516d5853f9dfd50d5e848ef"
     },
     "name": "Ada Haddad",
-    "email": "user207@example.test",
-    "role": "editor",
+    "email": "host206@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-19T15:04:38Z"
     }
@@ -2915,12 +2901,12 @@
     "_id": {
       "$oid": "0947df9a7419599adfc91f0a"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "95d10f0c963d71dc35f7111c"
     },
     "name": "Dara Khan",
-    "email": "user208@example.test",
-    "role": "viewer",
+    "email": "host207@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-18T18:22:20Z"
     }
@@ -2929,12 +2915,12 @@
     "_id": {
       "$oid": "3ed3108f10658e372894b97a"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "324f70d50c55108b43311bb4"
     },
     "name": "Fay Haddad",
-    "email": "user209@example.test",
-    "role": "admin",
+    "email": "host208@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-24T06:11:29Z"
     }
@@ -2943,12 +2929,12 @@
     "_id": {
       "$oid": "d0b3e9ef8e64a530ecb64af6"
     },
-    "client_id": {
-      "$oid": "34d99b0b3d323ef2ebbb8609"
+    "organizer_id": {
+      "$oid": "1a6d23e382a79c890ee1ba22"
     },
     "name": "Ben Reyes",
-    "email": "user210@example.test",
-    "role": "admin",
+    "email": "host209@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-28T03:42:24Z"
     }
@@ -2957,12 +2943,12 @@
     "_id": {
       "$oid": "150fba9a932d2ab434f95a34"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9fe3fec753ab10f5a364d9a6"
     },
     "name": "Dara Berg",
-    "email": "user211@example.test",
-    "role": "editor",
+    "email": "host210@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-04-20T22:18:10Z"
     }
@@ -2971,12 +2957,12 @@
     "_id": {
       "$oid": "480c7361b5305c77764b9d88"
     },
-    "client_id": {
-      "$oid": "615774fa8c9133198996a7c2"
+    "organizer_id": {
+      "$oid": "b9cc46e75f1669076610c60b"
     },
     "name": "Fay Haddad",
-    "email": "user212@example.test",
-    "role": "editor",
+    "email": "host211@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-20T16:07:50Z"
     }
@@ -2985,12 +2971,12 @@
     "_id": {
       "$oid": "daf14783c0f6ffe18c904d7f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "5dd1ed6c5f3d23ffe69ff5be"
     },
     "name": "Ben Reyes",
-    "email": "user213@example.test",
-    "role": "editor",
+    "email": "host212@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-20T21:17:07Z"
     }
@@ -2999,12 +2985,12 @@
     "_id": {
       "$oid": "9584e65e51a81b50f153f769"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a49990ab85a85844fe7eaab3"
     },
     "name": "Jun Meyer",
-    "email": "user214@example.test",
-    "role": "viewer",
+    "email": "host213@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-26T16:05:53Z"
     }
@@ -3013,12 +2999,12 @@
     "_id": {
       "$oid": "c9fc26049717c2429bd3a58d"
     },
-    "client_id": {
-      "$oid": "e1297fe19483c0b28d12167c"
+    "organizer_id": {
+      "$oid": "d0fc63074c2620f9c22349a1"
     },
     "name": "Jun Novak",
-    "email": "user215@example.test",
-    "role": "editor",
+    "email": "host214@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-01T04:34:38Z"
     }
@@ -3027,12 +3013,12 @@
     "_id": {
       "$oid": "fb9f39322d0d72542380e23a"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "f848869736fe7b90275abaa9"
     },
     "name": "Jun Meyer",
-    "email": "user216@example.test",
-    "role": "editor",
+    "email": "host215@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-02T20:21:37Z"
     }
@@ -3041,12 +3027,12 @@
     "_id": {
       "$oid": "206394a77ae486f1941b52af"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "dce13e6d532ea0d4b9a127e8"
     },
     "name": "Eli Reyes",
-    "email": "user217@example.test",
-    "role": "viewer",
+    "email": "host216@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-07T05:01:32Z"
     }
@@ -3055,12 +3041,12 @@
     "_id": {
       "$oid": "c40956bd0fac977da8e3f875"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "7d05d4fe8e618ac834d5468e"
     },
     "name": "Lea Ito",
-    "email": "user218@example.test",
-    "role": "admin",
+    "email": "host217@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-24T08:30:28Z"
     }
@@ -3069,12 +3055,12 @@
     "_id": {
       "$oid": "aa7766b8c175ea8b6d4c027d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "030a3494566832987e822c0a"
     },
     "name": "Ivo Ng",
-    "email": "user219@example.test",
-    "role": "viewer",
+    "email": "host218@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-01-14T03:15:36Z"
     }
@@ -3083,12 +3069,12 @@
     "_id": {
       "$oid": "5531cdd6e728c1d857510713"
     },
-    "client_id": {
-      "$oid": "4a175d41c912b6aab3de6702"
+    "organizer_id": {
+      "$oid": "109de812f333157165f6faf1"
     },
     "name": "Ada Ng",
-    "email": "user220@example.test",
-    "role": "editor",
+    "email": "host219@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-23T09:30:50Z"
     }
@@ -3097,12 +3083,12 @@
     "_id": {
       "$oid": "a902b1d7c3a975a100383f3b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "971c3f6697ccab5cb8672538"
     },
     "name": "Lea Silva",
-    "email": "user221@example.test",
-    "role": "admin",
+    "email": "host220@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-26T22:36:54Z"
     }
@@ -3111,12 +3097,12 @@
     "_id": {
       "$oid": "61b67781930cbd74bd148a5f"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "15d4caa7b19ecd7fd0214865"
     },
     "name": "Jun Khan",
-    "email": "user222@example.test",
-    "role": "editor",
+    "email": "host221@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-14T00:58:31Z"
     }
@@ -3125,12 +3111,12 @@
     "_id": {
       "$oid": "7906e47c44ff0604e958b101"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a263cba5402b242619a78de8"
     },
     "name": "Ivo Novak",
-    "email": "user223@example.test",
-    "role": "admin",
+    "email": "host222@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-01-07T11:53:56Z"
     }
@@ -3139,12 +3125,12 @@
     "_id": {
       "$oid": "21ea8787569fe1b8b7685546"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a7b4e9cac3a5bf4e4ece5498"
     },
     "name": "Eli Ng",
-    "email": "user224@example.test",
-    "role": "viewer",
+    "email": "host223@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-29T00:31:04Z"
     }
@@ -3153,12 +3139,12 @@
     "_id": {
       "$oid": "7d6c8daca80b3a6e990161ce"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "baa98c95eacf0e7a64cdba80"
     },
     "name": "Ben Okafor",
-    "email": "user225@example.test",
-    "role": "viewer",
+    "email": "host224@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-27T19:49:30Z"
     }
@@ -3167,12 +3153,12 @@
     "_id": {
       "$oid": "3522b03d9275223108f5a99e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "0dfef6b3cf2f0fdca2653b74"
     },
     "name": "Eli Ito",
-    "email": "user226@example.test",
-    "role": "editor",
+    "email": "host225@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-06-04T03:20:34Z"
     }
@@ -3181,12 +3167,12 @@
     "_id": {
       "$oid": "ff9a3a14eb4e805f548a94f5"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "5934a0f23b86cc3798770c77"
     },
     "name": "Hana Khan",
-    "email": "user227@example.test",
-    "role": "admin",
+    "email": "host226@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-28T18:42:48Z"
     }
@@ -3195,12 +3181,12 @@
     "_id": {
       "$oid": "ffc7d1395523cb4c1a5a1daf"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b99798f85b36a08ded0e5cdc"
     },
     "name": "Kai Ng",
-    "email": "user228@example.test",
-    "role": "admin",
+    "email": "host227@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-07T09:28:03Z"
     }
@@ -3209,12 +3195,12 @@
     "_id": {
       "$oid": "707217615c2f8e6072d77d8d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "0a742dbe61612e892bb66cf3"
     },
     "name": "Ada Ng",
-    "email": "user229@example.test",
-    "role": "viewer",
+    "email": "host228@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-08T13:24:38Z"
     }
@@ -3223,12 +3209,12 @@
     "_id": {
       "$oid": "ecea2a1524b8f67f8b8867d8"
     },
-    "client_id": {
-      "$oid": "514929f7996084a6a61e2445"
+    "organizer_id": {
+      "$oid": "4fcf816fb65763d3a38824bb"
     },
     "name": "Kai Ito",
-    "email": "user230@example.test",
-    "role": "viewer",
+    "email": "host229@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-07T00:50:12Z"
     }
@@ -3237,12 +3223,12 @@
     "_id": {
       "$oid": "610911e5a2703587428f4deb"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3947294793b212742f37bca2"
     },
     "name": "Dara Meyer",
-    "email": "user231@example.test",
-    "role": "viewer",
+    "email": "host230@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-09T02:48:40Z"
     }
@@ -3251,12 +3237,12 @@
     "_id": {
       "$oid": "0a63ba79487c6645347ceb0b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3443ae98105a4310451c8062"
     },
     "name": "Kai Haddad",
-    "email": "user232@example.test",
-    "role": "viewer",
+    "email": "host231@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-07T20:17:33Z"
     }
@@ -3265,12 +3251,12 @@
     "_id": {
       "$oid": "f8d879a85f406c082d2dea2d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ff0c8239f6e77acee82dfa32"
     },
     "name": "Ada Meyer",
-    "email": "user233@example.test",
-    "role": "viewer",
+    "email": "host232@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-25T23:57:45Z"
     }
@@ -3279,12 +3265,12 @@
     "_id": {
       "$oid": "b0bf93c0d6c918d20d4174b6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9fe3fec753ab10f5a364d9a6"
     },
     "name": "Ben Haddad",
-    "email": "user234@example.test",
-    "role": "admin",
+    "email": "host233@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-08T00:28:17Z"
     }
@@ -3293,12 +3279,12 @@
     "_id": {
       "$oid": "f4958f3dc0fb1291aea8abd5"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "d92c6774b92aac539f6f6656"
     },
     "name": "Kai Berg",
-    "email": "user235@example.test",
-    "role": "editor",
+    "email": "host234@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-30T01:42:21Z"
     }
@@ -3307,12 +3293,12 @@
     "_id": {
       "$oid": "cc9b6fc193f05fbd4ccdd323"
     },
-    "client_id": {
-      "$oid": "1b6e3fc7fe9da2bed5083ef9"
+    "organizer_id": {
+      "$oid": "e6f596c6da1882ccfe09e93a"
     },
     "name": "Lea Okafor",
-    "email": "user236@example.test",
-    "role": "viewer",
+    "email": "host235@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-17T12:09:31Z"
     }
@@ -3321,12 +3307,12 @@
     "_id": {
       "$oid": "f8406df9873f8a58af0cbf0d"
     },
-    "client_id": {
-      "$oid": "dd6322ebd17a2500b46e5499"
+    "organizer_id": {
+      "$oid": "b46e54993be4fb528543157d"
     },
     "name": "Gus Meyer",
-    "email": "user237@example.test",
-    "role": "admin",
+    "email": "host236@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-13T06:33:16Z"
     }
@@ -3335,12 +3321,12 @@
     "_id": {
       "$oid": "a856ec9af58dddc49945269d"
     },
-    "client_id": {
-      "$oid": "7c89957fdc59c2eeca5073b7"
+    "organizer_id": {
+      "$oid": "832cff452b935d6ae077b0d5"
     },
     "name": "Gus Ito",
-    "email": "user238@example.test",
-    "role": "admin",
+    "email": "host237@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-04T06:27:15Z"
     }
@@ -3349,12 +3335,12 @@
     "_id": {
       "$oid": "8dc2f8455b9c96c8a91b1afe"
     },
-    "client_id": {
-      "$oid": "3ac780b30db74ee19189b946"
+    "organizer_id": {
+      "$oid": "6a439902fdae4184bf3ab4f2"
     },
     "name": "Hana Meyer",
-    "email": "user239@example.test",
-    "role": "editor",
+    "email": "host238@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-03T18:41:06Z"
     }
@@ -3363,12 +3349,12 @@
     "_id": {
       "$oid": "cebceef0cbfb1b6044968d6e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "030a3494566832987e822c0a"
     },
     "name": "Kai Khan",
-    "email": "user240@example.test",
-    "role": "viewer",
+    "email": "host239@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-28T14:32:04Z"
     }
@@ -3377,12 +3363,12 @@
     "_id": {
       "$oid": "b40cf01554c3acc57a9c5d9e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "fbf9ed8df6ee9520b66e1c31"
     },
     "name": "Dara Okafor",
-    "email": "user241@example.test",
-    "role": "admin",
+    "email": "host240@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-15T01:40:49Z"
     }
@@ -3391,12 +3377,12 @@
     "_id": {
       "$oid": "67067b27ebad47614d7930b6"
     },
-    "client_id": {
-      "$oid": "8e5ee724ce5bf4688976f5de"
+    "organizer_id": {
+      "$oid": "97ed8d9fbc1655b19577c165"
     },
     "name": "Chen Novak",
-    "email": "user242@example.test",
-    "role": "editor",
+    "email": "host241@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-21T01:58:11Z"
     }
@@ -3405,12 +3391,12 @@
     "_id": {
       "$oid": "dceb461b1fe26d1750795401"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9a22b5368e4cdc82c2ba2279"
     },
     "name": "Hana Ito",
-    "email": "user243@example.test",
-    "role": "editor",
+    "email": "host242@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-09T16:51:57Z"
     }
@@ -3419,12 +3405,12 @@
     "_id": {
       "$oid": "a9faeb21891c59167ee8f82f"
     },
-    "client_id": {
-      "$oid": "88423ee4822926d4557ab175"
+    "organizer_id": {
+      "$oid": "4202dabbd2319185514929f7"
     },
     "name": "Hana Berg",
-    "email": "user244@example.test",
-    "role": "viewer",
+    "email": "host243@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-19T00:17:41Z"
     }
@@ -3433,12 +3419,12 @@
     "_id": {
       "$oid": "45957568c767711aaa19b906"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9ac64c6fca067d28a33c2774"
     },
     "name": "Fay Berg",
-    "email": "user245@example.test",
-    "role": "admin",
+    "email": "host244@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-20T19:44:24Z"
     }
@@ -3447,12 +3433,12 @@
     "_id": {
       "$oid": "ea651999e5f9d0c8a6dd0d53"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "63f8e9dd9dde317621cb852e"
     },
     "name": "Ada Haddad",
-    "email": "user246@example.test",
-    "role": "editor",
+    "email": "host245@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-31T14:33:13Z"
     }
@@ -3461,12 +3447,12 @@
     "_id": {
       "$oid": "7fa077c70fdeae15be5d8fb9"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "d3f913593e808968feb25355"
     },
     "name": "Dara Khan",
-    "email": "user247@example.test",
-    "role": "viewer",
+    "email": "host246@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-07T20:37:38Z"
     }
@@ -3475,12 +3461,12 @@
     "_id": {
       "$oid": "70de70af71a777617c77642b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "54bc25182b75d018fa17b3a8"
     },
     "name": "Eli Haddad",
-    "email": "user248@example.test",
-    "role": "editor",
+    "email": "host247@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-11T12:14:53Z"
     }
@@ -3489,12 +3475,12 @@
     "_id": {
       "$oid": "1cfc5b25b3463210a91ace2a"
     },
-    "client_id": {
-      "$oid": "514929f7996084a6a61e2445"
+    "organizer_id": {
+      "$oid": "4fcf816fb65763d3a38824bb"
     },
     "name": "Eli Novak",
-    "email": "user249@example.test",
-    "role": "editor",
+    "email": "host248@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-08T01:21:46Z"
     }
@@ -3503,12 +3489,12 @@
     "_id": {
       "$oid": "14d75cc8591eb113bdae725c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9394ea2d297d8fbc0133abec"
     },
     "name": "Dara Reyes",
-    "email": "user250@example.test",
-    "role": "viewer",
+    "email": "host249@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-28T11:46:11Z"
     }
@@ -3517,12 +3503,12 @@
     "_id": {
       "$oid": "c0720f329f6b36759d8a621b"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "76dc7def63dbe3e15ae12f92"
     },
     "name": "Eli Ng",
-    "email": "user251@example.test",
-    "role": "editor",
+    "email": "host250@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-10T00:29:19Z"
     }
@@ -3531,12 +3517,12 @@
     "_id": {
       "$oid": "8df973d748eac49ed3774061"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "13e19884d6bdec76a41cdb0c"
     },
     "name": "Hana Ito",
-    "email": "user252@example.test",
-    "role": "editor",
+    "email": "host251@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-10T20:06:11Z"
     }
@@ -3545,12 +3531,12 @@
     "_id": {
       "$oid": "9fd566f977222a98b30dd922"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a6431ee7440e8d2caf62929d"
     },
     "name": "Fay Khan",
-    "email": "user253@example.test",
-    "role": "viewer",
+    "email": "host252@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-20T00:04:17Z"
     }
@@ -3559,12 +3545,12 @@
     "_id": {
       "$oid": "e961a07ac7506e50d1a2792d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9fe3fec753ab10f5a364d9a6"
     },
     "name": "Fay Haddad",
-    "email": "user254@example.test",
-    "role": "viewer",
+    "email": "host253@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-27T21:28:33Z"
     }
@@ -3573,12 +3559,12 @@
     "_id": {
       "$oid": "4fe505a2aaa7b27d4452bff7"
     },
-    "client_id": {
-      "$oid": "a651e00dd2680530bb71b884"
+    "organizer_id": {
+      "$oid": "7d929d5cedee649f3b42a6c1"
     },
     "name": "Dara Ito",
-    "email": "user255@example.test",
-    "role": "editor",
+    "email": "host254@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-04-19T20:35:12Z"
     }
@@ -3587,12 +3573,12 @@
     "_id": {
       "$oid": "d6c805d1938c2ec993659764"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "fdbee3c0392ad66395907bda"
     },
     "name": "Ben Khan",
-    "email": "user256@example.test",
-    "role": "admin",
+    "email": "host255@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-18T23:57:21Z"
     }
@@ -3601,12 +3587,12 @@
     "_id": {
       "$oid": "0fc14cff1e59ae8bb3b50f2e"
     },
-    "client_id": {
-      "$oid": "5083b93c2917a16198866992"
+    "organizer_id": {
+      "$oid": "5dd59d05ca915afa7b577dd4"
     },
     "name": "Ivo Ng",
-    "email": "user257@example.test",
-    "role": "viewer",
+    "email": "host256@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-29T06:37:51Z"
     }
@@ -3615,12 +3601,12 @@
     "_id": {
       "$oid": "cfcd66f1008b57b56684ab35"
     },
-    "client_id": {
-      "$oid": "f791b544808d8252a0df09da"
+    "organizer_id": {
+      "$oid": "de94b2e18dc267738bd56d3e"
     },
     "name": "Eli Okafor",
-    "email": "user258@example.test",
-    "role": "editor",
+    "email": "host257@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-09-19T08:36:22Z"
     }
@@ -3629,12 +3615,12 @@
     "_id": {
       "$oid": "ee55d27f203ea123964f22a2"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "6c2d73494188ce3548260d6e"
     },
     "name": "Dara Haddad",
-    "email": "user259@example.test",
-    "role": "viewer",
+    "email": "host258@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-01T20:43:08Z"
     }
@@ -3643,12 +3629,12 @@
     "_id": {
       "$oid": "68bb19b7131d526c58ef00ca"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "125f402a08612bd77ce1a677"
     },
     "name": "Ben Reyes",
-    "email": "user260@example.test",
-    "role": "viewer",
+    "email": "host259@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-06T02:47:28Z"
     }
@@ -3657,12 +3643,12 @@
     "_id": {
       "$oid": "a0f10d95b8299b66494dcc88"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a1fd6dca42aa509ecaa1c639"
     },
     "name": "Lea Novak",
-    "email": "user261@example.test",
-    "role": "viewer",
+    "email": "host260@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-01-15T06:40:34Z"
     }
@@ -3671,12 +3657,12 @@
     "_id": {
       "$oid": "9baf6cca6ee6eaf7eb1f0a5c"
     },
-    "client_id": {
-      "$oid": "1e99170aa039164f7460e2c9"
+    "organizer_id": {
+      "$oid": "4f34a42116fb12175a5edde8"
     },
     "name": "Ivo Khan",
-    "email": "user262@example.test",
-    "role": "viewer",
+    "email": "host261@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-03T00:05:20Z"
     }
@@ -3685,12 +3671,12 @@
     "_id": {
       "$oid": "79a2ff1b2e2cdac497108c3f"
     },
-    "client_id": {
-      "$oid": "477d416ee00f44251fb9833e"
+    "organizer_id": {
+      "$oid": "6a58d12c0945371451a7079c"
     },
     "name": "Kai Ito",
-    "email": "user263@example.test",
-    "role": "admin",
+    "email": "host262@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-09-09T06:28:32Z"
     }
@@ -3699,12 +3685,12 @@
     "_id": {
       "$oid": "8b75d89c2007570b65342f90"
     },
-    "client_id": {
-      "$oid": "1de7193cb2c493a165cf34af"
+    "organizer_id": {
+      "$oid": "615774fa8c9133198996a7c2"
     },
     "name": "Kai Novak",
-    "email": "user264@example.test",
-    "role": "editor",
+    "email": "host263@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-06-17T04:08:11Z"
     }
@@ -3713,12 +3699,12 @@
     "_id": {
       "$oid": "b12e1f1b5442b30283473e19"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "70341733d0d10bd1f2a91feb"
     },
     "name": "Dara Berg",
-    "email": "user265@example.test",
-    "role": "viewer",
+    "email": "host264@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-21T11:32:44Z"
     }
@@ -3727,12 +3713,12 @@
     "_id": {
       "$oid": "0da8d88ed4d89c944cc60ab0"
     },
-    "client_id": {
-      "$oid": "a651e00dd2680530bb71b884"
+    "organizer_id": {
+      "$oid": "7d929d5cedee649f3b42a6c1"
     },
     "name": "Dara Reyes",
-    "email": "user266@example.test",
-    "role": "editor",
+    "email": "host265@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-06-01T21:38:04Z"
     }
@@ -3741,12 +3727,12 @@
     "_id": {
       "$oid": "7e4f8b766b38b8c52459f7ad"
     },
-    "client_id": {
-      "$oid": "ca53b4b5b5788b2838528d4f"
+    "organizer_id": {
+      "$oid": "702b80033659608df9137268"
     },
     "name": "Lea Berg",
-    "email": "user267@example.test",
-    "role": "admin",
+    "email": "host266@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-05-14T23:19:44Z"
     }
@@ -3755,12 +3741,12 @@
     "_id": {
       "$oid": "3d7269fff6bc4906d1e2967b"
     },
-    "client_id": {
-      "$oid": "b0eaf3e08b053efc3908e8d4"
+    "organizer_id": {
+      "$oid": "1a2fd40ea9c2a93db83cc5e0"
     },
     "name": "Eli Novak",
-    "email": "user268@example.test",
-    "role": "admin",
+    "email": "host267@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-15T01:50:40Z"
     }
@@ -3769,12 +3755,12 @@
     "_id": {
       "$oid": "553dd1d40f27d0f06b28ebba"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ac6724dd1ab7a4baa629de0d"
     },
     "name": "Fay Haddad",
-    "email": "user269@example.test",
-    "role": "editor",
+    "email": "host268@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-06-26T20:00:27Z"
     }
@@ -3783,12 +3769,12 @@
     "_id": {
       "$oid": "2aebc5c8c041f53405c86785"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a2b3625c93e1ef2dbd68614d"
     },
     "name": "Fay Reyes",
-    "email": "user270@example.test",
-    "role": "admin",
+    "email": "host269@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-20T04:00:09Z"
     }
@@ -3797,12 +3783,12 @@
     "_id": {
       "$oid": "4898d4b8df135fb25794d373"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "77737c9cdd6888d9a9b7bbc4"
     },
     "name": "Ben Haddad",
-    "email": "user271@example.test",
-    "role": "admin",
+    "email": "host270@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-04T00:56:25Z"
     }
@@ -3811,12 +3797,12 @@
     "_id": {
       "$oid": "663a761d4b23c80572dc63d9"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9f605a428e7174c0701a4b3f"
     },
     "name": "Kai Okafor",
-    "email": "user272@example.test",
-    "role": "viewer",
+    "email": "host271@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-05T19:53:28Z"
     }
@@ -3825,12 +3811,12 @@
     "_id": {
       "$oid": "a8650feeb8e6e0fb1ab890bd"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "472ee13ffa25bcaac3ae501a"
     },
     "name": "Ivo Silva",
-    "email": "user273@example.test",
-    "role": "viewer",
+    "email": "host272@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-04T04:34:22Z"
     }
@@ -3839,12 +3825,12 @@
     "_id": {
       "$oid": "f8bcbb54d342528f378b266d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8df618b1433f493ebb84634e"
     },
     "name": "Dara Novak",
-    "email": "user274@example.test",
-    "role": "viewer",
+    "email": "host273@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-13T15:12:54Z"
     }
@@ -3853,12 +3839,12 @@
     "_id": {
       "$oid": "ab0db72f616cf6a3c35445a8"
     },
-    "client_id": {
-      "$oid": "88423ee4822926d4557ab175"
+    "organizer_id": {
+      "$oid": "4202dabbd2319185514929f7"
     },
     "name": "Gus Ng",
-    "email": "user275@example.test",
-    "role": "viewer",
+    "email": "host274@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-08-27T11:53:29Z"
     }
@@ -3867,12 +3853,12 @@
     "_id": {
       "$oid": "7cab12e2a4da83321a591773"
     },
-    "client_id": {
-      "$oid": "599004feda5c66d7cfc5b5e9"
+    "organizer_id": {
+      "$oid": "534dd0a5d95507d5cea66a27"
     },
     "name": "Gus Novak",
-    "email": "user276@example.test",
-    "role": "admin",
+    "email": "host275@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-01T16:36:43Z"
     }
@@ -3881,12 +3867,12 @@
     "_id": {
       "$oid": "ace0fc36bd4aae34489b4147"
     },
-    "client_id": {
-      "$oid": "5d7aaae259df356a36f6a8a7"
+    "organizer_id": {
+      "$oid": "33186008cf3bb6b03c0ddb5e"
     },
     "name": "Lea Okafor",
-    "email": "user277@example.test",
-    "role": "viewer",
+    "email": "host276@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-09T12:23:52Z"
     }
@@ -3895,12 +3881,12 @@
     "_id": {
       "$oid": "b52faccc8a093adfea8e7189"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "030a3494566832987e822c0a"
     },
     "name": "Fay Ito",
-    "email": "user278@example.test",
-    "role": "admin",
+    "email": "host277@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-27T16:40:44Z"
     }
@@ -3909,12 +3895,12 @@
     "_id": {
       "$oid": "21272c1d80972943a716b3ab"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "f039aa7d0a2f431a938f6adf"
     },
     "name": "Ivo Ito",
-    "email": "user279@example.test",
-    "role": "viewer",
+    "email": "host278@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-31T22:22:49Z"
     }
@@ -3923,12 +3909,12 @@
     "_id": {
       "$oid": "75b57e9c92c37d64e4f04596"
     },
-    "client_id": {
-      "$oid": "c07ce0f6216838365e46cded"
+    "organizer_id": {
+      "$oid": "dfa27e33e6d283b69aa3cc4f"
     },
     "name": "Fay Ito",
-    "email": "user280@example.test",
-    "role": "editor",
+    "email": "host279@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-28T18:14:14Z"
     }
@@ -3937,12 +3923,12 @@
     "_id": {
       "$oid": "4bc32a2c7f2651d0d15170ac"
     },
-    "client_id": {
-      "$oid": "4f34a42116fb12175a5edde8"
+    "organizer_id": {
+      "$oid": "b54967337139d5215ee758c9"
     },
     "name": "Eli Khan",
-    "email": "user281@example.test",
-    "role": "viewer",
+    "email": "host280@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-02T21:56:44Z"
     }
@@ -3951,12 +3937,12 @@
     "_id": {
       "$oid": "01680faca6664a22eef02c50"
     },
-    "client_id": {
-      "$oid": "8e685ea6717c985fa1532770"
+    "organizer_id": {
+      "$oid": "cb1b4de6b4d97f848f989473"
     },
     "name": "Dara Haddad",
-    "email": "user282@example.test",
-    "role": "admin",
+    "email": "host281@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-13T02:05:54Z"
     }
@@ -3965,12 +3951,12 @@
     "_id": {
       "$oid": "87fc905fb80e85b1da123024"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "50b072fdc7cac76d45662d4e"
     },
     "name": "Gus Novak",
-    "email": "user283@example.test",
-    "role": "viewer",
+    "email": "host282@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-23T13:00:58Z"
     }
@@ -3979,12 +3965,12 @@
     "_id": {
       "$oid": "257d2693fcd03a620b454c6c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "030a3494566832987e822c0a"
     },
     "name": "Hana Berg",
-    "email": "user284@example.test",
-    "role": "viewer",
+    "email": "host283@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-08T14:15:35Z"
     }
@@ -3993,12 +3979,12 @@
     "_id": {
       "$oid": "ee0542eecf6af9ffa81d592c"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8b12762e9cd137ff8029d895"
     },
     "name": "Chen Reyes",
-    "email": "user285@example.test",
-    "role": "editor",
+    "email": "host284@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-24T11:39:30Z"
     }
@@ -4007,12 +3993,12 @@
     "_id": {
       "$oid": "40b1e52fd3508850d3578cd7"
     },
-    "client_id": {
-      "$oid": "3ac780b30db74ee19189b946"
+    "organizer_id": {
+      "$oid": "6a439902fdae4184bf3ab4f2"
     },
     "name": "Jun Ng",
-    "email": "user286@example.test",
-    "role": "editor",
+    "email": "host285@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-04T17:19:26Z"
     }
@@ -4021,12 +4007,12 @@
     "_id": {
       "$oid": "9d540f7c68f0f322c0f0f331"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "63f8e9dd9dde317621cb852e"
     },
     "name": "Ivo Berg",
-    "email": "user287@example.test",
-    "role": "viewer",
+    "email": "host286@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-07-12T05:27:12Z"
     }
@@ -4035,12 +4021,12 @@
     "_id": {
       "$oid": "5b07bd68f04748af5dbfe17d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b4b993973b1bccb0a757a0d4"
     },
     "name": "Lea Reyes",
-    "email": "user288@example.test",
-    "role": "editor",
+    "email": "host287@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-03-06T22:54:55Z"
     }
@@ -4049,12 +4035,12 @@
     "_id": {
       "$oid": "f5e6291500e9bd90b07ce607"
     },
-    "client_id": {
-      "$oid": "fa4d6f193b141efbecbd88af"
+    "organizer_id": {
+      "$oid": "cd7aec659b2aa0462b4b9730"
     },
     "name": "Dara Haddad",
-    "email": "user289@example.test",
-    "role": "admin",
+    "email": "host288@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-04-17T17:48:53Z"
     }
@@ -4063,12 +4049,12 @@
     "_id": {
       "$oid": "9b568f39ebb7a089224ce649"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "7d05d4fe8e618ac834d5468e"
     },
     "name": "Hana Khan",
-    "email": "user290@example.test",
-    "role": "viewer",
+    "email": "host289@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-25T10:53:15Z"
     }
@@ -4077,12 +4063,12 @@
     "_id": {
       "$oid": "f4dacc7ee5daba8c482ec482"
     },
-    "client_id": {
-      "$oid": "5d43de200c6ee5a81e1bac79"
+    "organizer_id": {
+      "$oid": "abc2452a43c0da4303a11587"
     },
     "name": "Jun Okafor",
-    "email": "user291@example.test",
-    "role": "editor",
+    "email": "host290@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-07-30T22:06:59Z"
     }
@@ -4091,12 +4077,12 @@
     "_id": {
       "$oid": "60a9c2d24134abfd37a7ea5d"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "85ebd84d21bf21b35ccc0a67"
     },
     "name": "Ada Reyes",
-    "email": "user292@example.test",
-    "role": "viewer",
+    "email": "host291@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-03-26T20:57:30Z"
     }
@@ -4105,12 +4091,12 @@
     "_id": {
       "$oid": "3bf161fd11f0d66cbdf6371a"
     },
-    "client_id": {
-      "$oid": "d8d4a9a2382fe8d2a03cda76"
+    "organizer_id": {
+      "$oid": "34d99b0b3d323ef2ebbb8609"
     },
     "name": "Kai Meyer",
-    "email": "user293@example.test",
-    "role": "editor",
+    "email": "host292@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-13T12:24:32Z"
     }
@@ -4119,12 +4105,12 @@
     "_id": {
       "$oid": "b2a82173cadb47432b573c59"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "9ac64c6fca067d28a33c2774"
     },
     "name": "Hana Okafor",
-    "email": "user294@example.test",
-    "role": "admin",
+    "email": "host293@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-03-23T12:12:22Z"
     }
@@ -4133,12 +4119,12 @@
     "_id": {
       "$oid": "8e368acf4f34d4bc222e8296"
     },
-    "client_id": {
-      "$oid": "1b6e3fc7fe9da2bed5083ef9"
+    "organizer_id": {
+      "$oid": "e6f596c6da1882ccfe09e93a"
     },
     "name": "Fay Khan",
-    "email": "user295@example.test",
-    "role": "viewer",
+    "email": "host294@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-16T06:48:22Z"
     }
@@ -4147,12 +4133,12 @@
     "_id": {
       "$oid": "7cc57d2ac015bc9d0ee7a423"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "815080e1a34e9c11c3da17e1"
     },
     "name": "Dara Ng",
-    "email": "user296@example.test",
-    "role": "viewer",
+    "email": "host295@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-17T05:50:14Z"
     }
@@ -4161,12 +4147,12 @@
     "_id": {
       "$oid": "e28d43881930f54752aacb98"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "a7b4e9cac3a5bf4e4ece5498"
     },
     "name": "Chen Ito",
-    "email": "user297@example.test",
-    "role": "viewer",
+    "email": "host296@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-24T15:33:11Z"
     }
@@ -4175,12 +4161,12 @@
     "_id": {
       "$oid": "44be114a92cc9e9248987044"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8d963135cac021a054bf0536"
     },
     "name": "Kai Okafor",
-    "email": "user298@example.test",
-    "role": "admin",
+    "email": "host297@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-10-19T07:23:02Z"
     }
@@ -4189,12 +4175,12 @@
     "_id": {
       "$oid": "640c23c9a95e5e693a6d34eb"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "15d4caa7b19ecd7fd0214865"
     },
     "name": "Eli Silva",
-    "email": "user299@example.test",
-    "role": "viewer",
+    "email": "host298@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-21T12:46:06Z"
     }
@@ -4203,12 +4189,12 @@
     "_id": {
       "$oid": "0ad9ea3fdb35702506f91db6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "ec81c6318184e5b7a74544b2"
     },
     "name": "Dara Novak",
-    "email": "user300@example.test",
-    "role": "editor",
+    "email": "host299@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-25T05:08:08Z"
     }
@@ -4217,12 +4203,12 @@
     "_id": {
       "$oid": "d428d293a218e5a1a2a5ca44"
     },
-    "client_id": {
-      "$oid": "afdbcd7e0ebcfef6101e7a09"
+    "organizer_id": {
+      "$oid": "b7f0cadff08054d868e8b770"
     },
     "name": "Gus Novak",
-    "email": "user301@example.test",
-    "role": "editor",
+    "email": "host300@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-30T07:51:45Z"
     }
@@ -4231,12 +4217,12 @@
     "_id": {
       "$oid": "d46d35a2c7d06acb93e04fe1"
     },
-    "client_id": {
-      "$oid": "72be46a4ceceb5a3bb8ede98"
+    "organizer_id": {
+      "$oid": "986577c9af2e8890465a8834"
     },
     "name": "Ben Novak",
-    "email": "user302@example.test",
-    "role": "viewer",
+    "email": "host301@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-10-19T04:39:53Z"
     }
@@ -4245,12 +4231,12 @@
     "_id": {
       "$oid": "7bcc39478718d8b139b9b3ef"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "0329c4ccf5c26e9ae6f6d6e5"
     },
     "name": "Hana Reyes",
-    "email": "user303@example.test",
-    "role": "editor",
+    "email": "host302@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-15T00:13:07Z"
     }
@@ -4259,12 +4245,12 @@
     "_id": {
       "$oid": "6713a20030bd70deeaba2dc6"
     },
-    "client_id": {
-      "$oid": "ee036806839f9a9eeb365de2"
+    "organizer_id": {
+      "$oid": "d8d4a9a2382fe8d2a03cda76"
     },
     "name": "Ben Reyes",
-    "email": "user304@example.test",
-    "role": "viewer",
+    "email": "host303@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-09-15T22:16:08Z"
     }
@@ -4273,12 +4259,12 @@
     "_id": {
       "$oid": "c48781b2187cb45b0790a0d9"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "1999b7be7bd2b58f686afa89"
     },
     "name": "Ivo Novak",
-    "email": "user305@example.test",
-    "role": "admin",
+    "email": "host304@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-16T20:33:50Z"
     }
@@ -4287,12 +4273,12 @@
     "_id": {
       "$oid": "243729d3cbe53b3687a3a57e"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "71b6e459b52538a40b696882"
     },
     "name": "Fay Haddad",
-    "email": "user306@example.test",
-    "role": "editor",
+    "email": "host305@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-01T13:18:14Z"
     }
@@ -4301,12 +4287,12 @@
     "_id": {
       "$oid": "9675f393e59f6e2167b0ee90"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b9eaa60b8a646bf9c66af50d"
     },
     "name": "Fay Ng",
-    "email": "user307@example.test",
-    "role": "admin",
+    "email": "host306@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-02-08T16:06:13Z"
     }
@@ -4315,12 +4301,12 @@
     "_id": {
       "$oid": "144d4da0cfffacc8311d32d6"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "8577a67d2d91bb7213a6fdca"
     },
     "name": "Ada Okafor",
-    "email": "user308@example.test",
-    "role": "admin",
+    "email": "host307@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-06-21T09:04:59Z"
     }
@@ -4329,12 +4315,12 @@
     "_id": {
       "$oid": "705fde74224c2c00421ce9fd"
     },
-    "client_id": {
-      "$oid": "cdc97dd93df8886b6c4784d2"
+    "organizer_id": {
+      "$oid": "b163fb6e972cf6f5ed5ab85c"
     },
     "name": "Dara Silva",
-    "email": "user309@example.test",
-    "role": "viewer",
+    "email": "host308@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-04-28T05:35:25Z"
     }
@@ -4343,12 +4329,12 @@
     "_id": {
       "$oid": "21bfb228b235dadf301ac7ee"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "fc44c01bcce4b8980c923f6f"
     },
     "name": "Ben Ito",
-    "email": "user310@example.test",
-    "role": "editor",
+    "email": "host309@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-02-02T00:12:54Z"
     }
@@ -4357,12 +4343,12 @@
     "_id": {
       "$oid": "3d27315fc63f1daa5a745fe7"
     },
-    "client_id": {
-      "$oid": "615774fa8c9133198996a7c2"
+    "organizer_id": {
+      "$oid": "b9cc46e75f1669076610c60b"
     },
     "name": "Chen Ng",
-    "email": "user311@example.test",
-    "role": "editor",
+    "email": "host310@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-08-31T23:03:16Z"
     }
@@ -4371,12 +4357,12 @@
     "_id": {
       "$oid": "80da354e8c5fdab9e8960eb3"
     },
-    "client_id": {
-      "$oid": "33186008cf3bb6b03c0ddb5e"
+    "organizer_id": {
+      "$oid": "fa4d6f193b141efbecbd88af"
     },
     "name": "Dara Novak",
-    "email": "user312@example.test",
-    "role": "viewer",
+    "email": "host311@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-02-05T10:02:16Z"
     }
@@ -4385,12 +4371,12 @@
     "_id": {
       "$oid": "198e25b428f55d1839314700"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "3115f9aa9abc2dd1566afa8d"
     },
     "name": "Hana Okafor",
-    "email": "user313@example.test",
-    "role": "admin",
+    "email": "host312@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-08-19T13:29:38Z"
     }
@@ -4399,12 +4385,12 @@
     "_id": {
       "$oid": "f1a4e739724cfa841e5913ae"
     },
-    "client_id": {
-      "$oid": "bf361fc05522f77696aae191"
+    "organizer_id": {
+      "$oid": "d1161e5601e25807e7de8a7e"
     },
     "name": "Ada Ng",
-    "email": "user314@example.test",
-    "role": "viewer",
+    "email": "host313@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-05-14T10:20:35Z"
     }
@@ -4413,12 +4399,12 @@
     "_id": {
       "$oid": "b50e2ed1fa3bdf1e42b8f7fc"
     },
-    "client_id": {
-      "$oid": "682eaa6d637659a9bfbbdd5e"
+    "organizer_id": {
+      "$oid": "bfbbdd5e0926a71176a58681"
     },
     "name": "Lea Silva",
-    "email": "user315@example.test",
-    "role": "editor",
+    "email": "host314@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-01-28T12:10:03Z"
     }
@@ -4427,12 +4413,12 @@
     "_id": {
       "$oid": "08439c3af6de1062c966de16"
     },
-    "client_id": {
-      "$oid": "ee036806839f9a9eeb365de2"
+    "organizer_id": {
+      "$oid": "d8d4a9a2382fe8d2a03cda76"
     },
     "name": "Ben Okafor",
-    "email": "user316@example.test",
-    "role": "editor",
+    "email": "host315@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-05-23T17:55:23Z"
     }
@@ -4441,12 +4427,12 @@
     "_id": {
       "$oid": "af7e88e15cff9b4cc7e71a23"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "f848869736fe7b90275abaa9"
     },
     "name": "Chen Silva",
-    "email": "user317@example.test",
-    "role": "admin",
+    "email": "host316@example.test",
+    "role": "owner",
     "created_at": {
       "$date": "2026-07-26T00:41:43Z"
     }
@@ -4455,12 +4441,12 @@
     "_id": {
       "$oid": "65da339083662b02b0e13d9c"
     },
-    "client_id": {
-      "$oid": "615774fa8c9133198996a7c2"
+    "organizer_id": {
+      "$oid": "b9cc46e75f1669076610c60b"
     },
     "name": "Chen Reyes",
-    "email": "user318@example.test",
-    "role": "editor",
+    "email": "host317@example.test",
+    "role": "manager",
     "created_at": {
       "$date": "2026-10-08T13:33:16Z"
     }
@@ -4469,14 +4455,28 @@
     "_id": {
       "$oid": "40cd8a3672dac9a0fa8b8ebf"
     },
-    "client_id": {
+    "organizer_id": {
       "$oid": "b4fce223616f006c7612f92e"
     },
     "name": "Gus Khan",
-    "email": "user319@example.test",
-    "role": "viewer",
+    "email": "host318@example.test",
+    "role": "staff",
     "created_at": {
       "$date": "2026-06-21T19:18:59Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "088126dcf9589d37c62f3116"
+    },
+    "organizer_id": {
+      "$oid": "b46e54993be4fb528543157d"
+    },
+    "name": "Chen Okafor",
+    "email": "host319@example.test",
+    "role": "staff",
+    "created_at": {
+      "$date": "2026-10-11T12:10:42Z"
     }
   }
 ]

@@ -56,10 +56,10 @@ def test_orphan_on_other_hop_does_not_leak() -> None:
     assert stages[3]["$unwind"]["preserveNullAndEmptyArrays"] is True
 
 
-def test_mixed_type_scalar_gets_to_object_id() -> None:
+def test_mixed_type_scalar_gets_safe_object_id_cast() -> None:
     path = JoinPath(start="a", end="b", steps=[_step("a", "b", "b_id", hazards=["MIXED_TYPE"])])
     stages = render_pipeline(path, [])
-    assert stages[0] == {"$addFields": {"b_id": {"$toObjectId": "$b_id"}}}
+    assert stages[0] == {"$addFields": {"b_id": {"$convert": {"input": "$b_id", "to": "objectId", "onError": None}}}}
     assert "$lookup" in stages[1]
 
 
@@ -75,7 +75,7 @@ def test_mixed_type_array_gets_map_convert_on_error_null() -> None:
 def test_array_name_without_flag_is_still_scalar() -> None:
     step = _step("a", "r", "run_ids", hazards=["MIXED_TYPE"])
     stage = render_pipeline(JoinPath(start="a", end="r", steps=[step]), [])[0]
-    assert stage == {"$addFields": {"run_ids": {"$toObjectId": "$run_ids"}}}
+    assert stage == {"$addFields": {"run_ids": {"$convert": {"input": "$run_ids", "to": "objectId", "onError": None}}}}
 
 
 def test_mixed_type_found_via_hazard_list_and_dotted_on_later_hop() -> None:
@@ -86,7 +86,17 @@ def test_mixed_type_found_via_hazard_list_and_dotted_on_later_hop() -> None:
     mixed = Hazard(id="MIXED_TYPE:b.c_id", type="MIXED_TYPE", severity="medium",
                    collection="b", path="c_id")
     stages = render_pipeline(path, [mixed])
-    assert stages[2] == {"$addFields": {"b.c_id": {"$toObjectId": "$b.c_id"}}}
+    assert stages[2] == {"$addFields": {"b.c_id": {"$convert": {"input": "$b.c_id", "to": "objectId", "onError": None}}}}
+
+
+def test_backward_mixed_type_matches_both_id_forms() -> None:
+    step = _step("clients", "projects", "_id", "client_id", hazards=["MIXED_TYPE"])
+    step.forward = False
+    stages = render_pipeline(JoinPath(start="clients", end="projects", steps=[step]), [])
+    assert stages[0] == {"$addFields": {"_seams_key": ["$_id", {"$toString": "$_id"}]}}
+    assert stages[1]["$lookup"]["localField"] == "_seams_key"
+    assert stages[1]["$lookup"]["foreignField"] == "client_id"
+    assert stages[-1] == {"$unset": "_seams_key"}
 
 
 def test_repeated_collection_gets_unique_alias() -> None:

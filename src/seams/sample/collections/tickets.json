@@ -1,0 +1,9326 @@
+[
+  {
+    "_id": {
+      "$oid": "4494cd872057b85568238099"
+    },
+    "order_id": {
+      "$oid": "d4bf30f0a842f3e3b1e87b6a"
+    },
+    "session_ids": [
+      {
+        "$oid": "789da94bad35527949c75ee5"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 6422
+  },
+  {
+    "_id": {
+      "$oid": "105aa3e4b66dd2aadcc3e9af"
+    },
+    "order_id": {
+      "$oid": "fd60cf7d38084e79ba083423"
+    },
+    "session_ids": [
+      {
+        "$oid": "e1bfb2ff3a948a4769e9d6e0"
+      },
+      "1e49bca2498df728bcf7fe05",
+      {
+        "$oid": "e1bfb2ff3a948a4769e9d6e0"
+      },
+      {
+        "$oid": "ab1d922d23e4753da0780df7"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 12915
+  },
+  {
+    "_id": {
+      "$oid": "5e5b1ae054ab9a1a795e6645"
+    },
+    "order_id": {
+      "$oid": "0b57f81cb47e8c949cbd457b"
+    },
+    "session_ids": [
+      {
+        "$oid": "76d7d1755ab4a8d458432cb5"
+      },
+      {
+        "$oid": "8e830872c76daae2ced55963"
+      },
+      {
+        "$oid": "95593f8fc22a870a46ca9a94"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 10196
+  },
+  {
+    "_id": {
+      "$oid": "b24e8bcf7d2530e8c53118b6"
+    },
+    "order_id": {
+      "$oid": "970a5c85c8b62cf7071e4673"
+    },
+    "session_ids": [
+      {
+        "$oid": "03a434075e9c28971fe28c0b"
+      },
+      {
+        "$oid": "a25fe06fc8c5352e0746396a"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6370
+  },
+  {
+    "_id": {
+      "$oid": "c2da1cc74e0ee6a7d1dc8625"
+    },
+    "order_id": {
+      "$oid": "3ff1e5652be167e2ae42f74d"
+    },
+    "session_ids": [
+      {
+        "$oid": "19d12aa12490b0a586485186"
+      },
+      {
+        "$oid": "af58dd164674c0cc66f4f09f"
+      },
+      {
+        "$oid": "f43623fd0cef82b57729948f"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14299
+  },
+  {
+    "_id": {
+      "$oid": "0da15a7204f7a9b8f068fecb"
+    },
+    "order_id": {
+      "$oid": "4d2e9ddd20b9fb07f0c3383c"
+    },
+    "session_ids": [
+      {
+        "$oid": "e3a385436b525884bd712150"
+      },
+      {
+        "$oid": "cd940ffc13ac74505142a51f"
+      },
+      {
+        "$oid": "fd6df481a4693e3819cd7096"
+      },
+      {
+        "$oid": "8c934cbd9b7987a91c6b87cc"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 5208
+  },
+  {
+    "_id": {
+      "$oid": "c582ed93e1916d6d0d62a7f5"
+    },
+    "order_id": {
+      "$oid": "bfc34d852841eaf5c51291ad"
+    },
+    "session_ids": [
+      {
+        "$oid": "198a387eab9a8cfedee67af8"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 4463
+  },
+  {
+    "_id": {
+      "$oid": "d1a0b352735ba9fedf2ea620"
+    },
+    "order_id": {
+      "$oid": "5b7e0c44c5e86d87b83e680a"
+    },
+    "session_ids": [
+      {
+        "$oid": "6e58a000671d6e272ccd3e43"
+      },
+      "483e4a755af8f215e158a402"
+    ],
+    "tier": "student",
+    "price_cents": 13054
+  },
+  {
+    "_id": {
+      "$oid": "c1adbe51d750847e3a42806c"
+    },
+    "order_id": {
+      "$oid": "e1c898a9df9a642c512c9179"
+    },
+    "session_ids": [
+      {
+        "$oid": "98b7def2fe08eb1c357c0551"
+      },
+      "6bb9cd452c35755c0b45656b"
+    ],
+    "tier": "student",
+    "price_cents": 21217
+  },
+  {
+    "_id": {
+      "$oid": "8deb22cbea7df8a2c6f85d55"
+    },
+    "order_id": {
+      "$oid": "bb037f4c458ddf32d1eb445c"
+    },
+    "session_ids": [
+      {
+        "$oid": "ba3c5f1c3b0d6728f404e63f"
+      },
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      },
+      "c81c717cc3476b838d594e97"
+    ],
+    "tier": "early_bird",
+    "price_cents": 14056
+  },
+  {
+    "_id": {
+      "$oid": "0a472d6b757fa18c8918427f"
+    },
+    "order_id": {
+      "$oid": "2705cb617abeb1ad3df8d050"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c34ddb1ff7d1cb190525ffb"
+      },
+      {
+        "$oid": "8562c5fd1c68a66f0472096c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 18948
+  },
+  {
+    "_id": {
+      "$oid": "ec394589b28b47d2f8c8e83a"
+    },
+    "order_id": {
+      "$oid": "27acec52bb3f5cc49dd19101"
+    },
+    "session_ids": [
+      "2087247a5c3ecd7596361ab1",
+      {
+        "$oid": "87d25af8b064818d288be1da"
+      },
+      {
+        "$oid": "6a1e2e2ae12ea4468aa4ad1c"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 20537
+  },
+  {
+    "_id": {
+      "$oid": "f81005b789c1fd6bf4ede586"
+    },
+    "order_id": {
+      "$oid": "fd23f083d9a425b502039ef0"
+    },
+    "session_ids": [
+      {
+        "$oid": "1923173b7decdca0c75241f1"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 24538
+  },
+  {
+    "_id": {
+      "$oid": "c0075616e29c353c57fd985c"
+    },
+    "order_id": {
+      "$oid": "b7e98af63867cc311a166b74"
+    },
+    "session_ids": [
+      {
+        "$oid": "8e830872c76daae2ced55963"
+      },
+      "4f4cd8a929013a8a69e63750",
+      {
+        "$oid": "68f35fc7a057227cc1787869"
+      },
+      {
+        "$oid": "d978ed77939b9321dfa617e2"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 2062
+  },
+  {
+    "_id": {
+      "$oid": "ef24c65c14a1f18eb73c5379"
+    },
+    "order_id": {
+      "$oid": "eb0073ae2c1d12f63666e64f"
+    },
+    "session_ids": [
+      {
+        "$oid": "3ac02a7e0ee829ee5249d456"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3452
+  },
+  {
+    "_id": {
+      "$oid": "ec034fe91cd76e598539615c"
+    },
+    "order_id": {
+      "$oid": "7c5206a2ce37256fe0501353"
+    },
+    "session_ids": [
+      {
+        "$oid": "e59aeaca71b67df03b24c451"
+      },
+      {
+        "$oid": "54357373dfa946e819c4913f"
+      },
+      {
+        "$oid": "2f4fd3b5acdac9876d7ad46e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16586
+  },
+  {
+    "_id": {
+      "$oid": "fd5fe624cf18d3d537ab72da"
+    },
+    "order_id": {
+      "$oid": "de7689170bd08f0ef7e441f0"
+    },
+    "session_ids": [
+      {
+        "$oid": "44e8234c96e3db3529bc02dc"
+      },
+      {
+        "$oid": "7db4ded23bc17b493a0d63a5"
+      },
+      {
+        "$oid": "bf4f3c79f41b053d5b1774f5"
+      },
+      "f72483f3f665271b652344d6"
+    ],
+    "tier": "student",
+    "price_cents": 9446
+  },
+  {
+    "_id": {
+      "$oid": "54e2f2354921ecd3fb8b7e39"
+    },
+    "order_id": {
+      "$oid": "4b0acf4c82d53f40204ee88f"
+    },
+    "session_ids": [
+      "88330e151f5fff5354f6637e",
+      {
+        "$oid": "d3060a5d69b3f2ab255f4da8"
+      },
+      {
+        "$oid": "aef397e7d3a8ad4e33f71bd2"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 5341
+  },
+  {
+    "_id": {
+      "$oid": "e80949f6abaf1eb2fbe836b4"
+    },
+    "order_id": {
+      "$oid": "5dd591c8ab15d5b0d156ab79"
+    },
+    "session_ids": [
+      {
+        "$oid": "bd5501349b80c730227c30f2"
+      },
+      {
+        "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 2363
+  },
+  {
+    "_id": {
+      "$oid": "151635b2148d04f755b6b96c"
+    },
+    "order_id": {
+      "$oid": "67de137f73700b85f2d9abba"
+    },
+    "session_ids": [
+      {
+        "$oid": "1e49bca2498df728bcf7fe05"
+      },
+      "9b9956378c028aed5cd6039c",
+      {
+        "$oid": "77a2ebd2025801be888427f0"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 24483
+  },
+  {
+    "_id": {
+      "$oid": "d075231bf7cea9a99d33e494"
+    },
+    "order_id": {
+      "$oid": "a67d6c3a435c4050b8ee1e51"
+    },
+    "session_ids": [
+      {
+        "$oid": "629e9bc444f16274914aa81b"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 20961
+  },
+  {
+    "_id": {
+      "$oid": "5e94d7def1097e288b40ba07"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "1e86f0fd6e8445f8b18467b1"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 6129
+  },
+  {
+    "_id": {
+      "$oid": "99e738147c52bb3e248dba13"
+    },
+    "order_id": {
+      "$oid": "f5790042793c4b11bedff661"
+    },
+    "session_ids": [
+      {
+        "$oid": "86c2c4d2cbabca24fd424d03"
+      },
+      {
+        "$oid": "8879c05be2ebb84b6431333d"
+      },
+      {
+        "$oid": "95d98d8f431e97b5780b09c6"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 6405
+  },
+  {
+    "_id": {
+      "$oid": "396af2c36a5fb32e71804278"
+    },
+    "order_id": {
+      "$oid": "7c5206a2ce37256fe0501353"
+    },
+    "session_ids": [
+      {
+        "$oid": "a04316cf8bc74a9d6b704fda"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16907
+  },
+  {
+    "_id": {
+      "$oid": "83895969fc85f9b885b75b56"
+    },
+    "order_id": {
+      "$oid": "ee63bf070dc6bb104883af79"
+    },
+    "session_ids": [
+      {
+        "$oid": "23503dbfd78d70fb8035a39a"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 10896
+  },
+  {
+    "_id": {
+      "$oid": "ebf87b1c873be8275a365c0f"
+    },
+    "order_id": {
+      "$oid": "7d6c7fea74a7d982b78dbf47"
+    },
+    "session_ids": [
+      {
+        "$oid": "6b31276c87af6b91be4cc783"
+      },
+      {
+        "$oid": "f9d0498e7c7e4d767fbfd2b5"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 17991
+  },
+  {
+    "_id": {
+      "$oid": "519e0c29b637c80222dc7965"
+    },
+    "order_id": {
+      "$oid": "93aacc4514e23926bea85128"
+    },
+    "session_ids": [
+      {
+        "$oid": "d0a8384da1f1e6aa2936a102"
+      },
+      {
+        "$oid": "1052a9188f989ac289a29613"
+      },
+      {
+        "$oid": "f45514ae93bd5161b350ceff"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 19658
+  },
+  {
+    "_id": {
+      "$oid": "edc01eb69b4e5bd4a8d90f42"
+    },
+    "order_id": {
+      "$oid": "d68a061201a343922f6640ba"
+    },
+    "session_ids": [
+      {
+        "$oid": "c26e519690501299d1340916"
+      },
+      {
+        "$oid": "2a2bc704c0e0ca1e665c83a8"
+      },
+      {
+        "$oid": "4cd70675620a70f63ee672d7"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24744
+  },
+  {
+    "_id": {
+      "$oid": "674e313a65a7756cd88573ee"
+    },
+    "order_id": {
+      "$oid": "d2f71aea62b74ddc010bf58d"
+    },
+    "session_ids": [
+      {
+        "$oid": "f4759e5b8a3baf07e244008e"
+      },
+      {
+        "$oid": "b94a19f5179453cdec5d7c51"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 4512
+  },
+  {
+    "_id": {
+      "$oid": "a117818557caa7607b6059fa"
+    },
+    "order_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "session_ids": [
+      {
+        "$oid": "724b7e0636d140b828fe12ff"
+      },
+      {
+        "$oid": "69f0adef47d9673172d7cf71"
+      },
+      {
+        "$oid": "0603c69a4856e0ad8b61b353"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14620
+  },
+  {
+    "_id": {
+      "$oid": "fea6799ed3ce550e2d400a38"
+    },
+    "order_id": {
+      "$oid": "ad935be50fbfc95543706476"
+    },
+    "session_ids": [
+      {
+        "$oid": "bbef7a96a6744631ed51a61b"
+      },
+      {
+        "$oid": "20a03bf5738c8a17aaa2bbb7"
+      },
+      {
+        "$oid": "851df8be9812a710f24f9f20"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 19826
+  },
+  {
+    "_id": {
+      "$oid": "febee69ab8807ad71bfcc313"
+    },
+    "order_id": {
+      "$oid": "a821f673b66100880ef59f4a"
+    },
+    "session_ids": [
+      {
+        "$oid": "1e86833c5bc38edb584f4171"
+      },
+      {
+        "$oid": "a559ed19fb1af15645c9a2a6"
+      },
+      {
+        "$oid": "1313bb4981d7e8b9b81a3431"
+      },
+      {
+        "$oid": "598b80f546ba799936c61554"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 11762
+  },
+  {
+    "_id": {
+      "$oid": "045817a730f552a419a0b467"
+    },
+    "order_id": {
+      "$oid": "20de58cea86e33a363c75b36"
+    },
+    "session_ids": [
+      {
+        "$oid": "fade1ded1b1e1a6e57ce6d48"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3291
+  },
+  {
+    "_id": {
+      "$oid": "51a4a7cde030195fb5ab8aa5"
+    },
+    "order_id": {
+      "$oid": "50a2438fc57a99837544351a"
+    },
+    "session_ids": [
+      {
+        "$oid": "adc3c9744e777a3d03c5a05e"
+      },
+      "96d59bf65c8f1947758e22e1"
+    ],
+    "tier": "early_bird",
+    "price_cents": 10344
+  },
+  {
+    "_id": {
+      "$oid": "1229c01b62f6b91a5843eb13"
+    },
+    "order_id": {
+      "$oid": "40fb9e10b715f74aed738778"
+    },
+    "session_ids": [
+      {
+        "$oid": "86c2c4d2cbabca24fd424d03"
+      },
+      {
+        "$oid": "21dce6d300bb45e62ea5f71e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 2419
+  },
+  {
+    "_id": {
+      "$oid": "28d5513da1b63e487eaaaa29"
+    },
+    "order_id": {
+      "$oid": "e1dd5f44ff9a64cde5aa2819"
+    },
+    "session_ids": [
+      {
+        "$oid": "e3a385436b525884bd712150"
+      },
+      {
+        "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3640
+  },
+  {
+    "_id": {
+      "$oid": "e9ba3f363140dc98a863cf02"
+    },
+    "order_id": {
+      "$oid": "c1f5e4dd18aa217579e538e3"
+    },
+    "session_ids": [
+      {
+        "$oid": "7d4b78247bc1ae69dd5e9ce4"
+      },
+      {
+        "$oid": "57352d4d035e599c84ac4da0"
+      },
+      {
+        "$oid": "17e6a19eab218561281f714d"
+      },
+      "c566ad4c067a035dd86a2cf8"
+    ],
+    "tier": "early_bird",
+    "price_cents": 19577
+  },
+  {
+    "_id": {
+      "$oid": "404fa43367756da3332de0ed"
+    },
+    "order_id": {
+      "$oid": "7d6c7fea74a7d982b78dbf47"
+    },
+    "session_ids": [
+      "7a5bfd4f8aa239b771c79a63"
+    ],
+    "tier": "early_bird",
+    "price_cents": 10320
+  },
+  {
+    "_id": {
+      "$oid": "9223c515899806faf490f391"
+    },
+    "order_id": {
+      "$oid": "857ae17d0966bbfae4d4b7ed"
+    },
+    "session_ids": [
+      {
+        "$oid": "aeeabb42041f692c3bd4fdaf"
+      },
+      "69f0adef47d9673172d7cf71"
+    ],
+    "tier": "general",
+    "price_cents": 19972
+  },
+  {
+    "_id": {
+      "$oid": "6ade8afc4d3b4cca70c6da7b"
+    },
+    "order_id": {
+      "$oid": "0ae761b3d7e68fc010af4f5f"
+    },
+    "session_ids": [
+      {
+        "$oid": "e0b9c094dd1f017b007fc990"
+      },
+      "e78c7ef2add4369112af0a1e",
+      {
+        "$oid": "54357373dfa946e819c4913f"
+      },
+      {
+        "$oid": "e8a52a2f0a437ad3d7a568fd"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 11808
+  },
+  {
+    "_id": {
+      "$oid": "f5abdc17b1d089f16aba004f"
+    },
+    "order_id": {
+      "$oid": "00694ff75055886054d12b90"
+    },
+    "session_ids": [
+      {
+        "$oid": "8562c5fd1c68a66f0472096c"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 10753
+  },
+  {
+    "_id": {
+      "$oid": "b1eb6ff52444ec6552290e80"
+    },
+    "order_id": {
+      "$oid": "d53e6971242afbee16e9315a"
+    },
+    "session_ids": [
+      {
+        "$oid": "c3f95ff0560a6ca57588c558"
+      },
+      {
+        "$oid": "f102b49d0ffd5a96ddff6830"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 14300
+  },
+  {
+    "_id": {
+      "$oid": "6bb2c6b91627185b5d484ef9"
+    },
+    "order_id": {
+      "$oid": "57ffbb3f611d8262e6056fc5"
+    },
+    "session_ids": [
+      {
+        "$oid": "8d2f3acf047c13dc921b608a"
+      },
+      {
+        "$oid": "17b9c3a217561c8076c01534"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 12356
+  },
+  {
+    "_id": {
+      "$oid": "98ee4368bcc181e559c1cfbd"
+    },
+    "order_id": {
+      "$oid": "eab5fa853c80d1e372962d9c"
+    },
+    "session_ids": [
+      {
+        "$oid": "76d7d1755ab4a8d458432cb5"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17955
+  },
+  {
+    "_id": {
+      "$oid": "d6f2b7ce21586ac60ca27226"
+    },
+    "order_id": {
+      "$oid": "dca8bed5370aec3f0a081ad6"
+    },
+    "session_ids": [
+      {
+        "$oid": "5d68b634a5f60156e7c9297f"
+      },
+      {
+        "$oid": "a6ffadb2527c37b05d49ce5c"
+      },
+      {
+        "$oid": "0ad23cd064e2378c0283dfbc"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 17128
+  },
+  {
+    "_id": {
+      "$oid": "21921b966e7c6adeb2721eda"
+    },
+    "order_id": {
+      "$oid": "8917a984b62fc7757f85ce50"
+    },
+    "session_ids": [
+      "cae84b111746d4de974f700b",
+      {
+        "$oid": "b94a19f5179453cdec5d7c51"
+      },
+      {
+        "$oid": "dd0e7b626f382c4f4e2a92a3"
+      },
+      {
+        "$oid": "fbd58cc9b9bd70e0303d2ba6"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 6782
+  },
+  {
+    "_id": {
+      "$oid": "992ecb26b90fb0ae2d218e76"
+    },
+    "order_id": {
+      "$oid": "9f9d0220034b4fba1b87103c"
+    },
+    "session_ids": [
+      {
+        "$oid": "174b5b585024f0fde8577c5b"
+      },
+      {
+        "$oid": "519f0b35b91d4f48f18dd1b0"
+      },
+      {
+        "$oid": "0a3088b3e4dd16a6cfeb6a21"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 9088
+  },
+  {
+    "_id": {
+      "$oid": "9f2c68e28da73437dcbfb6ce"
+    },
+    "order_id": {
+      "$oid": "8bb1ae950f5ba11e5fb15365"
+    },
+    "session_ids": [
+      {
+        "$oid": "5f83dabc290a0aa520dd7f05"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 17937
+  },
+  {
+    "_id": {
+      "$oid": "fa492c84effc05fe8c6f8dba"
+    },
+    "order_id": {
+      "$oid": "0273e14255bc53c87cfb65b3"
+    },
+    "session_ids": [
+      {
+        "$oid": "48d80b0523afd589b0647c53"
+      },
+      "bf8a62a1b83ffed837408db6"
+    ],
+    "tier": "vip",
+    "price_cents": 16163
+  },
+  {
+    "_id": {
+      "$oid": "d3d10cc9112a9621b30fca56"
+    },
+    "order_id": {
+      "$oid": "69e221ba75388c078c8cf3c3"
+    },
+    "session_ids": [
+      {
+        "$oid": "d3060a5d69b3f2ab255f4da8"
+      },
+      {
+        "$oid": "e74d79aab31a87e40dfda549"
+      },
+      "c929581bdfe8d62cd5d2cf36",
+      {
+        "$oid": "1fa4466f7e8e5a402b559455"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 21929
+  },
+  {
+    "_id": {
+      "$oid": "d4b41fdbf716adf0a38e4f6e"
+    },
+    "order_id": {
+      "$oid": "893122617af4bc941b9cca19"
+    },
+    "session_ids": [
+      {
+        "$oid": "f429ee294a9240ce66405eba"
+      },
+      {
+        "$oid": "e1d09bfe122fc47d4a3b80c3"
+      },
+      {
+        "$oid": "1b65ea87d1f45f083c52ed4b"
+      },
+      {
+        "$oid": "1b3220b09e9fc41070d972de"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 9335
+  },
+  {
+    "_id": {
+      "$oid": "ee447535a6033cff6556429c"
+    },
+    "order_id": {
+      "$oid": "748f3c65e48370452cc53fe3"
+    },
+    "session_ids": [
+      {
+        "$oid": "e5a280c676f98132938e87e1"
+      },
+      {
+        "$oid": "31f17ea9ce4f767f210c817d"
+      },
+      {
+        "$oid": "7757edfaf346520b1949410a"
+      },
+      {
+        "$oid": "14cb4cbb94839e7a82d571e6"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 20076
+  },
+  {
+    "_id": {
+      "$oid": "65d2b6a0954b91fef8a75d7f"
+    },
+    "order_id": {
+      "$oid": "135401ce3003ed16ddc11d71"
+    },
+    "session_ids": [
+      {
+        "$oid": "d7611abf61a52628f98aaef1"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6173
+  },
+  {
+    "_id": {
+      "$oid": "035f2dc42a4dd6de2c2a3e4f"
+    },
+    "order_id": {
+      "$oid": "3ee70f03749947693bc90219"
+    },
+    "session_ids": [
+      {
+        "$oid": "e6927293301bbf8b1e052823"
+      },
+      {
+        "$oid": "c32347824ef79b4132ebfa5a"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17848
+  },
+  {
+    "_id": {
+      "$oid": "c5da1718a8496e747cde4f50"
+    },
+    "order_id": {
+      "$oid": "a24712a4292b7052a560471c"
+    },
+    "session_ids": [
+      {
+        "$oid": "85a3d9d5838f4e97aa865f10"
+      },
+      {
+        "$oid": "38cc3737fd9854ba252e47e3"
+      },
+      {
+        "$oid": "fba5bb6119421a4a0839ca8d"
+      },
+      {
+        "$oid": "edeb725361ed476b175fe132"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 6791
+  },
+  {
+    "_id": {
+      "$oid": "f20d7311cdc4b54705449693"
+    },
+    "order_id": {
+      "$oid": "9002475499edec86d509ec69"
+    },
+    "session_ids": [
+      {
+        "$oid": "3ec22e976e1542fa80760a1a"
+      },
+      {
+        "$oid": "b87d16b065af10a519f4a73e"
+      },
+      {
+        "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+      },
+      {
+        "$oid": "ad0c699a364c3cf3929d8967"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 4423
+  },
+  {
+    "_id": {
+      "$oid": "2ed535127526df2de87cedb5"
+    },
+    "order_id": {
+      "$oid": "add8ff18521a70d2e2b0f971"
+    },
+    "session_ids": [
+      {
+        "$oid": "4825c665e78fd5af88e55336"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17007
+  },
+  {
+    "_id": {
+      "$oid": "61e97dfa89f08a41648f5dc3"
+    },
+    "order_id": {
+      "$oid": "8df119b358d7d1eaf44649aa"
+    },
+    "session_ids": [
+      {
+        "$oid": "7db4ded23bc17b493a0d63a5"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 5562
+  },
+  {
+    "_id": {
+      "$oid": "0710c0f8f9839891b08afe7c"
+    },
+    "order_id": {
+      "$oid": "893122617af4bc941b9cca19"
+    },
+    "session_ids": [
+      {
+        "$oid": "14cb4cbb94839e7a82d571e6"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 10892
+  },
+  {
+    "_id": {
+      "$oid": "dbf3a366d666b668336a64db"
+    },
+    "order_id": {
+      "$oid": "57ffbb3f611d8262e6056fc5"
+    },
+    "session_ids": [
+      {
+        "$oid": "6947fe561800f8d87b09f48d"
+      },
+      "f2c324e11178efcfb62149c4",
+      {
+        "$oid": "c929581bdfe8d62cd5d2cf36"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 13517
+  },
+  {
+    "_id": {
+      "$oid": "11d731830b2647d868e0e79f"
+    },
+    "order_id": {
+      "$oid": "126c6bf08f5f12bed04b6a92"
+    },
+    "session_ids": [
+      {
+        "$oid": "9fe1cc9cf906dd8a4f3b4293"
+      },
+      {
+        "$oid": "fd7fc6cc2dd05dac337603f2"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 4235
+  },
+  {
+    "_id": {
+      "$oid": "d6b7a4aeee18c7696a718581"
+    },
+    "order_id": {
+      "$oid": "0b1328120fc1dcca009d574d"
+    },
+    "session_ids": [
+      {
+        "$oid": "722858cc8328a3703df89f0d"
+      },
+      "764dfaee7ac9fbeb158f707b",
+      {
+        "$oid": "edeb725361ed476b175fe132"
+      },
+      {
+        "$oid": "8eced363bba24bce037495bf"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 23865
+  },
+  {
+    "_id": {
+      "$oid": "4dc9ec0a708ae09ea0f538fa"
+    },
+    "order_id": {
+      "$oid": "13c6d029478b5e0fc2dd2837"
+    },
+    "session_ids": [
+      {
+        "$oid": "fd7fc6cc2dd05dac337603f2"
+      },
+      {
+        "$oid": "6624fae1e97395ec9ec27b21"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 24429
+  },
+  {
+    "_id": {
+      "$oid": "85753cd29d9d908f918c0802"
+    },
+    "order_id": {
+      "$oid": "e6c4c62f59b72a8b658d0059"
+    },
+    "session_ids": [
+      {
+        "$oid": "1908ac75020f3609fa7f6908"
+      },
+      {
+        "$oid": "71dd4e052249b7f22f5ee105"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 11024
+  },
+  {
+    "_id": {
+      "$oid": "afd93560ff2c8028bb48f491"
+    },
+    "order_id": {
+      "$oid": "869dba637a10f82f897e5e98"
+    },
+    "session_ids": [
+      {
+        "$oid": "2fb361aafa392351dbaf5ffa"
+      },
+      {
+        "$oid": "4cd70675620a70f63ee672d7"
+      },
+      "8a9993e4fe01f7a52885c96a",
+      {
+        "$oid": "1908ac75020f3609fa7f6908"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 8808
+  },
+  {
+    "_id": {
+      "$oid": "0995626360e0c8df7ce35776"
+    },
+    "order_id": {
+      "$oid": "18c00e8af445522d12b24097"
+    },
+    "session_ids": [
+      {
+        "$oid": "9a4d539f13eb6df31d7efe73"
+      },
+      {
+        "$oid": "cc6ddf241164c32e62056c41"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16765
+  },
+  {
+    "_id": {
+      "$oid": "0fe0ee77e2dc79a49058fd88"
+    },
+    "order_id": {
+      "$oid": "13c93be752ed46c1ba99d9a2"
+    },
+    "session_ids": [
+      {
+        "$oid": "c10f644aa67d26fc993ef9da"
+      },
+      {
+        "$oid": "6e58a000671d6e272ccd3e43"
+      },
+      {
+        "$oid": "c69bfea1eab31f70af343ebc"
+      },
+      {
+        "$oid": "92ebdfa7f49c63a55e526dc9"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 4312
+  },
+  {
+    "_id": {
+      "$oid": "1965262ea3cf55bb48b7bc1b"
+    },
+    "order_id": {
+      "$oid": "7bae3ad7f7f6fa074db1d256"
+    },
+    "session_ids": [
+      {
+        "$oid": "1fa4466f7e8e5a402b559455"
+      },
+      {
+        "$oid": "27984a11d668c797d03117ca"
+      },
+      {
+        "$oid": "6e29245e390045d22752e44e"
+      },
+      {
+        "$oid": "4cd70675620a70f63ee672d7"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 8036
+  },
+  {
+    "_id": {
+      "$oid": "af0bca6625092754dc348110"
+    },
+    "order_id": {
+      "$oid": "477dc58e7e812c63d8e02084"
+    },
+    "session_ids": [
+      {
+        "$oid": "19d12aa12490b0a586485186"
+      },
+      {
+        "$oid": "1b3220b09e9fc41070d972de"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 21303
+  },
+  {
+    "_id": {
+      "$oid": "90d47d7c68426f360255c9b3"
+    },
+    "order_id": {
+      "$oid": "5f43c8f771c0990d7f443700"
+    },
+    "session_ids": [
+      "792860cd9bbc2599611da6b5",
+      "17e6a19eab218561281f714d",
+      {
+        "$oid": "8a9993e4fe01f7a52885c96a"
+      },
+      "4906edd89981d7a172f7c89c"
+    ],
+    "tier": "general",
+    "price_cents": 10621
+  },
+  {
+    "_id": {
+      "$oid": "33445f7405dfcc0966718a8b"
+    },
+    "order_id": {
+      "$oid": "e6c4c62f59b72a8b658d0059"
+    },
+    "session_ids": [
+      "2c6ab96c75bda6b923aec57f"
+    ],
+    "tier": "student",
+    "price_cents": 6268
+  },
+  {
+    "_id": {
+      "$oid": "9238e5a3bafaa53617c0f751"
+    },
+    "order_id": {
+      "$oid": "9177f77d7e19c21ba3d5d424"
+    },
+    "session_ids": [
+      {
+        "$oid": "20a03bf5738c8a17aaa2bbb7"
+      },
+      {
+        "$oid": "dc0fd1cb434287c54f1718b5"
+      },
+      {
+        "$oid": "8c34ddb1ff7d1cb190525ffb"
+      },
+      {
+        "$oid": "a25fe06fc8c5352e0746396a"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21196
+  },
+  {
+    "_id": {
+      "$oid": "4b5532c6bd585a619676f90f"
+    },
+    "order_id": {
+      "$oid": "40fb9e10b715f74aed738778"
+    },
+    "session_ids": [
+      {
+        "$oid": "c929581bdfe8d62cd5d2cf36"
+      },
+      {
+        "$oid": "479cd8def1586b19c6ec7f27"
+      },
+      {
+        "$oid": "bbef7a96a6744631ed51a61b"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 17012
+  },
+  {
+    "_id": {
+      "$oid": "69bfa2363b06d80dc1652436"
+    },
+    "order_id": {
+      "$oid": "f0df1f3c4a1445bc696af73d"
+    },
+    "session_ids": [
+      {
+        "$oid": "eaeb2eed357d56d765482d55"
+      },
+      {
+        "$oid": "cb64da97b7012c0fdfc71578"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 10342
+  },
+  {
+    "_id": {
+      "$oid": "6abe87401567bca20b42152d"
+    },
+    "order_id": {
+      "$oid": "c4d9bf065de95bc5c89ca265"
+    },
+    "session_ids": [
+      {
+        "$oid": "b699194427fd575f8d5417b7"
+      },
+      {
+        "$oid": "fc690f96622fd3ac7985fc19"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3769
+  },
+  {
+    "_id": {
+      "$oid": "aaa81e466c91b2677ce3ea14"
+    },
+    "order_id": {
+      "$oid": "1d8df85b63805814ee062ab0"
+    },
+    "session_ids": [
+      {
+        "$oid": "9b911e3ced068f78c38881e8"
+      },
+      {
+        "$oid": "1fc0fb2373316d3c7299a71c"
+      },
+      {
+        "$oid": "eee5643fdf26f01a4fc7ed53"
+      },
+      {
+        "$oid": "cb6649b740e792dabfd8796d"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 15253
+  },
+  {
+    "_id": {
+      "$oid": "ffd857862994cf36aad06dab"
+    },
+    "order_id": {
+      "$oid": "0516f7f15d302202928d0c11"
+    },
+    "session_ids": [
+      {
+        "$oid": "8902e7dc2239e8968320510e"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3261
+  },
+  {
+    "_id": {
+      "$oid": "ee3aaa17ffdf1be521fed1e6"
+    },
+    "order_id": {
+      "$oid": "9470b64fd8cbfe9c420b6ae4"
+    },
+    "session_ids": [
+      "b09a7ac36d3959f815459057"
+    ],
+    "tier": "vip",
+    "price_cents": 11228
+  },
+  {
+    "_id": {
+      "$oid": "7bda1e2a22ccd732362b6a59"
+    },
+    "order_id": {
+      "$oid": "d898e84fa4ba8ba364ff62e4"
+    },
+    "session_ids": [
+      {
+        "$oid": "7020b39953ed75bc5dafdf4f"
+      },
+      {
+        "$oid": "5297d2661cbe60fbaf36bac5"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 17081
+  },
+  {
+    "_id": {
+      "$oid": "b7f01689fd3157b0c8e0aac8"
+    },
+    "order_id": {
+      "$oid": "4e8ea2c605ad55a32b728681"
+    },
+    "session_ids": [
+      {
+        "$oid": "830e61c7d67610658a5c3cdf"
+      },
+      {
+        "$oid": "e7bad0830171b61d06d92312"
+      },
+      {
+        "$oid": "2fc95aa518e5a9163322afdd"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 13122
+  },
+  {
+    "_id": {
+      "$oid": "a402a0e916fd61b157490092"
+    },
+    "order_id": {
+      "$oid": "d07649a575c4c022724a437b"
+    },
+    "session_ids": [
+      {
+        "$oid": "0430847f72e049ad15632418"
+      },
+      {
+        "$oid": "f2c324e11178efcfb62149c4"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 19879
+  },
+  {
+    "_id": {
+      "$oid": "4b6e77c832b8cee43c6cdd98"
+    },
+    "order_id": {
+      "$oid": "5c402a905e29ae8b85fec336"
+    },
+    "session_ids": [
+      {
+        "$oid": "7db4ded23bc17b493a0d63a5"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 23387
+  },
+  {
+    "_id": {
+      "$oid": "f5e017945ac1d39db6a20525"
+    },
+    "order_id": {
+      "$oid": "7b7ca273fa2027175c61ffb8"
+    },
+    "session_ids": [
+      {
+        "$oid": "0d55e5737a30e445fe27f53e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 1964
+  },
+  {
+    "_id": {
+      "$oid": "43948726d11881e52dae6a75"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "b6d7ffdc9270760c12e732cd"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 11868
+  },
+  {
+    "_id": {
+      "$oid": "1c57151d2e9dc1cae95a50f8"
+    },
+    "order_id": {
+      "$oid": "48de88810c206206a9eb8ccc"
+    },
+    "session_ids": [
+      {
+        "$oid": "44e8234c96e3db3529bc02dc"
+      },
+      {
+        "$oid": "54357373dfa946e819c4913f"
+      },
+      "6d6e1901d3c25bf8ce010ebd"
+    ],
+    "tier": "vip",
+    "price_cents": 18562
+  },
+  {
+    "_id": {
+      "$oid": "f5bce7b8fef7f0008c34fdfc"
+    },
+    "order_id": {
+      "$oid": "0b1328120fc1dcca009d574d"
+    },
+    "session_ids": [
+      "198a387eab9a8cfedee67af8",
+      {
+        "$oid": "52f91a120e6e128c09bbaff3"
+      },
+      {
+        "$oid": "a177d9a637b9fe97e2de0ce3"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 22284
+  },
+  {
+    "_id": {
+      "$oid": "d5330773550690a31b5e2ef8"
+    },
+    "order_id": {
+      "$oid": "f79a13d82ff74eba437debc7"
+    },
+    "session_ids": [
+      "85a3d9d5838f4e97aa865f10",
+      {
+        "$oid": "dd5a7d38e6d7d21245d19278"
+      },
+      "e5a280c676f98132938e87e1",
+      {
+        "$oid": "af58dd164674c0cc66f4f09f"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 2695
+  },
+  {
+    "_id": {
+      "$oid": "6aa9f7376eb0e6be36d7a1fa"
+    },
+    "order_id": {
+      "$oid": "545ee28ea689496a6cf500bf"
+    },
+    "session_ids": [
+      {
+        "$oid": "d3060a5d69b3f2ab255f4da8"
+      },
+      {
+        "$oid": "1be3ead8e6175ff900a382c9"
+      },
+      {
+        "$oid": "f45514ae93bd5161b350ceff"
+      },
+      {
+        "$oid": "6e29245e390045d22752e44e"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 24321
+  },
+  {
+    "_id": {
+      "$oid": "8d4ecc8b470e3ec6d198852a"
+    },
+    "order_id": {
+      "$oid": "dd9cbdff2e54256aa999fe69"
+    },
+    "session_ids": [
+      {
+        "$oid": "96d59bf65c8f1947758e22e1"
+      },
+      "237e5f3e4512f9ec9405fd94"
+    ],
+    "tier": "early_bird",
+    "price_cents": 12906
+  },
+  {
+    "_id": {
+      "$oid": "7408b335b7f8cef3d3cbef30"
+    },
+    "order_id": {
+      "$oid": "fd23f083d9a425b502039ef0"
+    },
+    "session_ids": [
+      {
+        "$oid": "d0a8384da1f1e6aa2936a102"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 13632
+  },
+  {
+    "_id": {
+      "$oid": "f4d753d035a2215d711c2504"
+    },
+    "order_id": {
+      "$oid": "fd60cf7d38084e79ba083423"
+    },
+    "session_ids": [
+      {
+        "$oid": "ccc607528939dc6683b1c196"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17952
+  },
+  {
+    "_id": {
+      "$oid": "225cadd1fe6525deb04fef1f"
+    },
+    "order_id": {
+      "$oid": "0b57f81cb47e8c949cbd457b"
+    },
+    "session_ids": [
+      {
+        "$oid": "c4c8853e65a0633f6d31103c"
+      },
+      {
+        "$oid": "212f7b816a328b201585197c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 15067
+  },
+  {
+    "_id": {
+      "$oid": "3c1c0f6917e90a5abd832a5a"
+    },
+    "order_id": {
+      "$oid": "e1dd5f44ff9a64cde5aa2819"
+    },
+    "session_ids": [
+      {
+        "$oid": "b6dc88d8797342b85ccdebdd"
+      },
+      {
+        "$oid": "17e6a19eab218561281f714d"
+      },
+      {
+        "$oid": "e7bad0830171b61d06d92312"
+      },
+      "b6524838d2b2ebe275b48f4b"
+    ],
+    "tier": "student",
+    "price_cents": 18643
+  },
+  {
+    "_id": {
+      "$oid": "6da95cf9925bdcc3b8bbf855"
+    },
+    "order_id": {
+      "$oid": "0395aa45182c52b3b4ca6c9f"
+    },
+    "session_ids": [
+      {
+        "$oid": "6a67d641876b4d178c59591d"
+      },
+      {
+        "$oid": "e78c7ef2add4369112af0a1e"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 16534
+  },
+  {
+    "_id": {
+      "$oid": "7e8caa6dc5e3845f5800492d"
+    },
+    "order_id": {
+      "$oid": "cf6a1d16a2b43fdb0db0cc9a"
+    },
+    "session_ids": [
+      {
+        "$oid": "fade1ded1b1e1a6e57ce6d48"
+      },
+      {
+        "$oid": "a559ed19fb1af15645c9a2a6"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 19285
+  },
+  {
+    "_id": {
+      "$oid": "8994956f5522ae612697f748"
+    },
+    "order_id": {
+      "$oid": "b5cf3777c0a35a91eb55bd21"
+    },
+    "session_ids": [
+      "3bdb8533970c07c9e7e88211",
+      {
+        "$oid": "6bb2348a651eb8f930ff9f29"
+      },
+      {
+        "$oid": "14cb4cbb94839e7a82d571e6"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24506
+  },
+  {
+    "_id": {
+      "$oid": "5ffed09e97501af0a3afd5ec"
+    },
+    "order_id": {
+      "$oid": "c41add2775f4b64d48c9b302"
+    },
+    "session_ids": [
+      {
+        "$oid": "67643bc8ed46bfdb89b987f2"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 4901
+  },
+  {
+    "_id": {
+      "$oid": "1983f2161dcc4da6c3863404"
+    },
+    "order_id": {
+      "$oid": "e7372edfa703271964ab77d2"
+    },
+    "session_ids": [
+      {
+        "$oid": "46c35b95425ec4866e6bde38"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17766
+  },
+  {
+    "_id": {
+      "$oid": "094ffcbf382a71c04d0ab39f"
+    },
+    "order_id": {
+      "$oid": "0e6cc4bff967e63d6cf7fbbb"
+    },
+    "session_ids": [
+      {
+        "$oid": "6790714400b3e980f35623ae"
+      },
+      {
+        "$oid": "ed0fba82f021c76cc4a3bb69"
+      },
+      "fc9a41002a6b09d0c76ff376"
+    ],
+    "tier": "general",
+    "price_cents": 22259
+  },
+  {
+    "_id": {
+      "$oid": "fac1b071f94cdc804eb9cb94"
+    },
+    "order_id": {
+      "$oid": "7d6c7fea74a7d982b78dbf47"
+    },
+    "session_ids": [
+      {
+        "$oid": "3d06b1cc2d03b39060d881ba"
+      },
+      {
+        "$oid": "b169eb2213762e75133446b8"
+      },
+      {
+        "$oid": "212f7b816a328b201585197c"
+      },
+      {
+        "$oid": "fbd58cc9b9bd70e0303d2ba6"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 15283
+  },
+  {
+    "_id": {
+      "$oid": "b52f3d36579f0e39d79fe1c6"
+    },
+    "order_id": {
+      "$oid": "030b39574e184f358dc75cd0"
+    },
+    "session_ids": [
+      "b24f9b68a4fd3e1c271af11e"
+    ],
+    "tier": "student",
+    "price_cents": 5251
+  },
+  {
+    "_id": {
+      "$oid": "493c1032504539db77043678"
+    },
+    "order_id": {
+      "$oid": "e32c8b542580891478a6f2d7"
+    },
+    "session_ids": [
+      "b4830a8993eb05496cefa92e",
+      {
+        "$oid": "e46684ebc613a4edd7322674"
+      },
+      {
+        "$oid": "77a2ebd2025801be888427f0"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16702
+  },
+  {
+    "_id": {
+      "$oid": "5e17b669344472e89ae906d2"
+    },
+    "order_id": {
+      "$oid": "2b7d7caf208eeb54fe58aecc"
+    },
+    "session_ids": [
+      {
+        "$oid": "133e6925119fd65134fa0676"
+      },
+      {
+        "$oid": "6a67d641876b4d178c59591d"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 13776
+  },
+  {
+    "_id": {
+      "$oid": "32003ec8bbe853396281ef81"
+    },
+    "order_id": {
+      "$oid": "cb841a4f9aa343b062d183b4"
+    },
+    "session_ids": [
+      {
+        "$oid": "d7611abf61a52628f98aaef1"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 23083
+  },
+  {
+    "_id": {
+      "$oid": "1336b643888cb14e18e6a6d6"
+    },
+    "order_id": {
+      "$oid": "40a9e2afe6a71ed9063b2398"
+    },
+    "session_ids": [
+      {
+        "$oid": "bd5501349b80c730227c30f2"
+      },
+      {
+        "$oid": "11bf3865a590c856ce9c7e8a"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 1636
+  },
+  {
+    "_id": {
+      "$oid": "f5ab72e61318b8e8aa62206a"
+    },
+    "order_id": {
+      "$oid": "7d6c7fea74a7d982b78dbf47"
+    },
+    "session_ids": [
+      {
+        "$oid": "e317a5ade4870425905eac0e"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 2360
+  },
+  {
+    "_id": {
+      "$oid": "539b432738df5ecafe0dd95f"
+    },
+    "order_id": {
+      "$oid": "ddc6ed47eba074467c9b9cdb"
+    },
+    "session_ids": [
+      "8eced363bba24bce037495bf"
+    ],
+    "tier": "vip",
+    "price_cents": 12480
+  },
+  {
+    "_id": {
+      "$oid": "ec09a02b618c8bf54ee07a92"
+    },
+    "order_id": {
+      "$oid": "8d106c0764208278c52b3ee7"
+    },
+    "session_ids": [
+      {
+        "$oid": "fb91cf614abe54215b3d6a6e"
+      },
+      {
+        "$oid": "848e8816c6a18fa0c76d94d3"
+      },
+      {
+        "$oid": "be6f827caaa10042deaf60fe"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 19710
+  },
+  {
+    "_id": {
+      "$oid": "68a936f97353306436315231"
+    },
+    "order_id": {
+      "$oid": "bdcaa14cab14a090244097b9"
+    },
+    "session_ids": [
+      {
+        "$oid": "68f65c454f05e98510ab4e73"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 20435
+  },
+  {
+    "_id": {
+      "$oid": "79a8d96d84a7fd20bbf97bf0"
+    },
+    "order_id": {
+      "$oid": "d07649a575c4c022724a437b"
+    },
+    "session_ids": [
+      {
+        "$oid": "f5345a60d3ddd4d37f82ef99"
+      },
+      {
+        "$oid": "6e58a000671d6e272ccd3e43"
+      },
+      {
+        "$oid": "cb64da97b7012c0fdfc71578"
+      },
+      {
+        "$oid": "8562c5fd1c68a66f0472096c"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14709
+  },
+  {
+    "_id": {
+      "$oid": "64c677e7efa270514c456c84"
+    },
+    "order_id": {
+      "$oid": "ded70a730734b14b006ac5d1"
+    },
+    "session_ids": [
+      {
+        "$oid": "4535d0953455cd4d885e7d7e"
+      },
+      {
+        "$oid": "8aec2a6f88f35794bca3ef38"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 9068
+  },
+  {
+    "_id": {
+      "$oid": "5ff07d197830c4b55e9b19cd"
+    },
+    "order_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "session_ids": [
+      {
+        "$oid": "a2d210c32359560de40131a4"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 22191
+  },
+  {
+    "_id": {
+      "$oid": "1deeb193b1a8c6c8eee85a64"
+    },
+    "order_id": {
+      "$oid": "5452375c679a41ddf9c59e1b"
+    },
+    "session_ids": [
+      {
+        "$oid": "e2b9745691daabc9f83d94b8"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 12064
+  },
+  {
+    "_id": {
+      "$oid": "cfc82934b385df17f53de017"
+    },
+    "order_id": {
+      "$oid": "4a5bb01e1a7391ebf9c21714"
+    },
+    "session_ids": [
+      {
+        "$oid": "a559ed19fb1af15645c9a2a6"
+      },
+      {
+        "$oid": "79a106fd172c16de1a217a86"
+      },
+      {
+        "$oid": "ba5b424bc99d657c478d2907"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 1878
+  },
+  {
+    "_id": {
+      "$oid": "9834ffa00fd520c536bce197"
+    },
+    "order_id": {
+      "$oid": "bcc23c7cba70e5b409000070"
+    },
+    "session_ids": [
+      {
+        "$oid": "7eac9487dbff91a3fd78b2ef"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21753
+  },
+  {
+    "_id": {
+      "$oid": "f3b123b5b31e2e8bef12aceb"
+    },
+    "order_id": {
+      "$oid": "9f9d0220034b4fba1b87103c"
+    },
+    "session_ids": [
+      {
+        "$oid": "8dc930f518860e13fa32c0ea"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 2328
+  },
+  {
+    "_id": {
+      "$oid": "35f809bea982f2bb33986b21"
+    },
+    "order_id": {
+      "$oid": "030b39574e184f358dc75cd0"
+    },
+    "session_ids": [
+      "21dce6d300bb45e62ea5f71e",
+      {
+        "$oid": "789da94bad35527949c75ee5"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 7613
+  },
+  {
+    "_id": {
+      "$oid": "df695e3d9cba0ba74c61dde5"
+    },
+    "order_id": {
+      "$oid": "d6fc3d8694eb8a0a8ebabe51"
+    },
+    "session_ids": [
+      "eaeb2eed357d56d765482d55"
+    ],
+    "tier": "vip",
+    "price_cents": 7851
+  },
+  {
+    "_id": {
+      "$oid": "421a1189302d28d758fec83e"
+    },
+    "order_id": {
+      "$oid": "dd9cbdff2e54256aa999fe69"
+    },
+    "session_ids": [
+      "3440480e2b892b8f642f5d0d"
+    ],
+    "tier": "vip",
+    "price_cents": 23102
+  },
+  {
+    "_id": {
+      "$oid": "ed693f0d5818644653163d15"
+    },
+    "order_id": {
+      "$oid": "5dd591c8ab15d5b0d156ab79"
+    },
+    "session_ids": [
+      {
+        "$oid": "c874f7bd3cdc7e9561e8e206"
+      },
+      {
+        "$oid": "cd3ed01db1e3852a15b104e7"
+      },
+      {
+        "$oid": "b6ff8b02ee51b6b7cb3166ce"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 22418
+  },
+  {
+    "_id": {
+      "$oid": "1ab61bfcc8945094bbb7efdd"
+    },
+    "order_id": {
+      "$oid": "080110c43402316e726b47cc"
+    },
+    "session_ids": [
+      {
+        "$oid": "fc91a4aead3e9d5c2ef698f1"
+      },
+      {
+        "$oid": "198a387eab9a8cfedee67af8"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 16544
+  },
+  {
+    "_id": {
+      "$oid": "4eea5ceddb898c986f3d681f"
+    },
+    "order_id": {
+      "$oid": "8907cc29fa2c06b768c1b3bc"
+    },
+    "session_ids": [
+      {
+        "$oid": "aeeabb42041f692c3bd4fdaf"
+      },
+      {
+        "$oid": "5971258aaf1d121d676127a6"
+      },
+      "2fe9902786b3dd80fde49a38",
+      {
+        "$oid": "2f7b449383d57d045a4664d8"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 10755
+  },
+  {
+    "_id": {
+      "$oid": "3d151243c6d104e5e29d3d2e"
+    },
+    "order_id": {
+      "$oid": "18c00e8af445522d12b24097"
+    },
+    "session_ids": [
+      {
+        "$oid": "78432784c18cdadc0304c12f"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17695
+  },
+  {
+    "_id": {
+      "$oid": "c94039d8db88845ce0f5a7e9"
+    },
+    "order_id": {
+      "$oid": "70410c5baca2f62732b86e23"
+    },
+    "session_ids": [
+      {
+        "$oid": "9d97eb1db679de4e0a015906"
+      },
+      "e2b9745691daabc9f83d94b8",
+      {
+        "$oid": "8c934cbd9b7987a91c6b87cc"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 4798
+  },
+  {
+    "_id": {
+      "$oid": "0d99b47d380da2cbd8f89e05"
+    },
+    "order_id": {
+      "$oid": "0a2b997529fb3863bc8fb3b6"
+    },
+    "session_ids": [
+      {
+        "$oid": "496d91d540b0d0cf23cd0573"
+      },
+      {
+        "$oid": "8eced363bba24bce037495bf"
+      },
+      {
+        "$oid": "d4cddd79790569f9ea0bbab1"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17442
+  },
+  {
+    "_id": {
+      "$oid": "b0418ff5d2be2ca0703a8913"
+    },
+    "order_id": {
+      "$oid": "419ff63f2681a53b2e329941"
+    },
+    "session_ids": [
+      "7eac9487dbff91a3fd78b2ef",
+      {
+        "$oid": "42cb6d0d99b6c3ec9c779089"
+      },
+      "ac6cbbaaf6f2e7c84008a9d0",
+      "3440480e2b892b8f642f5d0d"
+    ],
+    "tier": "student",
+    "price_cents": 13796
+  },
+  {
+    "_id": {
+      "$oid": "f143c4e33d1a4750507330a2"
+    },
+    "order_id": {
+      "$oid": "0b1328120fc1dcca009d574d"
+    },
+    "session_ids": [
+      {
+        "$oid": "1d7263bb939a580f300372d7"
+      },
+      {
+        "$oid": "fc91a4aead3e9d5c2ef698f1"
+      },
+      {
+        "$oid": "7db4ded23bc17b493a0d63a5"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 7391
+  },
+  {
+    "_id": {
+      "$oid": "e2347b4cd28d9802c3d454e7"
+    },
+    "order_id": {
+      "$oid": "4fb9d277a6a40fcdc00b90a3"
+    },
+    "session_ids": [
+      {
+        "$oid": "e7bad0830171b61d06d92312"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 5340
+  },
+  {
+    "_id": {
+      "$oid": "7f9fd5f9fd6cc25782b765fe"
+    },
+    "order_id": {
+      "$oid": "cb42c8799134287417aeff68"
+    },
+    "session_ids": [
+      {
+        "$oid": "f2c324e11178efcfb62149c4"
+      },
+      {
+        "$oid": "1052a9188f989ac289a29613"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 21619
+  },
+  {
+    "_id": {
+      "$oid": "ec219999984be68b45a24801"
+    },
+    "order_id": {
+      "$oid": "ded70a730734b14b006ac5d1"
+    },
+    "session_ids": [
+      {
+        "$oid": "1ef63f0641b6f6f94c727074"
+      },
+      "a25fe06fc8c5352e0746396a",
+      {
+        "$oid": "a0c98791984815d09588dd40"
+      },
+      "2a6b895ce6f26a844c3f4fc2"
+    ],
+    "tier": "vip",
+    "price_cents": 5484
+  },
+  {
+    "_id": {
+      "$oid": "804e5e3176132a9bb4ee9007"
+    },
+    "order_id": {
+      "$oid": "1b8a28252a0ecb879885cade"
+    },
+    "session_ids": [
+      {
+        "$oid": "d0a8384da1f1e6aa2936a102"
+      },
+      {
+        "$oid": "fa97f7877c2af2643365b17a"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 18473
+  },
+  {
+    "_id": {
+      "$oid": "a6b30183bd56cec20b260027"
+    },
+    "order_id": {
+      "$oid": "6172efce135487938a01ad61"
+    },
+    "session_ids": [
+      {
+        "$oid": "7c5de4fa7c629fb6cee68fcc"
+      },
+      {
+        "$oid": "11bf3865a590c856ce9c7e8a"
+      },
+      {
+        "$oid": "d8e38d99ce884d1f70d6efc5"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 5261
+  },
+  {
+    "_id": {
+      "$oid": "d3d608e6a68b8a37e5278d07"
+    },
+    "order_id": {
+      "$oid": "7c416d73e9a3600682fcca2d"
+    },
+    "session_ids": [
+      "6b31276c87af6b91be4cc783",
+      {
+        "$oid": "ca247e5be9d7ac17cac08c53"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 8701
+  },
+  {
+    "_id": {
+      "$oid": "39815c158e6c4dba77cf0cb1"
+    },
+    "order_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "session_ids": [
+      {
+        "$oid": "db3e9036075a303de52e127b"
+      },
+      {
+        "$oid": "830e61c7d67610658a5c3cdf"
+      },
+      {
+        "$oid": "37deb96f75c0b31d898ac5fe"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 10467
+  },
+  {
+    "_id": {
+      "$oid": "b67d487b083b0133e0d606f4"
+    },
+    "order_id": {
+      "$oid": "18c00e8af445522d12b24097"
+    },
+    "session_ids": [
+      {
+        "$oid": "ab403e7876768696a049b105"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24702
+  },
+  {
+    "_id": {
+      "$oid": "22ea2e8dbf86e4a6eb9c584b"
+    },
+    "order_id": {
+      "$oid": "a821f673b66100880ef59f4a"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c38fc1ad38bc32a8fd642a1"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 15788
+  },
+  {
+    "_id": {
+      "$oid": "95753d83c6b543f2d29b6266"
+    },
+    "order_id": {
+      "$oid": "6389ca8c7673cc66dc8b3381"
+    },
+    "session_ids": [
+      "d3060a5d69b3f2ab255f4da8",
+      {
+        "$oid": "ec154e35147bb62914ed7463"
+      },
+      "e5a280c676f98132938e87e1",
+      {
+        "$oid": "fc9a41002a6b09d0c76ff376"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 7167
+  },
+  {
+    "_id": {
+      "$oid": "cc07a8325cffe2afeacc95d8"
+    },
+    "order_id": {
+      "$oid": "9f911a2742cf2c6dd41f75f8"
+    },
+    "session_ids": [
+      {
+        "$oid": "9a4d539f13eb6df31d7efe73"
+      },
+      {
+        "$oid": "519f0b35b91d4f48f18dd1b0"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 4871
+  },
+  {
+    "_id": {
+      "$oid": "cbf8699509170ccb28fe35c4"
+    },
+    "order_id": {
+      "$oid": "354ca19b02b43ebc983107d3"
+    },
+    "session_ids": [
+      {
+        "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 8244
+  },
+  {
+    "_id": {
+      "$oid": "5dc029f472f2d8b85b8be27c"
+    },
+    "order_id": {
+      "$oid": "d4ee0b16f9db2c6d2aa85464"
+    },
+    "session_ids": [
+      {
+        "$oid": "132424cf0a00427994c06057"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 15385
+  },
+  {
+    "_id": {
+      "$oid": "8711a998409640bf026c8c45"
+    },
+    "order_id": {
+      "$oid": "3ff1e5652be167e2ae42f74d"
+    },
+    "session_ids": [
+      {
+        "$oid": "1908ac75020f3609fa7f6908"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21399
+  },
+  {
+    "_id": {
+      "$oid": "f44a0f628274e76d8fe62033"
+    },
+    "order_id": {
+      "$oid": "9177f77d7e19c21ba3d5d424"
+    },
+    "session_ids": [
+      {
+        "$oid": "17b9c3a217561c8076c01534"
+      },
+      {
+        "$oid": "aeeabb42041f692c3bd4fdaf"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 13753
+  },
+  {
+    "_id": {
+      "$oid": "e56cdce5ce86f8a19960c0d1"
+    },
+    "order_id": {
+      "$oid": "9d6b091feb10e15918de0bde"
+    },
+    "session_ids": [
+      {
+        "$oid": "2ee5d53e04fecf261b20d2c0"
+      },
+      {
+        "$oid": "91f9fc555ef39020f8593708"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 6980
+  },
+  {
+    "_id": {
+      "$oid": "85f9b2e3e17ea408b3df45f5"
+    },
+    "order_id": {
+      "$oid": "8890094abcd0e12aed230b09"
+    },
+    "session_ids": [
+      {
+        "$oid": "207b9b8a724c85eea78bcc21"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 20730
+  },
+  {
+    "_id": {
+      "$oid": "d831e9681215214b5704989a"
+    },
+    "order_id": {
+      "$oid": "a35e82d7fce15658634be80d"
+    },
+    "session_ids": [
+      {
+        "$oid": "76d7d1755ab4a8d458432cb5"
+      },
+      {
+        "$oid": "1923173b7decdca0c75241f1"
+      },
+      {
+        "$oid": "6e58a000671d6e272ccd3e43"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 14551
+  },
+  {
+    "_id": {
+      "$oid": "1525aa0708b3591d3d340e2e"
+    },
+    "order_id": {
+      "$oid": "7b7ca273fa2027175c61ffb8"
+    },
+    "session_ids": [
+      "251eed2278d77507a44b2642",
+      "e74d79aab31a87e40dfda549"
+    ],
+    "tier": "student",
+    "price_cents": 7592
+  },
+  {
+    "_id": {
+      "$oid": "0625955b8c2bcd3e9c8e9812"
+    },
+    "order_id": {
+      "$oid": "6172efce135487938a01ad61"
+    },
+    "session_ids": [
+      {
+        "$oid": "5947c34ffab2e8b0224bd15c"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 13688
+  },
+  {
+    "_id": {
+      "$oid": "f951212515448ec732fc7f50"
+    },
+    "order_id": {
+      "$oid": "b54b25c98990a9cc35dd967f"
+    },
+    "session_ids": [
+      {
+        "$oid": "f0b332c82ae7c23e4bef9b89"
+      },
+      {
+        "$oid": "3e09c6e29e7d2e7de0979035"
+      },
+      {
+        "$oid": "1b3220b09e9fc41070d972de"
+      },
+      {
+        "$oid": "6a1e2e2ae12ea4468aa4ad1c"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 11939
+  },
+  {
+    "_id": {
+      "$oid": "83ee33b0d568ca026a6080b7"
+    },
+    "order_id": {
+      "$oid": "b1031617b86405408190f652"
+    },
+    "session_ids": [
+      {
+        "$oid": "b5fe0328871cb681dcc9440e"
+      },
+      {
+        "$oid": "274eb736fc05c31708e9fc82"
+      },
+      {
+        "$oid": "1e86f0fd6e8445f8b18467b1"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 16749
+  },
+  {
+    "_id": {
+      "$oid": "38aa45918dcf94cb45d65152"
+    },
+    "order_id": {
+      "$oid": "803db7320e77e47cf09c3365"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c5a4e6cdecf1817e25ea9c1"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 14135
+  },
+  {
+    "_id": {
+      "$oid": "95f19a48b8b00f9a931c5136"
+    },
+    "order_id": {
+      "$oid": "a1e26dd65b77f67ed6f6b4c0"
+    },
+    "session_ids": [
+      {
+        "$oid": "9c71c83d7ef50cd561342fc6"
+      },
+      {
+        "$oid": "57352d4d035e599c84ac4da0"
+      },
+      {
+        "$oid": "2c6ab96c75bda6b923aec57f"
+      },
+      "e1bfb2ff3a948a4769e9d6e0"
+    ],
+    "tier": "early_bird",
+    "price_cents": 4872
+  },
+  {
+    "_id": {
+      "$oid": "51fd9a8f3b2f2e470c2f5db7"
+    },
+    "order_id": {
+      "$oid": "748f3c65e48370452cc53fe3"
+    },
+    "session_ids": [
+      {
+        "$oid": "68f35fc7a057227cc1787869"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 23852
+  },
+  {
+    "_id": {
+      "$oid": "e96696c1cfa1696fea3e5a51"
+    },
+    "order_id": {
+      "$oid": "3ff1e5652be167e2ae42f74d"
+    },
+    "session_ids": [
+      {
+        "$oid": "1be3ead8e6175ff900a382c9"
+      },
+      "639fb34e6d8e1620e423b835",
+      {
+        "$oid": "b87d16b065af10a519f4a73e"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 7959
+  },
+  {
+    "_id": {
+      "$oid": "2980b60cf6657fcdce79727e"
+    },
+    "order_id": {
+      "$oid": "0b57f81cb47e8c949cbd457b"
+    },
+    "session_ids": [
+      {
+        "$oid": "da108a5e483c44adefafb886"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 10492
+  },
+  {
+    "_id": {
+      "$oid": "4334d66b7ec2871eb389c41f"
+    },
+    "order_id": {
+      "$oid": "2645133d4fa7f19e8189623e"
+    },
+    "session_ids": [
+      {
+        "$oid": "bff5dccefc672606b018b097"
+      },
+      {
+        "$oid": "cae84b111746d4de974f700b"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 21207
+  },
+  {
+    "_id": {
+      "$oid": "6510ae5333fd56975df30262"
+    },
+    "order_id": {
+      "$oid": "7083e0692b286d6c3a2e825d"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c38fc1ad38bc32a8fd642a1"
+      },
+      {
+        "$oid": "4b2dc1b11932cf5fca466551"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 10840
+  },
+  {
+    "_id": {
+      "$oid": "68eb9004b055c7a4c6b786c8"
+    },
+    "order_id": {
+      "$oid": "6f2e354451bfcf2643d136b3"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c5a4e6cdecf1817e25ea9c1"
+      },
+      {
+        "$oid": "03a434075e9c28971fe28c0b"
+      },
+      {
+        "$oid": "cb6649b740e792dabfd8796d"
+      },
+      "bd5501349b80c730227c30f2"
+    ],
+    "tier": "general",
+    "price_cents": 16631
+  },
+  {
+    "_id": {
+      "$oid": "c632cc4820058d2109e875d7"
+    },
+    "order_id": {
+      "$oid": "ea19205f0d22b073055357d4"
+    },
+    "session_ids": [
+      "42cb6d0d99b6c3ec9c779089"
+    ],
+    "tier": "general",
+    "price_cents": 18980
+  },
+  {
+    "_id": {
+      "$oid": "cb4e04eb0c230b87cdc8030a"
+    },
+    "order_id": {
+      "$oid": "5a36ca2db975e7c48abe48b6"
+    },
+    "session_ids": [
+      {
+        "$oid": "edeb725361ed476b175fe132"
+      },
+      "79a106fd172c16de1a217a86",
+      "848e8816c6a18fa0c76d94d3",
+      {
+        "$oid": "198a4daed1ff66b3af69b98d"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3775
+  },
+  {
+    "_id": {
+      "$oid": "43ee4a78aec559184f1071d4"
+    },
+    "order_id": {
+      "$oid": "40a9e2afe6a71ed9063b2398"
+    },
+    "session_ids": [
+      {
+        "$oid": "e74d79aab31a87e40dfda549"
+      },
+      {
+        "$oid": "51b9705ff4c460583e2fd173"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 10500
+  },
+  {
+    "_id": {
+      "$oid": "7b5733513afaf1c0d2f38758"
+    },
+    "order_id": {
+      "$oid": "869dba637a10f82f897e5e98"
+    },
+    "session_ids": [
+      {
+        "$oid": "9d97eb1db679de4e0a015906"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 19733
+  },
+  {
+    "_id": {
+      "$oid": "e3104dc6f1362c505ce56a7e"
+    },
+    "order_id": {
+      "$oid": "60380d2e51e8479213569221"
+    },
+    "session_ids": [
+      "ccf88e131f3fd71d31cf9fd1",
+      {
+        "$oid": "52f91a120e6e128c09bbaff3"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 11279
+  },
+  {
+    "_id": {
+      "$oid": "7b004bb23b40e5fb0e785f74"
+    },
+    "order_id": {
+      "$oid": "5800902f31d9bd6c2350c59a"
+    },
+    "session_ids": [
+      "e59aeaca71b67df03b24c451"
+    ],
+    "tier": "general",
+    "price_cents": 13752
+  },
+  {
+    "_id": {
+      "$oid": "655a0df0bcbd339edb674d1a"
+    },
+    "order_id": {
+      "$oid": "1e093ff58cc1d10af83817d9"
+    },
+    "session_ids": [
+      {
+        "$oid": "059c85c73454944dc4b67be2"
+      },
+      {
+        "$oid": "6d6e1901d3c25bf8ce010ebd"
+      },
+      {
+        "$oid": "7d4b78247bc1ae69dd5e9ce4"
+      },
+      {
+        "$oid": "fba5bb6119421a4a0839ca8d"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3067
+  },
+  {
+    "_id": {
+      "$oid": "951e51d36450a90277198423"
+    },
+    "order_id": {
+      "$oid": "77a2578c1220a75f08304630"
+    },
+    "session_ids": [
+      {
+        "$oid": "ba3c5f1c3b0d6728f404e63f"
+      },
+      {
+        "$oid": "46c35b95425ec4866e6bde38"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24031
+  },
+  {
+    "_id": {
+      "$oid": "06ab68b9c0e2886f2780f139"
+    },
+    "order_id": {
+      "$oid": "bd45bb2d10399ddf838e0108"
+    },
+    "session_ids": [
+      "31f17ea9ce4f767f210c817d",
+      {
+        "$oid": "5290b056eb774433565a4f98"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 7763
+  },
+  {
+    "_id": {
+      "$oid": "d5225fb96b97fbe675b6f1cf"
+    },
+    "order_id": {
+      "$oid": "72bbd29a4b8613ef517bc6c9"
+    },
+    "session_ids": [
+      {
+        "$oid": "5081b6d3f3b59f47de1074e6"
+      },
+      {
+        "$oid": "6e58a000671d6e272ccd3e43"
+      },
+      {
+        "$oid": "88330e151f5fff5354f6637e"
+      },
+      {
+        "$oid": "f368132db713c7d7f0930443"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 24052
+  },
+  {
+    "_id": {
+      "$oid": "0a3936de8b0c700d72e47a42"
+    },
+    "order_id": {
+      "$oid": "782bd5578e34ad5d77f7142f"
+    },
+    "session_ids": [
+      "91f9fc555ef39020f8593708",
+      {
+        "$oid": "a04316cf8bc74a9d6b704fda"
+      },
+      "96d59bf65c8f1947758e22e1",
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3072
+  },
+  {
+    "_id": {
+      "$oid": "f61578f2aff4e54dc3f63513"
+    },
+    "order_id": {
+      "$oid": "94d1e4dd32f7db98de5b1488"
+    },
+    "session_ids": [
+      {
+        "$oid": "fade1ded1b1e1a6e57ce6d48"
+      },
+      {
+        "$oid": "e46684ebc613a4edd7322674"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24041
+  },
+  {
+    "_id": {
+      "$oid": "a739dd9c131fa8ca340dffcf"
+    },
+    "order_id": {
+      "$oid": "20de58cea86e33a363c75b36"
+    },
+    "session_ids": [
+      {
+        "$oid": "b6d7ffdc9270760c12e732cd"
+      },
+      {
+        "$oid": "211975ba7e92c84aba314ab5"
+      },
+      {
+        "$oid": "947125206e1bfb4ddd8b7891"
+      },
+      {
+        "$oid": "71dd4e052249b7f22f5ee105"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24393
+  },
+  {
+    "_id": {
+      "$oid": "fc4f9b2b5585c3ec19754423"
+    },
+    "order_id": {
+      "$oid": "a5ec5eef8196d9fd4f12e25b"
+    },
+    "session_ids": [
+      {
+        "$oid": "511cb70272c212743e954862"
+      },
+      {
+        "$oid": "7fb41beb0030896b550a4c88"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 5428
+  },
+  {
+    "_id": {
+      "$oid": "fa74542046c9bf51f224a5dc"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "2134287dc78061a72a50e104"
+      },
+      {
+        "$oid": "fbd58cc9b9bd70e0303d2ba6"
+      },
+      {
+        "$oid": "d3060a5d69b3f2ab255f4da8"
+      },
+      {
+        "$oid": "e59aeaca71b67df03b24c451"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 22370
+  },
+  {
+    "_id": {
+      "$oid": "2f286072367711ab6edb531f"
+    },
+    "order_id": {
+      "$oid": "0273e14255bc53c87cfb65b3"
+    },
+    "session_ids": [
+      {
+        "$oid": "9e2f8600ca72d99b33cdfd79"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 20436
+  },
+  {
+    "_id": {
+      "$oid": "7d69597a66ec48a9f871777d"
+    },
+    "order_id": {
+      "$oid": "9f911a2742cf2c6dd41f75f8"
+    },
+    "session_ids": [
+      {
+        "$oid": "c61bba2ce771f4d303ae05dc"
+      },
+      {
+        "$oid": "eb08c6c44dbee180642f2a04"
+      },
+      {
+        "$oid": "b4830a8993eb05496cefa92e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17317
+  },
+  {
+    "_id": {
+      "$oid": "6207d039e9298017662f8943"
+    },
+    "order_id": {
+      "$oid": "f5c1c39c81011d3b2c18ab98"
+    },
+    "session_ids": [
+      {
+        "$oid": "05491a294a54eadab1932980"
+      },
+      {
+        "$oid": "0f6281e513687c1521105c50"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 13067
+  },
+  {
+    "_id": {
+      "$oid": "a1dafa8e2f16e6d5b58f74df"
+    },
+    "order_id": {
+      "$oid": "803c99ec0bb773d17ff9c53b"
+    },
+    "session_ids": [
+      {
+        "$oid": "8d2f3acf047c13dc921b608a"
+      },
+      {
+        "$oid": "4825c665e78fd5af88e55336"
+      },
+      {
+        "$oid": "3ec22e976e1542fa80760a1a"
+      },
+      {
+        "$oid": "251eed2278d77507a44b2642"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 24272
+  },
+  {
+    "_id": {
+      "$oid": "89e7f813cfa93c13c69ac5f8"
+    },
+    "order_id": {
+      "$oid": "42a59b3ccf264eb68a4c7180"
+    },
+    "session_ids": [
+      {
+        "$oid": "e7ec4f3a3dbb1a19fac9b33c"
+      },
+      {
+        "$oid": "6b31276c87af6b91be4cc783"
+      },
+      {
+        "$oid": "b7214a34fac84b854823bdf3"
+      },
+      {
+        "$oid": "cc6ddf241164c32e62056c41"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 8462
+  },
+  {
+    "_id": {
+      "$oid": "035d5c03c9d1a5ab71a75437"
+    },
+    "order_id": {
+      "$oid": "a821f673b66100880ef59f4a"
+    },
+    "session_ids": [
+      "f9d0498e7c7e4d767fbfd2b5",
+      {
+        "$oid": "6d4bee1dcae6880ae9e867fe"
+      },
+      {
+        "$oid": "c26e519690501299d1340916"
+      },
+      "d3727ee51826551b8e1e70a1"
+    ],
+    "tier": "student",
+    "price_cents": 7657
+  },
+  {
+    "_id": {
+      "$oid": "2f57d67c9ac9c21a83bd2757"
+    },
+    "order_id": {
+      "$oid": "70410c5baca2f62732b86e23"
+    },
+    "session_ids": [
+      {
+        "$oid": "f368132db713c7d7f0930443"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 11717
+  },
+  {
+    "_id": {
+      "$oid": "f61061b592c83a74db0ac1a7"
+    },
+    "order_id": {
+      "$oid": "bcc23c7cba70e5b409000070"
+    },
+    "session_ids": [
+      {
+        "$oid": "522050c46f261f929ac2392e"
+      },
+      {
+        "$oid": "1e86833c5bc38edb584f4171"
+      },
+      {
+        "$oid": "eaeb2eed357d56d765482d55"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 5761
+  },
+  {
+    "_id": {
+      "$oid": "5f480238b4abacea5dc2175d"
+    },
+    "order_id": {
+      "$oid": "ec0e72b996d7a4915ebdb19d"
+    },
+    "session_ids": [
+      "764dfaee7ac9fbeb158f707b",
+      {
+        "$oid": "8562c5fd1c68a66f0472096c"
+      },
+      {
+        "$oid": "1fc0fb2373316d3c7299a71c"
+      },
+      {
+        "$oid": "0f1094d2cbaad5450cfb3090"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 21831
+  },
+  {
+    "_id": {
+      "$oid": "23617283872af933de75afc7"
+    },
+    "order_id": {
+      "$oid": "869dba637a10f82f897e5e98"
+    },
+    "session_ids": [
+      {
+        "$oid": "1454a155d89dd6633711a0b9"
+      },
+      {
+        "$oid": "e06511335a330428fb5d129b"
+      },
+      {
+        "$oid": "e7ec4f3a3dbb1a19fac9b33c"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3749
+  },
+  {
+    "_id": {
+      "$oid": "6c6b20473de34f6c26c5082a"
+    },
+    "order_id": {
+      "$oid": "a0a256ed662867f4cc1752fc"
+    },
+    "session_ids": [
+      {
+        "$oid": "237e5f3e4512f9ec9405fd94"
+      },
+      "6790714400b3e980f35623ae",
+      {
+        "$oid": "1d2338d44f63969425de1df3"
+      },
+      {
+        "$oid": "9de256d4377176d5d5a34864"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6326
+  },
+  {
+    "_id": {
+      "$oid": "cf16017685654ee006b76f1b"
+    },
+    "order_id": {
+      "$oid": "f87430bec17f2d8867150ecf"
+    },
+    "session_ids": [
+      {
+        "$oid": "e69e3260fa8ba41626c6b101"
+      },
+      {
+        "$oid": "fbd58cc9b9bd70e0303d2ba6"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 2043
+  },
+  {
+    "_id": {
+      "$oid": "209ce3e4be0efa75d82ee12f"
+    },
+    "order_id": {
+      "$oid": "a7a37ff762963e75fa37898f"
+    },
+    "session_ids": [
+      {
+        "$oid": "df3843257b618ad820d506bf"
+      },
+      {
+        "$oid": "69f0adef47d9673172d7cf71"
+      },
+      {
+        "$oid": "e1bfb2ff3a948a4769e9d6e0"
+      },
+      {
+        "$oid": "7d4b78247bc1ae69dd5e9ce4"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17105
+  },
+  {
+    "_id": {
+      "$oid": "045471a9251be8877e46e073"
+    },
+    "order_id": {
+      "$oid": "1249c0aa48e2fd933e1d88d6"
+    },
+    "session_ids": [
+      {
+        "$oid": "ab1d922d23e4753da0780df7"
+      },
+      {
+        "$oid": "ccc607528939dc6683b1c196"
+      },
+      {
+        "$oid": "0f1094d2cbaad5450cfb3090"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 5377
+  },
+  {
+    "_id": {
+      "$oid": "9f224bed8fbde08c5d668515"
+    },
+    "order_id": {
+      "$oid": "8e0fe01b5ab0bd6acc6d65fe"
+    },
+    "session_ids": [
+      {
+        "$oid": "11bf3865a590c856ce9c7e8a"
+      },
+      {
+        "$oid": "e6f55fa031aac9a8b19c4635"
+      },
+      {
+        "$oid": "fac3be5ac435b21fa538380c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 8448
+  },
+  {
+    "_id": {
+      "$oid": "0a098f26db129d65b98c8f80"
+    },
+    "order_id": {
+      "$oid": "8d106c0764208278c52b3ee7"
+    },
+    "session_ids": [
+      {
+        "$oid": "ba3c5f1c3b0d6728f404e63f"
+      },
+      {
+        "$oid": "947125206e1bfb4ddd8b7891"
+      },
+      {
+        "$oid": "0a3c666ee063e20a070f4432"
+      },
+      {
+        "$oid": "639fb34e6d8e1620e423b835"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 3241
+  },
+  {
+    "_id": {
+      "$oid": "8eb2fb704962c84559f2a95e"
+    },
+    "order_id": {
+      "$oid": "c41add2775f4b64d48c9b302"
+    },
+    "session_ids": [
+      "616fd497bd10672c9592e355",
+      {
+        "$oid": "57352d4d035e599c84ac4da0"
+      },
+      "8167540faa75b38546ab5d33",
+      {
+        "$oid": "7c5de4fa7c629fb6cee68fcc"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 22754
+  },
+  {
+    "_id": {
+      "$oid": "07ffec61117564bb53b792ed"
+    },
+    "order_id": {
+      "$oid": "93aacc4514e23926bea85128"
+    },
+    "session_ids": [
+      {
+        "$oid": "2fc95aa518e5a9163322afdd"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 11133
+  },
+  {
+    "_id": {
+      "$oid": "76c57f3061d416671f9d382d"
+    },
+    "order_id": {
+      "$oid": "1d48ade52b98916418ae2ca8"
+    },
+    "session_ids": [
+      {
+        "$oid": "1142093117fed9f640c42748"
+      },
+      {
+        "$oid": "4cd70675620a70f63ee672d7"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 18494
+  },
+  {
+    "_id": {
+      "$oid": "6823fe6eef84f31b488960ae"
+    },
+    "order_id": {
+      "$oid": "09afd8cd42ba5d3cffc32a8e"
+    },
+    "session_ids": [
+      {
+        "$oid": "ba5b424bc99d657c478d2907"
+      },
+      {
+        "$oid": "f6c0c721c8cdf5e549ba12ca"
+      },
+      "df3843257b618ad820d506bf",
+      "0a3c666ee063e20a070f4432"
+    ],
+    "tier": "early_bird",
+    "price_cents": 5139
+  },
+  {
+    "_id": {
+      "$oid": "3c6136386df47c1dce6f9a0d"
+    },
+    "order_id": {
+      "$oid": "2137a280f8ede758c7a1ca64"
+    },
+    "session_ids": [
+      {
+        "$oid": "496d91d540b0d0cf23cd0573"
+      },
+      {
+        "$oid": "91bd760a0d12965d9b8dce5d"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 9323
+  },
+  {
+    "_id": {
+      "$oid": "dc5fdb10e4c83988903bdd19"
+    },
+    "order_id": {
+      "$oid": "1d48ade52b98916418ae2ca8"
+    },
+    "session_ids": [
+      "274eb736fc05c31708e9fc82"
+    ],
+    "tier": "early_bird",
+    "price_cents": 21823
+  },
+  {
+    "_id": {
+      "$oid": "8e3c13b3743240b76c349167"
+    },
+    "order_id": {
+      "$oid": "ad935be50fbfc95543706476"
+    },
+    "session_ids": [
+      {
+        "$oid": "96d59bf65c8f1947758e22e1"
+      },
+      "2a2bc704c0e0ca1e665c83a8",
+      {
+        "$oid": "519f0b35b91d4f48f18dd1b0"
+      },
+      {
+        "$oid": "fcd205da6d412d77af6d6575"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 4819
+  },
+  {
+    "_id": {
+      "$oid": "67994a38ba77e2bbca29f6d2"
+    },
+    "order_id": {
+      "$oid": "e1ba0f4ed3d164552a3d6c7d"
+    },
+    "session_ids": [
+      {
+        "$oid": "5461a20dea3b24a11639adcb"
+      },
+      {
+        "$oid": "7093c90064c69166d1223833"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 8240
+  },
+  {
+    "_id": {
+      "$oid": "6f90c82b857225c9cd851d34"
+    },
+    "order_id": {
+      "$oid": "cb42c8799134287417aeff68"
+    },
+    "session_ids": [
+      {
+        "$oid": "3fe6d27133ad982fa03d3f3e"
+      },
+      {
+        "$oid": "e59aeaca71b67df03b24c451"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24629
+  },
+  {
+    "_id": {
+      "$oid": "a2fea798baf7b84974b5dfbb"
+    },
+    "order_id": {
+      "$oid": "b7e98af63867cc311a166b74"
+    },
+    "session_ids": [
+      {
+        "$oid": "9ae9ff757761fdc280922e73"
+      },
+      {
+        "$oid": "1052a9188f989ac289a29613"
+      },
+      {
+        "$oid": "970df24430c51d98fe1973a8"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 7564
+  },
+  {
+    "_id": {
+      "$oid": "b958d4800c6e64e8051552b3"
+    },
+    "order_id": {
+      "$oid": "4d2e9ddd20b9fb07f0c3383c"
+    },
+    "session_ids": [
+      "519f0b35b91d4f48f18dd1b0",
+      {
+        "$oid": "ff7339eaad927f1e44913562"
+      },
+      {
+        "$oid": "fc690f96622fd3ac7985fc19"
+      },
+      {
+        "$oid": "f2c324e11178efcfb62149c4"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24042
+  },
+  {
+    "_id": {
+      "$oid": "b92a163dbb5c942b6036ab50"
+    },
+    "order_id": {
+      "$oid": "f017fda3fe8cc6ce818bb6ed"
+    },
+    "session_ids": [
+      {
+        "$oid": "1b65ea87d1f45f083c52ed4b"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 7638
+  },
+  {
+    "_id": {
+      "$oid": "6721085543d45de68c0e8974"
+    },
+    "order_id": {
+      "$oid": "8bb1ae950f5ba11e5fb15365"
+    },
+    "session_ids": [
+      {
+        "$oid": "57352d4d035e599c84ac4da0"
+      },
+      {
+        "$oid": "92ebdfa7f49c63a55e526dc9"
+      },
+      {
+        "$oid": "cd940ffc13ac74505142a51f"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 23324
+  },
+  {
+    "_id": {
+      "$oid": "4d6e7f7904558c6dba928455"
+    },
+    "order_id": {
+      "$oid": "c91ee0ae6a3525ee9401f1e8"
+    },
+    "session_ids": [
+      {
+        "$oid": "97a2f64cac91f716aeb33265"
+      },
+      {
+        "$oid": "96d59bf65c8f1947758e22e1"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 10145
+  },
+  {
+    "_id": {
+      "$oid": "f6179ae1f6c4b41308a4b42b"
+    },
+    "order_id": {
+      "$oid": "00694ff75055886054d12b90"
+    },
+    "session_ids": [
+      {
+        "$oid": "c69bfea1eab31f70af343ebc"
+      },
+      {
+        "$oid": "3d06b1cc2d03b39060d881ba"
+      },
+      {
+        "$oid": "3440480e2b892b8f642f5d0d"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17026
+  },
+  {
+    "_id": {
+      "$oid": "31e64995d4f54100a3b5017d"
+    },
+    "order_id": {
+      "$oid": "46283eed212ace25d08d66de"
+    },
+    "session_ids": [
+      "ddd0981438ad57d7b0ecaa75",
+      {
+        "$oid": "647c45156000f98eedc3c9c0"
+      },
+      {
+        "$oid": "edeb725361ed476b175fe132"
+      },
+      {
+        "$oid": "df940a9dd4800fa0b11b9d4d"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 5084
+  },
+  {
+    "_id": {
+      "$oid": "3db0900bdb29a5d182b97304"
+    },
+    "order_id": {
+      "$oid": "9177f77d7e19c21ba3d5d424"
+    },
+    "session_ids": [
+      {
+        "$oid": "065728f9f190a976822c2bad"
+      },
+      {
+        "$oid": "41efce4293239f816471fd10"
+      },
+      {
+        "$oid": "c3faca90021df3b6d564f3e4"
+      },
+      {
+        "$oid": "2c6ab96c75bda6b923aec57f"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 8980
+  },
+  {
+    "_id": {
+      "$oid": "980a78860535ce80ba7bd42a"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "14cb4cbb94839e7a82d571e6"
+      },
+      {
+        "$oid": "46c35b95425ec4866e6bde38"
+      },
+      {
+        "$oid": "8562c5fd1c68a66f0472096c"
+      },
+      {
+        "$oid": "38cc3737fd9854ba252e47e3"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 4776
+  },
+  {
+    "_id": {
+      "$oid": "176afa4d18e8cbcd52b776bc"
+    },
+    "order_id": {
+      "$oid": "c96d3d0b7db5acc4351ebf2b"
+    },
+    "session_ids": [
+      "fba5bb6119421a4a0839ca8d",
+      {
+        "$oid": "66e42734c39740de12dbbb48"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 17578
+  },
+  {
+    "_id": {
+      "$oid": "0dd61cbc4ac9cc59f21463fd"
+    },
+    "order_id": {
+      "$oid": "1a5443fe84040f2e9c733250"
+    },
+    "session_ids": [
+      {
+        "$oid": "9a4d539f13eb6df31d7efe73"
+      },
+      "9fe1cc9cf906dd8a4f3b4293"
+    ],
+    "tier": "vip",
+    "price_cents": 23238
+  },
+  {
+    "_id": {
+      "$oid": "7ad38a7c76cae740d510425d"
+    },
+    "order_id": {
+      "$oid": "e800fe922d2135d6c3cd937c"
+    },
+    "session_ids": [
+      {
+        "$oid": "bf8a62a1b83ffed837408db6"
+      },
+      {
+        "$oid": "57352d4d035e599c84ac4da0"
+      },
+      {
+        "$oid": "d4cddd79790569f9ea0bbab1"
+      },
+      {
+        "$oid": "38cc3737fd9854ba252e47e3"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 13054
+  },
+  {
+    "_id": {
+      "$oid": "bc1e174de6dbccb50ee96f55"
+    },
+    "order_id": {
+      "$oid": "ddc6ed47eba074467c9b9cdb"
+    },
+    "session_ids": [
+      {
+        "$oid": "e3d3eecbc61c332678226caf"
+      },
+      "97a2f64cac91f716aeb33265"
+    ],
+    "tier": "student",
+    "price_cents": 5194
+  },
+  {
+    "_id": {
+      "$oid": "c79e1a45f08c8faf9d6df184"
+    },
+    "order_id": {
+      "$oid": "c91ee0ae6a3525ee9401f1e8"
+    },
+    "session_ids": [
+      "2c827af9f62d890f2fcbadea",
+      {
+        "$oid": "9e2f8600ca72d99b33cdfd79"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14945
+  },
+  {
+    "_id": {
+      "$oid": "bb3734dbcfab62381545cca8"
+    },
+    "order_id": {
+      "$oid": "8bb1ae950f5ba11e5fb15365"
+    },
+    "session_ids": [
+      {
+        "$oid": "72fd5e19cd6bd0d191910094"
+      },
+      {
+        "$oid": "4b2dc1b11932cf5fca466551"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17812
+  },
+  {
+    "_id": {
+      "$oid": "6d5ee9076ae38e3eea8edc93"
+    },
+    "order_id": {
+      "$oid": "8d106c0764208278c52b3ee7"
+    },
+    "session_ids": [
+      {
+        "$oid": "e46684ebc613a4edd7322674"
+      },
+      {
+        "$oid": "b6ff8b02ee51b6b7cb3166ce"
+      },
+      {
+        "$oid": "fc91a4aead3e9d5c2ef698f1"
+      },
+      {
+        "$oid": "1b65ea87d1f45f083c52ed4b"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 8260
+  },
+  {
+    "_id": {
+      "$oid": "6fb68ebef5a8da16f7a29f31"
+    },
+    "order_id": {
+      "$oid": "dd9cbdff2e54256aa999fe69"
+    },
+    "session_ids": [
+      {
+        "$oid": "91f9fc555ef39020f8593708"
+      },
+      {
+        "$oid": "629e9bc444f16274914aa81b"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 10475
+  },
+  {
+    "_id": {
+      "$oid": "ea828ce09bf97ba0c7efc5ad"
+    },
+    "order_id": {
+      "$oid": "0e6cc4bff967e63d6cf7fbbb"
+    },
+    "session_ids": [
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 18765
+  },
+  {
+    "_id": {
+      "$oid": "b6abc92cf04feb4351360be9"
+    },
+    "order_id": {
+      "$oid": "05c5ae01a985a53edcc0d5e1"
+    },
+    "session_ids": [
+      {
+        "$oid": "c10f644aa67d26fc993ef9da"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 14313
+  },
+  {
+    "_id": {
+      "$oid": "8764d29640ccd36a36fcfcf1"
+    },
+    "order_id": {
+      "$oid": "1d48ade52b98916418ae2ca8"
+    },
+    "session_ids": [
+      {
+        "$oid": "1be3ead8e6175ff900a382c9"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 7744
+  },
+  {
+    "_id": {
+      "$oid": "2287850a11375b9470d02385"
+    },
+    "order_id": {
+      "$oid": "88e1cb404e0c2003ef9a6975"
+    },
+    "session_ids": [
+      {
+        "$oid": "3349f2f060c250ac9d400aa7"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 15703
+  },
+  {
+    "_id": {
+      "$oid": "ffef9acb8fb17c74fdc91091"
+    },
+    "order_id": {
+      "$oid": "cb42c8799134287417aeff68"
+    },
+    "session_ids": [
+      {
+        "$oid": "722858cc8328a3703df89f0d"
+      },
+      "b6dc88d8797342b85ccdebdd"
+    ],
+    "tier": "vip",
+    "price_cents": 5110
+  },
+  {
+    "_id": {
+      "$oid": "c32d2ff8103c220249aeb97f"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "724b7e0636d140b828fe12ff"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 23812
+  },
+  {
+    "_id": {
+      "$oid": "635375265e87ef8516c877f7"
+    },
+    "order_id": {
+      "$oid": "69e221ba75388c078c8cf3c3"
+    },
+    "session_ids": [
+      {
+        "$oid": "8248916c3aa9da3621f4a583"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 11449
+  },
+  {
+    "_id": {
+      "$oid": "de8ca07c9067cb49deb48a10"
+    },
+    "order_id": {
+      "$oid": "6d5f551bb5fdac21e88b4b2f"
+    },
+    "session_ids": [
+      "da108a5e483c44adefafb886"
+    ],
+    "tier": "general",
+    "price_cents": 16372
+  },
+  {
+    "_id": {
+      "$oid": "e7e67b0a80a1a23752d27348"
+    },
+    "order_id": {
+      "$oid": "e32c8b542580891478a6f2d7"
+    },
+    "session_ids": [
+      {
+        "$oid": "647c45156000f98eedc3c9c0"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17502
+  },
+  {
+    "_id": {
+      "$oid": "6f514a4e29984d0119a3296e"
+    },
+    "order_id": {
+      "$oid": "1249c0aa48e2fd933e1d88d6"
+    },
+    "session_ids": [
+      {
+        "$oid": "cb90216f85a774a1e6740f6d"
+      },
+      {
+        "$oid": "2a6b895ce6f26a844c3f4fc2"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3135
+  },
+  {
+    "_id": {
+      "$oid": "86f15d40c5894123e4e6a759"
+    },
+    "order_id": {
+      "$oid": "cb841a4f9aa343b062d183b4"
+    },
+    "session_ids": [
+      {
+        "$oid": "251eed2278d77507a44b2642"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 4318
+  },
+  {
+    "_id": {
+      "$oid": "c71594b6828e4a457f558424"
+    },
+    "order_id": {
+      "$oid": "6d548f692d96a1c309121ca2"
+    },
+    "session_ids": [
+      {
+        "$oid": "b6dc88d8797342b85ccdebdd"
+      },
+      {
+        "$oid": "e3a385436b525884bd712150"
+      },
+      {
+        "$oid": "598b80f546ba799936c61554"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 20676
+  },
+  {
+    "_id": {
+      "$oid": "b71313eb59eea9147100724a"
+    },
+    "order_id": {
+      "$oid": "3e54aade724838c5592b0a3a"
+    },
+    "session_ids": [
+      {
+        "$oid": "4cd70675620a70f63ee672d7"
+      },
+      {
+        "$oid": "aeeabb42041f692c3bd4fdaf"
+      },
+      {
+        "$oid": "f3348a5293e49192a78c0419"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17005
+  },
+  {
+    "_id": {
+      "$oid": "05d0d4eeb22dc95accabac3f"
+    },
+    "order_id": {
+      "$oid": "ec0e72b996d7a4915ebdb19d"
+    },
+    "session_ids": [
+      {
+        "$oid": "1865740c6d7ad3ef95c2ede4"
+      },
+      {
+        "$oid": "1be3ead8e6175ff900a382c9"
+      },
+      "9fed947d04e9faa81fc8c48d"
+    ],
+    "tier": "student",
+    "price_cents": 14578
+  },
+  {
+    "_id": {
+      "$oid": "613487f7013777e7059e1f19"
+    },
+    "order_id": {
+      "$oid": "5452375c679a41ddf9c59e1b"
+    },
+    "session_ids": [
+      {
+        "$oid": "a04316cf8bc74a9d6b704fda"
+      },
+      {
+        "$oid": "da108a5e483c44adefafb886"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 21063
+  },
+  {
+    "_id": {
+      "$oid": "b9618c4f9c845d2cd93f5c90"
+    },
+    "order_id": {
+      "$oid": "b5cf3777c0a35a91eb55bd21"
+    },
+    "session_ids": [
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      },
+      {
+        "$oid": "211975ba7e92c84aba314ab5"
+      },
+      {
+        "$oid": "e6f55fa031aac9a8b19c4635"
+      },
+      {
+        "$oid": "78432784c18cdadc0304c12f"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 20445
+  },
+  {
+    "_id": {
+      "$oid": "dd0fa1230223eeaea36385c4"
+    },
+    "order_id": {
+      "$oid": "97588f72d90db7f530baa765"
+    },
+    "session_ids": [
+      "c6dd4acb843b9b3c81558cf1",
+      "96c5094e03e96b2953c30bb4",
+      {
+        "$oid": "ac9b110ae8edaef7e98c5862"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 5946
+  },
+  {
+    "_id": {
+      "$oid": "6a71936a888ae58d6cf31333"
+    },
+    "order_id": {
+      "$oid": "fd60cf7d38084e79ba083423"
+    },
+    "session_ids": [
+      "6624fae1e97395ec9ec27b21",
+      {
+        "$oid": "2fc95aa518e5a9163322afdd"
+      },
+      {
+        "$oid": "8c934cbd9b7987a91c6b87cc"
+      },
+      "7e4bd5986a00069687ae8a3c"
+    ],
+    "tier": "vip",
+    "price_cents": 4304
+  },
+  {
+    "_id": {
+      "$oid": "2a171e4c98f61091c8a557ed"
+    },
+    "order_id": {
+      "$oid": "9b8327993db0d61b217f7daf"
+    },
+    "session_ids": [
+      {
+        "$oid": "85a3d9d5838f4e97aa865f10"
+      },
+      {
+        "$oid": "7d6ef08335b7b29a666d63ab"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 13819
+  },
+  {
+    "_id": {
+      "$oid": "f5bd4bc8df633ce0f55877d5"
+    },
+    "order_id": {
+      "$oid": "b5cf3777c0a35a91eb55bd21"
+    },
+    "session_ids": [
+      {
+        "$oid": "1aef68ff62488a9fefb7b4e1"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6041
+  },
+  {
+    "_id": {
+      "$oid": "1462cd861e722071c6b9b2b1"
+    },
+    "order_id": {
+      "$oid": "126c6bf08f5f12bed04b6a92"
+    },
+    "session_ids": [
+      {
+        "$oid": "dc0fd1cb434287c54f1718b5"
+      },
+      {
+        "$oid": "e1bfb2ff3a948a4769e9d6e0"
+      },
+      {
+        "$oid": "3440480e2b892b8f642f5d0d"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16847
+  },
+  {
+    "_id": {
+      "$oid": "b172ac5a17ba7b6d03fd6f77"
+    },
+    "order_id": {
+      "$oid": "c87a5c490981d246383a4388"
+    },
+    "session_ids": [
+      {
+        "$oid": "7db4ded23bc17b493a0d63a5"
+      },
+      {
+        "$oid": "483e4a755af8f215e158a402"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 16615
+  },
+  {
+    "_id": {
+      "$oid": "d9921507916b9de9c7aa148f"
+    },
+    "order_id": {
+      "$oid": "4a5bb01e1a7391ebf9c21714"
+    },
+    "session_ids": [
+      {
+        "$oid": "900aaf6e6c3d63bcbf296dce"
+      },
+      {
+        "$oid": "b4138114ec16bdd200798ac7"
+      },
+      {
+        "$oid": "858384250a112eb6cf28fa6c"
+      },
+      {
+        "$oid": "f429ee294a9240ce66405eba"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 4397
+  },
+  {
+    "_id": {
+      "$oid": "19cf7fc1de6afd23b74e7e9d"
+    },
+    "order_id": {
+      "$oid": "fd60cf7d38084e79ba083423"
+    },
+    "session_ids": [
+      {
+        "$oid": "3ba28334526d38e3aa745f8b"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 20516
+  },
+  {
+    "_id": {
+      "$oid": "00fc1f836636845fd5159520"
+    },
+    "order_id": {
+      "$oid": "0e6cc4bff967e63d6cf7fbbb"
+    },
+    "session_ids": [
+      {
+        "$oid": "29599ece9cb562a7b83fd5aa"
+      },
+      "198a4daed1ff66b3af69b98d",
+      {
+        "$oid": "a04316cf8bc74a9d6b704fda"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 3254
+  },
+  {
+    "_id": {
+      "$oid": "47a55dc164f458d85e528564"
+    },
+    "order_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "session_ids": [
+      {
+        "$oid": "def69bc3c5e07d1834db16a0"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 23457
+  },
+  {
+    "_id": {
+      "$oid": "29208601b7927a768a13b7ce"
+    },
+    "order_id": {
+      "$oid": "ddc6ed47eba074467c9b9cdb"
+    },
+    "session_ids": [
+      {
+        "$oid": "0fbfd485f4f63e27975a241e"
+      },
+      "fb91cf614abe54215b3d6a6e",
+      {
+        "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 3280
+  },
+  {
+    "_id": {
+      "$oid": "f037ac153d58000ea72d2a45"
+    },
+    "order_id": {
+      "$oid": "8907cc29fa2c06b768c1b3bc"
+    },
+    "session_ids": [
+      {
+        "$oid": "6e29245e390045d22752e44e"
+      },
+      {
+        "$oid": "f0b332c82ae7c23e4bef9b89"
+      },
+      {
+        "$oid": "479cd8def1586b19c6ec7f27"
+      },
+      "7fb41beb0030896b550a4c88"
+    ],
+    "tier": "vip",
+    "price_cents": 20975
+  },
+  {
+    "_id": {
+      "$oid": "0125ef1827ab6ad2c33f634a"
+    },
+    "order_id": {
+      "$oid": "857ae17d0966bbfae4d4b7ed"
+    },
+    "session_ids": [
+      {
+        "$oid": "8b973811d27101910d811acd"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 24129
+  },
+  {
+    "_id": {
+      "$oid": "1493d054cfb043dd62d5940f"
+    },
+    "order_id": {
+      "$oid": "b54b25c98990a9cc35dd967f"
+    },
+    "session_ids": [
+      {
+        "$oid": "e1d09bfe122fc47d4a3b80c3"
+      },
+      {
+        "$oid": "eee5643fdf26f01a4fc7ed53"
+      },
+      {
+        "$oid": "9e6cc43185249fa11b8bef95"
+      },
+      {
+        "$oid": "dc0fd1cb434287c54f1718b5"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 24489
+  },
+  {
+    "_id": {
+      "$oid": "8c1a7f342ce129848323e724"
+    },
+    "order_id": {
+      "$oid": "f24ffc46716af0c68a9ef80f"
+    },
+    "session_ids": [
+      {
+        "$oid": "fc690f96622fd3ac7985fc19"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 5969
+  },
+  {
+    "_id": {
+      "$oid": "ee263a396c2622e5126af9ac"
+    },
+    "order_id": {
+      "$oid": "e6c4c62f59b72a8b658d0059"
+    },
+    "session_ids": [
+      {
+        "$oid": "629e9bc444f16274914aa81b"
+      },
+      {
+        "$oid": "67643bc8ed46bfdb89b987f2"
+      },
+      {
+        "$oid": "e69e3260fa8ba41626c6b101"
+      },
+      "a25fe06fc8c5352e0746396a"
+    ],
+    "tier": "vip",
+    "price_cents": 22086
+  },
+  {
+    "_id": {
+      "$oid": "848a964f5db119b8e77f39fd"
+    },
+    "order_id": {
+      "$oid": "759f8dcd89c1668369e7eaf4"
+    },
+    "session_ids": [
+      {
+        "$oid": "6624fae1e97395ec9ec27b21"
+      },
+      {
+        "$oid": "8c5a4e6cdecf1817e25ea9c1"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 21936
+  },
+  {
+    "_id": {
+      "$oid": "ab0012b034116133658f5d1d"
+    },
+    "order_id": {
+      "$oid": "71de8d61a511199ded9b5949"
+    },
+    "session_ids": [
+      {
+        "$oid": "b1e2691f7ba85c78241cb7b5"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6514
+  },
+  {
+    "_id": {
+      "$oid": "5506929ab61041e1941cfc1e"
+    },
+    "order_id": {
+      "$oid": "6c0c949a237eb32c9560fee8"
+    },
+    "session_ids": [
+      {
+        "$oid": "cbd6d131da47af55926df114"
+      },
+      {
+        "$oid": "8fa39285ca163d7db413b9dc"
+      },
+      {
+        "$oid": "1052a9188f989ac289a29613"
+      },
+      {
+        "$oid": "c764888a51e286c6dca84725"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 9600
+  },
+  {
+    "_id": {
+      "$oid": "cc964c3469fd851aa42e4779"
+    },
+    "order_id": {
+      "$oid": "dca8bed5370aec3f0a081ad6"
+    },
+    "session_ids": [
+      {
+        "$oid": "3d06b1cc2d03b39060d881ba"
+      },
+      {
+        "$oid": "928a7048278a09ba493c5cad"
+      },
+      "91bd760a0d12965d9b8dce5d",
+      {
+        "$oid": "37deb96f75c0b31d898ac5fe"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 14302
+  },
+  {
+    "_id": {
+      "$oid": "12493f0eaf3f11ed7d082f1f"
+    },
+    "order_id": {
+      "$oid": "7ae20078b1e246b6e81f4aa6"
+    },
+    "session_ids": [
+      {
+        "$oid": "639fb34e6d8e1620e423b835"
+      },
+      {
+        "$oid": "d4cddd79790569f9ea0bbab1"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 17350
+  },
+  {
+    "_id": {
+      "$oid": "90fb91fbea801d2f1147fdd1"
+    },
+    "order_id": {
+      "$oid": "a26c2944f185dac6b3c9186e"
+    },
+    "session_ids": [
+      {
+        "$oid": "b94a19f5179453cdec5d7c51"
+      },
+      {
+        "$oid": "eee5643fdf26f01a4fc7ed53"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 21578
+  },
+  {
+    "_id": {
+      "$oid": "55046bae42d06a70a4fefbdb"
+    },
+    "order_id": {
+      "$oid": "e32c8b542580891478a6f2d7"
+    },
+    "session_ids": [
+      "295e5900800942dcf40f97a0"
+    ],
+    "tier": "student",
+    "price_cents": 6292
+  },
+  {
+    "_id": {
+      "$oid": "5ad1dda2e15e8b054c914f2f"
+    },
+    "order_id": {
+      "$oid": "8bb1ae950f5ba11e5fb15365"
+    },
+    "session_ids": [
+      {
+        "$oid": "cc6ddf241164c32e62056c41"
+      },
+      {
+        "$oid": "43bf96ccc5d4999df0707738"
+      },
+      {
+        "$oid": "6bb2348a651eb8f930ff9f29"
+      },
+      "c4c8853e65a0633f6d31103c"
+    ],
+    "tier": "early_bird",
+    "price_cents": 7095
+  },
+  {
+    "_id": {
+      "$oid": "9ea5f28236bdddbd22dd1ab3"
+    },
+    "order_id": {
+      "$oid": "1a5443fe84040f2e9c733250"
+    },
+    "session_ids": [
+      {
+        "$oid": "f5345a60d3ddd4d37f82ef99"
+      },
+      {
+        "$oid": "f6aadc7d07730eac708bec1a"
+      },
+      {
+        "$oid": "7eac9487dbff91a3fd78b2ef"
+      },
+      {
+        "$oid": "eeb0f406acde9ab603f9f90e"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 17102
+  },
+  {
+    "_id": {
+      "$oid": "bdd9ff7adacf3f4aec54194a"
+    },
+    "order_id": {
+      "$oid": "6c5b1d78a13dfc88e5112102"
+    },
+    "session_ids": [
+      {
+        "$oid": "da108a5e483c44adefafb886"
+      },
+      {
+        "$oid": "e1d09bfe122fc47d4a3b80c3"
+      },
+      {
+        "$oid": "212f7b816a328b201585197c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 13536
+  },
+  {
+    "_id": {
+      "$oid": "685deeaaf648724605fa2464"
+    },
+    "order_id": {
+      "$oid": "ec0e72b996d7a4915ebdb19d"
+    },
+    "session_ids": [
+      {
+        "$oid": "da108a5e483c44adefafb886"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 16703
+  },
+  {
+    "_id": {
+      "$oid": "0fbab96aec1d41d04ddac16c"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "ed0fba82f021c76cc4a3bb69"
+      },
+      {
+        "$oid": "198a4daed1ff66b3af69b98d"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 10787
+  },
+  {
+    "_id": {
+      "$oid": "29580375359cc01eb6017090"
+    },
+    "order_id": {
+      "$oid": "d07649a575c4c022724a437b"
+    },
+    "session_ids": [
+      {
+        "$oid": "8aec2a6f88f35794bca3ef38"
+      },
+      {
+        "$oid": "cbd6d131da47af55926df114"
+      },
+      {
+        "$oid": "9ae9ff757761fdc280922e73"
+      },
+      {
+        "$oid": "6b31276c87af6b91be4cc783"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 20523
+  },
+  {
+    "_id": {
+      "$oid": "59c8814de9b2b908d0dc25a5"
+    },
+    "order_id": {
+      "$oid": "ee63bf070dc6bb104883af79"
+    },
+    "session_ids": [
+      {
+        "$oid": "8a9993e4fe01f7a52885c96a"
+      },
+      {
+        "$oid": "f5345a60d3ddd4d37f82ef99"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 13123
+  },
+  {
+    "_id": {
+      "$oid": "44d579f64d65a92397c2c877"
+    },
+    "order_id": {
+      "$oid": "e800fe922d2135d6c3cd937c"
+    },
+    "session_ids": [
+      {
+        "$oid": "274eb736fc05c31708e9fc82"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 1798
+  },
+  {
+    "_id": {
+      "$oid": "ba3554fb024d8728d059955b"
+    },
+    "order_id": {
+      "$oid": "8fadc286ecd6cbfb9a67fedb"
+    },
+    "session_ids": [
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      },
+      {
+        "$oid": "a1444368814ab9add71a502b"
+      },
+      {
+        "$oid": "764dfaee7ac9fbeb158f707b"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 12930
+  },
+  {
+    "_id": {
+      "$oid": "078d0de7f422cbb4090c6a86"
+    },
+    "order_id": {
+      "$oid": "d07649a575c4c022724a437b"
+    },
+    "session_ids": [
+      {
+        "$oid": "81c5a2bc51aa5501c1730174"
+      },
+      "1454a155d89dd6633711a0b9",
+      {
+        "$oid": "6591e885a01d99baa8b641c8"
+      },
+      {
+        "$oid": "cd3ed01db1e3852a15b104e7"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 7217
+  },
+  {
+    "_id": {
+      "$oid": "f052eaa70554c226bbf4135a"
+    },
+    "order_id": {
+      "$oid": "caec1b423293a2f4a3b713d0"
+    },
+    "session_ids": [
+      {
+        "$oid": "def69bc3c5e07d1834db16a0"
+      },
+      {
+        "$oid": "cab0d7d4f2b9d6f3fe2e9186"
+      },
+      {
+        "$oid": "4cbb308bf35c9652ff6e58df"
+      },
+      "72fd5e19cd6bd0d191910094"
+    ],
+    "tier": "vip",
+    "price_cents": 16556
+  },
+  {
+    "_id": {
+      "$oid": "7d3016b7a365d1db46f764c9"
+    },
+    "order_id": {
+      "$oid": "7c5206a2ce37256fe0501353"
+    },
+    "session_ids": [
+      {
+        "$oid": "c5119dc118321cca734d0dcd"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 23075
+  },
+  {
+    "_id": {
+      "$oid": "19d08c4d07fc68ec6083d864"
+    },
+    "order_id": {
+      "$oid": "71de8d61a511199ded9b5949"
+    },
+    "session_ids": [
+      {
+        "$oid": "0016f05595d15abca87ea7ee"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 13837
+  },
+  {
+    "_id": {
+      "$oid": "5b016af67fc2c478ac72189b"
+    },
+    "order_id": {
+      "$oid": "d4bf30f0a842f3e3b1e87b6a"
+    },
+    "session_ids": [
+      {
+        "$oid": "c566ad4c067a035dd86a2cf8"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 5740
+  },
+  {
+    "_id": {
+      "$oid": "51f8a0b25aaff652dd02bf96"
+    },
+    "order_id": {
+      "$oid": "4c8643f4d16d73b008eb66d1"
+    },
+    "session_ids": [
+      {
+        "$oid": "f45514ae93bd5161b350ceff"
+      },
+      {
+        "$oid": "91bd760a0d12965d9b8dce5d"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 20652
+  },
+  {
+    "_id": {
+      "$oid": "cfd7129e376d73d43bb95d67"
+    },
+    "order_id": {
+      "$oid": "71de8d61a511199ded9b5949"
+    },
+    "session_ids": [
+      {
+        "$oid": "b1e2691f7ba85c78241cb7b5"
+      },
+      {
+        "$oid": "e8a52a2f0a437ad3d7a568fd"
+      },
+      {
+        "$oid": "7a5bfd4f8aa239b771c79a63"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 2467
+  },
+  {
+    "_id": {
+      "$oid": "29b71eda31dc9dbbddffbf28"
+    },
+    "order_id": {
+      "$oid": "33cf3a6f736719c675a4a7b2"
+    },
+    "session_ids": [
+      {
+        "$oid": "c3f95ff0560a6ca57588c558"
+      },
+      {
+        "$oid": "17b9c3a217561c8076c01534"
+      },
+      {
+        "$oid": "ddd0981438ad57d7b0ecaa75"
+      },
+      {
+        "$oid": "059c85c73454944dc4b67be2"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 23299
+  },
+  {
+    "_id": {
+      "$oid": "2143311b66e6da7f13f429ef"
+    },
+    "order_id": {
+      "$oid": "5f43c8f771c0990d7f443700"
+    },
+    "session_ids": [
+      {
+        "$oid": "978767fe4fc4647e7c21bc4d"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 9086
+  },
+  {
+    "_id": {
+      "$oid": "715638fb51f890c5ee7dfdce"
+    },
+    "order_id": {
+      "$oid": "7083e0692b286d6c3a2e825d"
+    },
+    "session_ids": [
+      {
+        "$oid": "ce602054782e8b29d44fd71a"
+      },
+      {
+        "$oid": "d8e38d99ce884d1f70d6efc5"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 7201
+  },
+  {
+    "_id": {
+      "$oid": "9fe668badd1979e4284b5362"
+    },
+    "order_id": {
+      "$oid": "c87a5c490981d246383a4388"
+    },
+    "session_ids": [
+      {
+        "$oid": "64fc8af8a959b7603fc2ef9d"
+      },
+      {
+        "$oid": "69f0adef47d9673172d7cf71"
+      },
+      {
+        "$oid": "2c608526544416bf644170af"
+      },
+      {
+        "$oid": "8dc930f518860e13fa32c0ea"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3529
+  },
+  {
+    "_id": {
+      "$oid": "4fb7a59ca6b51f4072274e1d"
+    },
+    "order_id": {
+      "$oid": "8917a984b62fc7757f85ce50"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c5a4e6cdecf1817e25ea9c1"
+      },
+      {
+        "$oid": "7160c56c675875e373d44b21"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 15968
+  },
+  {
+    "_id": {
+      "$oid": "90086bc3e292d35f30c4459b"
+    },
+    "order_id": {
+      "$oid": "c2040a7e4945ebe5d4a340fc"
+    },
+    "session_ids": [
+      {
+        "$oid": "295e5900800942dcf40f97a0"
+      },
+      {
+        "$oid": "98b7def2fe08eb1c357c0551"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 12023
+  },
+  {
+    "_id": {
+      "$oid": "e9ab8f1b75b0dfb238101373"
+    },
+    "order_id": {
+      "$oid": "dd9cbdff2e54256aa999fe69"
+    },
+    "session_ids": [
+      {
+        "$oid": "eb08c6c44dbee180642f2a04"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 22386
+  },
+  {
+    "_id": {
+      "$oid": "4039e3929cb3748eb0cb2133"
+    },
+    "order_id": {
+      "$oid": "6d548f692d96a1c309121ca2"
+    },
+    "session_ids": [
+      {
+        "$oid": "9fed947d04e9faa81fc8c48d"
+      },
+      {
+        "$oid": "c2a665b25cf9b8873d4687d7"
+      },
+      {
+        "$oid": "3440480e2b892b8f642f5d0d"
+      },
+      {
+        "$oid": "1923173b7decdca0c75241f1"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17592
+  },
+  {
+    "_id": {
+      "$oid": "3bf90070aa0cc9ad9e263d49"
+    },
+    "order_id": {
+      "$oid": "eae643935af1358132ad0f17"
+    },
+    "session_ids": [
+      "76d7d1755ab4a8d458432cb5",
+      {
+        "$oid": "ba5b424bc99d657c478d2907"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 6811
+  },
+  {
+    "_id": {
+      "$oid": "dec01e6f85ab57d0a6b44d87"
+    },
+    "order_id": {
+      "$oid": "6389ca8c7673cc66dc8b3381"
+    },
+    "session_ids": [
+      {
+        "$oid": "f6c0c721c8cdf5e549ba12ca"
+      },
+      {
+        "$oid": "47f024c562d7b1e05704998e"
+      },
+      {
+        "$oid": "3ec22e976e1542fa80760a1a"
+      },
+      {
+        "$oid": "c2a665b25cf9b8873d4687d7"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 20574
+  },
+  {
+    "_id": {
+      "$oid": "f6ca340656b90da17192b7f5"
+    },
+    "order_id": {
+      "$oid": "135401ce3003ed16ddc11d71"
+    },
+    "session_ids": [
+      {
+        "$oid": "be6f827caaa10042deaf60fe"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 2589
+  },
+  {
+    "_id": {
+      "$oid": "7fbd5ccff2e8fb235fb8aee4"
+    },
+    "order_id": {
+      "$oid": "8ff93968f5d198819949411b"
+    },
+    "session_ids": [
+      {
+        "$oid": "1908ac75020f3609fa7f6908"
+      },
+      {
+        "$oid": "9a4d539f13eb6df31d7efe73"
+      },
+      {
+        "$oid": "7ee8d5907ccfce734b3a79e6"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 14870
+  },
+  {
+    "_id": {
+      "$oid": "66c87b91ccb8ec8bf24a4fdd"
+    },
+    "order_id": {
+      "$oid": "07d75692422f9f67988f51d9"
+    },
+    "session_ids": [
+      {
+        "$oid": "7020b39953ed75bc5dafdf4f"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 7572
+  },
+  {
+    "_id": {
+      "$oid": "5139afaea8c7dfba63af2ef5"
+    },
+    "order_id": {
+      "$oid": "ebf6af708813dbb9fa1738a3"
+    },
+    "session_ids": [
+      {
+        "$oid": "7c5de4fa7c629fb6cee68fcc"
+      },
+      {
+        "$oid": "3fe6d27133ad982fa03d3f3e"
+      },
+      {
+        "$oid": "133e6925119fd65134fa0676"
+      },
+      {
+        "$oid": "6cbc38fb68623eae68cc3a1f"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 7730
+  },
+  {
+    "_id": {
+      "$oid": "725b18d537111d35d2c50392"
+    },
+    "order_id": {
+      "$oid": "587b7967deb8fed8787da720"
+    },
+    "session_ids": [
+      "4311f3c1ed2c890d382411f5",
+      {
+        "$oid": "251eed2278d77507a44b2642"
+      },
+      {
+        "$oid": "e3d3eecbc61c332678226caf"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 13181
+  },
+  {
+    "_id": {
+      "$oid": "75a1549eac6456e663c9068f"
+    },
+    "order_id": {
+      "$oid": "bb037f4c458ddf32d1eb445c"
+    },
+    "session_ids": [
+      {
+        "$oid": "b4830a8993eb05496cefa92e"
+      },
+      "c32347824ef79b4132ebfa5a",
+      {
+        "$oid": "cc6ddf241164c32e62056c41"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 15881
+  },
+  {
+    "_id": {
+      "$oid": "e968716d0ed91ea0be484960"
+    },
+    "order_id": {
+      "$oid": "07d75692422f9f67988f51d9"
+    },
+    "session_ids": [
+      {
+        "$oid": "351482eb964af200d13c86a3"
+      },
+      {
+        "$oid": "fc690f96622fd3ac7985fc19"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 5667
+  },
+  {
+    "_id": {
+      "$oid": "b8894ac8714a6a848e9a584c"
+    },
+    "order_id": {
+      "$oid": "6c5b1d78a13dfc88e5112102"
+    },
+    "session_ids": [
+      {
+        "$oid": "dc0fd1cb434287c54f1718b5"
+      },
+      {
+        "$oid": "947125206e1bfb4ddd8b7891"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 17841
+  },
+  {
+    "_id": {
+      "$oid": "82dd063b72ba2d0da938fb99"
+    },
+    "order_id": {
+      "$oid": "407a945aa773c8f4d11020d8"
+    },
+    "session_ids": [
+      {
+        "$oid": "adc3c9744e777a3d03c5a05e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 2238
+  },
+  {
+    "_id": {
+      "$oid": "65745939ea8942d2564fccf0"
+    },
+    "order_id": {
+      "$oid": "69e221ba75388c078c8cf3c3"
+    },
+    "session_ids": [
+      {
+        "$oid": "9e6cc43185249fa11b8bef95"
+      },
+      {
+        "$oid": "66e42734c39740de12dbbb48"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 14293
+  },
+  {
+    "_id": {
+      "$oid": "55b809b4deac9f5b1e5b6511"
+    },
+    "order_id": {
+      "$oid": "d2f71aea62b74ddc010bf58d"
+    },
+    "session_ids": [
+      {
+        "$oid": "0603c69a4856e0ad8b61b353"
+      },
+      "3440480e2b892b8f642f5d0d",
+      {
+        "$oid": "eee5643fdf26f01a4fc7ed53"
+      },
+      {
+        "$oid": "351482eb964af200d13c86a3"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 3950
+  },
+  {
+    "_id": {
+      "$oid": "a2ffcf88d9854a931549cc3d"
+    },
+    "order_id": {
+      "$oid": "ddc6ed47eba074467c9b9cdb"
+    },
+    "session_ids": [
+      {
+        "$oid": "0a3088b3e4dd16a6cfeb6a21"
+      },
+      {
+        "$oid": "951796049f317f0177621a65"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 14581
+  },
+  {
+    "_id": {
+      "$oid": "78835f9e037f800e6dd4c28b"
+    },
+    "order_id": {
+      "$oid": "f87430bec17f2d8867150ecf"
+    },
+    "session_ids": [
+      {
+        "$oid": "f3348a5293e49192a78c0419"
+      },
+      {
+        "$oid": "7093c90064c69166d1223833"
+      },
+      {
+        "$oid": "0fbfd485f4f63e27975a241e"
+      },
+      {
+        "$oid": "e3a385436b525884bd712150"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 10119
+  },
+  {
+    "_id": {
+      "$oid": "6e363aa7fea3ac070a284308"
+    },
+    "order_id": {
+      "$oid": "5de1ebba9ff6c4c405e001f6"
+    },
+    "session_ids": [
+      {
+        "$oid": "598b80f546ba799936c61554"
+      },
+      {
+        "$oid": "c929581bdfe8d62cd5d2cf36"
+      },
+      {
+        "$oid": "c929581bdfe8d62cd5d2cf36"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 10048
+  },
+  {
+    "_id": {
+      "$oid": "beb45433ab7ea45516ce55e3"
+    },
+    "order_id": {
+      "$oid": "943da7186eaf297351a99dbe"
+    },
+    "session_ids": [
+      {
+        "$oid": "7e584514a0c33ee8780832cd"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 8192
+  },
+  {
+    "_id": {
+      "$oid": "8bea0d8cd55617d14c14dfbb"
+    },
+    "order_id": {
+      "$oid": "b1031617b86405408190f652"
+    },
+    "session_ids": [
+      {
+        "$oid": "ce5330ad97f2c215800f851e"
+      },
+      {
+        "$oid": "11bf3865a590c856ce9c7e8a"
+      },
+      {
+        "$oid": "e69e3260fa8ba41626c6b101"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 9220
+  },
+  {
+    "_id": {
+      "$oid": "d1a0597eb45aaa129ade3fce"
+    },
+    "order_id": {
+      "$oid": "caec1b423293a2f4a3b713d0"
+    },
+    "session_ids": [
+      {
+        "$oid": "647c45156000f98eedc3c9c0"
+      },
+      {
+        "$oid": "2d0c8614bcc40364afc7dfe5"
+      },
+      "c874f7bd3cdc7e9561e8e206",
+      {
+        "$oid": "b94a19f5179453cdec5d7c51"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 12832
+  },
+  {
+    "_id": {
+      "$oid": "277d26fbac871d1212282df3"
+    },
+    "order_id": {
+      "$oid": "7df2641aab944485776224c4"
+    },
+    "session_ids": [
+      {
+        "$oid": "db3e9036075a303de52e127b"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 19569
+  },
+  {
+    "_id": {
+      "$oid": "86c4907a176c54f235972421"
+    },
+    "order_id": {
+      "$oid": "73072fafd9f9165ab30ffa5a"
+    },
+    "session_ids": [
+      {
+        "$oid": "9b911e3ced068f78c38881e8"
+      },
+      {
+        "$oid": "c3faca90021df3b6d564f3e4"
+      },
+      {
+        "$oid": "56885aee6fc9d97f599bbdc4"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 4909
+  },
+  {
+    "_id": {
+      "$oid": "43161d0961f6207f735af281"
+    },
+    "order_id": {
+      "$oid": "eae643935af1358132ad0f17"
+    },
+    "session_ids": [
+      {
+        "$oid": "bd5501349b80c730227c30f2"
+      },
+      {
+        "$oid": "11bf3865a590c856ce9c7e8a"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 15639
+  },
+  {
+    "_id": {
+      "$oid": "1782437a3cd3ac4d252013c8"
+    },
+    "order_id": {
+      "$oid": "0324e4253224d7212d1e0f56"
+    },
+    "session_ids": [
+      {
+        "$oid": "ad0c699a364c3cf3929d8967"
+      },
+      {
+        "$oid": "c2a665b25cf9b8873d4687d7"
+      },
+      {
+        "$oid": "e0b9c094dd1f017b007fc990"
+      },
+      {
+        "$oid": "6bb9cd452c35755c0b45656b"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3313
+  },
+  {
+    "_id": {
+      "$oid": "b71fbf066e840bc6fa8525c8"
+    },
+    "order_id": {
+      "$oid": "6d548f692d96a1c309121ca2"
+    },
+    "session_ids": [
+      "947125206e1bfb4ddd8b7891",
+      {
+        "$oid": "fac3be5ac435b21fa538380c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 23845
+  },
+  {
+    "_id": {
+      "$oid": "051600af228fe8bc66dda104"
+    },
+    "order_id": {
+      "$oid": "de7689170bd08f0ef7e441f0"
+    },
+    "session_ids": [
+      {
+        "$oid": "8167540faa75b38546ab5d33"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 3208
+  },
+  {
+    "_id": {
+      "$oid": "3c9c1a6330b403c468009260"
+    },
+    "order_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "session_ids": [
+      {
+        "$oid": "0fbfd485f4f63e27975a241e"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 24481
+  },
+  {
+    "_id": {
+      "$oid": "23f7446decf9ae8c54ec4423"
+    },
+    "order_id": {
+      "$oid": "c841f326e1afb40c74523ff8"
+    },
+    "session_ids": [
+      {
+        "$oid": "251eed2278d77507a44b2642"
+      },
+      "e59aeaca71b67df03b24c451"
+    ],
+    "tier": "student",
+    "price_cents": 5366
+  },
+  {
+    "_id": {
+      "$oid": "6c68abe5b9729b9d716287fb"
+    },
+    "order_id": {
+      "$oid": "72bbd29a4b8613ef517bc6c9"
+    },
+    "session_ids": [
+      {
+        "$oid": "5790a55c4ef1dbdcc94cd9c2"
+      },
+      {
+        "$oid": "647c45156000f98eedc3c9c0"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 7845
+  },
+  {
+    "_id": {
+      "$oid": "f114d7574f17c06f1e8b06eb"
+    },
+    "order_id": {
+      "$oid": "13c6d029478b5e0fc2dd2837"
+    },
+    "session_ids": [
+      "e3a385436b525884bd712150",
+      {
+        "$oid": "5763d58962a575d97b8a0972"
+      },
+      {
+        "$oid": "848e8816c6a18fa0c76d94d3"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 9103
+  },
+  {
+    "_id": {
+      "$oid": "a0b58c178aa2af963d9d9202"
+    },
+    "order_id": {
+      "$oid": "0324e4253224d7212d1e0f56"
+    },
+    "session_ids": [
+      {
+        "$oid": "900aaf6e6c3d63bcbf296dce"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 19070
+  },
+  {
+    "_id": {
+      "$oid": "50a26b912f38b80b2029aefd"
+    },
+    "order_id": {
+      "$oid": "84bf9469ad1698f45e84645a"
+    },
+    "session_ids": [
+      {
+        "$oid": "6e95cfffe734a404c772d95b"
+      },
+      {
+        "$oid": "b5380443ded985b3849611da"
+      },
+      {
+        "$oid": "575bf77b6cfd345f185f81f8"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3363
+  },
+  {
+    "_id": {
+      "$oid": "b0d29c1341ea800ef0737020"
+    },
+    "order_id": {
+      "$oid": "5ad4754fcef239af239ef8a4"
+    },
+    "session_ids": [
+      "3e8555c3182cb6c866d3991c",
+      {
+        "$oid": "616fd497bd10672c9592e355"
+      },
+      {
+        "$oid": "95d98d8f431e97b5780b09c6"
+      },
+      {
+        "$oid": "cbed87d0a85d5c1eaa71ec38"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 10760
+  },
+  {
+    "_id": {
+      "$oid": "4f32310bd38d6a5094ce8359"
+    },
+    "order_id": {
+      "$oid": "861b7eba4cc04eda61eff715"
+    },
+    "session_ids": [
+      {
+        "$oid": "0f1094d2cbaad5450cfb3090"
+      },
+      {
+        "$oid": "1052a9188f989ac289a29613"
+      },
+      {
+        "$oid": "7ee8d5907ccfce734b3a79e6"
+      },
+      {
+        "$oid": "94243d6e71172d1d989a189e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 5750
+  },
+  {
+    "_id": {
+      "$oid": "a6ee2a9b6371d765362c8c7a"
+    },
+    "order_id": {
+      "$oid": "b54b25c98990a9cc35dd967f"
+    },
+    "session_ids": [
+      {
+        "$oid": "81c5a2bc51aa5501c1730174"
+      },
+      {
+        "$oid": "f45514ae93bd5161b350ceff"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 4002
+  },
+  {
+    "_id": {
+      "$oid": "3a080d40860639f0b5652c8b"
+    },
+    "order_id": {
+      "$oid": "85306b8eb04f1792f74009ed"
+    },
+    "session_ids": [
+      {
+        "$oid": "24776b0907a6df47739f2a7e"
+      },
+      {
+        "$oid": "9ae9ff757761fdc280922e73"
+      },
+      {
+        "$oid": "cbd6d131da47af55926df114"
+      },
+      {
+        "$oid": "212f7b816a328b201585197c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 24609
+  },
+  {
+    "_id": {
+      "$oid": "b14937bc2c9c3cd0be9e615b"
+    },
+    "order_id": {
+      "$oid": "3e54aade724838c5592b0a3a"
+    },
+    "session_ids": [
+      {
+        "$oid": "7f8c70a379e76565d9fd661c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 24867
+  },
+  {
+    "_id": {
+      "$oid": "8efc7e4dfe5b01f1c25cef5d"
+    },
+    "order_id": {
+      "$oid": "de7689170bd08f0ef7e441f0"
+    },
+    "session_ids": [
+      {
+        "$oid": "f4140161e881a5a719f893c9"
+      },
+      "9d80079ea4ab80c0cf5f3e69",
+      "1d7263bb939a580f300372d7",
+      {
+        "$oid": "d3060a5d69b3f2ab255f4da8"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 22918
+  },
+  {
+    "_id": {
+      "$oid": "5f45843ebd42df86d93c9ae4"
+    },
+    "order_id": {
+      "$oid": "a7a37ff762963e75fa37898f"
+    },
+    "session_ids": [
+      {
+        "$oid": "7c5de4fa7c629fb6cee68fcc"
+      },
+      {
+        "$oid": "81c5a2bc51aa5501c1730174"
+      },
+      {
+        "$oid": "fb91cf614abe54215b3d6a6e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 24364
+  },
+  {
+    "_id": {
+      "$oid": "7f729a8a41cce1803387b81a"
+    },
+    "order_id": {
+      "$oid": "6c22362d56c7e86bb6a4e57f"
+    },
+    "session_ids": [
+      {
+        "$oid": "42f4f0ca649e618afa5cb6a4"
+      },
+      {
+        "$oid": "5971258aaf1d121d676127a6"
+      },
+      {
+        "$oid": "91bd760a0d12965d9b8dce5d"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 14962
+  },
+  {
+    "_id": {
+      "$oid": "efc19bb46d2058f33efd329f"
+    },
+    "order_id": {
+      "$oid": "4bfd2320c6016022f865f802"
+    },
+    "session_ids": [
+      {
+        "$oid": "73facfc04a6ab9be286bc9c2"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 4070
+  },
+  {
+    "_id": {
+      "$oid": "102d1c34a50e7ce9860c1b23"
+    },
+    "order_id": {
+      "$oid": "6c0c949a237eb32c9560fee8"
+    },
+    "session_ids": [
+      {
+        "$oid": "1454a155d89dd6633711a0b9"
+      },
+      {
+        "$oid": "9d65656c4d651bff7714a970"
+      },
+      {
+        "$oid": "ab1d922d23e4753da0780df7"
+      },
+      {
+        "$oid": "a6ffadb2527c37b05d49ce5c"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 11492
+  },
+  {
+    "_id": {
+      "$oid": "ccb9edbd68288f8dbafff435"
+    },
+    "order_id": {
+      "$oid": "b54b25c98990a9cc35dd967f"
+    },
+    "session_ids": [
+      {
+        "$oid": "519f0b35b91d4f48f18dd1b0"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 6151
+  },
+  {
+    "_id": {
+      "$oid": "ab9f2e094b4a58fa76db2f3c"
+    },
+    "order_id": {
+      "$oid": "b8f1ca2422ce70dccaa64ce5"
+    },
+    "session_ids": [
+      {
+        "$oid": "7020b39953ed75bc5dafdf4f"
+      },
+      {
+        "$oid": "af58dd164674c0cc66f4f09f"
+      },
+      {
+        "$oid": "f45514ae93bd5161b350ceff"
+      },
+      {
+        "$oid": "fa97f7877c2af2643365b17a"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 5243
+  },
+  {
+    "_id": {
+      "$oid": "103d7305b266b87faa6819d6"
+    },
+    "order_id": {
+      "$oid": "18bad42088a7dc0d01999686"
+    },
+    "session_ids": [
+      "1fc0fb2373316d3c7299a71c",
+      {
+        "$oid": "f43623fd0cef82b57729948f"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 10608
+  },
+  {
+    "_id": {
+      "$oid": "33e89696cc6659623fdbe74c"
+    },
+    "order_id": {
+      "$oid": "890fc027426c9515251da3a7"
+    },
+    "session_ids": [
+      {
+        "$oid": "72bc870da35b8fd4216f7711"
+      },
+      {
+        "$oid": "c81c717cc3476b838d594e97"
+      },
+      {
+        "$oid": "51b9705ff4c460583e2fd173"
+      },
+      {
+        "$oid": "8879c05be2ebb84b6431333d"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 10645
+  },
+  {
+    "_id": {
+      "$oid": "9e60c5da496d189c86a54962"
+    },
+    "order_id": {
+      "$oid": "42a59b3ccf264eb68a4c7180"
+    },
+    "session_ids": [
+      {
+        "$oid": "1fa4466f7e8e5a402b559455"
+      },
+      {
+        "$oid": "6a67d641876b4d178c59591d"
+      },
+      {
+        "$oid": "f368132db713c7d7f0930443"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 14036
+  },
+  {
+    "_id": {
+      "$oid": "6e4a79621147ab7148d15e0b"
+    },
+    "order_id": {
+      "$oid": "ff29863845f33727c2ddee0c"
+    },
+    "session_ids": [
+      "1e86833c5bc38edb584f4171",
+      {
+        "$oid": "57352d4d035e599c84ac4da0"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 13929
+  },
+  {
+    "_id": {
+      "$oid": "3298362fe0e3f0a898955b6e"
+    },
+    "order_id": {
+      "$oid": "b2aec976a72314662156ea79"
+    },
+    "session_ids": [
+      {
+        "$oid": "8902e7dc2239e8968320510e"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 23140
+  },
+  {
+    "_id": {
+      "$oid": "3d2f1e4e31ad030856f7a28a"
+    },
+    "order_id": {
+      "$oid": "05c5ae01a985a53edcc0d5e1"
+    },
+    "session_ids": [
+      {
+        "$oid": "1fa4466f7e8e5a402b559455"
+      },
+      "8e830872c76daae2ced55963",
+      "e317a5ade4870425905eac0e",
+      {
+        "$oid": "3349f2f060c250ac9d400aa7"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21447
+  },
+  {
+    "_id": {
+      "$oid": "8e7925c151bfa6e4fb661256"
+    },
+    "order_id": {
+      "$oid": "ae2ff362c9dd2d3b4cb4d3fa"
+    },
+    "session_ids": [
+      "b94a19f5179453cdec5d7c51"
+    ],
+    "tier": "early_bird",
+    "price_cents": 2396
+  },
+  {
+    "_id": {
+      "$oid": "8a2148573b21cdb9640949d4"
+    },
+    "order_id": {
+      "$oid": "541cfc4f4fb71355a2e043d1"
+    },
+    "session_ids": [
+      {
+        "$oid": "eee5643fdf26f01a4fc7ed53"
+      },
+      {
+        "$oid": "95d98d8f431e97b5780b09c6"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 3371
+  },
+  {
+    "_id": {
+      "$oid": "d38cb1ce3233f51bbeafa48d"
+    },
+    "order_id": {
+      "$oid": "379375d583078356d3861aec"
+    },
+    "session_ids": [
+      {
+        "$oid": "f368132db713c7d7f0930443"
+      },
+      {
+        "$oid": "be6f827caaa10042deaf60fe"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 19023
+  },
+  {
+    "_id": {
+      "$oid": "271aa876b773806cb5149692"
+    },
+    "order_id": {
+      "$oid": "9177f77d7e19c21ba3d5d424"
+    },
+    "session_ids": [
+      {
+        "$oid": "d3727ee51826551b8e1e70a1"
+      },
+      {
+        "$oid": "ca0574f80e422f306436e8db"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 6826
+  },
+  {
+    "_id": {
+      "$oid": "8f8cd6f5064a9c61c619a377"
+    },
+    "order_id": {
+      "$oid": "7083e0692b286d6c3a2e825d"
+    },
+    "session_ids": [
+      {
+        "$oid": "1af9904f658d16101d3041a0"
+      },
+      {
+        "$oid": "7a5bfd4f8aa239b771c79a63"
+      },
+      {
+        "$oid": "73facfc04a6ab9be286bc9c2"
+      },
+      {
+        "$oid": "4906edd89981d7a172f7c89c"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 1997
+  },
+  {
+    "_id": {
+      "$oid": "a2f6db471edcb1cc58cabeae"
+    },
+    "order_id": {
+      "$oid": "43f1b2f14f81108e2c4bf9f2"
+    },
+    "session_ids": [
+      {
+        "$oid": "8a9993e4fe01f7a52885c96a"
+      },
+      {
+        "$oid": "b87d16b065af10a519f4a73e"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 9689
+  },
+  {
+    "_id": {
+      "$oid": "747c76c5423df58a9a2ebb4b"
+    },
+    "order_id": {
+      "$oid": "5a36ca2db975e7c48abe48b6"
+    },
+    "session_ids": [
+      {
+        "$oid": "8fa39285ca163d7db413b9dc"
+      },
+      {
+        "$oid": "cd3ed01db1e3852a15b104e7"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 2765
+  },
+  {
+    "_id": {
+      "$oid": "3f81949d128d3646f408985c"
+    },
+    "order_id": {
+      "$oid": "e1ba0f4ed3d164552a3d6c7d"
+    },
+    "session_ids": [
+      {
+        "$oid": "db3e9036075a303de52e127b"
+      },
+      {
+        "$oid": "b94a19f5179453cdec5d7c51"
+      },
+      {
+        "$oid": "616fd497bd10672c9592e355"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 22898
+  },
+  {
+    "_id": {
+      "$oid": "9d2a6dcfb73685c58bd5a59b"
+    },
+    "order_id": {
+      "$oid": "f5790042793c4b11bedff661"
+    },
+    "session_ids": [
+      "6790714400b3e980f35623ae"
+    ],
+    "tier": "general",
+    "price_cents": 11556
+  },
+  {
+    "_id": {
+      "$oid": "bd5a8591b2a528a9445c2c52"
+    },
+    "order_id": {
+      "$oid": "94d1e4dd32f7db98de5b1488"
+    },
+    "session_ids": [
+      {
+        "$oid": "2c608526544416bf644170af"
+      },
+      "42eadb4399b06157e1ef7af7",
+      {
+        "$oid": "14cb4cbb94839e7a82d571e6"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 16042
+  },
+  {
+    "_id": {
+      "$oid": "03197576f9966b0405e59d70"
+    },
+    "order_id": {
+      "$oid": "00694ff75055886054d12b90"
+    },
+    "session_ids": [
+      {
+        "$oid": "ac6cbbaaf6f2e7c84008a9d0"
+      },
+      {
+        "$oid": "ddd0981438ad57d7b0ecaa75"
+      },
+      {
+        "$oid": "cb64da97b7012c0fdfc71578"
+      },
+      {
+        "$oid": "0603c69a4856e0ad8b61b353"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 2712
+  },
+  {
+    "_id": {
+      "$oid": "964544f73750d55bdfe7ee7a"
+    },
+    "order_id": {
+      "$oid": "faa95fe63628dda594e2e990"
+    },
+    "session_ids": [
+      {
+        "$oid": "8e830872c76daae2ced55963"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14889
+  },
+  {
+    "_id": {
+      "$oid": "6b6aff0e7fb85e942b7157f0"
+    },
+    "order_id": {
+      "$oid": "9f9d0220034b4fba1b87103c"
+    },
+    "session_ids": [
+      {
+        "$oid": "eee5643fdf26f01a4fc7ed53"
+      },
+      {
+        "$oid": "ed0fba82f021c76cc4a3bb69"
+      },
+      {
+        "$oid": "fb91cf614abe54215b3d6a6e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 21499
+  },
+  {
+    "_id": {
+      "$oid": "0bb02b8de60a645079070bf4"
+    },
+    "order_id": {
+      "$oid": "9d6b091feb10e15918de0bde"
+    },
+    "session_ids": [
+      {
+        "$oid": "c3f95ff0560a6ca57588c558"
+      },
+      {
+        "$oid": "522050c46f261f929ac2392e"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 7391
+  },
+  {
+    "_id": {
+      "$oid": "74be0c42bd0e17c4fb8267c9"
+    },
+    "order_id": {
+      "$oid": "1d48ade52b98916418ae2ca8"
+    },
+    "session_ids": [
+      {
+        "$oid": "cb90216f85a774a1e6740f6d"
+      },
+      {
+        "$oid": "4f4cd8a929013a8a69e63750"
+      },
+      {
+        "$oid": "67643bc8ed46bfdb89b987f2"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17717
+  },
+  {
+    "_id": {
+      "$oid": "06a791204b20383ac4d75da1"
+    },
+    "order_id": {
+      "$oid": "ce5089b3fdf51d970d308541"
+    },
+    "session_ids": [
+      "7ee8d5907ccfce734b3a79e6",
+      {
+        "$oid": "8879c05be2ebb84b6431333d"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 21748
+  },
+  {
+    "_id": {
+      "$oid": "232feea7ed40b10c086c903b"
+    },
+    "order_id": {
+      "$oid": "0395aa45182c52b3b4ca6c9f"
+    },
+    "session_ids": [
+      {
+        "$oid": "5947c34ffab2e8b0224bd15c"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 7537
+  },
+  {
+    "_id": {
+      "$oid": "f98c37af3459b8817f554edc"
+    },
+    "order_id": {
+      "$oid": "b8f1ca2422ce70dccaa64ce5"
+    },
+    "session_ids": [
+      {
+        "$oid": "f429ee294a9240ce66405eba"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 2874
+  },
+  {
+    "_id": {
+      "$oid": "f920ac8d08c1a4b71c175b3a"
+    },
+    "order_id": {
+      "$oid": "8e19738f06c3b78eaa5d8dee"
+    },
+    "session_ids": [
+      {
+        "$oid": "0603c69a4856e0ad8b61b353"
+      },
+      {
+        "$oid": "9e6cc43185249fa11b8bef95"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 9935
+  },
+  {
+    "_id": {
+      "$oid": "1e522004f9d2aaad27644dd8"
+    },
+    "order_id": {
+      "$oid": "1249c0aa48e2fd933e1d88d6"
+    },
+    "session_ids": [
+      {
+        "$oid": "6a1e2e2ae12ea4468aa4ad1c"
+      },
+      {
+        "$oid": "7d6ef08335b7b29a666d63ab"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21179
+  },
+  {
+    "_id": {
+      "$oid": "fc17153ce6e187595c23f21b"
+    },
+    "order_id": {
+      "$oid": "970a5c85c8b62cf7071e4673"
+    },
+    "session_ids": [
+      {
+        "$oid": "978767fe4fc4647e7c21bc4d"
+      },
+      {
+        "$oid": "77a2ebd2025801be888427f0"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 5208
+  },
+  {
+    "_id": {
+      "$oid": "4839d38226c7d3131ea3aa3c"
+    },
+    "order_id": {
+      "$oid": "b4a0fe367f7e10dbcd979d50"
+    },
+    "session_ids": [
+      {
+        "$oid": "b1e2691f7ba85c78241cb7b5"
+      },
+      {
+        "$oid": "fa57998dce2936689cdec110"
+      },
+      "8755c76d1733d569da5c03eb"
+    ],
+    "tier": "vip",
+    "price_cents": 20189
+  },
+  {
+    "_id": {
+      "$oid": "3968115fd26042d431019cd2"
+    },
+    "order_id": {
+      "$oid": "40a9e2afe6a71ed9063b2398"
+    },
+    "session_ids": [
+      {
+        "$oid": "9b9956378c028aed5cd6039c"
+      },
+      {
+        "$oid": "2087247a5c3ecd7596361ab1"
+      },
+      {
+        "$oid": "df3843257b618ad820d506bf"
+      },
+      {
+        "$oid": "1142093117fed9f640c42748"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 22533
+  },
+  {
+    "_id": {
+      "$oid": "b97c2d6d53e937e03a387848"
+    },
+    "order_id": {
+      "$oid": "5dd591c8ab15d5b0d156ab79"
+    },
+    "session_ids": [
+      {
+        "$oid": "1d7263bb939a580f300372d7"
+      },
+      {
+        "$oid": "56885aee6fc9d97f599bbdc4"
+      },
+      {
+        "$oid": "6e29245e390045d22752e44e"
+      },
+      {
+        "$oid": "29009841ebc5b3126a3b6418"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 12200
+  },
+  {
+    "_id": {
+      "$oid": "0a2c629b6725c5c9e5c33b5c"
+    },
+    "order_id": {
+      "$oid": "c96d3d0b7db5acc4351ebf2b"
+    },
+    "session_ids": [
+      {
+        "$oid": "df3843257b618ad820d506bf"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 22864
+  },
+  {
+    "_id": {
+      "$oid": "b75ced5f6bd07e78f15646f1"
+    },
+    "order_id": {
+      "$oid": "6d5f551bb5fdac21e88b4b2f"
+    },
+    "session_ids": [
+      {
+        "$oid": "af58dd164674c0cc66f4f09f"
+      },
+      {
+        "$oid": "92ebdfa7f49c63a55e526dc9"
+      },
+      {
+        "$oid": "a0c98791984815d09588dd40"
+      },
+      {
+        "$oid": "e74d79aab31a87e40dfda549"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6753
+  },
+  {
+    "_id": {
+      "$oid": "c808495e44996b0beaa0764a"
+    },
+    "order_id": {
+      "$oid": "8e90903beed7155172194ffb"
+    },
+    "session_ids": [
+      "b36e5ac28df97e09334e01a9"
+    ],
+    "tier": "general",
+    "price_cents": 4981
+  },
+  {
+    "_id": {
+      "$oid": "86ece99bb48723368854dbce"
+    },
+    "order_id": {
+      "$oid": "126c6bf08f5f12bed04b6a92"
+    },
+    "session_ids": [
+      {
+        "$oid": "198a4daed1ff66b3af69b98d"
+      },
+      {
+        "$oid": "11bf3865a590c856ce9c7e8a"
+      },
+      {
+        "$oid": "1e49bca2498df728bcf7fe05"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 8540
+  },
+  {
+    "_id": {
+      "$oid": "4ca3fb606d82aad400ed2a95"
+    },
+    "order_id": {
+      "$oid": "7d6c7fea74a7d982b78dbf47"
+    },
+    "session_ids": [
+      {
+        "$oid": "6a67d641876b4d178c59591d"
+      },
+      {
+        "$oid": "8ec3de3e0d200bcca344c5d3"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 13987
+  },
+  {
+    "_id": {
+      "$oid": "61873ac3f42f71ff50c332a6"
+    },
+    "order_id": {
+      "$oid": "9f9d0220034b4fba1b87103c"
+    },
+    "session_ids": [
+      {
+        "$oid": "0ad23cd064e2378c0283dfbc"
+      },
+      {
+        "$oid": "a559ed19fb1af15645c9a2a6"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 8859
+  },
+  {
+    "_id": {
+      "$oid": "ee35be903d1be580aaab70ff"
+    },
+    "order_id": {
+      "$oid": "6f2e354451bfcf2643d136b3"
+    },
+    "session_ids": [
+      {
+        "$oid": "9fed947d04e9faa81fc8c48d"
+      },
+      {
+        "$oid": "5f9519f0d15f576dd15d16a4"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 19160
+  },
+  {
+    "_id": {
+      "$oid": "66e1a8bb6bbd091fa5fdfbd8"
+    },
+    "order_id": {
+      "$oid": "ebf6af708813dbb9fa1738a3"
+    },
+    "session_ids": [
+      {
+        "$oid": "0f6281e513687c1521105c50"
+      },
+      {
+        "$oid": "85a3d9d5838f4e97aa865f10"
+      },
+      {
+        "$oid": "4cd70675620a70f63ee672d7"
+      },
+      {
+        "$oid": "0a3c666ee063e20a070f4432"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21393
+  },
+  {
+    "_id": {
+      "$oid": "4d90ea78222fc1a8803a4286"
+    },
+    "order_id": {
+      "$oid": "6c0c949a237eb32c9560fee8"
+    },
+    "session_ids": [
+      {
+        "$oid": "65cced7e355e24c3efe87a5c"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 11885
+  },
+  {
+    "_id": {
+      "$oid": "ac28e944f510ed319fae04d6"
+    },
+    "order_id": {
+      "$oid": "6f2e354451bfcf2643d136b3"
+    },
+    "session_ids": [
+      {
+        "$oid": "188e8b9180eb370cf6f60d8d"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 9496
+  },
+  {
+    "_id": {
+      "$oid": "e4aa2454fc0d3a3e60a78bcc"
+    },
+    "order_id": {
+      "$oid": "40fb9e10b715f74aed738778"
+    },
+    "session_ids": [
+      {
+        "$oid": "3c2eb2d112615abdcb94217d"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 16436
+  },
+  {
+    "_id": {
+      "$oid": "46ce97504e4489bf1700eff8"
+    },
+    "order_id": {
+      "$oid": "c841f326e1afb40c74523ff8"
+    },
+    "session_ids": [
+      {
+        "$oid": "42cb6d0d99b6c3ec9c779089"
+      },
+      {
+        "$oid": "1b3220b09e9fc41070d972de"
+      },
+      {
+        "$oid": "e5a280c676f98132938e87e1"
+      },
+      {
+        "$oid": "66a1777621be77475786b603"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 16082
+  },
+  {
+    "_id": {
+      "$oid": "dfab98bb56d525f5d38a56e1"
+    },
+    "order_id": {
+      "$oid": "987573ec38d1c47bf04181bb"
+    },
+    "session_ids": [
+      {
+        "$oid": "6b31276c87af6b91be4cc783"
+      },
+      {
+        "$oid": "7f8c70a379e76565d9fd661c"
+      },
+      "88330e151f5fff5354f6637e"
+    ],
+    "tier": "vip",
+    "price_cents": 4111
+  },
+  {
+    "_id": {
+      "$oid": "dba91b5a431e7a8f55d97181"
+    },
+    "order_id": {
+      "$oid": "970a5c85c8b62cf7071e4673"
+    },
+    "session_ids": [
+      "1aef68ff62488a9fefb7b4e1",
+      {
+        "$oid": "8dc930f518860e13fa32c0ea"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 22908
+  },
+  {
+    "_id": {
+      "$oid": "f48cf17bec9aef9af234f83a"
+    },
+    "order_id": {
+      "$oid": "4309db676c254bd1cd99dab6"
+    },
+    "session_ids": [
+      {
+        "$oid": "7020b39953ed75bc5dafdf4f"
+      },
+      "42f4f0ca649e618afa5cb6a4"
+    ],
+    "tier": "student",
+    "price_cents": 9028
+  },
+  {
+    "_id": {
+      "$oid": "ee69c0916215ecd34f1ca8d3"
+    },
+    "order_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "session_ids": [
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14856
+  },
+  {
+    "_id": {
+      "$oid": "5a2792ac8b86b295aa9878aa"
+    },
+    "order_id": {
+      "$oid": "bb037f4c458ddf32d1eb445c"
+    },
+    "session_ids": [
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      },
+      {
+        "$oid": "819a582f3c2e34cacb041edf"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 10900
+  },
+  {
+    "_id": {
+      "$oid": "ff3f71574a1a5850e1e3321e"
+    },
+    "order_id": {
+      "$oid": "9bc7a46596d15e1a76357618"
+    },
+    "session_ids": [
+      {
+        "$oid": "ca247e5be9d7ac17cac08c53"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 15296
+  },
+  {
+    "_id": {
+      "$oid": "36614981f71fb6fbf472fd25"
+    },
+    "order_id": {
+      "$oid": "6f2e354451bfcf2643d136b3"
+    },
+    "session_ids": [
+      {
+        "$oid": "e06511335a330428fb5d129b"
+      },
+      {
+        "$oid": "a559ed19fb1af15645c9a2a6"
+      },
+      {
+        "$oid": "def69bc3c5e07d1834db16a0"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 22230
+  },
+  {
+    "_id": {
+      "$oid": "0822a6e1b00fccc533f5b632"
+    },
+    "order_id": {
+      "$oid": "d4bf30f0a842f3e3b1e87b6a"
+    },
+    "session_ids": [
+      {
+        "$oid": "fa97f7877c2af2643365b17a"
+      },
+      {
+        "$oid": "7e584514a0c33ee8780832cd"
+      },
+      {
+        "$oid": "8b973811d27101910d811acd"
+      },
+      "dc0fd1cb434287c54f1718b5"
+    ],
+    "tier": "student",
+    "price_cents": 2008
+  },
+  {
+    "_id": {
+      "$oid": "3880b12a8004ec1e270c2b6b"
+    },
+    "order_id": {
+      "$oid": "ae2ff362c9dd2d3b4cb4d3fa"
+    },
+    "session_ids": [
+      {
+        "$oid": "b64c844d8df9559e3c7329d0"
+      },
+      {
+        "$oid": "65cced7e355e24c3efe87a5c"
+      },
+      {
+        "$oid": "8c38fc1ad38bc32a8fd642a1"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 4809
+  },
+  {
+    "_id": {
+      "$oid": "b89d5b2010da94ded42eb908"
+    },
+    "order_id": {
+      "$oid": "8d106c0764208278c52b3ee7"
+    },
+    "session_ids": [
+      {
+        "$oid": "68f65c454f05e98510ab4e73"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 24111
+  },
+  {
+    "_id": {
+      "$oid": "2f4bbc2ae3476cfd8b17b112"
+    },
+    "order_id": {
+      "$oid": "c573fd323042f975191d3ebc"
+    },
+    "session_ids": [
+      {
+        "$oid": "b5fe0328871cb681dcc9440e"
+      },
+      {
+        "$oid": "e1bfb2ff3a948a4769e9d6e0"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 15339
+  },
+  {
+    "_id": {
+      "$oid": "b2d8b75a44c2a020b347fe66"
+    },
+    "order_id": {
+      "$oid": "7d9cda404dd9684b9f668a77"
+    },
+    "session_ids": [
+      {
+        "$oid": "50238f7d75935851cf78699a"
+      },
+      {
+        "$oid": "6d34e143e4032b0c432e1d4c"
+      },
+      {
+        "$oid": "c6dd4acb843b9b3c81558cf1"
+      },
+      {
+        "$oid": "fc9a41002a6b09d0c76ff376"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 24830
+  },
+  {
+    "_id": {
+      "$oid": "3abb1b4b02ba781e7a113956"
+    },
+    "order_id": {
+      "$oid": "5a36ca2db975e7c48abe48b6"
+    },
+    "session_ids": [
+      {
+        "$oid": "722858cc8328a3703df89f0d"
+      },
+      {
+        "$oid": "6e95cfffe734a404c772d95b"
+      },
+      {
+        "$oid": "b1e2691f7ba85c78241cb7b5"
+      },
+      {
+        "$oid": "72fd5e19cd6bd0d191910094"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 2982
+  },
+  {
+    "_id": {
+      "$oid": "5b72e112d89d1ebd9e8cb4eb"
+    },
+    "order_id": {
+      "$oid": "8e0fe01b5ab0bd6acc6d65fe"
+    },
+    "session_ids": [
+      {
+        "$oid": "cae84b111746d4de974f700b"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 14898
+  },
+  {
+    "_id": {
+      "$oid": "b0347ea1230f237393599ebd"
+    },
+    "order_id": {
+      "$oid": "b5cf3777c0a35a91eb55bd21"
+    },
+    "session_ids": [
+      {
+        "$oid": "ac6cbbaaf6f2e7c84008a9d0"
+      },
+      "51b9705ff4c460583e2fd173"
+    ],
+    "tier": "vip",
+    "price_cents": 17133
+  },
+  {
+    "_id": {
+      "$oid": "b9a63ab333827522e6edc2bb"
+    },
+    "order_id": {
+      "$oid": "5b7e0c44c5e86d87b83e680a"
+    },
+    "session_ids": [
+      {
+        "$oid": "5ad13eda89bdcf0accbcbaf6"
+      },
+      {
+        "$oid": "bf8a62a1b83ffed837408db6"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6489
+  },
+  {
+    "_id": {
+      "$oid": "c6fc45e5861dfe01af1bf397"
+    },
+    "order_id": {
+      "$oid": "901479420b0a8086008d3c93"
+    },
+    "session_ids": [
+      {
+        "$oid": "e51bc68e8ad6523cde8b2031"
+      },
+      "7e4bd5986a00069687ae8a3c",
+      {
+        "$oid": "e5a280c676f98132938e87e1"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 13931
+  },
+  {
+    "_id": {
+      "$oid": "b82608529d3d47708aab3d2d"
+    },
+    "order_id": {
+      "$oid": "dc39f3e73f9d1f78c163ef92"
+    },
+    "session_ids": [
+      {
+        "$oid": "e1a2af34d61bcb3e849966d4"
+      },
+      {
+        "$oid": "7f8c70a379e76565d9fd661c"
+      },
+      "cb64da97b7012c0fdfc71578"
+    ],
+    "tier": "vip",
+    "price_cents": 4675
+  },
+  {
+    "_id": {
+      "$oid": "aa9f753b8f081f4c1c7b487e"
+    },
+    "order_id": {
+      "$oid": "6d04181ec2d706e69ba3ae21"
+    },
+    "session_ids": [
+      {
+        "$oid": "2a2bc704c0e0ca1e665c83a8"
+      },
+      {
+        "$oid": "9b911e3ced068f78c38881e8"
+      },
+      {
+        "$oid": "cb6649b740e792dabfd8796d"
+      },
+      {
+        "$oid": "e78c7ef2add4369112af0a1e"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 19985
+  },
+  {
+    "_id": {
+      "$oid": "83858684308fb5e53a177386"
+    },
+    "order_id": {
+      "$oid": "f79a13d82ff74eba437debc7"
+    },
+    "session_ids": [
+      {
+        "$oid": "8dc930f518860e13fa32c0ea"
+      },
+      {
+        "$oid": "2f4fd3b5acdac9876d7ad46e"
+      },
+      {
+        "$oid": "9a4d539f13eb6df31d7efe73"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 10847
+  },
+  {
+    "_id": {
+      "$oid": "9d06a35290435262fd588e51"
+    },
+    "order_id": {
+      "$oid": "4fb9d277a6a40fcdc00b90a3"
+    },
+    "session_ids": [
+      {
+        "$oid": "c10f644aa67d26fc993ef9da"
+      },
+      {
+        "$oid": "aeeabb42041f692c3bd4fdaf"
+      },
+      {
+        "$oid": "8c5a4e6cdecf1817e25ea9c1"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 2874
+  },
+  {
+    "_id": {
+      "$oid": "b37661d095f8eef1c96e10bc"
+    },
+    "order_id": {
+      "$oid": "419ff63f2681a53b2e329941"
+    },
+    "session_ids": [
+      {
+        "$oid": "8d2f3acf047c13dc921b608a"
+      },
+      {
+        "$oid": "5081b6d3f3b59f47de1074e6"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 18511
+  },
+  {
+    "_id": {
+      "$oid": "d4cc3b47763b3c9378662ce1"
+    },
+    "order_id": {
+      "$oid": "126c6bf08f5f12bed04b6a92"
+    },
+    "session_ids": [
+      {
+        "$oid": "8d2f3acf047c13dc921b608a"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 12881
+  },
+  {
+    "_id": {
+      "$oid": "790fe848d345642a1f5d591e"
+    },
+    "order_id": {
+      "$oid": "e72a7088538dd7f2de402db8"
+    },
+    "session_ids": [
+      {
+        "$oid": "69f0adef47d9673172d7cf71"
+      },
+      {
+        "$oid": "7a5bfd4f8aa239b771c79a63"
+      },
+      {
+        "$oid": "ab3d1dda0fba129412baeb90"
+      },
+      {
+        "$oid": "8aec2a6f88f35794bca3ef38"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 17446
+  },
+  {
+    "_id": {
+      "$oid": "1ed95c703a0940393c3ea6e2"
+    },
+    "order_id": {
+      "$oid": "a24712a4292b7052a560471c"
+    },
+    "session_ids": [
+      "b169eb2213762e75133446b8"
+    ],
+    "tier": "vip",
+    "price_cents": 10000
+  },
+  {
+    "_id": {
+      "$oid": "ba5c22fd07f82d9be754e3c0"
+    },
+    "order_id": {
+      "$oid": "8907cc29fa2c06b768c1b3bc"
+    },
+    "session_ids": [
+      {
+        "$oid": "7757edfaf346520b1949410a"
+      },
+      {
+        "$oid": "6d6e1901d3c25bf8ce010ebd"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 23337
+  },
+  {
+    "_id": {
+      "$oid": "04365447fdc718245ce29118"
+    },
+    "order_id": {
+      "$oid": "85306b8eb04f1792f74009ed"
+    },
+    "session_ids": [
+      {
+        "$oid": "87d25af8b064818d288be1da"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 2396
+  },
+  {
+    "_id": {
+      "$oid": "0a30309974f20ce71bbb2c0a"
+    },
+    "order_id": {
+      "$oid": "407a945aa773c8f4d11020d8"
+    },
+    "session_ids": [
+      {
+        "$oid": "7edd0520f6d396225a5f8d03"
+      },
+      {
+        "$oid": "0430847f72e049ad15632418"
+      },
+      {
+        "$oid": "def69bc3c5e07d1834db16a0"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 1718
+  },
+  {
+    "_id": {
+      "$oid": "078c057db1031fd56ab088d2"
+    },
+    "order_id": {
+      "$oid": "4a5bb01e1a7391ebf9c21714"
+    },
+    "session_ids": [
+      {
+        "$oid": "ba3c5f1c3b0d6728f404e63f"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 8156
+  },
+  {
+    "_id": {
+      "$oid": "f9802648f5311af1aa3fa8f2"
+    },
+    "order_id": {
+      "$oid": "d68a061201a343922f6640ba"
+    },
+    "session_ids": [
+      {
+        "$oid": "8959e22eb7442e096c246278"
+      },
+      "f72483f3f665271b652344d6"
+    ],
+    "tier": "student",
+    "price_cents": 16076
+  },
+  {
+    "_id": {
+      "$oid": "774d5985553f4d20e4e4bed4"
+    },
+    "order_id": {
+      "$oid": "030b39574e184f358dc75cd0"
+    },
+    "session_ids": [
+      {
+        "$oid": "1e86833c5bc38edb584f4171"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 5091
+  },
+  {
+    "_id": {
+      "$oid": "25385cb70b88d1b4fb9e4feb"
+    },
+    "order_id": {
+      "$oid": "ef349326fe01c503c93a5b7e"
+    },
+    "session_ids": [
+      {
+        "$oid": "132424cf0a00427994c06057"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 15664
+  },
+  {
+    "_id": {
+      "$oid": "e4fe457e51ac574329b53c16"
+    },
+    "order_id": {
+      "$oid": "bb037f4c458ddf32d1eb445c"
+    },
+    "session_ids": [
+      {
+        "$oid": "3f66c94fd940a3952abe936f"
+      },
+      {
+        "$oid": "f45514ae93bd5161b350ceff"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 23412
+  },
+  {
+    "_id": {
+      "$oid": "c87ed01de9a7ebf75e788d5a"
+    },
+    "order_id": {
+      "$oid": "9f9d0220034b4fba1b87103c"
+    },
+    "session_ids": [
+      {
+        "$oid": "6a67d641876b4d178c59591d"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3936
+  },
+  {
+    "_id": {
+      "$oid": "05dbbd53ff451f280eb2ce81"
+    },
+    "order_id": {
+      "$oid": "c96d3d0b7db5acc4351ebf2b"
+    },
+    "session_ids": [
+      {
+        "$oid": "648fd7a42ebf318f1a86cc15"
+      },
+      {
+        "$oid": "ed0fba82f021c76cc4a3bb69"
+      },
+      {
+        "$oid": "97a2f64cac91f716aeb33265"
+      },
+      {
+        "$oid": "6d34e143e4032b0c432e1d4c"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16359
+  },
+  {
+    "_id": {
+      "$oid": "0c9270a132274bbc78c04983"
+    },
+    "order_id": {
+      "$oid": "a67d6c3a435c4050b8ee1e51"
+    },
+    "session_ids": [
+      {
+        "$oid": "f0b332c82ae7c23e4bef9b89"
+      },
+      {
+        "$oid": "858384250a112eb6cf28fa6c"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 2756
+  },
+  {
+    "_id": {
+      "$oid": "0cd6f16e6b5bb61956abafee"
+    },
+    "order_id": {
+      "$oid": "6c0c949a237eb32c9560fee8"
+    },
+    "session_ids": [
+      {
+        "$oid": "67643bc8ed46bfdb89b987f2"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 7738
+  },
+  {
+    "_id": {
+      "$oid": "570668d77f3fe48eecd73fa9"
+    },
+    "order_id": {
+      "$oid": "2137a280f8ede758c7a1ca64"
+    },
+    "session_ids": [
+      {
+        "$oid": "3d06b1cc2d03b39060d881ba"
+      },
+      {
+        "$oid": "d7611abf61a52628f98aaef1"
+      },
+      {
+        "$oid": "a87203d5d415e9d0b2d5eeab"
+      },
+      {
+        "$oid": "065728f9f190a976822c2bad"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 9558
+  },
+  {
+    "_id": {
+      "$oid": "e5370a2368991a968d3c4f60"
+    },
+    "order_id": {
+      "$oid": "3e54aade724838c5592b0a3a"
+    },
+    "session_ids": [
+      {
+        "$oid": "ca247e5be9d7ac17cac08c53"
+      },
+      {
+        "$oid": "9b9956378c028aed5cd6039c"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 10192
+  },
+  {
+    "_id": {
+      "$oid": "c67b5978fd51c42660a9087c"
+    },
+    "order_id": {
+      "$oid": "5d7a8030b94670312c85b486"
+    },
+    "session_ids": [
+      {
+        "$oid": "46befa0df9320c6c0b550458"
+      },
+      {
+        "$oid": "6a1e2e2ae12ea4468aa4ad1c"
+      },
+      {
+        "$oid": "900aaf6e6c3d63bcbf296dce"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 10760
+  },
+  {
+    "_id": {
+      "$oid": "b71dbd2187add532107780a2"
+    },
+    "order_id": {
+      "$oid": "d6725007b0eaff08265bdea9"
+    },
+    "session_ids": [
+      {
+        "$oid": "848e8816c6a18fa0c76d94d3"
+      },
+      {
+        "$oid": "7093c90064c69166d1223833"
+      },
+      {
+        "$oid": "6cbc38fb68623eae68cc3a1f"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 1604
+  },
+  {
+    "_id": {
+      "$oid": "11842f6fdb08381175ef9d7d"
+    },
+    "order_id": {
+      "$oid": "7d9cda404dd9684b9f668a77"
+    },
+    "session_ids": [
+      {
+        "$oid": "14cb4cbb94839e7a82d571e6"
+      },
+      {
+        "$oid": "8562c5fd1c68a66f0472096c"
+      },
+      {
+        "$oid": "0016f05595d15abca87ea7ee"
+      },
+      {
+        "$oid": "5d68b634a5f60156e7c9297f"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 24764
+  },
+  {
+    "_id": {
+      "$oid": "51f2982d9ba1ef09a57d0c6b"
+    },
+    "order_id": {
+      "$oid": "ae2ff362c9dd2d3b4cb4d3fa"
+    },
+    "session_ids": [
+      {
+        "$oid": "3f66c94fd940a3952abe936f"
+      },
+      {
+        "$oid": "2a31a52e2cf0c8d739da9864"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 22177
+  },
+  {
+    "_id": {
+      "$oid": "e5667a957155163c1c4441a3"
+    },
+    "order_id": {
+      "$oid": "05c5ae01a985a53edcc0d5e1"
+    },
+    "session_ids": [
+      {
+        "$oid": "c5119dc118321cca734d0dcd"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 18882
+  },
+  {
+    "_id": {
+      "$oid": "79482da831504ff42bb2182e"
+    },
+    "order_id": {
+      "$oid": "7ae20078b1e246b6e81f4aa6"
+    },
+    "session_ids": [
+      {
+        "$oid": "f43623fd0cef82b57729948f"
+      },
+      {
+        "$oid": "629e9bc444f16274914aa81b"
+      },
+      {
+        "$oid": "22a5e1962f67642f94f08d70"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 11072
+  },
+  {
+    "_id": {
+      "$oid": "4e7600ab85e32c7ced2f7f7d"
+    },
+    "order_id": {
+      "$oid": "ad935be50fbfc95543706476"
+    },
+    "session_ids": [
+      {
+        "$oid": "ac9b110ae8edaef7e98c5862"
+      },
+      {
+        "$oid": "17b9c3a217561c8076c01534"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 19306
+  },
+  {
+    "_id": {
+      "$oid": "f721207b8a76a04bf866b618"
+    },
+    "order_id": {
+      "$oid": "3e54aade724838c5592b0a3a"
+    },
+    "session_ids": [
+      {
+        "$oid": "6bb9cd452c35755c0b45656b"
+      },
+      {
+        "$oid": "8d2f3acf047c13dc921b608a"
+      },
+      {
+        "$oid": "274eb736fc05c31708e9fc82"
+      },
+      "900aaf6e6c3d63bcbf296dce"
+    ],
+    "tier": "general",
+    "price_cents": 10913
+  },
+  {
+    "_id": {
+      "$oid": "8e836a6b0b1e28f89eec7972"
+    },
+    "order_id": {
+      "$oid": "6b7116f04caef2e4488934b2"
+    },
+    "session_ids": [
+      "95593f8fc22a870a46ca9a94"
+    ],
+    "tier": "early_bird",
+    "price_cents": 23206
+  },
+  {
+    "_id": {
+      "$oid": "aaf8c36c6d53a61d3e141b2d"
+    },
+    "order_id": {
+      "$oid": "cd8e00a9814cbd0fd02b2d17"
+    },
+    "session_ids": [
+      {
+        "$oid": "e6f55fa031aac9a8b19c4635"
+      },
+      "78432784c18cdadc0304c12f",
+      {
+        "$oid": "c69bfea1eab31f70af343ebc"
+      },
+      {
+        "$oid": "132424cf0a00427994c06057"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 23146
+  },
+  {
+    "_id": {
+      "$oid": "f6b6101dc7e8fa5876886cb2"
+    },
+    "order_id": {
+      "$oid": "7bae3ad7f7f6fa074db1d256"
+    },
+    "session_ids": [
+      {
+        "$oid": "1b3220b09e9fc41070d972de"
+      },
+      {
+        "$oid": "72bc870da35b8fd4216f7711"
+      },
+      {
+        "$oid": "e7a1fd9fe93cef8332ca0674"
+      },
+      {
+        "$oid": "295e5900800942dcf40f97a0"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 17351
+  },
+  {
+    "_id": {
+      "$oid": "8a2812d7283702ce68b52fdd"
+    },
+    "order_id": {
+      "$oid": "c2076aa49d3052cee280756a"
+    },
+    "session_ids": [
+      {
+        "$oid": "42d5afcb1b18a013da1dcba6"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 24018
+  },
+  {
+    "_id": {
+      "$oid": "aac91f3ce7166a077b677a4a"
+    },
+    "order_id": {
+      "$oid": "e1ba0f4ed3d164552a3d6c7d"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c934cbd9b7987a91c6b87cc"
+      },
+      {
+        "$oid": "e7a1fd9fe93cef8332ca0674"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14902
+  },
+  {
+    "_id": {
+      "$oid": "63cd900f4518f08fc59894c5"
+    },
+    "order_id": {
+      "$oid": "7b7ca273fa2027175c61ffb8"
+    },
+    "session_ids": [
+      {
+        "$oid": "96c5094e03e96b2953c30bb4"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 23618
+  },
+  {
+    "_id": {
+      "$oid": "d96f4f513f4f4669c25f3164"
+    },
+    "order_id": {
+      "$oid": "8df119b358d7d1eaf44649aa"
+    },
+    "session_ids": [
+      {
+        "$oid": "522050c46f261f929ac2392e"
+      },
+      {
+        "$oid": "fba5bb6119421a4a0839ca8d"
+      },
+      {
+        "$oid": "87d25af8b064818d288be1da"
+      },
+      {
+        "$oid": "7e584514a0c33ee8780832cd"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 14563
+  },
+  {
+    "_id": {
+      "$oid": "c431bd4249ff90e9c173fc0d"
+    },
+    "order_id": {
+      "$oid": "e1ba0f4ed3d164552a3d6c7d"
+    },
+    "session_ids": [
+      {
+        "$oid": "f2c324e11178efcfb62149c4"
+      },
+      {
+        "$oid": "6790714400b3e980f35623ae"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 8674
+  },
+  {
+    "_id": {
+      "$oid": "3edbff565357e2a2cad38ad1"
+    },
+    "order_id": {
+      "$oid": "0ae761b3d7e68fc010af4f5f"
+    },
+    "session_ids": [
+      {
+        "$oid": "c69bfea1eab31f70af343ebc"
+      },
+      {
+        "$oid": "6d4bee1dcae6880ae9e867fe"
+      },
+      {
+        "$oid": "dd6899c461b1d6cf039170b2"
+      },
+      {
+        "$oid": "ac6cbbaaf6f2e7c84008a9d0"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16168
+  },
+  {
+    "_id": {
+      "$oid": "cf68e96878c6a738aebb8f92"
+    },
+    "order_id": {
+      "$oid": "aa615f7f542607c483fe2c8d"
+    },
+    "session_ids": [
+      "a6ffadb2527c37b05d49ce5c",
+      {
+        "$oid": "0a364e0b621080faa02fbc20"
+      },
+      {
+        "$oid": "98b7def2fe08eb1c357c0551"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 21989
+  },
+  {
+    "_id": {
+      "$oid": "eba43d1c6e1ea8f2af9bdff7"
+    },
+    "order_id": {
+      "$oid": "b1031617b86405408190f652"
+    },
+    "session_ids": [
+      "0603c69a4856e0ad8b61b353",
+      {
+        "$oid": "2c608526544416bf644170af"
+      },
+      {
+        "$oid": "aeeabb42041f692c3bd4fdaf"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 21323
+  },
+  {
+    "_id": {
+      "$oid": "d6302e8abf781905ae7445f3"
+    },
+    "order_id": {
+      "$oid": "c91ee0ae6a3525ee9401f1e8"
+    },
+    "session_ids": [
+      {
+        "$oid": "a0c98791984815d09588dd40"
+      },
+      {
+        "$oid": "2c5a02d9034880b173b0a510"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 4457
+  },
+  {
+    "_id": {
+      "$oid": "dc7dcac7213869b4115e5255"
+    },
+    "order_id": {
+      "$oid": "1249c0aa48e2fd933e1d88d6"
+    },
+    "session_ids": [
+      {
+        "$oid": "1b65ea87d1f45f083c52ed4b"
+      },
+      {
+        "$oid": "e78c7ef2add4369112af0a1e"
+      },
+      {
+        "$oid": "ac6cbbaaf6f2e7c84008a9d0"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 22960
+  },
+  {
+    "_id": {
+      "$oid": "2d5e990c4b2ec684d6ede035"
+    },
+    "order_id": {
+      "$oid": "40fb9e10b715f74aed738778"
+    },
+    "session_ids": [
+      "6bb2348a651eb8f930ff9f29",
+      {
+        "$oid": "5f83dabc290a0aa520dd7f05"
+      },
+      {
+        "$oid": "e7a1fd9fe93cef8332ca0674"
+      },
+      {
+        "$oid": "2ee2a4824c0404482be3a40b"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 6644
+  },
+  {
+    "_id": {
+      "$oid": "a9ef90d6b68e2389f8354165"
+    },
+    "order_id": {
+      "$oid": "e6a69f0c4cb7538ca7663166"
+    },
+    "session_ids": [
+      {
+        "$oid": "d3727ee51826551b8e1e70a1"
+      },
+      {
+        "$oid": "77a2ebd2025801be888427f0"
+      },
+      {
+        "$oid": "6624fae1e97395ec9ec27b21"
+      },
+      {
+        "$oid": "ccc607528939dc6683b1c196"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 6788
+  },
+  {
+    "_id": {
+      "$oid": "3a9b20e9a598b65f8c52dd54"
+    },
+    "order_id": {
+      "$oid": "0a2b997529fb3863bc8fb3b6"
+    },
+    "session_ids": [
+      {
+        "$oid": "9fe1cc9cf906dd8a4f3b4293"
+      },
+      {
+        "$oid": "c26e519690501299d1340916"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 19619
+  },
+  {
+    "_id": {
+      "$oid": "ccccbbbb740cab3f8abea4f0"
+    },
+    "order_id": {
+      "$oid": "f5790042793c4b11bedff661"
+    },
+    "session_ids": [
+      {
+        "$oid": "4906edd89981d7a172f7c89c"
+      },
+      {
+        "$oid": "6a1e2e2ae12ea4468aa4ad1c"
+      },
+      {
+        "$oid": "98b7def2fe08eb1c357c0551"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 2156
+  },
+  {
+    "_id": {
+      "$oid": "bea94fc1321ebbf06b55cc86"
+    },
+    "order_id": {
+      "$oid": "080110c43402316e726b47cc"
+    },
+    "session_ids": [
+      {
+        "$oid": "764dfaee7ac9fbeb158f707b"
+      },
+      {
+        "$oid": "48d80b0523afd589b0647c53"
+      },
+      {
+        "$oid": "e6927293301bbf8b1e052823"
+      },
+      {
+        "$oid": "6bb2348a651eb8f930ff9f29"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 17389
+  },
+  {
+    "_id": {
+      "$oid": "6133d30aa3942d287a917848"
+    },
+    "order_id": {
+      "$oid": "fd60cf7d38084e79ba083423"
+    },
+    "session_ids": [
+      {
+        "$oid": "8959e22eb7442e096c246278"
+      },
+      {
+        "$oid": "da108a5e483c44adefafb886"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 9036
+  },
+  {
+    "_id": {
+      "$oid": "149fada1cdc4bcc59d5b25b0"
+    },
+    "order_id": {
+      "$oid": "46283eed212ace25d08d66de"
+    },
+    "session_ids": [
+      {
+        "$oid": "95d98d8f431e97b5780b09c6"
+      },
+      {
+        "$oid": "a2d210c32359560de40131a4"
+      },
+      {
+        "$oid": "0f1094d2cbaad5450cfb3090"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 10427
+  },
+  {
+    "_id": {
+      "$oid": "9e74fabf6b0ea71fde7e20d0"
+    },
+    "order_id": {
+      "$oid": "dd9cbdff2e54256aa999fe69"
+    },
+    "session_ids": [
+      {
+        "$oid": "1af9904f658d16101d3041a0"
+      },
+      {
+        "$oid": "1865740c6d7ad3ef95c2ede4"
+      },
+      {
+        "$oid": "6a67d641876b4d178c59591d"
+      },
+      {
+        "$oid": "b1e2691f7ba85c78241cb7b5"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 5798
+  },
+  {
+    "_id": {
+      "$oid": "ccd67bd13f1893bdb2466ae0"
+    },
+    "order_id": {
+      "$oid": "73072fafd9f9165ab30ffa5a"
+    },
+    "session_ids": [
+      {
+        "$oid": "e1bfb2ff3a948a4769e9d6e0"
+      },
+      {
+        "$oid": "a87203d5d415e9d0b2d5eeab"
+      },
+      {
+        "$oid": "0863a42b4ccb418d6aed9a31"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 4007
+  },
+  {
+    "_id": {
+      "$oid": "9078ea12868b27819063dcb8"
+    },
+    "order_id": {
+      "$oid": "40a9e2afe6a71ed9063b2398"
+    },
+    "session_ids": [
+      {
+        "$oid": "970df24430c51d98fe1973a8"
+      },
+      {
+        "$oid": "7e4bd5986a00069687ae8a3c"
+      },
+      {
+        "$oid": "fc9a41002a6b09d0c76ff376"
+      },
+      "8c34ddb1ff7d1cb190525ffb"
+    ],
+    "tier": "general",
+    "price_cents": 1983
+  },
+  {
+    "_id": {
+      "$oid": "bc701ebe0d5d8bd483b7ac8a"
+    },
+    "order_id": {
+      "$oid": "08617705c8af72b01777b560"
+    },
+    "session_ids": [
+      {
+        "$oid": "2d0c8614bcc40364afc7dfe5"
+      },
+      {
+        "$oid": "9fe1cc9cf906dd8a4f3b4293"
+      },
+      {
+        "$oid": "1b65ea87d1f45f083c52ed4b"
+      },
+      {
+        "$oid": "2a6b895ce6f26a844c3f4fc2"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 20773
+  },
+  {
+    "_id": {
+      "$oid": "0b25e9ca2ab22064e699bc31"
+    },
+    "order_id": {
+      "$oid": "354ca19b02b43ebc983107d3"
+    },
+    "session_ids": [
+      {
+        "$oid": "51b9705ff4c460583e2fd173"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 15431
+  },
+  {
+    "_id": {
+      "$oid": "1abd2983ebec54bef2a2ff05"
+    },
+    "order_id": {
+      "$oid": "fd60cf7d38084e79ba083423"
+    },
+    "session_ids": [
+      {
+        "$oid": "6d34e143e4032b0c432e1d4c"
+      },
+      {
+        "$oid": "970df24430c51d98fe1973a8"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16537
+  },
+  {
+    "_id": {
+      "$oid": "f7f6e133ce9384190c32a743"
+    },
+    "order_id": {
+      "$oid": "fd23f083d9a425b502039ef0"
+    },
+    "session_ids": [
+      {
+        "$oid": "f5345a60d3ddd4d37f82ef99"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 13839
+  },
+  {
+    "_id": {
+      "$oid": "d29d8e4a4afaf56de7efd217"
+    },
+    "order_id": {
+      "$oid": "d6fc3d8694eb8a0a8ebabe51"
+    },
+    "session_ids": [
+      {
+        "$oid": "848e8816c6a18fa0c76d94d3"
+      },
+      {
+        "$oid": "0fbfd485f4f63e27975a241e"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 19882
+  },
+  {
+    "_id": {
+      "$oid": "05924f475dcbbc7bdaf1cf48"
+    },
+    "order_id": {
+      "$oid": "0c4a26ec0b495388433ad13b"
+    },
+    "session_ids": [
+      {
+        "$oid": "aeeabb42041f692c3bd4fdaf"
+      },
+      {
+        "$oid": "94243d6e71172d1d989a189e"
+      },
+      {
+        "$oid": "17b9c3a217561c8076c01534"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14030
+  },
+  {
+    "_id": {
+      "$oid": "4a0a680462563ffebdad3d7f"
+    },
+    "order_id": {
+      "$oid": "bdcaa14cab14a090244097b9"
+    },
+    "session_ids": [
+      {
+        "$oid": "b5380443ded985b3849611da"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 19410
+  },
+  {
+    "_id": {
+      "$oid": "cfa1eeb699d4b91b75fdc773"
+    },
+    "order_id": {
+      "$oid": "ff29863845f33727c2ddee0c"
+    },
+    "session_ids": [
+      {
+        "$oid": "c5119dc118321cca734d0dcd"
+      },
+      {
+        "$oid": "ce5330ad97f2c215800f851e"
+      },
+      {
+        "$oid": "b6dc88d8797342b85ccdebdd"
+      },
+      {
+        "$oid": "b6524838d2b2ebe275b48f4b"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 14520
+  },
+  {
+    "_id": {
+      "$oid": "29be6dc5b7ec6b3b762e7472"
+    },
+    "order_id": {
+      "$oid": "901479420b0a8086008d3c93"
+    },
+    "session_ids": [
+      {
+        "$oid": "0a3c666ee063e20a070f4432"
+      },
+      {
+        "$oid": "b699194427fd575f8d5417b7"
+      },
+      {
+        "$oid": "b4830a8993eb05496cefa92e"
+      },
+      {
+        "$oid": "fa57998dce2936689cdec110"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 19953
+  },
+  {
+    "_id": {
+      "$oid": "a90be41bf1c18fa41020844f"
+    },
+    "order_id": {
+      "$oid": "df8c5362576714ba095783ca"
+    },
+    "session_ids": [
+      {
+        "$oid": "cb64da97b7012c0fdfc71578"
+      },
+      {
+        "$oid": "f6aadc7d07730eac708bec1a"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 22141
+  },
+  {
+    "_id": {
+      "$oid": "d22bcff9dd126915716a6b18"
+    },
+    "order_id": {
+      "$oid": "f24ffc46716af0c68a9ef80f"
+    },
+    "session_ids": [
+      {
+        "$oid": "f4140161e881a5a719f893c9"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 8305
+  },
+  {
+    "_id": {
+      "$oid": "515965dd64062df1b248647d"
+    },
+    "order_id": {
+      "$oid": "4858e5cdedb67c1c62371c4e"
+    },
+    "session_ids": [
+      {
+        "$oid": "dc0fd1cb434287c54f1718b5"
+      },
+      {
+        "$oid": "0a3c666ee063e20a070f4432"
+      },
+      {
+        "$oid": "830e61c7d67610658a5c3cdf"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 6131
+  },
+  {
+    "_id": {
+      "$oid": "c9ca37673630d29d0fc88bd6"
+    },
+    "order_id": {
+      "$oid": "587b7967deb8fed8787da720"
+    },
+    "session_ids": [
+      {
+        "$oid": "fba5bb6119421a4a0839ca8d"
+      },
+      {
+        "$oid": "e3a385436b525884bd712150"
+      },
+      "2a2bc704c0e0ca1e665c83a8",
+      {
+        "$oid": "851df8be9812a710f24f9f20"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3431
+  },
+  {
+    "_id": {
+      "$oid": "c0e174c400a0507e90a28440"
+    },
+    "order_id": {
+      "$oid": "e7372edfa703271964ab77d2"
+    },
+    "session_ids": [
+      {
+        "$oid": "dc0fd1cb434287c54f1718b5"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 12571
+  },
+  {
+    "_id": {
+      "$oid": "423896d5b4818e2654b35809"
+    },
+    "order_id": {
+      "$oid": "4b175f4b335ef69c38bc45eb"
+    },
+    "session_ids": [
+      {
+        "$oid": "f429ee294a9240ce66405eba"
+      },
+      {
+        "$oid": "f4759e5b8a3baf07e244008e"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 1682
+  },
+  {
+    "_id": {
+      "$oid": "d924a5444fe1bdb03fb78f35"
+    },
+    "order_id": {
+      "$oid": "f24ffc46716af0c68a9ef80f"
+    },
+    "session_ids": [
+      {
+        "$oid": "68f35fc7a057227cc1787869"
+      },
+      {
+        "$oid": "5971258aaf1d121d676127a6"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 19377
+  },
+  {
+    "_id": {
+      "$oid": "18e8f37ffcd321500a2ca0f5"
+    },
+    "order_id": {
+      "$oid": "a26c2944f185dac6b3c9186e"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c934cbd9b7987a91c6b87cc"
+      },
+      {
+        "$oid": "237e5f3e4512f9ec9405fd94"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 16618
+  },
+  {
+    "_id": {
+      "$oid": "776278b5dfa5a57becc1b183"
+    },
+    "order_id": {
+      "$oid": "faa95fe63628dda594e2e990"
+    },
+    "session_ids": [
+      {
+        "$oid": "79a106fd172c16de1a217a86"
+      },
+      {
+        "$oid": "c2a665b25cf9b8873d4687d7"
+      },
+      {
+        "$oid": "e59aeaca71b67df03b24c451"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 4942
+  },
+  {
+    "_id": {
+      "$oid": "cccefa6caa6902b3d654d713"
+    },
+    "order_id": {
+      "$oid": "bfff2306babe0277f5311ea0"
+    },
+    "session_ids": [
+      {
+        "$oid": "132424cf0a00427994c06057"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 1946
+  },
+  {
+    "_id": {
+      "$oid": "2fef7e293fb91a8563ad86bf"
+    },
+    "order_id": {
+      "$oid": "b54b25c98990a9cc35dd967f"
+    },
+    "session_ids": [
+      {
+        "$oid": "8aec2a6f88f35794bca3ef38"
+      },
+      "f4140161e881a5a719f893c9"
+    ],
+    "tier": "early_bird",
+    "price_cents": 7967
+  },
+  {
+    "_id": {
+      "$oid": "c6a20670aee1a7de4a81cff8"
+    },
+    "order_id": {
+      "$oid": "0395aa45182c52b3b4ca6c9f"
+    },
+    "session_ids": [
+      {
+        "$oid": "0f6281e513687c1521105c50"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 15399
+  },
+  {
+    "_id": {
+      "$oid": "d869c47e5771b42bf6574ca0"
+    },
+    "order_id": {
+      "$oid": "54faacdcf09e7808c3e2c457"
+    },
+    "session_ids": [
+      "065728f9f190a976822c2bad",
+      {
+        "$oid": "8d2f3acf047c13dc921b608a"
+      },
+      {
+        "$oid": "dc0fd1cb434287c54f1718b5"
+      },
+      {
+        "$oid": "198a4daed1ff66b3af69b98d"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 6083
+  },
+  {
+    "_id": {
+      "$oid": "9208bebfb48eccdf09c40d8c"
+    },
+    "order_id": {
+      "$oid": "d898e84fa4ba8ba364ff62e4"
+    },
+    "session_ids": [
+      {
+        "$oid": "2392c6a0d94ee92ee6aec2c3"
+      },
+      {
+        "$oid": "f3348a5293e49192a78c0419"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 1803
+  },
+  {
+    "_id": {
+      "$oid": "12e0f74b10f0191ee7937b6f"
+    },
+    "order_id": {
+      "$oid": "6d5f551bb5fdac21e88b4b2f"
+    },
+    "session_ids": [
+      "8959e22eb7442e096c246278",
+      {
+        "$oid": "a1778eabf04c34eccc9f090b"
+      },
+      {
+        "$oid": "ec154e35147bb62914ed7463"
+      },
+      {
+        "$oid": "e59aeaca71b67df03b24c451"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 18620
+  },
+  {
+    "_id": {
+      "$oid": "f4e58752b239779d343ab9e3"
+    },
+    "order_id": {
+      "$oid": "67de137f73700b85f2d9abba"
+    },
+    "session_ids": [
+      {
+        "$oid": "31f17ea9ce4f767f210c817d"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 6137
+  },
+  {
+    "_id": {
+      "$oid": "12564a4a12cbf3859cb95daf"
+    },
+    "order_id": {
+      "$oid": "b4a0fe367f7e10dbcd979d50"
+    },
+    "session_ids": [
+      {
+        "$oid": "cd940ffc13ac74505142a51f"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 18519
+  },
+  {
+    "_id": {
+      "$oid": "69adc19a1c3951400b34dc78"
+    },
+    "order_id": {
+      "$oid": "9b8327993db0d61b217f7daf"
+    },
+    "session_ids": [
+      {
+        "$oid": "f6aadc7d07730eac708bec1a"
+      },
+      {
+        "$oid": "42d5afcb1b18a013da1dcba6"
+      },
+      {
+        "$oid": "a25fe06fc8c5352e0746396a"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 12319
+  },
+  {
+    "_id": {
+      "$oid": "9f1655ede4f02bbfcd745ab8"
+    },
+    "order_id": {
+      "$oid": "3cb2cc0a0f45a6be5bd1faef"
+    },
+    "session_ids": [
+      {
+        "$oid": "0a3c666ee063e20a070f4432"
+      },
+      "64fc8af8a959b7603fc2ef9d",
+      {
+        "$oid": "68f65c454f05e98510ab4e73"
+      },
+      {
+        "$oid": "cb6649b740e792dabfd8796d"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 18682
+  },
+  {
+    "_id": {
+      "$oid": "92930fb7731554d476924f79"
+    },
+    "order_id": {
+      "$oid": "a0bd13f6b2a48dc630177775"
+    },
+    "session_ids": [
+      "ddd0981438ad57d7b0ecaa75"
+    ],
+    "tier": "vip",
+    "price_cents": 15141
+  },
+  {
+    "_id": {
+      "$oid": "a4bde12de7467d260e427278"
+    },
+    "order_id": {
+      "$oid": "71de8d61a511199ded9b5949"
+    },
+    "session_ids": [
+      {
+        "$oid": "858384250a112eb6cf28fa6c"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 11718
+  },
+  {
+    "_id": {
+      "$oid": "b82f93b37b6e0b303c340333"
+    },
+    "order_id": {
+      "$oid": "921fb8a3b413a688f7f6454f"
+    },
+    "session_ids": [
+      "d4cddd79790569f9ea0bbab1",
+      {
+        "$oid": "5290b056eb774433565a4f98"
+      },
+      {
+        "$oid": "fade1ded1b1e1a6e57ce6d48"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 12347
+  },
+  {
+    "_id": {
+      "$oid": "db363f1893c2a40f0937fe9f"
+    },
+    "order_id": {
+      "$oid": "a821f673b66100880ef59f4a"
+    },
+    "session_ids": [
+      {
+        "$oid": "67643bc8ed46bfdb89b987f2"
+      },
+      {
+        "$oid": "96c5094e03e96b2953c30bb4"
+      },
+      {
+        "$oid": "1b701c6a5f011b5e5c4b902e"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 3687
+  },
+  {
+    "_id": {
+      "$oid": "3f46b759d768e7a27eda248f"
+    },
+    "order_id": {
+      "$oid": "eae643935af1358132ad0f17"
+    },
+    "session_ids": [
+      {
+        "$oid": "35276d966165b3e607cd3433"
+      },
+      {
+        "$oid": "522050c46f261f929ac2392e"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 22105
+  },
+  {
+    "_id": {
+      "$oid": "70fd9d03c28289ed0de65031"
+    },
+    "order_id": {
+      "$oid": "43f1b2f14f81108e2c4bf9f2"
+    },
+    "session_ids": [
+      {
+        "$oid": "ab403e7876768696a049b105"
+      },
+      "31f17ea9ce4f767f210c817d",
+      {
+        "$oid": "0016f05595d15abca87ea7ee"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 15464
+  },
+  {
+    "_id": {
+      "$oid": "41b89f9577ebb4ba36a7454e"
+    },
+    "order_id": {
+      "$oid": "72bbd29a4b8613ef517bc6c9"
+    },
+    "session_ids": [
+      {
+        "$oid": "9d65656c4d651bff7714a970"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 9847
+  },
+  {
+    "_id": {
+      "$oid": "320ea58ffe16808af0da3fa4"
+    },
+    "order_id": {
+      "$oid": "ad652c04080c82840afa9422"
+    },
+    "session_ids": [
+      {
+        "$oid": "1865740c6d7ad3ef95c2ede4"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 20919
+  },
+  {
+    "_id": {
+      "$oid": "961d052752a75c1a6a680cbb"
+    },
+    "order_id": {
+      "$oid": "6172efce135487938a01ad61"
+    },
+    "session_ids": [
+      "48d80b0523afd589b0647c53",
+      {
+        "$oid": "a04316cf8bc74a9d6b704fda"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 7343
+  },
+  {
+    "_id": {
+      "$oid": "33e14f43a1014c907ec8311a"
+    },
+    "order_id": {
+      "$oid": "74444612b9a00e8b078a5b78"
+    },
+    "session_ids": [
+      {
+        "$oid": "764dfaee7ac9fbeb158f707b"
+      },
+      {
+        "$oid": "7f8c70a379e76565d9fd661c"
+      },
+      {
+        "$oid": "e06511335a330428fb5d129b"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 12318
+  },
+  {
+    "_id": {
+      "$oid": "272c5e930165a0c5ca6f78da"
+    },
+    "order_id": {
+      "$oid": "1d48ade52b98916418ae2ca8"
+    },
+    "session_ids": [
+      {
+        "$oid": "5947c34ffab2e8b0224bd15c"
+      },
+      {
+        "$oid": "1d7263bb939a580f300372d7"
+      },
+      {
+        "$oid": "c10f644aa67d26fc993ef9da"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 8358
+  },
+  {
+    "_id": {
+      "$oid": "cd8f082b5d08af00749a8ac8"
+    },
+    "order_id": {
+      "$oid": "33cf3a6f736719c675a4a7b2"
+    },
+    "session_ids": [
+      {
+        "$oid": "3349f2f060c250ac9d400aa7"
+      },
+      {
+        "$oid": "1fc0fb2373316d3c7299a71c"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 4492
+  },
+  {
+    "_id": {
+      "$oid": "a4ccf6edb598a8cdb5a36b9d"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "295e5900800942dcf40f97a0"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 6900
+  },
+  {
+    "_id": {
+      "$oid": "3d02b87989b5e6dfc02d1000"
+    },
+    "order_id": {
+      "$oid": "7b7ca273fa2027175c61ffb8"
+    },
+    "session_ids": [
+      {
+        "$oid": "b36e5ac28df97e09334e01a9"
+      },
+      {
+        "$oid": "764dfaee7ac9fbeb158f707b"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 3210
+  },
+  {
+    "_id": {
+      "$oid": "fbc91023ad1dff82bce9a6ce"
+    },
+    "order_id": {
+      "$oid": "b8f1ca2422ce70dccaa64ce5"
+    },
+    "session_ids": [
+      {
+        "$oid": "8fe6a97ca33caa144720a001"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 23285
+  },
+  {
+    "_id": {
+      "$oid": "8b9dc078e020bc534976744d"
+    },
+    "order_id": {
+      "$oid": "8fadc286ecd6cbfb9a67fedb"
+    },
+    "session_ids": [
+      {
+        "$oid": "79a106fd172c16de1a217a86"
+      },
+      {
+        "$oid": "4311f3c1ed2c890d382411f5"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 9389
+  },
+  {
+    "_id": {
+      "$oid": "f9ab658f35d0ab64c05b9760"
+    },
+    "order_id": {
+      "$oid": "ec0e72b996d7a4915ebdb19d"
+    },
+    "session_ids": [
+      {
+        "$oid": "8879c05be2ebb84b6431333d"
+      },
+      {
+        "$oid": "9b9956378c028aed5cd6039c"
+      },
+      {
+        "$oid": "23503dbfd78d70fb8035a39a"
+      },
+      {
+        "$oid": "b699194427fd575f8d5417b7"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 13132
+  },
+  {
+    "_id": {
+      "$oid": "899fcf4f8cbab1d6f6daa085"
+    },
+    "order_id": {
+      "$oid": "477dc58e7e812c63d8e02084"
+    },
+    "session_ids": [
+      {
+        "$oid": "1052a9188f989ac289a29613"
+      },
+      {
+        "$oid": "7e4bd5986a00069687ae8a3c"
+      },
+      {
+        "$oid": "e3a385436b525884bd712150"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21337
+  },
+  {
+    "_id": {
+      "$oid": "0dd899d7c31bc236357b92f4"
+    },
+    "order_id": {
+      "$oid": "aa615f7f542607c483fe2c8d"
+    },
+    "session_ids": [
+      {
+        "$oid": "ed0fba82f021c76cc4a3bb69"
+      },
+      "7d4b78247bc1ae69dd5e9ce4"
+    ],
+    "tier": "vip",
+    "price_cents": 24809
+  },
+  {
+    "_id": {
+      "$oid": "bd0b9424dd1e02d75d2cef6f"
+    },
+    "order_id": {
+      "$oid": "a4c84e6d676d35b130aa44e7"
+    },
+    "session_ids": [
+      {
+        "$oid": "a177d9a637b9fe97e2de0ce3"
+      },
+      {
+        "$oid": "b1e2691f7ba85c78241cb7b5"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 17559
+  },
+  {
+    "_id": {
+      "$oid": "bf0ef2b1379df9c99b532340"
+    },
+    "order_id": {
+      "$oid": "ef349326fe01c503c93a5b7e"
+    },
+    "session_ids": [
+      {
+        "$oid": "0ad23cd064e2378c0283dfbc"
+      },
+      {
+        "$oid": "2087247a5c3ecd7596361ab1"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 22867
+  },
+  {
+    "_id": {
+      "$oid": "535b2259a438922df2c47906"
+    },
+    "order_id": {
+      "$oid": "3d3bfb1bc41c4592fc7ccfba"
+    },
+    "session_ids": [
+      {
+        "$oid": "3e09c6e29e7d2e7de0979035"
+      },
+      {
+        "$oid": "9e2f8600ca72d99b33cdfd79"
+      },
+      {
+        "$oid": "e8a52a2f0a437ad3d7a568fd"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 23455
+  },
+  {
+    "_id": {
+      "$oid": "1ae79258516b7eba135f906c"
+    },
+    "order_id": {
+      "$oid": "6756432c92aeff7c3a6b61d3"
+    },
+    "session_ids": [
+      {
+        "$oid": "772535dcffed88d4af5340e9"
+      },
+      {
+        "$oid": "ece3decac7825c25d4ac5d07"
+      },
+      {
+        "$oid": "b36e5ac28df97e09334e01a9"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 14032
+  },
+  {
+    "_id": {
+      "$oid": "82f4cb5f8e4fd32d3eb3e5ee"
+    },
+    "order_id": {
+      "$oid": "a0bd13f6b2a48dc630177775"
+    },
+    "session_ids": [
+      {
+        "$oid": "609ccc6d8d56b39951b39942"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 15986
+  },
+  {
+    "_id": {
+      "$oid": "49ee695c2b1ba8865038e431"
+    },
+    "order_id": {
+      "$oid": "8ff93968f5d198819949411b"
+    },
+    "session_ids": [
+      {
+        "$oid": "f43623fd0cef82b57729948f"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 12262
+  },
+  {
+    "_id": {
+      "$oid": "4a7e171890f739e97a186e5e"
+    },
+    "order_id": {
+      "$oid": "6e4617c02a69374204297e8c"
+    },
+    "session_ids": [
+      {
+        "$oid": "065728f9f190a976822c2bad"
+      },
+      "9a4d539f13eb6df31d7efe73",
+      {
+        "$oid": "564cbffeca04296872322746"
+      },
+      {
+        "$oid": "0a3088b3e4dd16a6cfeb6a21"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 21382
+  },
+  {
+    "_id": {
+      "$oid": "e126e545b14d95083916b0a5"
+    },
+    "order_id": {
+      "$oid": "43f1b2f14f81108e2c4bf9f2"
+    },
+    "session_ids": [
+      {
+        "$oid": "be6f827caaa10042deaf60fe"
+      },
+      {
+        "$oid": "7020b39953ed75bc5dafdf4f"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 14551
+  },
+  {
+    "_id": {
+      "$oid": "6e2b3e0bf1ace8fe3f3a0cb2"
+    },
+    "order_id": {
+      "$oid": "6e4617c02a69374204297e8c"
+    },
+    "session_ids": [
+      {
+        "$oid": "c5119dc118321cca734d0dcd"
+      },
+      {
+        "$oid": "8249d0ca7dabc6c507f4db79"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 21988
+  },
+  {
+    "_id": {
+      "$oid": "bf6da60e3fad9cf8df727a92"
+    },
+    "order_id": {
+      "$oid": "c2040a7e4945ebe5d4a340fc"
+    },
+    "session_ids": [
+      {
+        "$oid": "7fb41beb0030896b550a4c88"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 21408
+  },
+  {
+    "_id": {
+      "$oid": "7a7cdaa12cd958743755847d"
+    },
+    "order_id": {
+      "$oid": "42ea4719392b2508b6da2d92"
+    },
+    "session_ids": [
+      {
+        "$oid": "fc9a41002a6b09d0c76ff376"
+      },
+      {
+        "$oid": "3440480e2b892b8f642f5d0d"
+      }
+    ],
+    "tier": "student",
+    "price_cents": 22718
+  },
+  {
+    "_id": {
+      "$oid": "516d26c09c9cab8b0fc7b3ce"
+    },
+    "order_id": {
+      "$oid": "77a2578c1220a75f08304630"
+    },
+    "session_ids": [
+      {
+        "$oid": "6cbc38fb68623eae68cc3a1f"
+      },
+      {
+        "$oid": "3c2eb2d112615abdcb94217d"
+      },
+      {
+        "$oid": "188e8b9180eb370cf6f60d8d"
+      },
+      {
+        "$oid": "6624fae1e97395ec9ec27b21"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 13608
+  },
+  {
+    "_id": {
+      "$oid": "0cdc61077d5be89c518feee4"
+    },
+    "order_id": {
+      "$oid": "bcc23c7cba70e5b409000070"
+    },
+    "session_ids": [
+      {
+        "$oid": "6d6e1901d3c25bf8ce010ebd"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 5813
+  },
+  {
+    "_id": {
+      "$oid": "82fe3315d21b696b0b3f85d5"
+    },
+    "order_id": {
+      "$oid": "ef349326fe01c503c93a5b7e"
+    },
+    "session_ids": [
+      {
+        "$oid": "e1bfb2ff3a948a4769e9d6e0"
+      },
+      {
+        "$oid": "ab1d922d23e4753da0780df7"
+      },
+      {
+        "$oid": "1fc0fb2373316d3c7299a71c"
+      },
+      {
+        "$oid": "cd3ed01db1e3852a15b104e7"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 16028
+  },
+  {
+    "_id": {
+      "$oid": "b0c431a39c48e9b5e88ff40f"
+    },
+    "order_id": {
+      "$oid": "126c6bf08f5f12bed04b6a92"
+    },
+    "session_ids": [
+      {
+        "$oid": "8c934cbd9b7987a91c6b87cc"
+      },
+      {
+        "$oid": "67643bc8ed46bfdb89b987f2"
+      },
+      {
+        "$oid": "88330e151f5fff5354f6637e"
+      },
+      {
+        "$oid": "b87d16b065af10a519f4a73e"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 19328
+  },
+  {
+    "_id": {
+      "$oid": "0fcf0847a853c0fb8b6942da"
+    },
+    "order_id": {
+      "$oid": "d53e6971242afbee16e9315a"
+    },
+    "session_ids": [
+      {
+        "$oid": "ac9b110ae8edaef7e98c5862"
+      },
+      {
+        "$oid": "2fb361aafa392351dbaf5ffa"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 12400
+  },
+  {
+    "_id": {
+      "$oid": "cb8e57d6c79807ac4b9a25d9"
+    },
+    "order_id": {
+      "$oid": "477dc58e7e812c63d8e02084"
+    },
+    "session_ids": [
+      "6e95cfffe734a404c772d95b",
+      {
+        "$oid": "11bf3865a590c856ce9c7e8a"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 20729
+  },
+  {
+    "_id": {
+      "$oid": "c2dfddb87bb5bdf19bfdc25d"
+    },
+    "order_id": {
+      "$oid": "ad3ead13e950f8d921aea4c8"
+    },
+    "session_ids": [
+      {
+        "$oid": "564cbffeca04296872322746"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 23274
+  },
+  {
+    "_id": {
+      "$oid": "ef593667cecb976a8a9974d6"
+    },
+    "order_id": {
+      "$oid": "8e19738f06c3b78eaa5d8dee"
+    },
+    "session_ids": [
+      "9a4d539f13eb6df31d7efe73",
+      {
+        "$oid": "e1a2af34d61bcb3e849966d4"
+      },
+      {
+        "$oid": "eeb0f406acde9ab603f9f90e"
+      },
+      {
+        "$oid": "065728f9f190a976822c2bad"
+      }
+    ],
+    "tier": "general",
+    "price_cents": 7822
+  },
+  {
+    "_id": {
+      "$oid": "db5036d3501ae4c2e4fc6380"
+    },
+    "order_id": {
+      "$oid": "07975f0f406c4d0fd834035b"
+    },
+    "session_ids": [
+      {
+        "$oid": "31f17ea9ce4f767f210c817d"
+      },
+      {
+        "$oid": "e8a52a2f0a437ad3d7a568fd"
+      },
+      {
+        "$oid": "7eac9487dbff91a3fd78b2ef"
+      }
+    ],
+    "tier": "vip",
+    "price_cents": 4251
+  },
+  {
+    "_id": {
+      "$oid": "a08b2e2caf96827182e7640b"
+    },
+    "order_id": {
+      "$oid": "1d48ade52b98916418ae2ca8"
+    },
+    "session_ids": [
+      {
+        "$oid": "e1a2af34d61bcb3e849966d4"
+      },
+      {
+        "$oid": "cd940ffc13ac74505142a51f"
+      },
+      {
+        "$oid": "b64c844d8df9559e3c7329d0"
+      }
+    ],
+    "tier": "early_bird",
+    "price_cents": 24067
+  }
+]

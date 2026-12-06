@@ -3,9 +3,9 @@
     "_id": {
       "$oid": "9d79b1a37f31801cd11a6706"
     },
-    "name": "Alder Labs 0",
-    "plan": "free",
-    "seats": 36,
+    "name": "Alder Events 0",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-10-14T00:24:33Z"
     }
@@ -14,9 +14,9 @@
     "_id": {
       "$oid": "a71f3d1a6d2d3cadb3669cbd"
     },
-    "name": "Lumen Collective 1",
-    "plan": "team",
-    "seats": 9,
+    "name": "Lumen Concerts 1",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-01-12T13:43:48Z"
     }
@@ -25,9 +25,9 @@
     "_id": {
       "$oid": "5a69fc178ba8f83718aa8f3b"
     },
-    "name": "Northwind Collective 2",
-    "plan": "free",
-    "seats": 184,
+    "name": "Northwind Concerts 2",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-09-10T09:21:43Z"
     }
@@ -36,9 +36,9 @@
     "_id": {
       "$oid": "8c088ab3f648818ba4a6656b"
     },
-    "name": "Quartz Works 3",
+    "name": "Quartz Festivals 3",
     "plan": "enterprise",
-    "seats": 72,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-03T12:34:22Z"
     }
@@ -47,9 +47,9 @@
     "_id": {
       "$oid": "0b3341c2bd2b4acec46edf28"
     },
-    "name": "Basalt Media 4",
-    "plan": "team",
-    "seats": 40,
+    "name": "Basalt Presents 4",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-03-25T14:52:10Z"
     }
@@ -58,9 +58,9 @@
     "_id": {
       "$oid": "63ea0bf5ee5974c3790f2b56"
     },
-    "name": "Lumen Studios 5",
-    "plan": "team",
-    "seats": 25,
+    "name": "Lumen Live 5",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-05-20T09:55:49Z"
     }
@@ -69,9 +69,9 @@
     "_id": {
       "$oid": "1364f5d8717b0d5803ca8d9a"
     },
-    "name": "Alder Studios 6",
+    "name": "Alder Live 6",
     "plan": "enterprise",
-    "seats": 118,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-07-28T06:00:29Z"
     }
@@ -80,9 +80,9 @@
     "_id": {
       "$oid": "789bf41f4c1d1ef9a18c1bec"
     },
-    "name": "Basalt Studios 7",
+    "name": "Basalt Live 7",
     "plan": "enterprise",
-    "seats": 76,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-09-02T03:20:51Z"
     }
@@ -91,9 +91,9 @@
     "_id": {
       "$oid": "7a4f579e2ff7ace2c1d298dc"
     },
-    "name": "Vireo Collective 8",
-    "plan": "free",
-    "seats": 181,
+    "name": "Vireo Concerts 8",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-01-28T00:18:03Z"
     }
@@ -102,9 +102,9 @@
     "_id": {
       "$oid": "9925bb0b998d48a98e8a573a"
     },
-    "name": "Alder Studios 9",
-    "plan": "free",
-    "seats": 26,
+    "name": "Alder Live 9",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-05-28T15:01:59Z"
     }
@@ -113,9 +113,9 @@
     "_id": {
       "$oid": "3947294793b212742f37bca2"
     },
-    "name": "Vireo Labs 10",
-    "plan": "team",
-    "seats": 91,
+    "name": "Vireo Events 10",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-23T08:44:49Z"
     }
@@ -124,9 +124,9 @@
     "_id": {
       "$oid": "a49990ab85a85844fe7eaab3"
     },
-    "name": "Lumen Collective 11",
+    "name": "Lumen Concerts 11",
     "plan": "enterprise",
-    "seats": 44,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-07-27T10:32:40Z"
     }
@@ -135,9 +135,9 @@
     "_id": {
       "$oid": "d40da8bacbedab3eefbed429"
     },
-    "name": "Kestrel Works 12",
-    "plan": "team",
-    "seats": 164,
+    "name": "Kestrel Festivals 12",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-09-25T06:08:03Z"
     }
@@ -146,9 +146,9 @@
     "_id": {
       "$oid": "3942948e26b338382fe142af"
     },
-    "name": "Vireo Studios 13",
-    "plan": "free",
-    "seats": 9,
+    "name": "Vireo Live 13",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-05-03T12:14:07Z"
     }
@@ -157,9 +157,9 @@
     "_id": {
       "$oid": "5bbcb2669eaa8a4481bcf110"
     },
-    "name": "Quartz Collective 14",
+    "name": "Quartz Concerts 14",
     "plan": "enterprise",
-    "seats": 81,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-24T13:49:22Z"
     }
@@ -168,9 +168,9 @@
     "_id": {
       "$oid": "15d4caa7b19ecd7fd0214865"
     },
-    "name": "Kestrel Labs 15",
-    "plan": "team",
-    "seats": 36,
+    "name": "Kestrel Events 15",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-06T18:44:05Z"
     }
@@ -179,9 +179,9 @@
     "_id": {
       "$oid": "1999b7be7bd2b58f686afa89"
     },
-    "name": "Alder Pictures 16",
+    "name": "Alder Summits 16",
     "plan": "enterprise",
-    "seats": 110,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-08-15T14:55:15Z"
     }
@@ -190,9 +190,9 @@
     "_id": {
       "$oid": "971c3f6697ccab5cb8672538"
     },
-    "name": "Harbor Collective 17",
-    "plan": "team",
-    "seats": 24,
+    "name": "Harbor Concerts 17",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-10-21T12:24:01Z"
     }
@@ -201,9 +201,9 @@
     "_id": {
       "$oid": "95d10f0c963d71dc35f7111c"
     },
-    "name": "Harbor Pictures 18",
-    "plan": "free",
-    "seats": 175,
+    "name": "Harbor Summits 18",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-06-13T22:48:57Z"
     }
@@ -212,9 +212,9 @@
     "_id": {
       "$oid": "3443ae98105a4310451c8062"
     },
-    "name": "Basalt Collective 19",
-    "plan": "team",
-    "seats": 136,
+    "name": "Basalt Concerts 19",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-08T15:20:57Z"
     }
@@ -223,9 +223,9 @@
     "_id": {
       "$oid": "b99798f85b36a08ded0e5cdc"
     },
-    "name": "Northwind Pictures 20",
+    "name": "Northwind Summits 20",
     "plan": "enterprise",
-    "seats": 30,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-09-22T18:00:04Z"
     }
@@ -234,9 +234,9 @@
     "_id": {
       "$oid": "fd7e81e234e37689108739c0"
     },
-    "name": "Alder Pictures 21",
-    "plan": "team",
-    "seats": 29,
+    "name": "Alder Summits 21",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-24T23:37:10Z"
     }
@@ -245,9 +245,9 @@
     "_id": {
       "$oid": "9ac64c6fca067d28a33c2774"
     },
-    "name": "Northwind Pictures 22",
+    "name": "Northwind Summits 22",
     "plan": "enterprise",
-    "seats": 68,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-07-14T09:48:02Z"
     }
@@ -256,9 +256,9 @@
     "_id": {
       "$oid": "6ef40fc33421bc2d1c6df781"
     },
-    "name": "Lumen Pictures 23",
-    "plan": "team",
-    "seats": 164,
+    "name": "Lumen Summits 23",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-07-17T03:45:39Z"
     }
@@ -267,86 +267,86 @@
     "_id": {
       "$oid": "c778e59b89d6eb327d792027"
     },
-    "name": "Vireo Labs 24",
+    "name": "Vireo Events 24",
     "plan": "enterprise",
-    "seats": 200,
+    "payout_currency": "GBP",
     "created_at": {
-      "$date": "2026-07-25T23:15:16Z"
+      "$date": "2026-01-01T05:19:49Z"
     }
   },
   {
     "_id": {
-      "$oid": "dd6322ebd17a2500b46e5499"
+      "$oid": "b46e54993be4fb528543157d"
     },
-    "name": "Vireo Works 25",
-    "plan": "free",
-    "seats": 29,
+    "name": "Northwind Live 25",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-05-21T23:13:33Z"
+      "$date": "2026-04-03T23:51:26Z"
     }
   },
   {
     "_id": {
-      "$oid": "b0eaf3e08b053efc3908e8d4"
+      "$oid": "1a2fd40ea9c2a93db83cc5e0"
     },
-    "name": "Alder Labs 26",
-    "plan": "free",
-    "seats": 62,
-    "created_at": {
-      "$date": "2026-08-09T08:08:59Z"
-    }
-  },
-  {
-    "_id": {
-      "$oid": "76476bf2076c29146962ed15"
-    },
-    "name": "Kestrel Studios 27",
+    "name": "Lumen Live 26",
     "plan": "enterprise",
-    "seats": 197,
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-02-18T20:10:22Z"
+      "$date": "2026-01-27T21:06:26Z"
     }
   },
   {
     "_id": {
-      "$oid": "5d43de200c6ee5a81e1bac79"
+      "$oid": "00315dfac5d2b6c2666e5f88"
     },
-    "name": "Harbor Media 28",
+    "name": "Harbor Events 27",
     "plan": "enterprise",
-    "seats": 156,
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-06-14T07:55:53Z"
+      "$date": "2026-08-02T12:32:27Z"
     }
   },
   {
     "_id": {
-      "$oid": "c07ce0f6216838365e46cded"
+      "$oid": "abc2452a43c0da4303a11587"
     },
-    "name": "Quartz Pictures 29",
-    "plan": "team",
-    "seats": 103,
+    "name": "Basalt Events 28",
+    "plan": "enterprise",
+    "payout_currency": "GBP",
     "created_at": {
-      "$date": "2026-09-18T20:34:34Z"
+      "$date": "2026-09-25T22:01:56Z"
     }
   },
   {
     "_id": {
-      "$oid": "8e685ea6717c985fa1532770"
+      "$oid": "dfa27e33e6d283b69aa3cc4f"
     },
-    "name": "Kestrel Studios 30",
-    "plan": "free",
-    "seats": 58,
+    "name": "Basalt Summits 29",
+    "plan": "enterprise",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-01-25T20:45:52Z"
+      "$date": "2026-06-20T03:23:19Z"
     }
   },
   {
     "_id": {
-      "$oid": "9bc68c565980620562669b96"
+      "$oid": "cb1b4de6b4d97f848f989473"
     },
-    "name": "Quartz Collective 31",
-    "plan": "free",
-    "seats": 2,
+    "name": "Lumen Events 30",
+    "plan": "starter",
+    "payout_currency": "USD",
+    "created_at": {
+      "$date": "2026-05-12T07:11:09Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5980620562669b9603cdcd8d"
+    },
+    "name": "Quartz Concerts 31",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-01-28T13:42:12Z"
     }
@@ -355,9 +355,9 @@
     "_id": {
       "$oid": "6e1035b5b6f68fa1e059120f"
     },
-    "name": "Quartz Studios 32",
-    "plan": "free",
-    "seats": 85,
+    "name": "Quartz Live 32",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-28T12:26:18Z"
     }
@@ -366,9 +366,9 @@
     "_id": {
       "$oid": "50bc9f832ddfed3c3b494a47"
     },
-    "name": "Kestrel Labs 33",
+    "name": "Kestrel Events 33",
     "plan": "enterprise",
-    "seats": 34,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-10-08T22:08:04Z"
     }
@@ -377,9 +377,9 @@
     "_id": {
       "$oid": "76dc7def63dbe3e15ae12f92"
     },
-    "name": "Kestrel Labs 34",
-    "plan": "team",
-    "seats": 105,
+    "name": "Kestrel Events 34",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-15T22:44:56Z"
     }
@@ -388,9 +388,9 @@
     "_id": {
       "$oid": "54bc25182b75d018fa17b3a8"
     },
-    "name": "Basalt Media 35",
-    "plan": "team",
-    "seats": 106,
+    "name": "Basalt Presents 35",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-07-01T08:59:07Z"
     }
@@ -399,9 +399,9 @@
     "_id": {
       "$oid": "ac6724dd1ab7a4baa629de0d"
     },
-    "name": "Lumen Studios 36",
-    "plan": "team",
-    "seats": 187,
+    "name": "Lumen Live 36",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-05-12T18:31:46Z"
     }
@@ -410,9 +410,9 @@
     "_id": {
       "$oid": "71a1f3cc5e9296dc270ef91b"
     },
-    "name": "Quartz Labs 37",
-    "plan": "free",
-    "seats": 138,
+    "name": "Quartz Events 37",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-06-24T05:22:52Z"
     }
@@ -421,9 +421,9 @@
     "_id": {
       "$oid": "b4fce223616f006c7612f92e"
     },
-    "name": "Alder Works 38",
-    "plan": "free",
-    "seats": 20,
+    "name": "Alder Festivals 38",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-22T02:16:40Z"
     }
@@ -432,9 +432,9 @@
     "_id": {
       "$oid": "bb8bdacee75f81dc6ea520db"
     },
-    "name": "Lumen Studios 39",
+    "name": "Lumen Live 39",
     "plan": "enterprise",
-    "seats": 139,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-01-06T17:33:11Z"
     }
@@ -443,9 +443,9 @@
     "_id": {
       "$oid": "832310f8b711e017e96226ed"
     },
-    "name": "Quartz Labs 40",
-    "plan": "team",
-    "seats": 125,
+    "name": "Quartz Events 40",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-07-06T22:35:08Z"
     }
@@ -454,9 +454,9 @@
     "_id": {
       "$oid": "8124b83671ba59dd8593aa66"
     },
-    "name": "Northwind Labs 41",
-    "plan": "team",
-    "seats": 1,
+    "name": "Northwind Events 41",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-01T14:59:40Z"
     }
@@ -465,9 +465,9 @@
     "_id": {
       "$oid": "fc58e443cf4930edc6d9b8c8"
     },
-    "name": "Kestrel Media 42",
-    "plan": "team",
-    "seats": 179,
+    "name": "Kestrel Presents 42",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-10-11T16:48:10Z"
     }
@@ -476,9 +476,9 @@
     "_id": {
       "$oid": "7d05d4fe8e618ac834d5468e"
     },
-    "name": "Kestrel Labs 43",
-    "plan": "free",
-    "seats": 76,
+    "name": "Kestrel Events 43",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-26T13:07:09Z"
     }
@@ -487,9 +487,9 @@
     "_id": {
       "$oid": "4656fdf7d6c2f80ec0284594"
     },
-    "name": "Northwind Pictures 44",
-    "plan": "team",
-    "seats": 15,
+    "name": "Northwind Summits 44",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-01-20T11:21:37Z"
     }
@@ -498,9 +498,9 @@
     "_id": {
       "$oid": "baa98c95eacf0e7a64cdba80"
     },
-    "name": "Harbor Studios 45",
+    "name": "Harbor Live 45",
     "plan": "enterprise",
-    "seats": 21,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-03-14T04:00:51Z"
     }
@@ -509,9 +509,9 @@
     "_id": {
       "$oid": "299d8a118138549810e26511"
     },
-    "name": "Quartz Works 46",
-    "plan": "free",
-    "seats": 146,
+    "name": "Quartz Festivals 46",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-06T14:53:36Z"
     }
@@ -520,9 +520,9 @@
     "_id": {
       "$oid": "030a3494566832987e822c0a"
     },
-    "name": "Lumen Works 47",
+    "name": "Lumen Festivals 47",
     "plan": "enterprise",
-    "seats": 150,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-08-08T12:17:48Z"
     }
@@ -531,9 +531,9 @@
     "_id": {
       "$oid": "9516d5853f9dfd50d5e848ef"
     },
-    "name": "Alder Labs 48",
+    "name": "Alder Events 48",
     "plan": "enterprise",
-    "seats": 184,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-05-03T00:24:21Z"
     }
@@ -542,9 +542,9 @@
     "_id": {
       "$oid": "dd851a3d1150ff43a6385265"
     },
-    "name": "Harbor Pictures 49",
+    "name": "Harbor Summits 49",
     "plan": "enterprise",
-    "seats": 77,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-06-27T13:38:30Z"
     }
@@ -553,9 +553,9 @@
     "_id": {
       "$oid": "0afdf0503b25d4edf2307ac0"
     },
-    "name": "Lumen Studios 50",
-    "plan": "team",
-    "seats": 160,
+    "name": "Lumen Live 50",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-08-07T15:28:51Z"
     }
@@ -564,9 +564,9 @@
     "_id": {
       "$oid": "4d2d00ff155f9819e036c112"
     },
-    "name": "Quartz Collective 51",
-    "plan": "team",
-    "seats": 34,
+    "name": "Quartz Concerts 51",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-05-16T12:59:53Z"
     }
@@ -575,9 +575,9 @@
     "_id": {
       "$oid": "815080e1a34e9c11c3da17e1"
     },
-    "name": "Quartz Media 52",
-    "plan": "team",
-    "seats": 41,
+    "name": "Quartz Presents 52",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-20T04:10:34Z"
     }
@@ -586,9 +586,9 @@
     "_id": {
       "$oid": "324f70d50c55108b43311bb4"
     },
-    "name": "Alder Collective 53",
+    "name": "Alder Concerts 53",
     "plan": "enterprise",
-    "seats": 136,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-01-04T00:54:59Z"
     }
@@ -597,9 +597,9 @@
     "_id": {
       "$oid": "3115f9aa9abc2dd1566afa8d"
     },
-    "name": "Alder Pictures 54",
-    "plan": "free",
-    "seats": 35,
+    "name": "Alder Summits 54",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-13T17:00:03Z"
     }
@@ -608,9 +608,9 @@
     "_id": {
       "$oid": "acbb8c1d5736c4e3a9b5661b"
     },
-    "name": "Harbor Media 55",
-    "plan": "team",
-    "seats": 155,
+    "name": "Harbor Presents 55",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-03-23T19:12:38Z"
     }
@@ -619,9 +619,9 @@
     "_id": {
       "$oid": "a76eb5b7aa00c7570bf41e34"
     },
-    "name": "Alder Collective 56",
-    "plan": "team",
-    "seats": 65,
+    "name": "Alder Concerts 56",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-20T17:28:48Z"
     }
@@ -630,9 +630,9 @@
     "_id": {
       "$oid": "49dfa017237760a233766f6c"
     },
-    "name": "Alder Studios 57",
-    "plan": "free",
-    "seats": 86,
+    "name": "Alder Live 57",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-10-27T11:21:07Z"
     }
@@ -641,9 +641,9 @@
     "_id": {
       "$oid": "a0657d21b4dc19a3e209d4fa"
     },
-    "name": "Alder Labs 58",
+    "name": "Alder Events 58",
     "plan": "enterprise",
-    "seats": 114,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-08-03T06:02:03Z"
     }
@@ -652,9 +652,9 @@
     "_id": {
       "$oid": "3c9fa6b4c9e37c6db097978f"
     },
-    "name": "Northwind Studios 59",
-    "plan": "free",
-    "seats": 177,
+    "name": "Northwind Live 59",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-02-27T21:17:11Z"
     }
@@ -663,9 +663,9 @@
     "_id": {
       "$oid": "3bceab8bde233909eb04a8d5"
     },
-    "name": "Vireo Collective 60",
+    "name": "Vireo Concerts 60",
     "plan": "enterprise",
-    "seats": 38,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-16T21:54:09Z"
     }
@@ -674,9 +674,9 @@
     "_id": {
       "$oid": "0245a020de4bb50ae704ea4e"
     },
-    "name": "Vireo Studios 61",
-    "plan": "team",
-    "seats": 54,
+    "name": "Vireo Live 61",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-09-22T21:19:20Z"
     }
@@ -685,9 +685,9 @@
     "_id": {
       "$oid": "472ee13ffa25bcaac3ae501a"
     },
-    "name": "Vireo Collective 62",
-    "plan": "team",
-    "seats": 159,
+    "name": "Vireo Concerts 62",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-10-19T01:38:15Z"
     }
@@ -696,9 +696,9 @@
     "_id": {
       "$oid": "bdce902799dbfeecb5ae0cee"
     },
-    "name": "Quartz Labs 63",
-    "plan": "free",
-    "seats": 106,
+    "name": "Quartz Events 63",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-10T15:01:32Z"
     }
@@ -707,9 +707,9 @@
     "_id": {
       "$oid": "9394ea2d297d8fbc0133abec"
     },
-    "name": "Vireo Works 64",
+    "name": "Vireo Festivals 64",
     "plan": "enterprise",
-    "seats": 189,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-07T09:05:10Z"
     }
@@ -718,9 +718,9 @@
     "_id": {
       "$oid": "0b614d449130c1283f6091c9"
     },
-    "name": "Lumen Works 65",
-    "plan": "free",
-    "seats": 121,
+    "name": "Lumen Festivals 65",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-28T09:13:57Z"
     }
@@ -729,9 +729,9 @@
     "_id": {
       "$oid": "70341733d0d10bd1f2a91feb"
     },
-    "name": "Kestrel Media 66",
-    "plan": "team",
-    "seats": 59,
+    "name": "Kestrel Presents 66",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-03-28T13:47:53Z"
     }
@@ -740,9 +740,9 @@
     "_id": {
       "$oid": "5bdf0e065aeff7a837f47031"
     },
-    "name": "Basalt Media 67",
-    "plan": "team",
-    "seats": 18,
+    "name": "Basalt Presents 67",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-19T09:38:00Z"
     }
@@ -751,9 +751,9 @@
     "_id": {
       "$oid": "71b6e459b52538a40b696882"
     },
-    "name": "Basalt Pictures 68",
+    "name": "Basalt Summits 68",
     "plan": "enterprise",
-    "seats": 85,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-11T17:15:20Z"
     }
@@ -762,9 +762,9 @@
     "_id": {
       "$oid": "6609871ddb9685e0a22c6cf8"
     },
-    "name": "Alder Labs 69",
+    "name": "Alder Events 69",
     "plan": "enterprise",
-    "seats": 68,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-15T20:34:58Z"
     }
@@ -773,9 +773,9 @@
     "_id": {
       "$oid": "fc44c01bcce4b8980c923f6f"
     },
-    "name": "Vireo Pictures 70",
-    "plan": "team",
-    "seats": 112,
+    "name": "Vireo Summits 70",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-08-24T10:16:33Z"
     }
@@ -784,9 +784,9 @@
     "_id": {
       "$oid": "6fe1f6fb2d9fec8259f69a1d"
     },
-    "name": "Basalt Collective 71",
-    "plan": "free",
-    "seats": 66,
+    "name": "Basalt Concerts 71",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-18T05:42:44Z"
     }
@@ -795,9 +795,9 @@
     "_id": {
       "$oid": "d0f372b53577a16fe3d66e00"
     },
-    "name": "Quartz Media 72",
-    "plan": "team",
-    "seats": 18,
+    "name": "Quartz Presents 72",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-09-15T23:08:38Z"
     }
@@ -806,9 +806,9 @@
     "_id": {
       "$oid": "85a3b7eb4ffd8754e71c879f"
     },
-    "name": "Vireo Pictures 73",
-    "plan": "free",
-    "seats": 185,
+    "name": "Vireo Summits 73",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-27T15:12:23Z"
     }
@@ -817,9 +817,9 @@
     "_id": {
       "$oid": "dec7d28196472d4f497eb9aa"
     },
-    "name": "Basalt Media 74",
-    "plan": "team",
-    "seats": 179,
+    "name": "Basalt Presents 74",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-25T19:42:22Z"
     }
@@ -828,9 +828,9 @@
     "_id": {
       "$oid": "fbf9ed8df6ee9520b66e1c31"
     },
-    "name": "Basalt Pictures 75",
-    "plan": "team",
-    "seats": 174,
+    "name": "Basalt Summits 75",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-10-18T13:07:10Z"
     }
@@ -839,9 +839,9 @@
     "_id": {
       "$oid": "a6431ee7440e8d2caf62929d"
     },
-    "name": "Alder Works 76",
+    "name": "Alder Festivals 76",
     "plan": "enterprise",
-    "seats": 1,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-29T00:19:11Z"
     }
@@ -850,9 +850,9 @@
     "_id": {
       "$oid": "6c2d73494188ce3548260d6e"
     },
-    "name": "Vireo Works 77",
-    "plan": "team",
-    "seats": 114,
+    "name": "Vireo Festivals 77",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-09-20T09:18:08Z"
     }
@@ -861,9 +861,9 @@
     "_id": {
       "$oid": "9a22b5368e4cdc82c2ba2279"
     },
-    "name": "Harbor Pictures 78",
-    "plan": "free",
-    "seats": 73,
+    "name": "Harbor Summits 78",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-07-20T04:21:39Z"
     }
@@ -872,9 +872,9 @@
     "_id": {
       "$oid": "3653f2a9776908a24ce0879e"
     },
-    "name": "Vireo Studios 79",
-    "plan": "free",
-    "seats": 173,
+    "name": "Vireo Live 79",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-05-01T13:19:08Z"
     }
@@ -883,9 +883,9 @@
     "_id": {
       "$oid": "ff0c8239f6e77acee82dfa32"
     },
-    "name": "Harbor Studios 80",
-    "plan": "free",
-    "seats": 63,
+    "name": "Harbor Live 80",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-07-04T12:35:30Z"
     }
@@ -894,9 +894,9 @@
     "_id": {
       "$oid": "77737c9cdd6888d9a9b7bbc4"
     },
-    "name": "Lumen Works 81",
-    "plan": "team",
-    "seats": 162,
+    "name": "Lumen Festivals 81",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-08-12T13:38:30Z"
     }
@@ -905,9 +905,9 @@
     "_id": {
       "$oid": "ec81c6318184e5b7a74544b2"
     },
-    "name": "Basalt Works 82",
-    "plan": "team",
-    "seats": 63,
+    "name": "Basalt Festivals 82",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-02-27T07:27:52Z"
     }
@@ -916,9 +916,9 @@
     "_id": {
       "$oid": "e96af3a7cc0508b087626b01"
     },
-    "name": "Lumen Works 83",
-    "plan": "free",
-    "seats": 46,
+    "name": "Lumen Festivals 83",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-09-28T06:22:04Z"
     }
@@ -927,9 +927,9 @@
     "_id": {
       "$oid": "13e19884d6bdec76a41cdb0c"
     },
-    "name": "Quartz Studios 84",
-    "plan": "team",
-    "seats": 35,
+    "name": "Quartz Live 84",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-30T10:47:19Z"
     }
@@ -938,9 +938,9 @@
     "_id": {
       "$oid": "c15fe6aa4d42f8870485e6fc"
     },
-    "name": "Vireo Works 85",
+    "name": "Vireo Festivals 85",
     "plan": "enterprise",
-    "seats": 185,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-07-16T00:52:24Z"
     }
@@ -949,9 +949,9 @@
     "_id": {
       "$oid": "dce13e6d532ea0d4b9a127e8"
     },
-    "name": "Kestrel Labs 86",
+    "name": "Kestrel Events 86",
     "plan": "enterprise",
-    "seats": 122,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-06-24T18:57:15Z"
     }
@@ -960,9 +960,9 @@
     "_id": {
       "$oid": "9f605a428e7174c0701a4b3f"
     },
-    "name": "Alder Collective 87",
-    "plan": "team",
-    "seats": 161,
+    "name": "Alder Concerts 87",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-03T21:55:59Z"
     }
@@ -971,9 +971,9 @@
     "_id": {
       "$oid": "af044c46977d9b70f7f2d513"
     },
-    "name": "Alder Labs 88",
-    "plan": "team",
-    "seats": 86,
+    "name": "Alder Events 88",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-05-05T03:54:32Z"
     }
@@ -982,9 +982,9 @@
     "_id": {
       "$oid": "1d689de4876a478acbbca014"
     },
-    "name": "Harbor Labs 89",
-    "plan": "free",
-    "seats": 99,
+    "name": "Harbor Events 89",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-09-27T12:04:51Z"
     }
@@ -993,9 +993,9 @@
     "_id": {
       "$oid": "e23e1e278ee2d7b4ac9dc536"
     },
-    "name": "Lumen Works 90",
-    "plan": "team",
-    "seats": 85,
+    "name": "Lumen Festivals 90",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-07-30T17:30:08Z"
     }
@@ -1004,20 +1004,20 @@
     "_id": {
       "$oid": "bad046772f2e706a5ca5f00f"
     },
-    "name": "Quartz Works 91",
-    "plan": "team",
-    "seats": 198,
+    "name": "Quartz Festivals 91",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
-      "$date": "2026-08-15T20:00:52Z"
+      "$date": "2026-09-28T02:44:38Z"
     }
   },
   {
     "_id": {
-      "$oid": "171f31f26ecb0db2c60b0005"
+      "$oid": "c60b000558ca52db25b772e1"
     },
-    "name": "Basalt Works 92",
-    "plan": "free",
-    "seats": 91,
+    "name": "Basalt Festivals 92",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-04-26T23:16:17Z"
     }
@@ -1026,9 +1026,9 @@
     "_id": {
       "$oid": "fdbee3c0392ad66395907bda"
     },
-    "name": "Basalt Collective 93",
+    "name": "Basalt Concerts 93",
     "plan": "enterprise",
-    "seats": 189,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-08-01T02:19:19Z"
     }
@@ -1037,9 +1037,9 @@
     "_id": {
       "$oid": "0329c4ccf5c26e9ae6f6d6e5"
     },
-    "name": "Quartz Works 94",
-    "plan": "free",
-    "seats": 70,
+    "name": "Quartz Festivals 94",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-06-19T06:17:08Z"
     }
@@ -1048,9 +1048,9 @@
     "_id": {
       "$oid": "bf08537cba2b6e074c258c63"
     },
-    "name": "Vireo Pictures 95",
+    "name": "Vireo Summits 95",
     "plan": "enterprise",
-    "seats": 104,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-10-09T05:51:34Z"
     }
@@ -1059,9 +1059,9 @@
     "_id": {
       "$oid": "125f402a08612bd77ce1a677"
     },
-    "name": "Harbor Collective 96",
+    "name": "Harbor Concerts 96",
     "plan": "enterprise",
-    "seats": 7,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-03T00:32:05Z"
     }
@@ -1070,9 +1070,9 @@
     "_id": {
       "$oid": "f848869736fe7b90275abaa9"
     },
-    "name": "Northwind Studios 97",
+    "name": "Northwind Live 97",
     "plan": "enterprise",
-    "seats": 110,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-02-22T16:48:39Z"
     }
@@ -1081,9 +1081,9 @@
     "_id": {
       "$oid": "63f8e9dd9dde317621cb852e"
     },
-    "name": "Northwind Media 98",
-    "plan": "team",
-    "seats": 84,
+    "name": "Northwind Presents 98",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-24T04:49:00Z"
     }
@@ -1092,9 +1092,9 @@
     "_id": {
       "$oid": "d92c6774b92aac539f6f6656"
     },
-    "name": "Basalt Media 99",
-    "plan": "team",
-    "seats": 65,
+    "name": "Basalt Presents 99",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-02-01T19:25:17Z"
     }
@@ -1103,9 +1103,9 @@
     "_id": {
       "$oid": "65076678864df604c80dc0bf"
     },
-    "name": "Northwind Media 100",
-    "plan": "free",
-    "seats": 167,
+    "name": "Northwind Presents 100",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-01-27T15:34:10Z"
     }
@@ -1114,9 +1114,9 @@
     "_id": {
       "$oid": "9fe3fec753ab10f5a364d9a6"
     },
-    "name": "Northwind Studios 101",
-    "plan": "free",
-    "seats": 52,
+    "name": "Northwind Live 101",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-01-08T21:57:19Z"
     }
@@ -1125,9 +1125,9 @@
     "_id": {
       "$oid": "8dda0f9f8b8702270248113d"
     },
-    "name": "Harbor Works 102",
+    "name": "Harbor Festivals 102",
     "plan": "enterprise",
-    "seats": 30,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-08-08T00:34:38Z"
     }
@@ -1136,9 +1136,9 @@
     "_id": {
       "$oid": "5934a0f23b86cc3798770c77"
     },
-    "name": "Alder Media 103",
-    "plan": "free",
-    "seats": 156,
+    "name": "Alder Presents 103",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-08-24T19:57:24Z"
     }
@@ -1147,9 +1147,9 @@
     "_id": {
       "$oid": "f751b7f63f0e78bf7c42e6b7"
     },
-    "name": "Lumen Labs 104",
-    "plan": "team",
-    "seats": 28,
+    "name": "Lumen Events 104",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-08-13T17:43:57Z"
     }
@@ -1158,9 +1158,9 @@
     "_id": {
       "$oid": "63dc9206b68ccbed1b6edc4f"
     },
-    "name": "Basalt Works 105",
+    "name": "Basalt Festivals 105",
     "plan": "enterprise",
-    "seats": 51,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-01-30T12:20:18Z"
     }
@@ -1169,119 +1169,119 @@
     "_id": {
       "$oid": "b4b993973b1bccb0a757a0d4"
     },
-    "name": "Quartz Studios 106",
+    "name": "Quartz Live 106",
     "plan": "enterprise",
-    "seats": 198,
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-04-28T02:57:15Z"
+      "$date": "2026-09-23T17:45:23Z"
     }
   },
   {
     "_id": {
-      "$oid": "58d1acd9b4992baf5093b499"
+      "$oid": "5093b499af1437cee976fd1e"
     },
-    "name": "Lumen Collective 107",
-    "plan": "free",
-    "seats": 89,
-    "created_at": {
-      "$date": "2026-07-26T21:32:44Z"
-    }
-  },
-  {
-    "_id": {
-      "$oid": "682eaa6d637659a9bfbbdd5e"
-    },
-    "name": "Lumen Collective 108",
+    "name": "Northwind Presents 107",
     "plan": "enterprise",
-    "seats": 88,
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-01-05T21:55:35Z"
+      "$date": "2026-09-14T21:49:32Z"
     }
   },
   {
     "_id": {
-      "$oid": "cdc97dd93df8886b6c4784d2"
+      "$oid": "bfbbdd5e0926a71176a58681"
     },
-    "name": "Kestrel Studios 109",
-    "plan": "team",
-    "seats": 93,
+    "name": "Vireo Live 108",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-09-04T20:04:57Z"
+      "$date": "2026-02-10T23:41:36Z"
     }
   },
   {
     "_id": {
-      "$oid": "88423ee4822926d4557ab175"
+      "$oid": "b163fb6e972cf6f5ed5ab85c"
     },
-    "name": "Harbor Works 110",
-    "plan": "free",
-    "seats": 188,
+    "name": "Kestrel Summits 109",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-07-22T15:01:55Z"
+      "$date": "2026-03-10T09:42:55Z"
     }
   },
   {
     "_id": {
-      "$oid": "514929f7996084a6a61e2445"
+      "$oid": "4202dabbd2319185514929f7"
     },
-    "name": "Kestrel Works 111",
-    "plan": "team",
-    "seats": 188,
+    "name": "Alder Concerts 110",
+    "plan": "enterprise",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-08-19T02:15:49Z"
+      "$date": "2026-06-30T12:56:15Z"
     }
   },
   {
     "_id": {
-      "$oid": "f791b544808d8252a0df09da"
+      "$oid": "4fcf816fb65763d3a38824bb"
     },
-    "name": "Quartz Studios 112",
-    "plan": "team",
-    "seats": 116,
+    "name": "Alder Presents 111",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
-      "$date": "2026-04-05T16:58:19Z"
+      "$date": "2026-04-19T07:47:58Z"
     }
   },
   {
     "_id": {
-      "$oid": "bf361fc05522f77696aae191"
+      "$oid": "de94b2e18dc267738bd56d3e"
     },
-    "name": "Basalt Media 113",
-    "plan": "free",
-    "seats": 127,
+    "name": "Kestrel Concerts 112",
+    "plan": "enterprise",
+    "payout_currency": "GBP",
     "created_at": {
-      "$date": "2026-05-07T05:21:05Z"
+      "$date": "2026-05-28T04:26:10Z"
     }
   },
   {
     "_id": {
-      "$oid": "870e8d2e9d12d07c877c4d36"
+      "$oid": "d1161e5601e25807e7de8a7e"
     },
-    "name": "Vireo Media 114",
-    "plan": "team",
-    "seats": 72,
+    "name": "Vireo Events 113",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
-      "$date": "2026-08-20T12:34:02Z"
+      "$date": "2026-05-18T19:12:30Z"
     }
   },
   {
     "_id": {
-      "$oid": "3ac780b30db74ee19189b946"
+      "$oid": "debd3ecc3b62234246722057"
     },
-    "name": "Northwind Collective 115",
-    "plan": "free",
-    "seats": 22,
+    "name": "Alder Concerts 114",
+    "plan": "enterprise",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-04-04T17:36:05Z"
+      "$date": "2026-08-04T20:20:52Z"
     }
   },
   {
     "_id": {
-      "$oid": "35d056b863ac0b681870137d"
+      "$oid": "6a439902fdae4184bf3ab4f2"
     },
-    "name": "Quartz Pictures 116",
-    "plan": "team",
-    "seats": 166,
+    "name": "Quartz Live 115",
+    "plan": "starter",
+    "payout_currency": "GBP",
+    "created_at": {
+      "$date": "2026-06-07T20:11:04Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1870137d2407208e291417c2"
+    },
+    "name": "Quartz Summits 116",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-10-04T10:51:07Z"
     }
@@ -1290,9 +1290,9 @@
     "_id": {
       "$oid": "8577a67d2d91bb7213a6fdca"
     },
-    "name": "Northwind Studios 117",
-    "plan": "team",
-    "seats": 57,
+    "name": "Northwind Live 117",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-07T01:17:30Z"
     }
@@ -1301,9 +1301,9 @@
     "_id": {
       "$oid": "8df618b1433f493ebb84634e"
     },
-    "name": "Vireo Works 118",
+    "name": "Vireo Festivals 118",
     "plan": "enterprise",
-    "seats": 136,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-05-14T12:03:04Z"
     }
@@ -1312,9 +1312,9 @@
     "_id": {
       "$oid": "5dd1ed6c5f3d23ffe69ff5be"
     },
-    "name": "Vireo Media 119",
+    "name": "Vireo Presents 119",
     "plan": "enterprise",
-    "seats": 117,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-04-16T05:07:26Z"
     }
@@ -1323,9 +1323,9 @@
     "_id": {
       "$oid": "27d87e4ec9fd5b408b8a043b"
     },
-    "name": "Lumen Pictures 120",
-    "plan": "free",
-    "seats": 81,
+    "name": "Lumen Summits 120",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-02-16T10:19:51Z"
     }
@@ -1334,9 +1334,9 @@
     "_id": {
       "$oid": "0a742dbe61612e892bb66cf3"
     },
-    "name": "Harbor Labs 121",
-    "plan": "free",
-    "seats": 190,
+    "name": "Harbor Events 121",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-07-08T01:03:28Z"
     }
@@ -1345,9 +1345,9 @@
     "_id": {
       "$oid": "feadc84603677eb9d62aef96"
     },
-    "name": "Alder Studios 122",
-    "plan": "free",
-    "seats": 76,
+    "name": "Alder Live 122",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-30T08:17:48Z"
     }
@@ -1356,9 +1356,9 @@
     "_id": {
       "$oid": "a2b3625c93e1ef2dbd68614d"
     },
-    "name": "Northwind Pictures 123",
+    "name": "Northwind Summits 123",
     "plan": "enterprise",
-    "seats": 33,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-17T12:46:00Z"
     }
@@ -1367,9 +1367,9 @@
     "_id": {
       "$oid": "b9eaa60b8a646bf9c66af50d"
     },
-    "name": "Alder Pictures 124",
-    "plan": "free",
-    "seats": 164,
+    "name": "Alder Summits 124",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-10-20T08:31:53Z"
     }
@@ -1378,9 +1378,9 @@
     "_id": {
       "$oid": "f039aa7d0a2f431a938f6adf"
     },
-    "name": "Northwind Collective 125",
-    "plan": "team",
-    "seats": 121,
+    "name": "Northwind Concerts 125",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-07-05T21:56:23Z"
     }
@@ -1389,9 +1389,9 @@
     "_id": {
       "$oid": "3f90c2701d8138571e75322f"
     },
-    "name": "Northwind Media 126",
-    "plan": "team",
-    "seats": 30,
+    "name": "Northwind Presents 126",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-01-26T09:02:41Z"
     }
@@ -1400,9 +1400,9 @@
     "_id": {
       "$oid": "43c39466511ae37d970cf712"
     },
-    "name": "Northwind Labs 127",
-    "plan": "free",
-    "seats": 145,
+    "name": "Northwind Events 127",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-28T23:57:08Z"
     }
@@ -1411,9 +1411,9 @@
     "_id": {
       "$oid": "666ace15146b71fe4271893f"
     },
-    "name": "Lumen Collective 128",
-    "plan": "team",
-    "seats": 156,
+    "name": "Lumen Concerts 128",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-08-20T12:18:17Z"
     }
@@ -1422,9 +1422,9 @@
     "_id": {
       "$oid": "a1fd6dca42aa509ecaa1c639"
     },
-    "name": "Basalt Works 129",
-    "plan": "team",
-    "seats": 77,
+    "name": "Basalt Festivals 129",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-08-17T13:27:06Z"
     }
@@ -1433,9 +1433,9 @@
     "_id": {
       "$oid": "50b072fdc7cac76d45662d4e"
     },
-    "name": "Northwind Collective 130",
+    "name": "Northwind Concerts 130",
     "plan": "enterprise",
-    "seats": 26,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-10-24T05:13:30Z"
     }
@@ -1444,9 +1444,9 @@
     "_id": {
       "$oid": "8d963135cac021a054bf0536"
     },
-    "name": "Alder Pictures 131",
-    "plan": "free",
-    "seats": 41,
+    "name": "Alder Summits 131",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-04T03:42:19Z"
     }
@@ -1455,9 +1455,9 @@
     "_id": {
       "$oid": "790b7f2c275d4f8d9e733713"
     },
-    "name": "Harbor Studios 132",
-    "plan": "team",
-    "seats": 116,
+    "name": "Harbor Live 132",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-09-25T17:24:16Z"
     }
@@ -1466,9 +1466,9 @@
     "_id": {
       "$oid": "a2020498292f4c7810f88f4a"
     },
-    "name": "Northwind Labs 133",
-    "plan": "team",
-    "seats": 181,
+    "name": "Northwind Events 133",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-20T19:07:34Z"
     }
@@ -1477,9 +1477,9 @@
     "_id": {
       "$oid": "0dfef6b3cf2f0fdca2653b74"
     },
-    "name": "Lumen Pictures 134",
-    "plan": "free",
-    "seats": 68,
+    "name": "Lumen Summits 134",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-08-31T17:57:46Z"
     }
@@ -1488,9 +1488,9 @@
     "_id": {
       "$oid": "4d73fc96a04a43a93ac3cccd"
     },
-    "name": "Quartz Works 135",
-    "plan": "free",
-    "seats": 140,
+    "name": "Quartz Festivals 135",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-03-29T07:22:33Z"
     }
@@ -1499,9 +1499,9 @@
     "_id": {
       "$oid": "a263cba5402b242619a78de8"
     },
-    "name": "Alder Labs 136",
-    "plan": "free",
-    "seats": 16,
+    "name": "Alder Events 136",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-03-06T10:30:44Z"
     }
@@ -1510,9 +1510,9 @@
     "_id": {
       "$oid": "a7b4e9cac3a5bf4e4ece5498"
     },
-    "name": "Alder Works 137",
-    "plan": "free",
-    "seats": 120,
+    "name": "Alder Festivals 137",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-09-25T10:56:38Z"
     }
@@ -1521,9 +1521,9 @@
     "_id": {
       "$oid": "85ebd84d21bf21b35ccc0a67"
     },
-    "name": "Alder Collective 138",
+    "name": "Alder Concerts 138",
     "plan": "enterprise",
-    "seats": 127,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-06-20T00:12:30Z"
     }
@@ -1532,9 +1532,9 @@
     "_id": {
       "$oid": "58d6971446ee1899fc50340a"
     },
-    "name": "Basalt Pictures 139",
-    "plan": "team",
-    "seats": 155,
+    "name": "Basalt Summits 139",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-08T05:35:52Z"
     }
@@ -1543,9 +1543,9 @@
     "_id": {
       "$oid": "f1149f06ed3261175eca9a3a"
     },
-    "name": "Northwind Pictures 140",
-    "plan": "team",
-    "seats": 148,
+    "name": "Northwind Summits 140",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-01-16T14:59:10Z"
     }
@@ -1554,9 +1554,9 @@
     "_id": {
       "$oid": "8c1c5bc38cd59ac1bb4cd92c"
     },
-    "name": "Kestrel Collective 141",
+    "name": "Kestrel Concerts 141",
     "plan": "enterprise",
-    "seats": 114,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-04-19T00:36:25Z"
     }
@@ -1565,9 +1565,9 @@
     "_id": {
       "$oid": "8b12762e9cd137ff8029d895"
     },
-    "name": "Basalt Pictures 142",
-    "plan": "team",
-    "seats": 24,
+    "name": "Basalt Summits 142",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-07-02T12:48:51Z"
     }
@@ -1576,9 +1576,9 @@
     "_id": {
       "$oid": "d3f913593e808968feb25355"
     },
-    "name": "Vireo Pictures 143",
-    "plan": "free",
-    "seats": 42,
+    "name": "Vireo Summits 143",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-05-09T01:59:34Z"
     }
@@ -1587,130 +1587,119 @@
     "_id": {
       "$oid": "9e9261690b9994b1d70ed77e"
     },
-    "name": "Alder Pictures 144",
-    "plan": "team",
-    "seats": 195,
+    "name": "Alder Summits 144",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
-      "$date": "2026-08-02T15:16:19Z"
+      "$date": "2026-01-15T06:02:31Z"
     }
   },
   {
     "_id": {
-      "$oid": "bffb640991786f7425168b16"
+      "$oid": "91786f7425168b1642328450"
     },
-    "name": "Vireo Media 145",
-    "plan": "team",
-    "seats": 30,
+    "name": "Alder Presents 145",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-06-06T23:11:04Z"
+      "$date": "2026-07-19T20:23:04Z"
     }
   },
   {
     "_id": {
-      "$oid": "b8c76add7894bc83cd6d2ed3"
+      "$oid": "cd6d2ed38861f5fcab6f4b00"
     },
-    "name": "Northwind Pictures 146",
+    "name": "Kestrel Festivals 146",
+    "plan": "starter",
+    "payout_currency": "USD",
+    "created_at": {
+      "$date": "2026-07-21T08:12:19Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7d929d5cedee649f3b42a6c1"
+    },
+    "name": "Kestrel Summits 147",
+    "plan": "pro",
+    "payout_currency": "USD",
+    "created_at": {
+      "$date": "2026-03-21T01:18:01Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "38cc5d4494a8998c36158a21"
+    },
+    "name": "Alder Festivals 148",
     "plan": "enterprise",
-    "seats": 119,
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-06-10T11:44:47Z"
+      "$date": "2026-02-17T03:46:23Z"
     }
   },
   {
     "_id": {
-      "$oid": "a651e00dd2680530bb71b884"
+      "$oid": "d0fc63074c2620f9c22349a1"
     },
-    "name": "Vireo Collective 147",
-    "plan": "team",
-    "seats": 161,
+    "name": "Quartz Summits 149",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-06-21T16:07:13Z"
+      "$date": "2026-08-02T22:11:30Z"
     }
   },
   {
     "_id": {
-      "$oid": "70bd8ec2fc6d360d94641c34"
+      "$oid": "702b80033659608df9137268"
     },
-    "name": "Alder Collective 148",
-    "plan": "free",
-    "seats": 74,
+    "name": "Lumen Events 150",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-06-20T03:32:16Z"
+      "$date": "2026-02-15T14:51:49Z"
     }
   },
   {
     "_id": {
-      "$oid": "e1297fe19483c0b28d12167c"
+      "$oid": "534dd0a5d95507d5cea66a27"
     },
-    "name": "Lumen Studios 149",
-    "plan": "enterprise",
-    "seats": 156,
+    "name": "Kestrel Summits 151",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
-      "$date": "2026-04-03T22:24:50Z"
+      "$date": "2026-10-01T22:54:46Z"
     }
   },
   {
     "_id": {
-      "$oid": "ca53b4b5b5788b2838528d4f"
+      "$oid": "832cff452b935d6ae077b0d5"
     },
-    "name": "Northwind Collective 150",
-    "plan": "team",
-    "seats": 24,
+    "name": "Kestrel Festivals 152",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-03-29T06:21:42Z"
+      "$date": "2026-08-03T02:09:46Z"
     }
   },
   {
     "_id": {
-      "$oid": "599004feda5c66d7cfc5b5e9"
+      "$oid": "814107257ab1326255d7cb30"
     },
-    "name": "Lumen Works 151",
-    "plan": "free",
-    "seats": 166,
+    "name": "Harbor Live 153",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
-      "$date": "2026-03-01T19:06:53Z"
+      "$date": "2026-05-12T23:52:00Z"
     }
   },
   {
     "_id": {
-      "$oid": "7c89957fdc59c2eeca5073b7"
+      "$oid": "13e72aef1fd9a7c9b318fb81"
     },
-    "name": "Alder Collective 152",
-    "plan": "enterprise",
-    "seats": 70,
-    "created_at": {
-      "$date": "2026-06-11T08:39:02Z"
-    }
-  },
-  {
-    "_id": {
-      "$oid": "e077b0d59a17857bf04ff1fa"
-    },
-    "name": "Kestrel Labs 153",
-    "plan": "team",
-    "seats": 142,
-    "created_at": {
-      "$date": "2026-02-26T04:09:39Z"
-    }
-  },
-  {
-    "_id": {
-      "$oid": "7ab1326255d7cb30158dffeb"
-    },
-    "name": "Harbor Studios 154",
-    "plan": "team",
-    "seats": 198,
-    "created_at": {
-      "$date": "2026-06-11T03:32:37Z"
-    }
-  },
-  {
-    "_id": {
-      "$oid": "4910025713e72aef1fd9a7c9"
-    },
-    "name": "Alder Studios 155",
-    "plan": "team",
-    "seats": 186,
+    "name": "Alder Live 154",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-26T22:44:31Z"
     }
@@ -1719,9 +1708,9 @@
     "_id": {
       "$oid": "64d264d6ed8c4196c9db7594"
     },
-    "name": "Kestrel Labs 156",
-    "plan": "team",
-    "seats": 138,
+    "name": "Kestrel Events 155",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-07-08T02:23:20Z"
     }
@@ -1730,9 +1719,9 @@
     "_id": {
       "$oid": "fa0a5a58eac81a55b8754a8d"
     },
-    "name": "Basalt Works 157",
-    "plan": "team",
-    "seats": 49,
+    "name": "Basalt Festivals 156",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-09-28T21:09:23Z"
     }
@@ -1741,9 +1730,9 @@
     "_id": {
       "$oid": "305c223d9d546192ac600a62"
     },
-    "name": "Quartz Works 158",
-    "plan": "free",
-    "seats": 82,
+    "name": "Quartz Festivals 157",
+    "plan": "starter",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-10-17T05:09:18Z"
     }
@@ -1752,9 +1741,9 @@
     "_id": {
       "$oid": "a8f8147970d089b4238fd6e9"
     },
-    "name": "Basalt Works 159",
+    "name": "Basalt Festivals 158",
     "plan": "enterprise",
-    "seats": 167,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-03-01T01:43:27Z"
     }
@@ -1763,9 +1752,9 @@
     "_id": {
       "$oid": "afdbcd7e0ebcfef6101e7a09"
     },
-    "name": "Harbor Collective 160",
+    "name": "Harbor Concerts 159",
     "plan": "enterprise",
-    "seats": 85,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-02-08T23:27:57Z"
     }
@@ -1774,9 +1763,9 @@
     "_id": {
       "$oid": "b7f0cadff08054d868e8b770"
     },
-    "name": "Lumen Collective 161",
-    "plan": "team",
-    "seats": 4,
+    "name": "Lumen Concerts 160",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-10-08T13:39:52Z"
     }
@@ -1785,9 +1774,9 @@
     "_id": {
       "$oid": "8e5ee724ce5bf4688976f5de"
     },
-    "name": "Harbor Studios 162",
-    "plan": "team",
-    "seats": 68,
+    "name": "Harbor Live 161",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-05-12T11:37:09Z"
     }
@@ -1796,9 +1785,9 @@
     "_id": {
       "$oid": "97ed8d9fbc1655b19577c165"
     },
-    "name": "Lumen Media 163",
+    "name": "Lumen Presents 162",
     "plan": "enterprise",
-    "seats": 137,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-05-28T13:56:39Z"
     }
@@ -1807,9 +1796,9 @@
     "_id": {
       "$oid": "0b7e42f492b4105127e975a0"
     },
-    "name": "Kestrel Collective 164",
-    "plan": "free",
-    "seats": 159,
+    "name": "Kestrel Concerts 163",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-01-27T13:43:39Z"
     }
@@ -1818,9 +1807,9 @@
     "_id": {
       "$oid": "1de7193cb2c493a165cf34af"
     },
-    "name": "Alder Labs 165",
+    "name": "Alder Events 164",
     "plan": "enterprise",
-    "seats": 24,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-06-18T12:54:26Z"
     }
@@ -1829,9 +1818,9 @@
     "_id": {
       "$oid": "615774fa8c9133198996a7c2"
     },
-    "name": "Lumen Works 166",
-    "plan": "free",
-    "seats": 178,
+    "name": "Lumen Festivals 165",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-27T07:13:34Z"
     }
@@ -1840,9 +1829,9 @@
     "_id": {
       "$oid": "b9cc46e75f1669076610c60b"
     },
-    "name": "Vireo Studios 167",
-    "plan": "team",
-    "seats": 92,
+    "name": "Vireo Live 166",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-05-26T13:46:19Z"
     }
@@ -1851,9 +1840,9 @@
     "_id": {
       "$oid": "477d416ee00f44251fb9833e"
     },
-    "name": "Basalt Collective 168",
+    "name": "Basalt Concerts 167",
     "plan": "enterprise",
-    "seats": 47,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-03-08T00:21:44Z"
     }
@@ -1862,9 +1851,9 @@
     "_id": {
       "$oid": "6a58d12c0945371451a7079c"
     },
-    "name": "Basalt Collective 169",
+    "name": "Basalt Concerts 168",
     "plan": "enterprise",
-    "seats": 62,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-07-13T06:35:41Z"
     }
@@ -1873,9 +1862,9 @@
     "_id": {
       "$oid": "9d29afe931c94995f25ca324"
     },
-    "name": "Quartz Works 170",
+    "name": "Quartz Festivals 169",
     "plan": "enterprise",
-    "seats": 66,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-06-28T11:30:27Z"
     }
@@ -1884,9 +1873,9 @@
     "_id": {
       "$oid": "4a175d41c912b6aab3de6702"
     },
-    "name": "Kestrel Media 171",
+    "name": "Kestrel Presents 170",
     "plan": "enterprise",
-    "seats": 140,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-03-03T08:26:22Z"
     }
@@ -1895,9 +1884,9 @@
     "_id": {
       "$oid": "109de812f333157165f6faf1"
     },
-    "name": "Vireo Collective 172",
-    "plan": "team",
-    "seats": 164,
+    "name": "Vireo Concerts 171",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-06-14T18:50:45Z"
     }
@@ -1906,9 +1895,9 @@
     "_id": {
       "$oid": "ef62b8b0f26f06400331f374"
     },
-    "name": "Alder Labs 173",
-    "plan": "team",
-    "seats": 124,
+    "name": "Alder Events 172",
+    "plan": "pro",
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-02-11T10:04:49Z"
     }
@@ -1917,9 +1906,9 @@
     "_id": {
       "$oid": "5083b93c2917a16198866992"
     },
-    "name": "Vireo Collective 174",
-    "plan": "team",
-    "seats": 180,
+    "name": "Vireo Concerts 173",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-25T15:45:00Z"
     }
@@ -1928,9 +1917,9 @@
     "_id": {
       "$oid": "5dd59d05ca915afa7b577dd4"
     },
-    "name": "Basalt Media 175",
-    "plan": "free",
-    "seats": 145,
+    "name": "Basalt Presents 174",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-09-24T08:06:52Z"
     }
@@ -1939,9 +1928,9 @@
     "_id": {
       "$oid": "1b6e3fc7fe9da2bed5083ef9"
     },
-    "name": "Northwind Collective 176",
+    "name": "Northwind Concerts 175",
     "plan": "enterprise",
-    "seats": 128,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-04-22T03:31:22Z"
     }
@@ -1950,9 +1939,9 @@
     "_id": {
       "$oid": "e6f596c6da1882ccfe09e93a"
     },
-    "name": "Vireo Labs 177",
+    "name": "Vireo Events 176",
     "plan": "enterprise",
-    "seats": 49,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-08-30T03:07:30Z"
     }
@@ -1961,9 +1950,9 @@
     "_id": {
       "$oid": "ec132940bdf881aded836dc1"
     },
-    "name": "Harbor Pictures 178",
-    "plan": "free",
-    "seats": 161,
+    "name": "Harbor Summits 177",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-09-09T00:19:52Z"
     }
@@ -1972,9 +1961,9 @@
     "_id": {
       "$oid": "1e99170aa039164f7460e2c9"
     },
-    "name": "Kestrel Studios 179",
+    "name": "Kestrel Live 178",
     "plan": "enterprise",
-    "seats": 94,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-10-12T10:05:16Z"
     }
@@ -1983,9 +1972,9 @@
     "_id": {
       "$oid": "4f34a42116fb12175a5edde8"
     },
-    "name": "Alder Media 180",
+    "name": "Alder Presents 179",
     "plan": "enterprise",
-    "seats": 107,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-10T05:05:02Z"
     }
@@ -1994,9 +1983,9 @@
     "_id": {
       "$oid": "b54967337139d5215ee758c9"
     },
-    "name": "Vireo Collective 181",
+    "name": "Vireo Concerts 180",
     "plan": "enterprise",
-    "seats": 70,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-03-05T21:39:54Z"
     }
@@ -2005,9 +1994,9 @@
     "_id": {
       "$oid": "8ccac841ae1cffe91adf1ed3"
     },
-    "name": "Kestrel Media 182",
+    "name": "Kestrel Presents 181",
     "plan": "enterprise",
-    "seats": 87,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-02-14T17:27:34Z"
     }
@@ -2016,9 +2005,9 @@
     "_id": {
       "$oid": "c790e477db2c80f6a9d14613"
     },
-    "name": "Harbor Labs 183",
+    "name": "Harbor Events 182",
     "plan": "enterprise",
-    "seats": 186,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-09-19T21:55:17Z"
     }
@@ -2027,9 +2016,9 @@
     "_id": {
       "$oid": "a37eddfa72c2bc6570fd9ef7"
     },
-    "name": "Vireo Studios 184",
-    "plan": "team",
-    "seats": 4,
+    "name": "Vireo Live 183",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-13T16:55:57Z"
     }
@@ -2038,9 +2027,9 @@
     "_id": {
       "$oid": "99cd5c89e882a31f77db6c74"
     },
-    "name": "Vireo Pictures 185",
+    "name": "Vireo Summits 184",
     "plan": "enterprise",
-    "seats": 173,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-04-12T19:31:17Z"
     }
@@ -2049,9 +2038,9 @@
     "_id": {
       "$oid": "fabaa59505e38a61abf089d2"
     },
-    "name": "Vireo Studios 186",
+    "name": "Vireo Live 185",
     "plan": "enterprise",
-    "seats": 60,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-07-03T02:28:58Z"
     }
@@ -2060,9 +2049,9 @@
     "_id": {
       "$oid": "ee036806839f9a9eeb365de2"
     },
-    "name": "Vireo Collective 187",
-    "plan": "free",
-    "seats": 166,
+    "name": "Vireo Concerts 186",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-01-25T13:13:31Z"
     }
@@ -2071,9 +2060,9 @@
     "_id": {
       "$oid": "d8d4a9a2382fe8d2a03cda76"
     },
-    "name": "Alder Pictures 188",
-    "plan": "team",
-    "seats": 30,
+    "name": "Alder Summits 187",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-02-24T06:48:58Z"
     }
@@ -2082,9 +2071,9 @@
     "_id": {
       "$oid": "34d99b0b3d323ef2ebbb8609"
     },
-    "name": "Alder Works 189",
-    "plan": "free",
-    "seats": 25,
+    "name": "Alder Festivals 188",
+    "plan": "starter",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-02T04:29:41Z"
     }
@@ -2093,9 +2082,9 @@
     "_id": {
       "$oid": "1a6d23e382a79c890ee1ba22"
     },
-    "name": "Basalt Works 190",
-    "plan": "team",
-    "seats": 172,
+    "name": "Basalt Festivals 189",
+    "plan": "pro",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-10-16T14:34:04Z"
     }
@@ -2104,9 +2093,9 @@
     "_id": {
       "$oid": "4fc64cb2985b2bf22d0e4a8a"
     },
-    "name": "Basalt Collective 191",
+    "name": "Basalt Concerts 190",
     "plan": "enterprise",
-    "seats": 187,
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-03-02T00:15:28Z"
     }
@@ -2115,9 +2104,9 @@
     "_id": {
       "$oid": "5d7aaae259df356a36f6a8a7"
     },
-    "name": "Lumen Works 192",
+    "name": "Lumen Festivals 191",
     "plan": "enterprise",
-    "seats": 105,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-04-19T15:22:01Z"
     }
@@ -2126,9 +2115,9 @@
     "_id": {
       "$oid": "33186008cf3bb6b03c0ddb5e"
     },
-    "name": "Quartz Works 193",
-    "plan": "team",
-    "seats": 61,
+    "name": "Quartz Festivals 192",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-05-21T20:28:44Z"
     }
@@ -2137,9 +2126,9 @@
     "_id": {
       "$oid": "fa4d6f193b141efbecbd88af"
     },
-    "name": "Vireo Collective 194",
+    "name": "Vireo Concerts 193",
     "plan": "enterprise",
-    "seats": 92,
+    "payout_currency": "EUR",
     "created_at": {
       "$date": "2026-01-24T12:22:03Z"
     }
@@ -2148,9 +2137,9 @@
     "_id": {
       "$oid": "cd7aec659b2aa0462b4b9730"
     },
-    "name": "Lumen Works 195",
-    "plan": "free",
-    "seats": 170,
+    "name": "Lumen Festivals 194",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-03-24T08:58:10Z"
     }
@@ -2159,9 +2148,9 @@
     "_id": {
       "$oid": "72be46a4ceceb5a3bb8ede98"
     },
-    "name": "Northwind Studios 196",
-    "plan": "team",
-    "seats": 63,
+    "name": "Northwind Live 195",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-02-18T21:41:44Z"
     }
@@ -2170,9 +2159,9 @@
     "_id": {
       "$oid": "986577c9af2e8890465a8834"
     },
-    "name": "Lumen Collective 197",
-    "plan": "free",
-    "seats": 151,
+    "name": "Lumen Concerts 196",
+    "plan": "starter",
+    "payout_currency": "GBP",
     "created_at": {
       "$date": "2026-03-25T20:48:44Z"
     }
@@ -2181,9 +2170,9 @@
     "_id": {
       "$oid": "723d24d0195ca4de2fcda53b"
     },
-    "name": "Vireo Labs 198",
+    "name": "Vireo Events 197",
     "plan": "enterprise",
-    "seats": 1,
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-04-18T16:23:19Z"
     }
@@ -2192,11 +2181,22 @@
     "_id": {
       "$oid": "fd80c0db9944e9fb78450a25"
     },
-    "name": "Harbor Collective 199",
-    "plan": "team",
-    "seats": 45,
+    "name": "Harbor Concerts 198",
+    "plan": "pro",
+    "payout_currency": "USD",
     "created_at": {
       "$date": "2026-02-12T16:35:16Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cd123ba96687cfdd31879906"
+    },
+    "name": "Harbor Live 199",
+    "plan": "pro",
+    "payout_currency": "USD",
+    "created_at": {
+      "$date": "2026-08-17T16:30:25Z"
     }
   }
 ]
