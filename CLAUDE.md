@@ -43,7 +43,9 @@ MCP. Entry for the Relate by Neo4j Hackathon, deadline 11 Dec 2026, 18:00 Pacifi
   on a snapshot copy, restarting it on a fresh copy when the store file changes.
 - `shortestPath()` counts hops and ignores confidence. For join paths use a
   variable-length match, filter out weak edges, and order by
-  `reduce(c = 0.0, r IN relationships(p) | c + 1 - r.confidence)`.
+  `reduce(c = 0.0, r IN relationships(p) | c + 1 - r.path_confidence)`.
+  `path_confidence` is confidence without the type-consistency term (pipelines coerce mixed
+  ids); report `confidence`, cost paths with `path_confidence`.
 - Bulk writes: `UNWIND $rows AS row MERGE ...`. Never one query per row.
 
 ## Graph model in Relate
@@ -54,7 +56,7 @@ Nodes (key in brackets):
 - `(:Field {key})` where key is `"<collection>.<path>"`; with `collection, path,
   type_names, type_counts, presence, is_array`
 - `(:Reference {id})` with `source_collection, source_path, target_collection,
-  target_key, confidence, overlap, name_match, type_match, cardinality, class`
+  target_key, confidence, overlap, name_match, type_match, cardinality, class, path_confidence`
 - `(:Hazard {id})` with `type, severity, count, ratio, guidance`
 - `(:Evidence {id})` with `kind, file, line, snippet, hit_ratio`
 
@@ -64,7 +66,7 @@ Relationships:
 - `(Reference)-[:FROM]->(Field)` and `(Reference)-[:TO]->(Collection)`
 - `(Reference)-[:EVIDENCED_BY]->(Evidence)`
 - `(Hazard)-[:ON_FIELD]->(Field)`, `(Hazard)-[:ON_REFERENCE]->(Reference)`
-- `(Collection)-[:JOINS {ref_id, field, confidence, class}]->(Collection)`: a
+- `(Collection)-[:JOINS {ref_id, field, confidence, path_confidence, class}]->(Collection)`: a
   denormalised copy of every Reference (weak ones too, filtered by `class` at query
   time), used only for path finding.
   Direction: source collection -> target collection.
