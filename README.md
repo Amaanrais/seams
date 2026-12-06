@@ -41,13 +41,16 @@ chain returns **1,058**. The plain join silently drops 144 rows because 12% of
 - **What the graph models:**
   - Nodes: `Scan`, `Collection`, `Field`, `Reference` (confidence, overlap, cardinality,
     class, fan-out), `Hazard` (type, severity, count, guidance), `JoinRecipe` (precomputed routes and
-    pipelines).
+    pipelines), `Guide` (one node of text telling agents how to use the recipes).
   - Relationships: `(Collection)-[:HAS_FIELD]->(Field)`, `(Reference)-[:FROM]->(Field)`,
     `(Reference)-[:TO]->(Collection)`, `(Hazard)-[:ON_FIELD|ON_REFERENCE]->`, and
     `(Collection)-[:JOINS]->(Collection)` for path finding.
 - **What runs in Cypher:** join path search, costed as the sum of `1 - confidence` (leaving
   out the type-mix term, which the pipelines fix) over variable-length `JOINS` paths (`shortestPath` counts hops and ignores confidence), plus hazard
   lookups and recipe reads.
+- **How recipes are ranked:** when the candidates for a pair are close in cost, narrow routes come
+  first, then fewer hops, then fewer estimated rows per start document, then lower cost. Otherwise
+  the cheapest route is first and marked `recommended`.
 
 **The join map** (`seams graph --format html`, one offline HTML file). Arrows are references
 labelled with field and confidence; red marks mixed id types, orange marks orphans. Pick two
@@ -117,6 +120,13 @@ starts, giving the agent `get_schema` and `read_cypher` on the store. Then ask: 
 orders to feedback?"* Five ready queries are in
 [`docs/queries.md`](docs/queries.md).
 
+On connect, `seams serve` gives the agent instructions that point it at the `JoinRecipe` nodes.
+When routes are close in cost, narrow ones are listed before broad ones (routes that climb to a
+shared parent and back down, returning other records' rows). In our runs Claude Code answered
+*"which sessions did each order book?"* with `orders ← tickets → sessions`, including the `$convert`,
+and *"orders to feedback"* with `orders ← tickets ← checkins ← feedback`. Before these changes, a
+run picked the broad route through `events`.
+
 Rescans need no restart: `seams serve` runs Relate's server on a private copy of the store,
 and after a new `seams scan` the agent's next query sees the new map in the same session.
 
@@ -184,7 +194,12 @@ Seams only reads, but it can read whatever its credentials allow.
 
 ## AI tools used
 
-- **Claude Code** (Anthropic) helped write the code, tests and docs.
+- **Claude Code** (Anthropic, Sonnet 5.5) wrote most of the code, tests and docs, run as parallel
+  agents in separate git worktrees. I wrote the PRD, designed the graph model and inference rules,
+  reviewed and merged every change, made the trade-off decisions (e.g. ranking narrow join routes
+  first), and ran the live MongoDB and MCP checks.
+- **Claude** (claude.ai) helped review the PRD, test Relate's behaviour before building, and plan
+  the work.
 - **At runtime:** none. Seams needs no API key or model; agents reach it through Relate's MCP server.
 
 ## License
