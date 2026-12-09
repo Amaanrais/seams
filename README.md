@@ -4,6 +4,29 @@
 
 > Entry for the [Relate by Neo4j Hackathon](https://relate.devpost.com/).
 
+## By the numbers
+
+| | |
+|---|---|
+| Rows a plain `$lookup` silently drops | **12%** (Seams: 0) |
+| Planted references and hazards found | **14/14** and **6/6** |
+| Broken references caught in real data | **18%** of `sample_mflix` comments |
+| Scan time, 75,000 documents | **~1 s** |
+| Documents your AI agent sees | **0** |
+
+```mermaid
+flowchart LR
+    Q["Ask: sessions booked<br/>on each order"] --> A["Agent guesses<br/>plain $lookup"]
+    Q --> S["Agent asks Seams"]
+    A --> X["1,058 rows<br/>144 missing"]
+    S --> OK["1,202 rows<br/>all of them"]
+    style X fill:#fde2e1,stroke:#d93025,color:#000
+    style OK fill:#e6f4ea,stroke:#188038,color:#000
+```
+
+12% of `tickets.session_ids` are strings, not ObjectIds, so the plain join skips them without
+an error. Seams flags the mixed types and adds the fix to the pipeline.
+
 ## Use case
 
 MongoDB has no foreign keys. A field such as `order_id` holds another collection's `_id`, but
