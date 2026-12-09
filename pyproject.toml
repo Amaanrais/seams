@@ -1,5 +1,5 @@
 [project]
-name = "seams-mongo"
+name = "mg-seams"
 version = "0.1.0"
 description = "Infer how MongoDB collections reference each other and give AI agents a queryable join map in Relate."
 readme = "README.md"

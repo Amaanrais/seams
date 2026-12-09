@@ -81,7 +81,61 @@ flowchart LR
     email_logs
 ```
 
-## Setup and run
+## Install with pip
+
+Seams is on PyPI as [`mg-seams`](https://pypi.org/project/mg-seams/). It needs Python 3.12 or newer.
+The package is called `mg-seams`, but the command it installs is `seams`.
+
+Install it into a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install mg-seams
+seams --help
+```
+
+If you run `pip3 install mg-seams` without a virtual environment, you may see
+`error: externally-managed-environment`. This happens on macOS with Homebrew Python and on
+recent Linux distributions, which block system-wide `pip` installs. Use the virtual environment
+above, or install Seams as a standalone tool:
+
+```bash
+pipx install mg-seams              # or: uv tool install mg-seams
+```
+
+For the raw Relate graph view (`seams graph --format viz`), install the extra:
+`pip install "mg-seams[viz]"`.
+
+**Use it**
+
+Run these in the folder where you want the results. Seams writes the store to `data/seams.rl`,
+plus `DATABASE.md` and `docs/graph.html`, relative to the current folder.
+
+```bash
+seams demo                                         # try it on the bundled sample data, offline
+seams scan --from-json path/to/exports             # or scan a folder of mongoexport files
+seams scan --uri mongodb://localhost:27017 --db shop   # or a live MongoDB (read-only)
+seams path orders feedback                         # join route and its aggregation pipeline
+seams hazards                                      # join hazards, high severity first
+seams context                                      # write DATABASE.md for your agent
+```
+
+To give an AI agent the map over MCP, install the Relate CLI (see Prerequisites below) and add
+this to your project's `.mcp.json`. Use the full path to `seams` if the virtual environment
+is not active when the agent starts:
+
+```json
+{
+  "mcpServers": {
+    "seams": { "command": "seams", "args": ["serve"] }
+  }
+}
+```
+
+The full command list is under **Commands** below.
+
+## Setup and run (from source)
 
 **Prerequisites**
 
