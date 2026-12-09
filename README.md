@@ -48,9 +48,11 @@ chain returns **1,058**. The plain join silently drops 144 rows because 12% of
 - **What runs in Cypher:** join path search, costed as the sum of `1 - confidence` (leaving
   out the type-mix term, which the pipelines fix) over variable-length `JOINS` paths (`shortestPath` counts hops and ignores confidence), plus hazard
   lookups and recipe reads.
-- **How recipes are ranked:** when the candidates for a pair are close in cost, narrow routes come
+- **How recipes are ranked:** when the candidates for a pair are close in cost, or the cheapest
+  is broad while a narrow route without weak hops exists, the pair is ambiguous: narrow routes come
   first, then fewer hops, then fewer estimated rows per start document, then lower cost. Otherwise
-  the cheapest route is first and marked `recommended`.
+  the cheapest route is first and marked `recommended`. The cheapest narrow routes are always
+  searched, so cheaper broad routes cannot push them out of the candidate list.
 
 **The join map** (`seams graph --format html`, one offline HTML file). Arrows are references
 labelled with field and confidence; red marks mixed id types, orange marks orphans. Pick two

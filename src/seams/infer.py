@@ -110,11 +110,15 @@ def _stem(path: str) -> str | None:
 
 
 def _name_tier(stem_tokens: list[frozenset[str]], collection: str) -> int | None:
-    """0 = whole name, 1 = trailing tokens, 2 = leading tokens, 3 = inside; None = no match."""
+    """0 = whole name, 1 = trailing tokens, 2 = leading tokens, 3 = inside,
+    4 = role-qualified (stem ends with the whole name: shipping_address -> addresses);
+    None = no match."""
     col = _tokens(collection)
     n = len(stem_tokens)
-    if not n or n > len(col):
+    if not n:
         return None
+    if n > len(col):
+        return 4 if _same(stem_tokens[-len(col):], col) else None
     if _same(stem_tokens, col):
         return 0
     if _same(col[-n:], stem_tokens):

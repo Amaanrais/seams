@@ -207,3 +207,33 @@ def test_irregular_plurals_still_name_match(field: str, collection: str) -> None
     profiles = [_cp(collection, []), _cp("a", [_oid_field("a", field, [1])])]
     refs = infer_references(profiles, DictResolver({collection: {_hex(1)}}))
     assert [(r.target_collection, r.name_match, r.cls) for r in refs] == [(collection, True, "confirmed")]
+
+
+@pytest.mark.parametrize(("field", "collection"), [
+    ("shipping_address_id", "addresses"),
+    ("billing_user_id", "users"),
+    ("assignedAgentId", "agents"),
+    ("owner_user_ids", "users"),
+])
+def test_role_qualified_stem_name_matches(field: str, collection: str) -> None:
+    # The stem ends with the whole collection name: a role prefix, not a different entity.
+    profiles = [_cp(collection, []), _cp("src", [_oid_field("src", field, [1, 2])])]
+    (ref,) = infer_references(profiles, DictResolver({collection: {_hex(1), _hex(2)}}))
+    assert ref.target_collection == collection and ref.name_match and ref.cls == "confirmed"
+
+
+def test_exact_name_beats_role_qualified_match_on_equal_overlap() -> None:
+    profiles = [
+        _cp("addresses", []), _cp("shipping_addresses", []),
+        _cp("orders", [_oid_field("orders", "shipping_address_id", [1])]),
+    ]
+    res = DictResolver({"addresses": {_hex(1)}, "shipping_addresses": {_hex(1)}})
+    (ref,) = infer_references(profiles, res)
+    assert ref.target_collection == "shipping_addresses"
+
+
+def test_role_prefix_alone_is_not_a_name_match() -> None:
+    # shipping_address_id names an address, not a shipment.
+    profiles = [_cp("shipments", []), _cp("orders", [_oid_field("orders", "shipping_address_id", [1])])]
+    refs = infer_references(profiles, DictResolver({"shipments": {_hex(1)}}))
+    assert all(not r.name_match for r in refs)

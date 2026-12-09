@@ -478,11 +478,13 @@ def _describe_steps(steps: list[PathStep]) -> None:
 def find_join_paths(store_path: Path, start: str, end: str, k: int = MAX_RECIPES_PER_PAIR,
                     include_weak: bool = False, max_hops: int = 5,
                     via: str | None = None) -> PathSearch:
-    """The k cheapest simple paths over JOINS edges, plus every direct reference, in Cypher.
+    """Up to k simple paths over JOINS edges, plus every direct reference, in Cypher.
+
+    Candidates are the k cheapest paths and the k cheapest narrow ones, ranked, cut to k.
 
     A hop costs 1 - path_confidence, which ignores type mix (pipelines coerce it).
-    `ambiguous` is set when the runner-up costs within AMBIGUITY_MARGIN of the best; the
-    candidates are then ordered narrow before broad, then by fewer hops, fewer estimated
+    `ambiguous` is set when the runner-up costs within AMBIGUITY_MARGIN of the best, or the
+    best is broad while a narrow candidate without weak hops exists; the candidates are then ordered narrow before broad, then by fewer hops, fewer estimated
     rows per start document, and cost.
     `via` keeps only paths that pass through that collection.
     This computes live; `read_recipes` returns the same answer precomputed at scan time.
@@ -505,23 +507,33 @@ def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops
         result.paths = [JoinPath(start=start, end=end, steps=[], cost=0.0)]
         return result
 
-    def match(hops: int, limit: str) -> list[Row]:
+    def match(hops: int, limit: str, narrow_only: bool = False) -> list[Row]:
         # Hop bound cannot be a parameter in a pattern, so it is inlined as a checked int.
+        # Narrow: no interior node is the JOINS target of both its edges, i.e. the path never
+        # goes up a reference and back down (the Cypher form of is_broad_path).
+        narrow = """
+          AND none(i IN range(1, size(relationships(p)) - 1)
+                   WHERE endNode(relationships(p)[i - 1]) = nodes(p)[i]
+                     AND endNode(relationships(p)[i]) = nodes(p)[i])""" if narrow_only else ""
         return _rows(con, f"""
         MATCH p = (a:Collection {{name: $a}})-[:JOINS*1..{hops}]-(b:Collection {{name: $b}})
         WHERE ($include_weak OR all(r IN relationships(p) WHERE r.class <> 'weak'))
           AND all(n IN nodes(p) WHERE size([m IN nodes(p) WHERE m = n]) = 1)
-          AND ($via IS NULL OR any(n IN nodes(p) WHERE n.name = $via))
+          AND ($via IS NULL OR any(n IN nodes(p) WHERE n.name = $via)){narrow}
         RETURN [n IN nodes(p) | n.name] AS hops,
                [r IN relationships(p) | [startNode(r).name, r.ref_id, r.field, r.confidence]] AS steps,
                reduce(c = 0.0, r IN relationships(p) | c + 1 - r.path_confidence) AS cost,
-               reduce(t = '', r IN relationships(p) | t + r.ref_id + ';') AS tiebreak
+               reduce(t = '', r IN relationships(p) | t + r.ref_id + ';') AS tiebreak,
+               all(r IN relationships(p) WHERE r.class <> 'weak') AS strong
         ORDER BY cost, size(hops), tiebreak
         {limit}
         """, {"a": start, "b": end, "include_weak": include_weak, "via": via})
 
+    # The k cheapest paths can all be broad (zero-cost climbs through confirmed edges), which
+    # would hide a slightly less confident narrow path, so the k cheapest narrow ones join in.
     cheapest = match(max_hops, f"LIMIT {k}")
-    unique = {row["tiebreak"]: row for row in cheapest + match(1, "")}
+    narrowest = match(max_hops, f"LIMIT {k}", narrow_only=True)
+    unique = {row["tiebreak"]: row for row in cheapest + narrowest + match(1, "")}
     got = sorted(unique.values(),
                  key=lambda row: (row["cost"], len(row["hops"]), row["tiebreak"]))
     if not got:
@@ -549,6 +561,7 @@ def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops
                  "RETURN f.key AS key", {"keys": local_keys})
     }
 
+    strong_narrow = False  # a narrow candidate with no weak hop
     for row in got:
         steps: list[PathStep] = []
         for i, (src, ref_id, field_name, confidence) in enumerate(row["steps"]):
@@ -574,11 +587,19 @@ def _search(con: Any, start: str, end: str, k: int, include_weak: bool, max_hops
         found.shared_parents = shared_parents(found)
         found.meaning = _path_meaning(found)
         result.paths.append(found)
+        if row["strong"] and not found.shared_parents:
+            strong_narrow = True
+    # A broad cheapest path answers a different question than a narrow one, so it never
+    # makes the choice clear-cut while a narrow candidate without weak hops exists.
     result.ambiguous = any(
-        p.cost - result.paths[0].cost <= AMBIGUITY_MARGIN + 1e-9 for p in result.paths[1:])
+        p.cost - result.paths[0].cost <= AMBIGUITY_MARGIN + 1e-9 for p in result.paths[1:]
+    ) or (is_broad_path(result.paths[0]) and strong_narrow)
     if result.ambiguous:  # stable: equal rows and cost keep the Cypher order
         result.paths.sort(key=lambda p: (
             is_broad_path(p), len(p.steps), p.est_rows_per_start, round(p.cost, 6)))
+    # Keep k candidates, plus any direct reference that ranked below them.
+    kept = result.paths[:k]
+    result.paths = kept + [p for p in result.paths[k:] if len(p.steps) == 1]
     return result
 
 

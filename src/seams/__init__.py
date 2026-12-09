@@ -260,10 +260,11 @@ def _distinguishing(p: JoinPath, shown: JoinPath) -> list[str]:
 
 
 def _ambiguity_lines(search: PathSearch) -> list[str]:
-    """The warning printed when several paths cost within AMBIGUITY_MARGIN of the best."""
+    """The warning printed when no single candidate path is clearly right."""
     shown = search.paths[0]
     lines = [f"WARNING: {search.start} -> {search.end} is ambiguous: {len(search.paths)} "
-             f"candidate paths, the runner-up within {AMBIGUITY_MARGIN} cost of the cheapest. "
+             f"candidate paths: the runner-up is within {AMBIGUITY_MARGIN} cost of the cheapest, "
+             "or the cheapest is broad while a narrow one exists. "
              "A path that goes up a reference and back down also returns other records' "
              "rows. Choose by meaning or use --via."]
     for i, p in enumerate(search.paths, 1):

@@ -262,3 +262,36 @@ def test_write_scan_leaves_file_untouched_when_graph_unchanged(tmp_path) -> None
     _run_scan(FIXTURES_DIR, None, None, 500, store)
     assert (store.stat().st_ino, store.stat().st_mtime_ns) == before
     assert not list(tmp_path.glob(".*.tmp.rl"))
+
+
+def _crowded_scan() -> ScanResult:
+    """payments -> orders -> users is narrow but has a probable hop (cost 0.25). Three
+    zero-cost broad routes (up to a shared product, down to its carts, on to users) are
+    cheaper, more than k=2 of them."""
+    edges = [("payments", "order_id", "orders", 1.0), ("orders", "customer_id", "users", 0.75),
+             ("orders", "product_id", "products", 1.0)]
+    for i in range(3):
+        edges += [(f"carts{i}", "product_id", "products", 1.0),
+                  (f"carts{i}", "user_id", "users", 1.0)]
+    names = sorted({e[0] for e in edges} | {e[2] for e in edges})
+    colls = [
+        CollectionProfile(name=n, doc_count=10, sampled=10, fields=[
+            FieldProfile(collection=n, path=p, types={"objectId": 10}, presence=1.0)
+            for s, p, _, _ in edges if s == n])
+        for n in names
+    ]
+    return ScanResult(source="test", scanned_at="2026-01-01T00:00:00Z", sample_size=10,
+                      collections=colls, references=[_ref(*e) for e in edges], hazards=[])
+
+
+def test_narrow_path_survives_cheaper_broad_paths(tmp_path):
+    from seams.store import find_join_paths, is_broad_path
+
+    store = tmp_path / "crowded.rl"
+    write_scan(store, _crowded_scan())
+    found = find_join_paths(store, "payments", "users", k=2)
+    first = found.paths[0]
+    assert [s.to_collection for s in first.steps] == ["orders", "users"]
+    assert not is_broad_path(first) and first.cost == pytest.approx(0.25)
+    assert found.ambiguous  # cheaper broad routes exist, so no single recommendation
+    assert len(found.paths) == 2 and is_broad_path(found.paths[1])

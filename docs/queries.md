@@ -9,8 +9,9 @@ Read `DATABASE.md` first: it lists the hazards to apply to whatever these querie
 
 ## 1. Join recipes between two collections
 
-Precomputed at scan time for every ordered pair: the 5 cheapest paths, plus any direct reference
-between the two. A hop costs `1 - path_confidence`: confidence without its type-mix term, because
+Precomputed at scan time for every ordered pair: up to 5 paths drawn from the 5 cheapest and the
+5 cheapest narrow ones (so zero-cost broad routes cannot crowd out a narrow route), plus any direct
+reference between the two. A hop costs `1 - path_confidence`: confidence without its type-mix term, because
 the pipelines coerce mixed ids. Weak references are excluded. Use this instead of writing your own
 path query. `rank` is not a recommendation. `recommended` is true only on rank 1 of an unambiguous
 pair; when `ambiguous` is true, `recommended` is false on every candidate and `rank` lists narrow

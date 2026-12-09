@@ -43,13 +43,13 @@ def _label(h: Hazard) -> str:
 
 
 def _ambiguity_note(store_path: Path, shown: JoinPath) -> list[str]:
-    """A warning block when other paths cost within AMBIGUITY_MARGIN of this recipe."""
+    """A warning block when the recipe's pair is ambiguous (see store.find_join_paths)."""
     search = read_recipes(store_path, shown.start, shown.end)
     if not search.ambiguous:
         return []
     out = [f"> **Warning: ambiguous path.** {len(search.paths)} candidate paths between "
-           f"`{shown.start}` and `{shown.end}`, the runner-up within {AMBIGUITY_MARGIN} cost of "
-           "the cheapest. Narrow routes are listed first, then fewer hops, then fewer "
+           f"`{shown.start}` and `{shown.end}`: the runner-up is within {AMBIGUITY_MARGIN} cost "
+           "of the cheapest, or the cheapest is broad while a narrow one exists. Narrow routes are listed first, then fewer hops, then fewer "
            "estimated rows; that order is not a recommendation. A path that goes up a reference and back down also returns other "
            "records' rows. Pick the one that matches the question:", ">"]
     for n, c in enumerate(search.paths, 1):
