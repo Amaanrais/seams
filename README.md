@@ -228,6 +228,44 @@ Measured on a real MongoDB 9.0.8, it passed:
 | Stored join pipelines run | 346 |
 | Sessions booked on each order: Seams vs plain `$lookup` chain | 1,202 vs 1,058 rows |
 
+## Reproduce the video
+
+The video's database is in this repo: [`examples/payments_db/`](examples/payments_db/), 30 collections
+and 7,900 synthetic documents. You do not need MongoDB.
+
+**1. See the graph**
+
+```bash
+git clone https://github.com/Amaanrais/seams && cd seams && uv sync
+
+uv run seams scan --from-json examples/payments_db --store data/demo.rl
+uv run seams hazards --store data/demo.rl
+uv run seams path payments users --via orders --pipeline --store data/demo.rl
+uv run seams graph --format html --out docs/demo_map.html --store data/demo.rl   # then open it
+```
+
+You should see 30 collections, 54 references and 26 hazards. The top hazard is
+`MIXED_TYPE payments.order_id (141 docs, 29.4%)`, and the join pipeline for
+`payments → users` includes a `$convert` stage that fixes it.
+
+**2. Check the 339 vs 480 rows (optional, needs MongoDB)**
+
+```bash
+uv run python scripts/load_demo_db.py     # loads database "seams_large"; open it in Compass
+```
+
+141 of the 480 payments store `order_id` as a string. A plain `$lookup` into `orders`, then
+`$match` and `$count`, returns **339**. With `$convert` on `order_id` first, it returns **480**.
+
+**3. Connect an agent over MCP**
+
+```json
+{ "mcpServers": { "seams": { "command": "uv", "args": ["run", "--quiet", "seams", "serve", "--store", "data/demo.rl"] } } }
+```
+
+Ask: *"Join each payment to its user. Use the seams MCP server and check hazards first."*
+`tests/test_demo_db.py` checks these numbers on every test run.
+
 ## Where the data lives
 
 - Relate store: [`data/seams.rl`](data/seams.rl) (committed, single file)
